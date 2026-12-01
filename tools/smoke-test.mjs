@@ -122,6 +122,7 @@ async function vmChecks() {
   ok(html.includes('function scrollCardToCurrent') && html.includes('data-action="card-goto"'), 'カード専用ビュー: 現在の文が先頭に来るよう自動スクロールし、過去の文へも辿れる');
   ok(html.includes('cardLoop') && html.includes('data-action="card-loop"'), 'カード表示: 1文ループモード（自動で進まず、手動の前後移動でループ対象が移る）がある');
   ok(html.includes('function drillExHtml'), 'ドリル: 答えを開いた後も例文が残り、訳が付く');
+  ok(html.includes('function wordSpans') && html.includes('translate.google.com'), '単語長押し: Google翻訳を新しいタブで開くルックアップがある');
   const data = JSON.parse(dataJsonText);
   const { sandbox, listeners, els } = buildSandbox(dataJsonText);
   vm.createContext(sandbox);

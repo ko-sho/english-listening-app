@@ -53,6 +53,8 @@
   #study-root.cardview #study-body{ flex:1; overflow-y:auto; padding-bottom:14px; }
   #study-root.cardview .bigcard{ padding:22px 16px; }
   #study-root.cardview .bigcard-en{ font-size:24px; line-height:1.6; }
+  .wd{ -webkit-touch-callout:none; }
+  .wordpop{ position:fixed; left:12px; right:12px; bottom:86px; z-index:60; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:12px 14px; box-shadow:0 8px 28px rgba(0,0,0,.35); }
   .steps{ display:flex; gap:6px; margin:12px 0; }
   .steps span{ flex:1; text-align:center; font-size:12px; padding:6px 2px; border-radius:8px; background:var(--surface2); color:var(--muted); }
   .steps span.on{ background:var(--accent); color:var(--accent-text); font-weight:700; }
@@ -103,7 +105,7 @@
 /*APP-SCRIPT-START*/
 'use strict';
 /* アプリの版スタンプ。version.json と必ず一致させる（コミット時に両方を同じ新しい値へ更新する。AGENTS.md §5）。 */
-const APP_VERSION = '20261201-2217';
+const APP_VERSION = '20261201-2248';
 /* ============================================================
    英語リスニング学習（静的版）
    - 学習コンテンツ: data.json（tools/build-data.mjs で生成）
@@ -533,6 +535,29 @@ async function openSeg(id) {
 }
 /* カード表示で使う文（字幕に一致しなかった対訳メモ文は自動切替の対象から外す） */
 function cardSents(seg) { return seg.sentences.filter(s => !s.mdOnly); }
+/* 英単語を長押しで調べられるよう、単語ごとに span で包む（data-s は文脈の文） */
+function wordSpans(text) {
+  return String(text).split(/([A-Za-z][A-Za-z'’-]*)/g).map(p => /^[A-Za-z]/.test(p) ? `<span class="wd" data-w="${esc(p)}" data-s="${esc(text)}">${esc(p)}</span>` : esc(p)).join('');
+}
+/* 単語ルックアップの小ポップアップ: Google翻訳を新しいタブで開く（キー不要のリンク方式） */
+function openWordLookup(word, sent) {
+  closeWordLookup();
+  const pop = document.createElement('div');
+  pop.className = 'wordpop'; pop.id = 'word-pop';
+  pop.innerHTML = `<div style="font-size:18px;font-weight:700">${esc(word)}</div>
+  <div class="row" style="margin-top:8px">
+    <button class="btn primary" id="word-pop-gt">Google翻訳で開く</button>
+    <button class="btn" id="word-pop-close">閉じる</button>
+  </div>`;
+  document.body.appendChild(pop);
+  pop.querySelector('#word-pop-gt').addEventListener('click', () => {
+    const q = sent && sent !== word ? word + '\n' + sent : word;
+    window.open('https://translate.google.com/?sl=en&tl=ja&text=' + encodeURIComponent(q) + '&op=translate', '_blank');
+    closeWordLookup();
+  });
+  pop.querySelector('#word-pop-close').addEventListener('click', closeWordLookup);
+}
+function closeWordLookup() { const p = document.getElementById('word-pop'); if (p) p.remove(); }
 /* カード表示モード（ステップ2・全文区間用）: 再生位置に合わせて文カードを切り替える */
 function studyCardHtml(st, seg) {
   const sents = cardSents(seg);
@@ -540,10 +565,10 @@ function studyCardHtml(st, seg) {
   if (idx < 0 || idx >= sents.length) idx = 0;
   let h = `<div class="small" style="margin-bottom:6px">再生に合わせて現在の文が先頭に来ます。上にスクロールすると前の文が見られます。</div>`;
   h += sents.map((s, i) => {
-    if (i !== idx) return `<div class="card" id="card-sent-${i}" style="opacity:.5" data-action="card-goto" data-id="${i}"><div class="small">[${fmtT(s.tSec)}]</div><div style="font-size:16px;line-height:1.5">${esc(s.en)}</div></div>`;
+    if (i !== idx) return `<div class="card" id="card-sent-${i}" style="opacity:.5" data-action="card-goto" data-id="${i}"><div class="small">[${fmtT(s.tSec)}]</div><div style="font-size:16px;line-height:1.5">${wordSpans(s.en)}</div></div>`;
     return `<div class="card bigcard" id="card-sent-${i}">
     <div class="small"><span class="tm" data-action="card-replay">[${fmtT(s.tSec)}]</span> ${i + 1} / ${sents.length} 文 ／ タップでこの文から再生</div>
-    <div class="bigcard-en" style="font-size:21px;line-height:1.55;margin-top:6px" data-action="card-replay">${esc(s.en)}</div>
+    <div class="bigcard-en" style="font-size:21px;line-height:1.55;margin-top:6px" data-action="card-replay">${wordSpans(s.en)}</div>
     ${s.suspect ? `<div class="small" style="color:#e0a63f;margin-top:8px">⚠ 自動字幕が怪しいかも（${s.suspect.map(r => r === 'gap' ? '伏せ字・欠落' : '直前と重複っぽい').join('・')}）</div>` : ''}${s.fixed ? `<div class="small" style="margin-top:8px">（字幕の誤りを修正済み）</div>` : ''}
     ${st.cardJa ? `<div class="ja" style="margin-top:10px">${esc(s.ja) || '<span class="hidden-answer">（訳なし）</span>'}${(s.notes || []).map(n => `<div class="note"><b>${esc(n.text)}</b>: ${esc(n.meaning)}${n.dailyVocab ? ' ・今日出会う単語' : ''}</div>`).join('')}</div>` : ''}
   </div>`;
@@ -611,7 +636,7 @@ function renderStudyBody() {
       } else {
       h += seg.sentences.map((sent, i) => {
         const open = st.revealed.has(i);
-        const enHtml = esc(sent.en);
+        const enHtml = wordSpans(sent.en);
         return `<div class="sent"><div class="en"><span class="tm" data-action="sent-seek" data-id="${i}">[${fmtT(sent.tSec)}]</span><span data-action="sent-reveal" data-id="${i}">${enHtml}</span></div>
         ${sent.suspect ? `<div class="small" style="color:#e0a63f">⚠ 自動字幕が怪しいかも（${sent.suspect.map(r => r === 'gap' ? '伏せ字・欠落' : '直前と重複っぽい').join('・')}）時刻タップで聞いて確認を</div>` : ''}${sent.fixed ? `<div class="small">（字幕の誤りを修正済み）</div>` : ''}${sent.mdOnly ? `<div class="small" style="color:#e0a63f">⚠ 字幕と一致しなかった対訳メモの文（時刻は目安）</div>` : ''}
         ${open ? `<div class="ja">${esc(sent.ja) || '<span class="hidden-answer">（訳なし）</span>'}${sent.notes.map(n => `<div class="note"><b>${esc(n.text)}</b>: ${esc(n.meaning)}${n.dailyVocab ? ' ・今日出会う単語' : ''}</div>`).join('')}</div>` : `<div class="hidden-answer" data-action="sent-reveal" data-id="${i}">タップで訳・語注を開く</div>`}
@@ -886,7 +911,20 @@ function viewSettings() {
 // 主な対象はホーム画面アプリ（standalone）での利用（AGENTS.md §2 参照）。
 document.addEventListener('gesturestart', e => e.preventDefault());
 document.addEventListener('gesturechange', e => e.preventDefault());
+/* 単語の長押し検出（通常タップやスクロールの動作は妨げない） */
+let lpTimer = null, lpX = 0, lpY = 0, lpFiredAt = 0;
+document.addEventListener('pointerdown', e => {
+  const w = e.target.closest && e.target.closest('.wd');
+  if (!w) return;
+  lpX = e.clientX; lpY = e.clientY;
+  clearTimeout(lpTimer);
+  lpTimer = setTimeout(() => { lpFiredAt = Date.now(); openWordLookup(w.dataset.w, w.dataset.s); }, 550);
+});
+document.addEventListener('pointermove', e => { if (lpTimer && (Math.abs(e.clientX - lpX) > 10 || Math.abs(e.clientY - lpY) > 10)) { clearTimeout(lpTimer); lpTimer = null; } }, { passive: true });
+['pointerup', 'pointercancel'].forEach(ev => document.addEventListener(ev, () => { clearTimeout(lpTimer); lpTimer = null; }, { passive: true }));
+document.addEventListener('contextmenu', e => { if (e.target.closest && e.target.closest('.wd')) e.preventDefault(); });
 document.addEventListener('click', async e => {
+  if (lpFiredAt && Date.now() - lpFiredAt < 800 && e.target.closest && e.target.closest('.wd')) { lpFiredAt = 0; return; }
   const el = e.target.closest('[data-action]');
   if (el) {
     const a = el.dataset.action, id = el.dataset.id;
