@@ -357,6 +357,9 @@ function mergeCaptionsInto(seg) {
   const capSents = captionSentences(cap.events, seg.startSec, seg.endSec);
   if (!capSents.length) return;
   const unmatched = transferTranslations(capSents, seg.sentences);
+  // 字幕のどの文にも一致しなかった対訳mdの文は、実在が確認できないため mdOnly を付けて残す
+  // （アプリでは「字幕に一致なし」と表示し、カード表示の自動切替からは外す。2026-12-01 に実例を確認）
+  for (const u of unmatched) u.mdOnly = true;
   seg.sentences = capSents.concat(unmatched).sort((a, b) => a.tSec - b.tSec);
   seg.sentences = applyCaptionFixes(seg.id, seg.sentences);
   flagSuspects(seg);

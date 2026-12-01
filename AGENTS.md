@@ -99,7 +99,7 @@ tools/          build-data.mjs / check-data.mjs / smoke-test.mjs
    取得方式は youtubei player API（ANDROID文脈）→ 署名付き timedtext を `fmt=json3` で取得（詳細はスクリプト冒頭の経緯メモ）。
    出口IPへのレート制限（LOGIN_REQUIRED）が断続的に返るため、スクリプトは指数バックオフで再試行する。急いで連打しないこと。
 3. `node tools/build-data.mjs` を実行し、`data.json` を再生成する（標準出力に件数サマリが出る）。
-   字幕キャッシュのある区間は字幕文で全文化され、対訳mdの訳・語注はマッチした字幕文へ移る（移せなかった対訳文はそのまま残る）。
+   字幕キャッシュのある区間は字幕文で全文化され、対訳mdの訳・語注はマッチした字幕文へ移る（移せなかった対訳文は `mdOnly` フラグ付きで残る。アプリでは「字幕に一致なし（実在未確認）」と表示し、カード表示の自動切替からは外す。2026-12-01 に、対訳md由来の文が実際の字幕に存在しない実例を確認したための措置）。
 4. `node tools/check-data.mjs` で、訳・語注が対訳mdから1件も失われていないこと等の突き合わせが全 PASS であることを確認する。
 5. `node tools/smoke-test.mjs` でスモークチェックが全 PASS であることを確認する。
 6. `data.json`（と、必要なら `index.html` / `tools/`）をリポジトリへ push する。Pages が自動公開する。
