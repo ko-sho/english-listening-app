@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>英語リスニング学習</title>
+<style>
+  :root{
+    --bg:#f7f7f5; --surface:#ffffff; --surface2:#efefec; --text:#1c1c1a; --muted:#6d6d66;
+    --border:#dddcd6; --accent:#2563eb; --accent-text:#ffffff; --good:#15803d; --mid:#b45309; --bad:#b91c1c;
+    --radius:12px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#161615; --surface:#222221; --surface2:#2c2c2a; --text:#ececea; --muted:#a3a39b; --border:#3a3a37; --accent:#3b82f6; }
+  }
+  *{ box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body{ margin:0; padding:0; }
+  body{ background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif; font-size:16px; line-height:1.55; }
+  #app{ max-width:640px; margin:0 auto; padding:12px 14px 92px; }
+  header.top{ padding:8px 0 4px; }
+  header.top h1{ font-size:20px; margin:0 0 2px; }
+  header.top .sub{ color:var(--muted); font-size:13px; }
+  .corrections{ margin-top:8px; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:10px 12px; font-size:14px; }
+  .corrections b{ font-size:20px; }
+  h2.sec{ font-size:15px; margin:20px 0 8px; color:var(--muted); font-weight:600; }
+  .card{ background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:12px; margin-bottom:10px; }
+  .seg{ display:block; width:100%; text-align:left; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:12px; margin-bottom:10px; color:var(--text); cursor:pointer; }
+  .seg .slot{ font-size:12px; color:var(--accent); font-weight:600; }
+  .seg .ttl{ font-weight:600; margin:2px 0; }
+  .seg .meta{ font-size:13px; color:var(--muted); }
+  .badge{ display:inline-block; font-size:11px; padding:1px 7px; border-radius:99px; background:var(--surface2); color:var(--muted); margin-left:6px; vertical-align:1px; }
+  .badge.done{ color:var(--good); } .badge.review{ color:var(--mid); }
+  button.btn{ appearance:none; border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:10px; padding:11px 14px; font-size:15px; cursor:pointer; }
+  button.btn.primary{ background:var(--accent); border-color:var(--accent); color:var(--accent-text); font-weight:600; }
+  button.btn.big{ width:100%; padding:14px; font-size:16px; }
+  button.btn:disabled{ opacity:.45; }
+  .row{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .row > *{ flex:0 0 auto; }
+  .toggle{ display:flex; align-items:center; gap:8px; font-size:14px; }
+  nav.tabs{ position:fixed; left:0; right:0; bottom:0; background:var(--surface); border-top:1px solid var(--border); display:flex; z-index:30; padding-bottom:env(safe-area-inset-bottom); }
+  nav.tabs button{ flex:1; appearance:none; border:0; background:none; color:var(--muted); font-size:12px; padding:10px 2px 12px; cursor:pointer; }
+  nav.tabs button.on{ color:var(--accent); font-weight:700; }
+  .playerwrap{ position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:var(--radius); overflow:hidden; }
+  .playerwrap iframe, .playerwrap > div{ position:absolute; inset:0; width:100%; height:100%; }
+  .steps{ display:flex; gap:6px; margin:12px 0; }
+  .steps span{ flex:1; text-align:center; font-size:12px; padding:6px 2px; border-radius:8px; background:var(--surface2); color:var(--muted); }
+  .steps span.on{ background:var(--accent); color:var(--accent-text); font-weight:700; }
+  .sent{ border:1px solid var(--border); border-radius:10px; padding:10px 12px; margin-bottom:8px; background:var(--surface); }
+  .sent .en{ font-size:16px; }
+  .sent .en .tm{ color:var(--accent); font-size:12px; margin-right:8px; cursor:pointer; }
+  .sent .ja{ margin-top:8px; padding-top:8px; border-top:1px dashed var(--border); }
+  .sent .note{ font-size:13px; color:var(--muted); margin-top:4px; }
+  .sent .note b{ color:var(--text); }
+  .hidden-answer{ color:var(--muted); font-size:13px; }
+  mark.chunk{ background:none; color:var(--accent); font-weight:700; }
+  .rate{ display:flex; gap:8px; }
+  .rate button{ flex:1; padding:16px 4px; font-size:15px; border-radius:12px; border:1px solid var(--border); background:var(--surface); color:var(--text); cursor:pointer; }
+  .rate button.g{ border-color:var(--good); } .rate button.m{ border-color:var(--mid); } .rate button.b{ border-color:var(--bad); }
+  .check{ display:flex; gap:10px; align-items:flex-start; padding:10px 12px; border:1px solid var(--border); border-radius:10px; margin-bottom:8px; background:var(--surface); }
+  .check input{ width:20px; height:20px; margin-top:2px; }
+  .small{ font-size:13px; color:var(--muted); }
+  .err{ background:#fef2f2; color:#991b1b; border:1px solid #fecaca; border-radius:10px; padding:10px 12px; font-size:14px; }
+  @media (prefers-color-scheme: dark){ .err{ background:#2a1515; color:#fca5a5; border-color:#7f1d1d; } }
+  input[type="password"], input[type="text"]{ width:100%; padding:11px; border:1px solid var(--border); border-radius:10px; background:var(--surface); color:var(--text); font-size:15px; }
+  label.f{ display:block; font-size:13px; color:var(--muted); margin:14px 0 6px; }
+  .drillword{ font-size:26px; font-weight:700; text-align:center; padding:18px 0 6px; }
+  .drillq{ text-align:center; color:var(--muted); font-size:14px; }
+  .cloze{ font-size:17px; line-height:1.7; padding:10px 0; }
+  .blank{ border-bottom:2px solid var(--accent); padding:0 14px; color:var(--accent); font-weight:700; }
+  a{ color:var(--accent); }
+  .kv{ display:flex; justify-content:space-between; font-size:14px; padding:6px 0; border-bottom:1px solid var(--border); }
+  .kv:last-child{ border-bottom:0; }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="boot" class="card">読み込み中…</div>
+  <main id="view" hidden></main>
+</div>
+<div id="drill-dock" hidden style="position:fixed;left:0;right:0;bottom:calc(58px + env(safe-area-inset-bottom));z-index:40;background:var(--surface);border-top:1px solid var(--border);padding:8px 12px;">
+  <div class="playerwrap" style="max-width:640px;margin:0 auto"><div id="yt-drill"></div></div>
+  <div style="max-width:640px;margin:6px auto 0;text-align:right"><button class="btn" data-action="drill-stop">プレイヤーを閉じる</button></div>
+</div>
+<nav class="tabs" id="tabs" hidden>
+  <button data-tab="queue">今日のキュー</button>
+  <button data-tab="drill">ドリル</button>
+  <button data-tab="history">履歴・再会待ち</button>
+  <button data-tab="pattern">学習パターン</button>
+  <button data-tab="settings">設定</button>
+</nav>
+<script src="https://www.youtube.com/iframe_api"></script>
+<script>
+/*APP-SCRIPT-START*/
+'use strict';
+/* ============================================================
+   英語リスニング学習（静的版）
+   - 学習コンテンツ: data.json（tools/build-data.mjs で生成）
+   - 進捗の正: IndexedDB（この端末）。localStorage は使わない。
+   - 同期: GitHub リポジトリ ko-sho/english-listening-app-data の
+     progress.json へスナップショットを push/pull（任意・トークン設定時のみ）
+   ============================================================ */
+
+/* ---------------- Core: 純粋ロジック（テスト対象） ---------------- */
+const Core = (() => {
+  const LADDER = [1, 3, 7, 14]; // 日数。index=ラダー段数、4=卒業
+  const RANK = { lost: 0, half: 1, got: 2 };
+  const pad = n => String(n).padStart(2, '0');
+  const toStr = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  function todayStr(now = new Date()) { return toStr(now); }
+  function addDays(dateStr, days) {
+    const [y, m, d] = dateStr.split('-').map(Number);
+    const dt = new Date(y, m - 1, d + days);
+    return toStr(dt);
+  }
+  function daysBetween(a, b) { // b - a（日数）
+    const pa = a.split('-').map(Number), pb = b.split('-').map(Number);
+    return Math.round((Date.UTC(pb[0], pb[1] - 1, pb[2]) - Date.UTC(pa[0], pa[1] - 1, pa[2])) / 86400000);
+  }
+  // 自己評価 → 次のラダー段数と次回日。
+  // curRung: 現在の段数（未実施=null。その場合は初回再会=3日後が基準段）
+  // 戻り値 {rung, nextDue} 卒業時は rung=4, nextDue=null
+  function applyRating(curRung, rating, today) {
+    const base = (curRung == null) ? 1 : curRung;
+    let next = base;
+    if (rating === 'got') next = base + 1;
+    else if (rating === 'lost') next = Math.max(0, base - 1);
+    if (next >= 4) return { rung: 4, nextDue: null };
+    return { rung: next, nextDue: addDays(today, LADDER[next]) };
+  }
+  // ドリル用（初回基準段は0=1日後）
+  function applyDrillResult(curRung, result, today) {
+    const base = (curRung == null) ? 0 : curRung;
+    let next = base;
+    if (result === 'got') next = base + 1;
+    else if (result === 'lost') next = Math.max(0, base - 1);
+    if (next >= 4) return { rung: 4, nextDue: null };
+    return { rung: next, nextDue: addDays(today, LADDER[next]) };
+  }
+  function emptyState() {
+    return { version: 1, seg: {}, drill: {}, sessions: [], lightDay: { date: '', on: false, updatedAt: 0 } };
+  }
+  // 訂正カウント: 「半分／置いていかれた」→後日改善した区間数 + 落とした塊を再会で拾えた数
+  function correctionsTotal(state) {
+    return state.sessions.reduce((n, s) => n + (s.improved ? 1 : 0) + (s.correctedChunks || 0), 0);
+  }
+  function correctionsThisWeek(state, today) {
+    const from = addDays(today, -6);
+    return state.sessions.filter(s => s.date >= from && s.date <= today)
+      .reduce((n, s) => n + (s.improved ? 1 : 0) + (s.correctedChunks || 0), 0);
+  }
+  // キュー構築: 再会分（期限到来）→新規（最新データ日） の順
+  function buildQueue(data, state, today, lightOn) {
+    const byId = new Map(data.segments.map(s => [s.id, s]));
+    const reviews = [];
+    for (const [id, p] of Object.entries(state.seg)) {
+      if (p.nextDue && p.nextDue <= today && byId.has(id)) reviews.push(byId.get(id));
+    }
+    reviews.sort((a, b) => (state.seg[a.id].nextDue || '').localeCompare(state.seg[b.id].nextDue || ''));
+    const dates = [...new Set(data.segments.map(s => s.date))].sort();
+    const latest = dates[dates.length - 1];
+    const newDate = dates.includes(today) ? today : latest;
+    const news = data.segments.filter(s => s.date === newDate && !state.seg[s.id]);
+    const slotOrder = { 'fighting-game': 0, 'music': 1, 'rotation': 2, 'daily-conversation': 3, 'main': 0, 'other': 4 };
+    news.sort((a, b) => (slotOrder[a.slot] ?? 9) - (slotOrder[b.slot] ?? 9));
+    if (lightOn) {
+      if (reviews.length) return { reviews, news: [], newDate, lightApplied: true };
+      const shortest = [...news].sort((a, b) => (a.endSec - a.startSec) - (b.endSec - b.startSec))[0];
+      return { reviews: [], news: shortest ? [shortest] : [], newDate, lightApplied: true };
+    }
+    return { reviews, news, newDate, lightApplied: false };
+  }
+  // ドリル出題: 期限到来分（シャッフル）＋未実施分（シャッフル）
+  function buildDrillQueue(data, state, today, rand = Math.random, cap = 15) {
+    const due = [], fresh = [];
+    for (const v of data.vocab) {
+      const p = state.drill[v.id];
+      if (p && p.nextDue && p.nextDue <= today) due.push(v);
+      else if (!p) fresh.push(v);
+    }
+    const sh = arr => { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    return [...sh(due), ...sh(fresh)].slice(0, cap);
+  }
+  // 同期マージ: レコード単位で updatedAt が新しい方を勝ちとする
+  function mergeStates(a, b) {
+    const out = emptyState();
+    for (const src of [a, b]) {
+      for (const [k, v] of Object.entries(src.seg || {})) {
+        if (!out.seg[k] || (v.updatedAt || 0) > (out.seg[k].updatedAt || 0)) out.seg[k] = v;
+      }
+      for (const [k, v] of Object.entries(src.drill || {})) {
+        if (!out.drill[k] || (v.updatedAt || 0) > (out.drill[k].updatedAt || 0)) out.drill[k] = v;
+      }
+    }
+    const seen = new Map();
+    for (const s of [...(a.sessions || []), ...(b.sessions || [])]) if (!seen.has(s.id)) seen.set(s.id, s);
+    out.sessions = [...seen.values()].sort((x, y) => (x.at || '').localeCompare(y.at || ''));
+    out.lightDay = ((b.lightDay?.updatedAt || 0) > (a.lightDay?.updatedAt || 0)) ? b.lightDay : (a.lightDay || out.lightDay);
+    return out;
+  }
+  return { LADDER, RANK, todayStr, addDays, daysBetween, applyRating, applyDrillResult, emptyState, correctionsTotal, correctionsThisWeek, buildQueue, buildDrillQueue, mergeStates };
+})();
+
+/* ---------------- IndexedDB（進捗の正） ---------------- */
+const DB = (() => {
+  let factory = (typeof indexedDB !== 'undefined') ? indexedDB : null;
+  let dbPromise = null;
+  let memoryFallback = null; // IDBが使えない環境向け（永続化されない）
+  function open() {
+    if (!factory) { memoryFallback = memoryFallback || new Map(); return Promise.resolve(null); }
+    if (!dbPromise) {
+      dbPromise = new Promise((resolve, reject) => {
+        const req = factory.open('ela-db', 1);
+        req.onupgradeneeded = () => { req.result.createObjectStore('kv'); };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      }).catch(() => { memoryFallback = new Map(); return null; });
+    }
+    return dbPromise;
+  }
+  async function get(key) {
+    const db = await open();
+    if (!db) return memoryFallback.get(key);
+    return new Promise((resolve, reject) => {
+      const rq = db.transaction('kv', 'readonly').objectStore('kv').get(key);
+      rq.onsuccess = () => resolve(rq.result);
+      rq.onerror = () => reject(rq.error);
+    });
+  }
+  async function set(key, val) {
+    const db = await open();
+    if (!db) { memoryFallback.set(key, val); return; }
+    return new Promise((resolve, reject) => {
+      const rq = db.transaction('kv', 'readwrite').objectStore('kv').put(val, key);
+      rq.onsuccess = () => resolve();
+      rq.onerror = () => reject(rq.error);
+    });
+  }
+  return { get, set, __setFactory(f) { factory = f; dbPromise = null; memoryFallback = null; }, get usingFallback() { return !!memoryFallback; } };
+})();
+
+/* ---------------- GitHub 同期（任意） ---------------- */
+const Sync = (() => {
+  // 認証方針（ユーザー決定）: トークンはアプリ側に一切保存しない。
+  // セッション中メモリにだけ保持し、ページを閉じたら消える。
+  // 入力は <form>（username + current-password）で行い、ブラウザのパスワード保存・自動入力に委ねる。
+  // 同期先は {username}/english-listening-app-data の progress.json（設定で owner/repo 上書き可）。
+  const PATH = 'progress.json';
+  let token = null, username = null, repoOverride = null;
+  let status = '未ログイン', lastSyncAt = null, lastError = '';
+  let pushTimer = null, app = null; // app: {getState, applyMerged, rerender, onSyncMeta}
+  const repoFull = () => repoOverride || (username ? `${username}/english-listening-app-data` : null);
+  const apiUrl = () => `https://api.github.com/repos/${repoFull()}/contents/${PATH}`;
+  const enc = obj => {
+    const bytes = new TextEncoder().encode(JSON.stringify(obj, null, 1));
+    let bin = ''; const CH = 0x8000;
+    for (let i = 0; i < bytes.length; i += CH) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + CH));
+    return btoa(bin);
+  };
+  const dec = b64 => {
+    const bin = atob(String(b64).replace(/\s/g, ''));
+    const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
+    return JSON.parse(new TextDecoder().decode(bytes));
+  };
+  async function gh(method, body) {
+    const res = await fetch(apiUrl(), {
+      method,
+      headers: { 'Authorization': `Bearer ${token}`, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' },
+      body: body ? JSON.stringify(body) : undefined,
+    });
+    if (res.status === 404 && method === 'GET') return null;
+    if (!res.ok) throw new Error(`GitHub API ${res.status}`);
+    return res.json();
+  }
+  async function pullRemote() {
+    const r = await gh('GET');
+    if (!r) return { state: null, sha: null };
+    return { state: dec(r.content), sha: r.sha };
+  }
+  function setStatus(s, err = '') {
+    status = s; lastError = err;
+    if (app) app.onSyncMeta({ status, lastSyncAt, lastError });
+  }
+  async function persistMeta() { await DB.set('syncMeta', { lastSyncAt, status, lastError }); }
+  async function pullAndMerge() {
+    if (!token || !app) return;
+    setStatus('同期中');
+    try {
+      const { state: remote } = await pullRemote();
+      if (remote) {
+        const merged = Core.mergeStates(app.getState(), remote);
+        await app.applyMerged(merged);
+      }
+      lastSyncAt = new Date().toISOString();
+      setStatus('同期済み');
+    } catch (e) { setStatus('エラー', String(e.message || e)); }
+    await persistMeta();
+    if (app) app.rerender();
+  }
+  async function pushNow() {
+    if (!token || !app) return;
+    setStatus('同期中');
+    try {
+      for (let attempt = 0; attempt < 2; attempt++) {
+        const { state: remote, sha } = await pullRemote();
+        let snap = app.getState();
+        if (remote) { snap = Core.mergeStates(snap, remote); await app.applyMerged(snap); }
+        const body = { message: 'sync progress', content: enc({ ...snap, exportedAt: new Date().toISOString() }) };
+        if (sha) body.sha = sha;
+        try { await gh('PUT', body); break; }
+        catch (e) { if (attempt === 0 && /409|422/.test(e.message)) continue; throw e; }
+      }
+      lastSyncAt = new Date().toISOString();
+      setStatus('同期済み');
+    } catch (e) { setStatus('エラー', String(e.message || e)); }
+    await persistMeta();
+    if (app) app.rerender();
+  }
+  function schedulePush() {
+    if (!token) return;
+    clearTimeout(pushTimer);
+    pushTimer = setTimeout(() => { pushNow(); }, 3000);
+  }
+  async function init(appRef) {
+    app = appRef;
+    const meta = await DB.get('syncMeta'); // 最終同期時刻の表示用（認証情報は含まない）
+    if (meta) { lastSyncAt = meta.lastSyncAt || null; }
+    setStatus('未ログイン'); // トークンは保存していないので、毎回フォーム入力（ブラウザ自動入力）から始める
+  }
+  // 設定画面のフォーム送信で呼ばれる。トークンはメモリにのみ保持する。
+  async function enable(user, t, override) {
+    username = (user || '').trim();
+    token = (t || '').trim();
+    repoOverride = (override || '').trim() || null;
+    if (!username || !token) { setStatus('エラー', 'ユーザー名とトークンを入力してください'); return; }
+    setStatus('未同期');
+    await pullAndMerge();
+  }
+  function disable() {
+    token = null; username = null; repoOverride = null;
+    clearTimeout(pushTimer);
+    setStatus('未ログイン');
+    if (app) app.rerender();
+  }
+  return { init, enable, disable, pullAndMerge, pushNow, schedulePush, get enabled() { return !!token; }, get username() { return username; }, get repoFull() { return repoFull(); }, get status() { return status; }, get lastSyncAt() { return lastSyncAt; }, get lastError() { return lastError; }, __test: { enc, dec } };
+})();
+
+/* ---------------- アプリ本体 ---------------- */
+const App = {
+  data: null, state: Core.emptyState(),
+  tab: 'queue', study: null, drill: null,
+  pastDate: null, persisted: null,
+  today() { return Core.todayStr(); },
+  async save() { await DB.set('state', this.state); Sync.schedulePush(); },
+  async applyMerged(merged) { this.state = merged; await DB.set('state', this.state); },
+  getState() { return this.state; },
+  onSyncMeta() { if (this.tab === 'settings') this.render(); },
+  rerender() { this.render(); },
+  segById(id) { return this.data.segments.find(s => s.id === id); },
+};
+if (typeof window !== 'undefined') window.App = App;
+
+/* ---------------- YouTube IFrame API ---------------- */
+let ytReadyResolve;
+const ytReady = new Promise(r => { ytReadyResolve = r; });
+if (typeof window !== 'undefined') {
+  if (window.YT && window.YT.Player) ytReadyResolve();
+  else window.onYouTubeIframeAPIReady = () => ytReadyResolve();
+}
+async function ytReadyTimeout(ms = 6000) {
+  return Promise.race([ytReady.then(() => true), new Promise(r => setTimeout(() => r(false), ms))]);
+}
+function makePlayer(elId, onError) {
+  return new Promise(async resolve => {
+    if (!(await ytReadyTimeout())) return resolve(null);
+    let done = false;
+    const player = new YT.Player(elId, {
+      width: '100%', height: '100%',
+      playerVars: { playsinline: 1, rel: 0, modestbranding: 1 },
+      events: {
+        onReady: () => { done = true; resolve(player); },
+        onError: e => { if (onError) onError(e); if (!done) { done = true; resolve(player); } },
+      },
+    });
+    setTimeout(() => { if (!done) { done = true; resolve(player); } }, 5000);
+  });
+}
+
+/* ---------------- 汎用表示ヘルパー ---------------- */
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmtT = sec => { sec = Math.max(0, Math.floor(sec)); const h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60; return h ? `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}` : `${m}:${String(s).padStart(2, '0')}`; };
+const fmtRange = s => `${fmtT(s.startSec)}〜${fmtT(s.endSec)}（約${Math.round((s.endSec - s.startSec) / 60 * 10) / 10}分）`;
+const RATING_LABEL = { got: '拾えた', half: '半分', lost: '置いていかれた' };
+const watchUrl = (videoId, sec) => `https://www.youtube.com/watch?v=${videoId}&t=${Math.floor(sec)}s`;
+
+/* ---------------- 画面描画 ---------------- */
+const view = () => document.getElementById('view');
+function setTab(tab) {
+  App.tab = tab;
+  document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
+  App.render();
+}
+App.render = function () {
+  const v = view(); if (!v) return;
+  if (App.study) { if (document.getElementById('study-body')) renderStudyBody(); return; }
+  if (App.tab === 'queue') v.innerHTML = viewQueue();
+  else if (App.tab === 'drill') { if (!App.drill) startDrill(); v.innerHTML = viewDrill(); }
+  else if (App.tab === 'history') v.innerHTML = viewHistory();
+  else if (App.tab === 'pattern') v.innerHTML = viewPattern();
+  else if (App.tab === 'settings') v.innerHTML = viewSettings();
+};
+
+function segRow(s, kind) {
+  const p = App.state.seg[s.id];
+  let badge = '';
+  if (kind === 'review') badge = `<span class="badge review">再会（${esc(p.nextDue)}期限）</span>`;
+  if (p && kind !== 'review') badge = p.rung >= 4 ? '<span class="badge done">卒業</span>' : `<span class="badge done">実施済み・次回 ${esc(p.nextDue || '-')}</span>`;
+  if (!s.hasTranscript) badge += '<span class="badge">対訳なし</span>';
+  return `<button class="seg" data-action="open-seg" data-id="${esc(s.id)}">
+    <div class="slot">${esc(s.slotLabel)}${s.channel ? ' — ' + esc(s.channel) : ''}${badge}</div>
+    <div class="ttl">${esc(s.title)}</div>
+    <div class="meta">${esc(s.date)} ／ ${fmtRange(s)}${s.chapter ? ' ／ ' + esc(s.chapter) : ''}</div>
+  </button>`;
+}
+function viewQueue() {
+  const today = App.today();
+  const lightOn = App.state.lightDay.date === today && App.state.lightDay.on;
+  const q = Core.buildQueue(App.data, App.state, today, lightOn);
+  const totalMin = [...q.reviews, ...q.news].reduce((n, s) => n + (s.endSec - s.startSec), 0) / 60;
+  const wk = Core.correctionsThisWeek(App.state, today);
+  const tot = Core.correctionsTotal(App.state);
+  let h = `<header class="top"><h1>今日のキュー</h1><div class="sub">${today} ／ 合計 約${Math.round(totalMin)}分（目安15〜20分）</div>
+  <div class="corrections">訂正カウント： 今週 <b>${wk}</b> 件 ／ 通算 ${tot} 件<div class="small">進歩の物差しは時間ではなく「訂正できた回数」。半分／置いていかれた区間が後日改善した数と、落とした塊を再会で拾えた数を数える。</div></div></header>`;
+  h += `<div class="card row" style="justify-content:space-between"><span class="toggle"><input type="checkbox" id="lightToggle" data-action-change="light" ${lightOn ? 'checked' : ''} style="width:20px;height:20px"> 今日は軽くする</span><span class="small">再会分のみ（なければ最短1区間）。ペナルティなし。</span></div>`;
+  if (q.reviews.length) { h += `<h2 class="sec">再会分（期限到来）</h2>` + q.reviews.map(s => segRow(s, 'review')).join(''); }
+  if (q.news.length) { h += `<h2 class="sec">新規（${esc(q.newDate)}配信分）</h2>` + q.news.map(s => segRow(s, 'new')).join(''); }
+  if (!q.reviews.length && !q.news.length) h += `<div class="card">今日の分はありません。下の過去分から選んでもOKです。</div>`;
+  const bonuses = App.data.bonuses.filter(b => b.date === q.newDate);
+  if (bonuses.length) {
+    h += `<h2 class="sec">長尺おまけ（学習対象外）</h2>` + bonuses.map(b => `<div class="card"><a href="${watchUrl(b.videoId, 0)}" target="_blank" rel="noopener">${esc(b.title)}</a><div class="small">${esc(b.date)}</div></div>`).join('');
+  }
+  // 過去分
+  const dates = [...new Set(App.data.segments.map(s => s.date))].sort().reverse();
+  h += `<h2 class="sec">過去の配信から選ぶ</h2>`;
+  if (App.pastDate) {
+    h += `<div class="card"><b>${esc(App.pastDate)}</b> <button class="btn" data-action="past-close">閉じる</button></div>`;
+    h += App.data.segments.filter(s => s.date === App.pastDate).map(s => segRow(s, 'past')).join('');
+  } else {
+    h += `<div class="card">` + dates.map(d => `<button class="btn" data-action="past-open" data-id="${d}" style="margin:0 6px 6px 0">${d}</button>`).join('') + `</div>`;
+  }
+  return h;
+}
+
+/* -------- 学習モード -------- */
+let mainPlayer = null, mainPlayerSegId = null, endWatchTimer = null;
+function studyChunks(seg) {
+  const set = new Map();
+  for (const v of seg.dailyVocab || []) set.set(v.text, v);
+  for (const sent of seg.sentences) for (const n of sent.notes) if (!set.has(n.text)) set.set(n.text, n);
+  return [...set.values()];
+}
+async function openSeg(id) {
+  const seg = App.segById(id); if (!seg) return;
+  App.study = { seg, step: 1, loop: true, speed: 1, revealed: new Set(), recallOpen: false, missed: new Set(), playerError: false };
+  // プレイヤーは固定スケルトンに1回だけ作り、以降は本文(#study-body)だけを描き替える
+  view().innerHTML = `<button class="btn" data-action="study-close">← キューに戻る</button>
+  <h2 style="margin:10px 0 2px;font-size:17px">${esc(seg.title)}</h2>
+  <div class="small">${esc(seg.slotLabel)}${seg.channel ? ' — ' + esc(seg.channel) : ''} ／ ${fmtRange(seg)}${seg.hasTranscript ? '' : ' ／ 対訳なし'}</div>
+  <div class="playerwrap" style="margin-top:10px"><div id="yt-main"></div></div>
+  <div id="study-error"></div>
+  <div id="study-body"></div>`;
+  renderStudyBody();
+  mainPlayer = await makePlayer('yt-main', () => { if (App.study) { App.study.playerError = true; App.render(); } });
+  mainPlayerSegId = id;
+  if (mainPlayer && mainPlayer.loadVideoById) {
+    mainPlayer.loadVideoById({ videoId: seg.videoId, startSeconds: seg.startSec, endSeconds: seg.endSec });
+  } else if (App.study) { App.study.playerError = true; App.render(); }
+  clearInterval(endWatchTimer);
+  endWatchTimer = setInterval(() => {
+    if (!App.study || !mainPlayer || !mainPlayer.getCurrentTime) return;
+    try {
+      const t = mainPlayer.getCurrentTime();
+      if (t >= App.study.seg.endSec - 0.3) {
+        if (App.study.loop) mainPlayer.seekTo(App.study.seg.startSec, true);
+        else mainPlayer.pauseVideo();
+      }
+    } catch (e) { /* プレイヤー未準備 */ }
+  }, 500);
+}
+function renderStudyBody() {
+  const st = App.study, seg = st.seg;
+  const body = document.getElementById('study-body'); if (!body) return;
+  const errEl = document.getElementById('study-error');
+  if (errEl) errEl.innerHTML = st.playerError
+    ? `<div class="err" style="margin-top:8px">埋め込みプレイヤーを読み込めませんでした（埋め込み不可の動画、または通信環境）。<br><a href="${watchUrl(seg.videoId, seg.startSec)}" target="_blank" rel="noopener">YouTubeで開く（区間の開始位置つき）</a> で聞いて、手順だけここで進めてください。</div>` : '';
+  const steps = ['1 聞く', '2 答え合わせ', '3 聞き直す', '思い出し', '評価'];
+  const stepIdx = st.step <= 3 ? st.step - 1 : (st.step === 4 ? 3 : 4);
+  let h = `<div class="row" style="margin-top:8px">
+    <button class="btn" data-action="loop-toggle">ループ: ${st.loop ? 'ON' : 'OFF'}</button>
+    ${[0.75, 1, 1.25].map(r => `<button class="btn" data-action="speed" data-id="${r}" ${st.speed === r ? 'style="border-color:var(--accent);color:var(--accent);font-weight:700"' : ''}>${r}倍</button>`).join('')}
+    <button class="btn" data-action="seg-restart">区間の最初から</button></div>`;
+  h += `<div class="steps">${steps.map((s, i) => `<span class="${i === stepIdx ? 'on' : ''}">${s}</span>`).join('')}</div>`;
+
+  if (st.step === 1) {
+    h += `<div class="card">字幕なしで聞いてください。この段階では訳も表現も出しません（先に詰まるのが大事）。<br><span class="small">区間は自動でループします。聞けたら「答え合わせへ」。</span></div>
+    <button class="btn primary big" data-action="step-next">答え合わせへ →</button>`;
+  } else if (st.step === 2) {
+    if (!seg.hasTranscript || !seg.sentences.length) {
+      h += `<div class="card">この区間は対訳がありません（字幕の抜粋を用意できていない区間）。聞き直しに進んでください。</div>`;
+    } else {
+      h += `<div class="small" style="margin-bottom:8px">文は抜粋です（全文ではありません）。時刻は概略です。タップした文だけ訳と語注が開きます。時刻タップでその位置へジャンプ。</div>`;
+      h += seg.sentences.map((sent, i) => {
+        const open = st.revealed.has(i);
+        const enHtml = esc(sent.en);
+        return `<div class="sent"><div class="en"><span class="tm" data-action="sent-seek" data-id="${i}">[${fmtT(sent.tSec)}]</span><span data-action="sent-reveal" data-id="${i}">${enHtml}</span></div>
+        ${open ? `<div class="ja">${esc(sent.ja) || '<span class="hidden-answer">（訳なし）</span>'}${sent.notes.map(n => `<div class="note"><b>${esc(n.text)}</b>: ${esc(n.meaning)}${n.dailyVocab ? ' ・今日出会う単語' : ''}</div>`).join('')}</div>` : `<div class="hidden-answer" data-action="sent-reveal" data-id="${i}">タップで訳・語注を開く</div>`}
+        </div>`;
+      }).join('');
+      if (seg.dailyVocab.length) h += `<div class="card"><b>今日出会う単語（この区間）</b>${seg.dailyVocab.map(v => `<div class="note" style="font-size:14px"><b>${esc(v.text)}</b>: ${esc(v.meaning)}</div>`).join('')}</div>`;
+    }
+    h += `<button class="btn primary big" data-action="step-next">聞き直しへ →</button>`;
+  } else if (st.step === 3) {
+    h += `<div class="card">もう一度、字幕なしで通して聞いてください。</div>
+    <button class="btn primary big" data-action="step-next">思い出し確認へ →</button>`;
+  } else if (st.step === 4) {
+    const chunks = studyChunks(seg);
+    if (!chunks.length) {
+      h += `<div class="card">この区間には塊リストがありません。そのまま評価へ進んでください。</div>`;
+    } else if (!st.recallOpen) {
+      h += `<div class="card">全部閉じた状態で、拾えた塊を頭の中で挙げてみてください。挙げ終わったらリストを開いて照合します。</div>
+      <button class="btn primary big" data-action="recall-open">塊リストを開いて照合する</button>`;
+    } else {
+      h += `<div class="small" style="margin-bottom:8px">落とした塊にチェックを入れてください（次回再会の重点になります）。</div>`;
+      h += chunks.map((c, i) => `<label class="check"><input type="checkbox" data-action-change="missed" data-id="${esc(c.text)}" ${st.missed.has(c.text) ? 'checked' : ''}><span><b>${esc(c.text)}</b><br><span class="small">${esc(c.meaning)}</span></span></label>`).join('');
+    }
+    h += `<button class="btn primary big" data-action="step-next" style="margin-top:8px">自己評価へ →</button>`;
+  } else if (st.step === 5) {
+    h += `<div class="card">耳でどれだけ拾えたか、正直に選んでください（読んで分かったか、ではありません）。これが次の再会間隔を決めます。</div>
+    <div class="rate">
+      <button class="g" data-action="rate" data-id="got">拾えた</button>
+      <button class="m" data-action="rate" data-id="half">半分</button>
+      <button class="b" data-action="rate" data-id="lost">置いていかれた</button>
+    </div>`;
+  }
+  body.innerHTML = h;
+}
+function destroyMainPlayer() {
+  clearInterval(endWatchTimer);
+  if (mainPlayer && mainPlayer.destroy) { try { mainPlayer.destroy(); } catch (e) {} }
+  mainPlayer = null; mainPlayerSegId = null;
+}
+async function finishRating(rating) {
+  const st = App.study, seg = st.seg, today = App.today();
+  const prev = App.state.seg[seg.id];
+  const missed = [...st.missed];
+  const correctedChunks = prev ? (prev.missed || []).filter(c => !missed.includes(c)).length : 0;
+  const improved = !!(prev && prev.lastRating && Core.RANK[rating] > Core.RANK[prev.lastRating] && prev.lastRating !== 'got');
+  const { rung, nextDue } = Core.applyRating(prev ? prev.rung : null, rating, today);
+  App.state.sessions.push({
+    id: `s${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+    segId: seg.id, at: new Date().toISOString(), date: today,
+    rating, missed, correctedChunks, improved,
+  });
+  App.state.seg[seg.id] = {
+    rung, nextDue, lastRating: rating, lastDate: today,
+    missed, prevMissed: prev ? (prev.missed || []) : [], updatedAt: Date.now(),
+  };
+  await App.save();
+  App.study = null;
+  destroyMainPlayer();
+  setTab('queue');
+}
+
+/* -------- ドリル -------- */
+function findSentenceFor(v) {
+  if (!v) return null;
+  const cands = [v.text, v.text.replace(/〜/g, '').trim(), v.text.replace(/（.*?）|\(.*?\)/g, '').trim()].filter(Boolean);
+  for (const seg of App.data.segments) {
+    if (!seg.sentences) continue;
+    for (const sent of seg.sentences) {
+      const en = sent.en.toLowerCase();
+      for (const c of cands) if (c.length >= 3 && en.includes(c.toLowerCase())) return { seg, sent, term: c };
+    }
+  }
+  return null;
+}
+function startDrill() {
+  const today = App.today();
+  const queue = Core.buildDrillQueue(App.data, App.state, today);
+  App.drill = { queue, idx: 0, phase: 'ask', done: 0 };
+}
+let drillPlayer = null;
+async function drillListen(v) {
+  const dock = document.getElementById('drill-dock');
+  if (!dock) return;
+  dock.hidden = false;
+  if (!drillPlayer) drillPlayer = await makePlayer('yt-drill', null);
+  if (!drillPlayer) { window.open(watchUrl(v.sourceVideoId, drillSecFor(v)), '_blank'); return; }
+  drillPlayer.loadVideoById({ videoId: v.sourceVideoId, startSeconds: drillSecFor(v) });
+}
+function drillSecFor(v) {
+  if (v.sourceSec != null) return v.sourceSec;
+  const seg = App.data.segments.find(s => s.videoId === v.sourceVideoId && s.date === v.date) || App.data.segments.find(s => s.videoId === v.sourceVideoId);
+  return seg ? seg.startSec : 0;
+}
+function viewDrill() {
+  const d = App.drill;
+  let h = `<header class="top"><h1>音なしドリル</h1><div class="sub">期限分と新規分を混ぜて出題。形式は 意味思い出し → 穴埋め → 別文脈 のローテーション。</div></header>`;
+  if (!d || d.idx >= d.queue.length) {
+    h += `<div class="card">今回の分は終わりです（${d ? d.done : 0}件）。<br><button class="btn" data-action="drill-restart" style="margin-top:8px">もう1セット出す</button></div>`;
+    return h;
+  }
+  const v = d.queue[d.idx];
+  const p = App.state.drill[v.id];
+  const fmt = ((p && p.fmt) || 0) % 3;
+  const found = findSentenceFor(v);
+  h += `<div class="small">${d.idx + 1} / ${d.queue.length} 件 ／ 形式: ${['意味思い出し', '穴埋め', '別文脈'][fmt]}${v.encounterCount ? ` ／ 遭遇${v.encounterCount}回目` : ''}</div>`;
+  if (fmt === 0) {
+    h += `<div class="drillword">${esc(v.text)}</div><div class="drillq">意味を思い出してください</div>`;
+    if (d.phase === 'revealed') h += `<div class="card" style="text-align:center"><b>${esc(v.meaning)}</b>${v.extraNote ? `<div class="small" style="margin-top:6px">${esc(v.extraNote)}</div>` : ''}</div>`;
+  } else if (fmt === 1) {
+    if (found) {
+      const blanked = esc(found.sent.en).replace(new RegExp(found.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), '<span class="blank">?</span>');
+      h += `<div class="drillq">穴埋め： 空欄に入る語・塊は？</div><div class="cloze">${blanked}</div>`;
+      if (d.phase === 'revealed') h += `<div class="card"><b>${esc(v.text)}</b> — ${esc(v.meaning)}</div>`;
+    } else {
+      h += `<div class="drillq">出典文がないため逆向き： 意味から英語を思い出してください</div><div class="drillword" style="font-size:20px">${esc(v.meaning)}</div>`;
+      if (d.phase === 'revealed') h += `<div class="card" style="text-align:center"><b>${esc(v.text)}</b></div>`;
+    }
+  } else {
+    if (found) {
+      const hl = esc(found.sent.en).replace(new RegExp(found.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), m => `<mark class="chunk">${m}</mark>`);
+      h += `<div class="drillq">別文脈： 出典の文の中で意味を思い出してください</div><div class="cloze">${hl}</div>`;
+      if (d.phase === 'revealed') h += `<div class="card"><b>${esc(v.text)}</b> — ${esc(v.meaning)}</div>`;
+    } else {
+      h += `<div class="drillq">出典文がないため逆向き： 意味から英語を思い出してください</div><div class="drillword" style="font-size:20px">${esc(v.meaning)}</div>`;
+      if (d.phase === 'revealed') h += `<div class="card" style="text-align:center"><b>${esc(v.text)}</b></div>`;
+    }
+  }
+  if (v.sourceVideoId) h += `<button class="btn" data-action="drill-listen" data-id="${esc(v.id)}">出典で聞く（${fmtT(drillSecFor(v))}〜）</button>`;
+  if (d.phase === 'ask') {
+    h += `<button class="btn primary big" data-action="drill-reveal" style="margin-top:10px">答えを見る</button>`;
+  } else {
+    h += `<div class="rate" style="margin-top:10px">
+      <button class="g" data-action="drill-judge" data-id="got">分かった</button>
+      <button class="m" data-action="drill-judge" data-id="half">あいまい</button>
+      <button class="b" data-action="drill-judge" data-id="lost">まだ</button></div>`;
+  }
+  return h;
+}
+async function drillJudge(result) {
+  const d = App.drill, v = d.queue[d.idx], today = App.today();
+  const prev = App.state.drill[v.id];
+  const { rung, nextDue } = Core.applyDrillResult(prev ? prev.rung : null, result, today);
+  App.state.drill[v.id] = { rung, nextDue, fmt: ((prev && prev.fmt) || 0) + 1, last: result, updatedAt: Date.now() };
+  d.idx++; d.done++; d.phase = 'ask';
+  await App.save();
+  App.render();
+}
+
+/* -------- 履歴・再会待ち -------- */
+function viewHistory() {
+  const today = App.today();
+  const tot = Core.correctionsTotal(App.state), wk = Core.correctionsThisWeek(App.state, today);
+  let h = `<header class="top"><h1>履歴・再会待ち</h1><div class="sub">訂正カウント： 通算 ${tot} 件 ／ 今週 ${wk} 件</div></header>`;
+  const waiting = Object.entries(App.state.seg)
+    .filter(([, p]) => p.nextDue && p.nextDue > today)
+    .sort((a, b) => a[1].nextDue.localeCompare(b[1].nextDue));
+  const graduated = Object.values(App.state.seg).filter(p => p.rung >= 4).length;
+  h += `<h2 class="sec">再会待ち（${waiting.length}件／卒業 ${graduated}件）</h2>`;
+  h += waiting.length ? waiting.map(([id, p]) => {
+    const s = App.segById(id); if (!s) return '';
+    return `<div class="card"><b>${esc(s.title)}</b><div class="small">${esc(s.date)} ／ 次回 ${esc(p.nextDue)} ／ 間隔 ${Core.LADDER[p.rung]}日 ／ 前回評価: ${RATING_LABEL[p.lastRating] || '-'}${p.missed && p.missed.length ? ' ／ 落とした塊: ' + esc(p.missed.join('、')) : ''}</div></div>`;
+  }).join('') : `<div class="card">再会待ちはありません。</div>`;
+  const sessions = [...App.state.sessions].reverse().slice(0, 30);
+  h += `<h2 class="sec">実施履歴（直近${sessions.length}件）</h2>`;
+  h += sessions.length ? sessions.map(s => {
+    const seg = App.segById(s.segId);
+    return `<div class="card"><b>${esc(seg ? seg.title : s.segId)}</b><div class="small">${esc(s.date)} ／ 評価: ${RATING_LABEL[s.rating] || s.rating}${s.improved ? ' ／ 訂正+1' : ''}${s.correctedChunks ? ` ／ 塊の訂正+${s.correctedChunks}` : ''}${s.missed && s.missed.length ? ' ／ 落とした塊: ' + esc(s.missed.join('、')) : ''}</div></div>`;
+  }).join('') : `<div class="card">まだ実施記録がありません。</div>`;
+  return h;
+}
+
+/* -------- 学習パターン -------- */
+function viewPattern() {
+  const rows = [
+    ['1. スキルと判定者を1つに絞る', '対象は英語リスニングだけ。判定者は対訳（字幕）と自分の耳の自己評価。甘い称賛や連続日数の演出はしない。'],
+    ['2. 基礎から始める', '扱うのは再利用率の高い塊だけ。区間ごとの「今日出会う単語」は少数に絞ってある。'],
+    ['3. 勉強する前にまずやってみる', 'ステップ1は字幕なし視聴。視聴前の表現や訳はステップ1の前に絶対に出さない。先に詰まる体験を作る。'],
+    ['4. 短く学び、全部閉じて思い出す', '1回15〜20分目安。最後の視聴の後に「思い出し確認」を入れ、テキストを全部隠して拾えた塊を挙げ、リストと照合する。落とした塊が次回の重点になる。'],
+    ['5. その日のうちに訂正を受ける', '答え合わせ（タップ開示）と自己評価は同じセッションの中で完結させる。評価しないと区間は完了にならない。'],
+    ['6. 忘れる直前に戻る', '再会間隔は自己評価で動くラダー（1→3→7→14日→卒業）。期限分は新規より先にキューへ出る。ドリルも同じラダーで、形式と順序を変えて混ぜる。'],
+    ['7. 時間ではなく訂正の回数を数える', '進歩指標は訂正カウント（半分／置いていかれた区間が後日改善した数＋落とした塊を再会で拾えた数）。学習時間や連続日数は数えない。'],
+  ];
+  let h = `<header class="top"><h1>学習パターン</h1><div class="sub">このアプリの学習手順の土台（X記事「Learn Anything So Fast People Think You're Cheating」の7段階を、このアプリの機能に対応づけたもの）</div></header>`;
+  h += rows.map(r => `<div class="card"><b>${esc(r[0])}</b><div style="margin-top:4px">${esc(r[1])}</div></div>`).join('');
+  h += `<div class="card"><b>その他の原則</b><div style="margin-top:4px">「見て分かる」と「耳で拾える」は別物として扱う。評価は読解ではなく聴き取りで付ける。疲れている日は「今日は軽くする」で再会分だけに減らしてよく、ペナルティはない。</div></div>`;
+  return h;
+}
+
+/* -------- 設定（同期・保存） -------- */
+function viewSettings() {
+  let h = `<header class="top"><h1>設定</h1><div class="sub">進捗の保存と端末間同期</div></header>`;
+  h += `<div class="card"><b>保存先</b>
+    <div class="kv"><span>この端末の保存</span><span>IndexedDB${DB.usingFallback ? '（利用不可のためメモリ内のみ・再読込で消えます）' : ''}</span></div>
+    <div class="kv"><span>永続化（ブラウザに保持を要求）</span><span>${App.persisted == null ? '未確認' : App.persisted ? '許可済み' : '未許可'}</span></div>
+    <button class="btn" data-action="persist-req" style="margin-top:8px">永続化をリクエスト</button>
+    <div class="small" style="margin-top:6px">進捗（自己評価・ラダー・訂正カウント・ドリル状態）はこの端末のIndexedDBが正です。同期はそのスナップショットのコピーです。</div></div>`;
+  h += `<div class="card"><b>GitHub同期（任意）</b>
+    <div class="kv"><span>同期先</span><span>${Sync.repoFull ? esc(Sync.repoFull) + ' / progress.json' : '{ユーザー名}/english-listening-app-data / progress.json'}</span></div>
+    <div class="kv"><span>状態</span><span>${esc(Sync.status)}${Sync.lastError ? '（' + esc(Sync.lastError) + '）' : ''}</span></div>
+    <div class="kv"><span>最終同期</span><span>${Sync.lastSyncAt ? esc(new Date(Sync.lastSyncAt).toLocaleString('ja-JP')) : '—'}</span></div>
+    ${Sync.enabled ? `
+    <div class="kv"><span>ログイン中</span><span>${esc(Sync.username || '')}（このセッションのみ）</span></div>
+    <div class="row" style="margin-top:10px">
+      <button class="btn primary" data-action="sync-now">今すぐ同期</button>
+      <button class="btn" data-action="sync-disable">ログアウト</button>
+    </div>` : `
+    <form id="sync-form" method="post" action="#">
+      <label class="f">GitHubユーザー名</label>
+      <input type="text" name="username" autocomplete="username" placeholder="例: ko-sho">
+      <label class="f">fine-grained personal access token（対象リポジトリ限定・Contents: Read and write）</label>
+      <input type="password" name="token" autocomplete="current-password" placeholder="github_pat_...">
+      <label class="f">同期先リポジトリの上書き（任意・通常は空欄）</label>
+      <input type="text" name="repo" autocomplete="off" placeholder="owner/repo">
+      <button class="btn primary big" type="submit" style="margin-top:12px">ログインして同期を有効化</button>
+    </form>`}
+    <div class="small" style="margin-top:8px">トークンはアプリ側に保存されません。メモリにだけ保持され、このページを閉じると消えます。再訪時はブラウザのパスワード保存・自動入力で1タップ入力する前提です。未ログインの場合は完全オフラインで動作します。競合した場合はレコード単位で更新時刻が新しい方を採用します。</div></div>`;
+  h += `<div class="card"><b>データ</b>
+    <div class="kv"><span>区間</span><span>${App.data.segments.length}件（対訳あり ${App.data.segments.filter(s => s.hasTranscript).length}件）</span></div>
+    <div class="kv"><span>文（抜粋）</span><span>${App.data.segments.reduce((n, s) => n + s.sentences.length, 0)}件</span></div>
+    <div class="kv"><span>単語・塊</span><span>${App.data.vocab.length}件</span></div>
+    <div class="kv"><span>data.json生成</span><span>${esc(App.data.generatedAt || '-')}</span></div></div>`;
+  return h;
+}
+
+/* ---------------- イベント ---------------- */
+document.addEventListener('click', async e => {
+  const el = e.target.closest('[data-action]');
+  if (el) {
+    const a = el.dataset.action, id = el.dataset.id;
+    if (a === 'open-seg') openSeg(id);
+    else if (a === 'study-close') { App.study = null; destroyMainPlayer(); setTab('queue'); }
+    else if (a === 'step-next') { App.study.step++; if (App.study.step === 3 && mainPlayer && mainPlayer.seekTo) { mainPlayer.seekTo(App.study.seg.startSec, true); mainPlayer.playVideo(); } App.render(); }
+    else if (a === 'loop-toggle') { App.study.loop = !App.study.loop; App.render(); }
+    else if (a === 'speed') { App.study.speed = parseFloat(id); if (mainPlayer && mainPlayer.setPlaybackRate) mainPlayer.setPlaybackRate(App.study.speed); App.render(); }
+    else if (a === 'seg-restart') { if (mainPlayer && mainPlayer.seekTo) { mainPlayer.seekTo(App.study.seg.startSec, true); mainPlayer.playVideo(); } }
+    else if (a === 'sent-reveal') { const i = +id; App.study.revealed.has(i) ? App.study.revealed.delete(i) : App.study.revealed.add(i); App.render(); }
+    else if (a === 'sent-seek') { const sent = App.study.seg.sentences[+id]; if (mainPlayer && mainPlayer.seekTo && sent) { mainPlayer.seekTo(Math.min(sent.tSec, App.study.seg.endSec - 2), true); mainPlayer.playVideo(); } }
+    else if (a === 'recall-open') { App.study.recallOpen = true; App.render(); }
+    else if (a === 'rate') finishRating(id);
+    else if (a === 'past-open') { App.pastDate = id; App.render(); }
+    else if (a === 'past-close') { App.pastDate = null; App.render(); }
+    else if (a === 'drill-reveal') { App.drill.phase = 'revealed'; App.render(); }
+    else if (a === 'drill-judge') drillJudge(id);
+    else if (a === 'drill-restart') { App.drill = null; App.render(); }
+    else if (a === 'drill-listen') { const v = App.data.vocab.find(x => x.id === id); if (v) drillListen(v); }
+    else if (a === 'drill-stop') { const dock = document.getElementById('drill-dock'); if (dock) dock.hidden = true; if (drillPlayer && drillPlayer.pauseVideo) drillPlayer.pauseVideo(); }
+    else if (a === 'sync-now') { await Sync.pushNow(); }
+    else if (a === 'sync-disable') { Sync.disable(); }
+    else if (a === 'persist-req') { if (navigator.storage && navigator.storage.persist) App.persisted = await navigator.storage.persist(); App.render(); }
+    return;
+  }
+  const tabBtn = e.target.closest('#tabs button');
+  if (tabBtn) {
+    App.study = null; destroyMainPlayer();
+    const dock = document.getElementById('drill-dock'); if (dock) dock.hidden = true;
+    if (drillPlayer && drillPlayer.pauseVideo) drillPlayer.pauseVideo();
+    if (tabBtn.dataset.tab === 'drill') App.drill = null;
+    setTab(tabBtn.dataset.tab);
+  }
+});
+document.addEventListener('submit', async e => {
+  if (e.target && e.target.id === 'sync-form') {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    await Sync.enable(fd.get('username'), fd.get('token'), fd.get('repo'));
+    App.render();
+  }
+});
+document.addEventListener('change', async e => {
+  const el = e.target.closest('[data-action-change]');
+  if (!el) return;
+  const a = el.dataset.actionChange, id = el.dataset.id;
+  if (a === 'light') {
+    App.state.lightDay = { date: App.today(), on: el.checked, updatedAt: Date.now() };
+    await App.save(); App.render();
+  } else if (a === 'missed') {
+    if (!App.study) return;
+    el.checked ? App.study.missed.add(id) : App.study.missed.delete(id);
+  }
+});
+
+/* ---------------- 起動 ---------------- */
+async function boot() {
+  const bootEl = document.getElementById('boot');
+  try {
+    const res = await fetch('data.json');
+    if (!res.ok) throw new Error('data.json を読み込めませんでした (' + res.status + ')');
+    App.data = await res.json();
+    const saved = await DB.get('state');
+    if (saved && saved.version === 1) App.state = { ...Core.emptyState(), ...saved };
+    if (navigator.storage && navigator.storage.persist) {
+      try { App.persisted = await navigator.storage.persist(); } catch (e) { /* 任意機能 */ }
+    }
+    bootEl.hidden = true;
+    const v = view(); v.hidden = false;
+    document.getElementById('tabs').hidden = false;
+    setTab('queue');
+    await Sync.init(App); // トークンがある場合のみ pull してマージ
+    App.render();
+  } catch (e) {
+    bootEl.innerHTML = '読み込みに失敗しました: ' + esc(String(e.message || e)) + '<br><span class="small">data.json が同じフォルダにあるか、http(s) で配信されているか確認してください。</span>';
+  }
+}
+if (typeof document !== 'undefined' && document.getElementById && document.getElementById('boot')) {
+  boot();
+}
+if (typeof globalThis !== 'undefined') globalThis.ELA = { Core, DB, Sync, App: (typeof App !== 'undefined') ? App : null };
+/*APP-SCRIPT-END*/
+</script>
+</body>
+</html>
