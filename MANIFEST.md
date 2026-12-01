@@ -15,6 +15,14 @@
 | `tools/build-data.mjs` | data.json 生成スクリプト（日次再生成もこれを使う） |
 | `tools/check-data.mjs` | data.json のスキーマ・件数チェック |
 | `tools/smoke-test.mjs` | ローカルサーブ＋スモークチェック |
+| `tools/fetch-subtitles.py` | YouTube 英語字幕の取得（フル字幕化用）。キャッシュは `.cache/subtitles/`（**ローカルのみ・リポジトリ対象外**） |
+
+## UI変更（2026-12-01 追加作業）
+
+- **ボトムタブのアイコン化＋4タブ化**: テキストのみだったボトムメニューを、inline SVG（線画・stroke=currentColor）のアイコン＋短ラベルに変更。タブは4つ（キュー／ドリル／履歴／設定）。「学習パターン」はタブから外し、キュー画面ヘッダのインフォアイコン（ⓘ）から開く導線へ移動（画面内容・学習仕様は不変、戻る導線あり）。アクティブタブは従来通りアクセント色。safe-area 対応は踏襲し、ドリルドックのオフセットもタブ高に合わせて調整。
+- **「過去の配信から選ぶ」専用ビュー＋ページング**: キュー画面内の日付ボタン＋全件展開をやめ、専用ビュー（タブは増やさない）に変更。一覧は配信日降順、1ページ20件で現在のページ分だけを描画。前へ／次へ＋ページ位置表示つき。区間を選ぶと通常の学習フローに入り、閉じると過去ビューに戻る。描画量をページ単位で頭打ちにするのが目的。
+- **ピンチズーム抑止**: viewport meta に `maximum-scale=1, user-scalable=no` を追加、Safari 向けに gesturestart/gesturechange を preventDefault、body とボタン類に `touch-action: manipulation`。縦スクロールは不変（touchmove の全面抑止はしない）。前提（Safariタブでは iOS 10 以降 user-scalable=no が無視され、主対象はホーム画面アプリ）は AGENTS.md §2 に明記。
+- smoke-test に上記の確認（タブのアイコン/ラベル、パターン導線、過去ビューのページングと学習フロー接続、ズーム抑止コードの存在）を追加済み。
 
 GitHub への push はこのVMに git 認証情報がないため未実施。公開先: `ko-sho/english-listening-app`（Public / Pages 有効化済み）、
 サイト: https://ko-sho.github.io/english-listening-app/
@@ -76,8 +84,9 @@ GitHub への push はこのVMに git 認証情報がないため未実施。公
 ## 未検証事項（明記）
 
 - ~~YouTube の実際の再生~~ → **解消済み（2026-12-01）**：デプロイ後、ユーザー本人が実機で GitHub Pages版アプリのブラウザ内 YouTube 再生を確認した。
-- GitHub 同期の実疎通（実トークンでの pull/push）は未検証。同期先リポジトリ `ko-sho/english-listening-app-data` は作成済みで、設定画面から有効化して確認する。残る未検証はこれのみ。
-- IndexedDB の永続化許可（persisted）はブラウザ判断のため、端末ごとに設定画面で状態を確認する。
+- ~~GitHub 同期の実疎通~~ → **解消済み（2026-12-01）**：実機の設定画面で「同期済み」（最終同期 18:45、ko-sho でログイン中）を確認。これで実機未検証はゼロ。
+- IndexedDB の永続化許可（persisted）はブラウザ判断のため、端末ごとに設定画面で状態を確認する。実機では Safari タブで「未許可」、ホーム画面に追加して開くと「許可済み」になった（2026-12-01 本人確認）。
+- フル字幕の一括取得は未完了：このVMの出口IPが YouTube の bot 判定（LOGIN_REQUIRED）を受け、tools/fetch-subtitles.py の取得が進まなかった。本人決定により旧データはそのまま、2026-12-01 分の4区間だけ先行取得を試み、全区間は翌日以降に再チャレンジする。
 
 ## 仕様からの差分・判断メモ
 

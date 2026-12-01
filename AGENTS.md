@@ -24,7 +24,7 @@
 その他の不変条件:
 - 自己評価は3択（拾えた／半分／置いていかれた）。ラダー規則: 新規区間の初回再会は3日後。拾えた=1段上げ、半分=同段維持、置いていかれた=1段下げ（最低1日）。
 - 「今日は軽くする」トグル: その日は再会分のみ（なければ最短1区間）。ペナルティなし。
-- 文は対訳mdの**抜粋**であり全文ではない。UIでもその前提を崩さない。文の時刻は概略。
+- 文の英文は、字幕キャッシュのある区間では YouTube 英語字幕の**全文**、ない区間では対訳mdの**抜粋**。UIは区間ごとに表示文言を切り替える（`fullSubtitles`）。文の時刻は概略。訳・語注は対訳md由来のみで、字幕文に訳を創作しない。
 - セリフ・訳・単語を創作・補完しない。データは実ソースからの機械変換のみ。
 
 ## 2. アーキテクチャ全体図
@@ -32,7 +32,8 @@
 ```
 [Muse側の日次ジョブ] 毎朝の配信で生成
   delivered-videos.md / 対訳md (your_files/english-bilingual/) / vocab-log.md
-        │  tools/build-data.mjs で変換
+        │  tools/fetch-subtitles.py で YouTube 英語字幕を取得（.cache/subtitles/、ローカルのみ）
+        │  tools/build-data.mjs で変換＋字幕マージ（訳・語注は対訳mdから移す）
         ▼
   data.json ──push──► [GitHub: ko-sho/english-listening-app (Public)]
                             │ GitHub Pages（main / ルートから自動公開）
@@ -49,6 +50,7 @@
 
 - アプリは完全静的。サーバー・DB・ビルド工程なし。`index.html` 1ファイル（CSS/JSインライン）＋ `data.json`。
 - パスはすべて相対（サブパス `/english-listening-app/` 配下で動くこと）。
+- ピンチズーム抑止を入れている（viewport の `maximum-scale=1, user-scalable=no`、gesturestart/gesturechange の preventDefault、`touch-action: manipulation`）。ただし Safari タブでは iOS 10 以降 user-scalable=no が無視されるため完全には止められず、主対象はホーム画面アプリ（standalone）での利用。
 
 ## 3. なぜ Muse Space 版を諦めたか（経緯・実証拠）
 
@@ -90,12 +92,17 @@ tools/          build-data.mjs / check-data.mjs / smoke-test.mjs
 
 1. Muse 側で当日分の対訳md（`~/workspace/your_files/english-bilingual/english-bilingual-YYYY-MM-DD.md`）、
    `delivered-videos.md`、`vocab-log.md` が最新であることを確認する。
-2. `node tools/build-data.mjs` を実行し、`data.json` を再生成する（標準出力に件数サマリが出る）。
-3. `node tools/check-data.mjs` で生成元との件数突き合わせが全 PASS であることを確認する。
-4. `node tools/smoke-test.mjs` でスモークチェックが全 PASS であることを確認する。
-5. `data.json`（と、必要なら `index.html` / `tools/`）をリポジトリへ push する。Pages が自動公開する。
+2. `python3 tools/fetch-subtitles.py` を実行し、英語字幕のキャッシュ（`.cache/subtitles/<videoId>.json`）を更新する。
+   未取得の動画だけが対象（成功は恒久キャッシュ、失敗は24時間再試行しない）。キャッシュはローカルのみでリポジトリに入れない。
+   取得方式は youtubei player API（ANDROID文脈）→ 署名付き timedtext を `fmt=json3` で取得（詳細はスクリプト冒頭の経緯メモ）。
+   出口IPへのレート制限（LOGIN_REQUIRED）が断続的に返るため、スクリプトは指数バックオフで再試行する。急いで連打しないこと。
+3. `node tools/build-data.mjs` を実行し、`data.json` を再生成する（標準出力に件数サマリが出る）。
+   字幕キャッシュのある区間は字幕文で全文化され、対訳mdの訳・語注はマッチした字幕文へ移る（移せなかった対訳文はそのまま残る）。
+4. `node tools/check-data.mjs` で、訳・語注が対訳mdから1件も失われていないこと等の突き合わせが全 PASS であることを確認する。
+5. `node tools/smoke-test.mjs` でスモークチェックが全 PASS であることを確認する。
+6. `data.json`（と、必要なら `index.html` / `tools/`）をリポジトリへ push する。Pages が自動公開する。
 
-注意: build-data.mjs は対訳mdのある日を正とし、配信履歴側の同日分は使わない。対訳mdのない古い日（〜2026-11-18）は配信履歴から文なし区間として補完される。
+注意: build-data.mjs は対訳mdのある日を正とし、配信履歴側の同日分は使わない。対訳mdのない古い日（〜2026-11-18）は配信履歴から文なし区間として補完される（字幕が取れれば文は付く）。
 
 ## 6. 同期プロトコル（progress.json）
 
@@ -134,8 +141,10 @@ tools/          build-data.mjs / check-data.mjs / smoke-test.mjs
     "title": "...", "videoId": "D7vlRUuC9A0",
     "startSec": 0, "endSec": 120,       // 秒。概略
     "chapter": "Rules & Intro",         // なければ null
-    "hasTranscript": true,              // false = 対訳なし（ステップ2は「対訳なし」表示）
-    "sentences": [{ "tSec": 16, "en": "...", "ja": "...",
+    "hasTranscript": true,              // 文が1件以上あるか（false = 文なし。ステップ2は「対訳なし」表示）
+    "captionTrack": "asr",              // 字幕の出所: "manual" | "asr" | null（字幕マージなし）
+    "fullSubtitles": true,              // 字幕で全文化された区間か（captionTrack があれば true）
+    "sentences": [{ "tSec": 16, "en": "...", "ja": "...",   // ja は null あり（字幕文で対訳mdに対応文がないもの。訳は作らない）
                     "notes": [{ "text": "...", "meaning": "...", "dailyVocab": false }] }],
     "dailyVocab": [{ "text": "...", "meaning": "..." }],  // 語注の「今日出会う単語」印から抽出
     "source": "bilingual"               // bilingual|delivered
@@ -200,13 +209,17 @@ node tools/smoke-test.mjs   # ローカルサーブ確認 + VM上でアプリを
 - 静的版アプリ本体（index.html）と実データの data.json を生成し、ハーネス全 PASS。
 - データ: 区間97件（対訳md由来40件＝文あり35＋原mdで対訳なし明記5、配信履歴のみ57）、文351件、語注446件、単語170件、おまけ9件。
 - 進捗保存は IndexedDB＋navigator.storage.persist() リクエスト実装済み。
-- GitHub 同期（progress.json、メモリ内トークン＋フォーム認証）実装済み。同期先リポジトリ `ko-sho/english-listening-app-data` は作成済み。実トークンでの疎通は未検証（残る未検証はこれのみ）。
+- GitHub 同期（progress.json、メモリ内トークン＋フォーム認証）実装済み。同期先リポジトリ `ko-sho/english-listening-app-data` は作成済み。実トークンでの疎通も 2026-12-01 に実機で確認済み（設定画面に「同期済み」表示、最終同期 18:45）。これで実機未検証はゼロ。
+- IndexedDB の永続化（storage.persist）は Safari タブでは「未許可」だったが、ホーム画面に追加して開くと「許可済み」になった（2026-12-01 本人確認）。
 - YouTube 再生は 2026-12-01 にユーザー本人が実機（GitHub Pages版）で確認済み。
+- UI改善（2026-12-01）：ボトムタブをアイコン＋短ラベル化し4タブ（キュー／ドリル／履歴／設定）に変更。学習パターンは今日のキューのヘッダの ⓘ アイコンから開く。「過去の配信から選ぶ」専用ビュー（配信日降順・20件/ページのページング、現ページのみ描画）を追加。ピンチズーム抑止（viewport＋gesturestart抑止＋touch-action。Safariタブでは完全には止められずホーム画面利用が主対象）。
+- フル字幕化パイプライン（tools/fetch-subtitles.py → .cache/subtitles → build-data マージ）を実装済み。ただし 2026-12-01 時点でこのVMの出口IPが YouTube の bot 判定（LOGIN_REQUIRED）を受け、字幕の一括取得は未完了。方針（本人決定）：旧データはそのまま、2026-12-01 分の4区間だけ先行取得を試み、全区間の再チャレンジは翌日以降。
 - 公開リポジトリと Pages は用意済み。2026-12-01 に GitHub API 経由で単位コミット（index.html / data.json / tools/ / AGENTS.md・MANIFEST.md / README の5コミット）し、Pages への反映を確認済み（サイト・data.json とも 200、タイトル「英語リスニング学習」）。
 - 同期先 Private リポジトリ `ko-sho/english-listening-app-data` は作成済み。
 
 残タスク:
 - [x] デプロイ後、実機で YouTube 再生を確認する → 2026-12-01 にユーザー本人が GitHub Pages版でのブラウザ内再生を確認済み。
-- [ ] 同期用 fine-grained PAT（対象: english-listening-app-data、Contents: Read and write）で pull/push を実地確認する。
+- [x] 同期用 fine-grained PAT（対象: english-listening-app-data、Contents: Read and write）で pull/push を実地確認する → 2026-12-01 実機で「同期済み」を確認済み。
+- [ ] フル字幕の一括取得（全97区間）。2026-12-01 は bot 判定で未完了。翌日以降に tools/fetch-subtitles.py で再チャレンジする。
 - [ ] 日次更新の運用開始（§5）。当面は手動実行。
 - [ ] （任意）Space 版のアプリ内取り込みジョブ・Space 自体の扱いは別途判断（本プロジェクトの対象外）。
