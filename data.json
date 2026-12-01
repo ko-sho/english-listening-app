@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T11:45:22.456Z",
+ "generatedAt": "2026-12-01T22:51:03.032Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳・語注は対訳md由来の文だけに付き、それ以外の文は ja: null。",
@@ -7119,6 +7119,1020 @@
    "source": "bilingual",
    "captionTrack": "asr",
    "fullSubtitles": true
+  },
+  {
+   "id": "2026-12-02-pAWCT3YsFbs-0",
+   "date": "2026-12-02",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": "Sajam",
+   "title": "It's Never Too Late for a Guilty Gear Slam",
+   "videoId": "pAWCT3YsFbs",
+   "startSec": 0,
+   "endSec": 120,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 0,
+     "en": "So we got our announcement. First of all, it is Wily Killer weekend. Those of you don't know, you can submit your clips for Wily Killer right now.",
+     "ja": "さあ、発表があるよ。まず、今週末はウィリー・キラーの週末だ。知らない人のために言うと、今すぐウィリー・キラーにクリップを投稿できるよ。",
+     "notes": [
+      {
+       "text": "announcement",
+       "meaning": "発表",
+       "dailyVocab": false
+      },
+      {
+       "text": "submit",
+       "meaning": "投稿する・提出する",
+       "dailyVocab": false
+      },
+      {
+       "text": "Wily Killer",
+       "meaning": "字幕のまま。Sajam の企画「Will it Kill?」のことと思われる",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 6,
+     "en": "The other thing is is that I mentioned that we were working on some stuff for games that we have never featured in a CJM Slam before.",
+     "ja": "もう一つ、前に話した通り、Sajam Slam で今まで取り上げたことのないゲーム向けに、いろいろ準備しているんだ。",
+     "notes": [
+      {
+       "text": "CJM Slam",
+       "meaning": "字幕のまま。Sajam 主催の大会イベント「Sajam Slam」のことと思われる",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 11,
+     "en": "By popular demand, I think both from you guys and basically everybody else, probably pretty unsurprising to many of you given that there was so many people who wanted this game to be featured in an event, even though it's six years old.",
+     "ja": "みんなからの強い要望で——君たちからも、基本的に他のみんなからも——、このゲームをイベントで取り上げてほしいという人がすごく多かったから、意外に思う人はあまりいないと思うけど、このゲームは6年前のものなのにね。",
+     "notes": [
+      {
+       "text": "by popular demand",
+       "meaning": "多くの要望に応えて",
+       "dailyVocab": false
+      },
+      {
+       "text": "unsurprising",
+       "meaning": "意外ではない",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 28,
+     "en": "A lot of people still play the game, a lot of people still really like the game, and I think there's a lot of interest for it.",
+     "ja": "今でもたくさんの人がこのゲームを遊んでいて、すごく好きな人が多くて、関心も高いと思う。",
+     "notes": []
+    },
+    {
+     "tSec": 36,
+     "en": "So we're doing a Guilty Gear Strive Slam starting December the 7th.",
+     "ja": "だから、12月7日からギルティギア ストライヴの Slam をやるよ。",
+     "notes": [
+      {
+       "text": "Slam",
+       "meaning": "Sajam 主催のチーム対抗大会イベント",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 40,
+     "en": "It's only going to be a week and a half long because the holidays are coming up.",
+     "ja": "ホリデーが近いから、期間は1週間半だけだよ。",
+     "notes": [
+      {
+       "text": "a week and a half",
+       "meaning": "1週間半",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 44,
+     "en": "We're going to have four teams with 16 players total, nice little round robin into final day.",
+     "ja": "4チーム、合計16人のプレイヤーで、最終日へ向けてちょっとした総当たり戦をやるよ。",
+     "notes": [
+      {
+       "text": "round robin",
+       "meaning": "総当たり戦",
+       "dailyVocab": true
+      },
+      {
+       "text": "total",
+       "meaning": "合計で",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 52,
+     "en": "So it should be a two-day event for participation. I think everybody's going to have a lot of fun.",
+     "ja": "だから参加する側は2日間のイベントになるはず。みんなすごく楽しめると思うよ。",
+     "notes": [
+      {
+       "text": "participation",
+       "meaning": "参加",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 56,
+     "en": "Guilty Gear is like a really fun game to learn, and it's like a good time to learn it, you know, since 2.0 came out.",
+     "ja": "ギルティギアは学ぶのが本当に楽しいゲームだし、2.0が出てから学び始めるのにいい時期だと思うんだよね。",
+     "notes": []
+    },
+    {
+     "tSec": 61,
+     "en": "The game is like I think in a really good place.",
+     "ja": "今のゲームはすごくいい状態だと思う。",
+     "notes": [
+      {
+       "text": "in a good place",
+       "meaning": "（状態が）良いところにある",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 61,
+     "en": "Also, their last DLC character, I assume is like early December sometime, right? So it should be like I think sometime before our event even starts is my guess or like maybe right after.",
+     "ja": "あと、最後の DLC キャラはたぶん12月初め頃だよね？イベントが始まる前か、もしかしたら直後くらいじゃないかな、というのが僕の予想。",
+     "notes": [
+      {
+       "text": "DLC character",
+       "meaning": "ダウンロード追加キャラクター",
+       "dailyVocab": false
+      },
+      {
+       "text": "I assume",
+       "meaning": "たぶん〜だと思う",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 74,
+     "en": "Yeah, I've been working with ArcSys on this. They were very kind. They asked about the possibility, and I was like, dude, you know how many people want this...",
+     "ja": "うん、この件はアークシステムワークスと一緒にやってきたんだ。すごく親切にしてくれて。可能性について聞かれて、僕は「おい、どれだけの人がこれを望んでるか分かる？」って感じでね……",
+     "notes": [
+      {
+       "text": "ArcSys",
+       "meaning": "アークシステムワークス（ギルティギアの開発会社）の略",
+       "dailyVocab": false
+      },
+      {
+       "text": "I was like, dude",
+       "meaning": "「おい」みたいな感じで言った、の口語",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 81,
+     "en": "Like I'm down. I literally saw Diaphone have his child, and the first thing I thought was that's awesome. The second thing I thought was god damn it. There's no way he'll be free to coach the Slam.",
+     "ja": "もちろんやるよ。Diaphone に子どもが生まれたのを文字通り見て、最初に思ったのは「すごいな」だった。2番目に思ったのは「くそっ」だった。Slam のコーチをする時間なんて絶対ないだろうからね。",
+     "notes": [
+      {
+       "text": "I'm down",
+       "meaning": "やるよ・賛成だよ",
+       "dailyVocab": false
+      },
+      {
+       "text": "literally",
+       "meaning": "文字通り・本当に",
+       "dailyVocab": false
+      },
+      {
+       "text": "coach",
+       "meaning": "コーチをする",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 91,
+     "en": "I was going to have six coaches originally. I didn't want to do eight cuz I thought eight was too many, and one of the coaches I reached out to had a child. The other one is going to a TFT event this weekend. So I was like, you could probably guess who that is.",
+     "ja": "最初はコーチを6人にするつもりだった。8人は多すぎると思って8人にはしたくなかったんだけど、声をかけたコーチの1人に子どもが生まれて。もう1人は今週末 TFT のイベントに行くんだ。だから、誰のことか大体想像つくよね。",
+     "notes": [
+      {
+       "text": "originally",
+       "meaning": "最初は",
+       "dailyVocab": false
+      },
+      {
+       "text": "reach out to 〜",
+       "meaning": "〜に声をかける・連絡する",
+       "dailyVocab": false
+      },
+      {
+       "text": "TFT",
+       "meaning": "チームファイト タクティクス（ゲーム）の略",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 104,
+     "en": "But yeah, it should be I think pretty awesome. I can give you guys some insight. We were originally thinking about doing a Toke on Slam, but then the release didn't go that smooth. So then I was like, maybe we should do it around Cyclops or something, but then like it sort of slipped.",
+     "ja": "でも、すごくいいものになると思うよ。ちょっと裏話をするとね。最初は Toke on Slam をやろうと考えていたんだけど、発売があまりスムーズにいかなくて。それで「Cyclops の頃にやろうか」と思ったんだけど、なんとなく流れてしまって。",
+     "notes": [
+      {
+       "text": "insight",
+       "meaning": "裏話・内情",
+       "dailyVocab": false
+      },
+      {
+       "text": "Toke on Slam / Cyclops",
+       "meaning": "字幕のまま（聞き取りが崩れている箇所）",
+       "dailyVocab": false
+      },
+      {
+       "text": "it sort of slipped",
+       "meaning": "なんとなく流れてしまった",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 119,
+     "en": "The big one that I think won't you guys is the next slam we are working on right now that I can like...",
+     "ja": "みんなを驚かせると思う目玉は、今まさに準備中の次の Slam なんだ……（2:00で区間終了）",
+     "notes": [
+      {
+       "text": "won't you guys",
+       "meaning": "字幕のまま（聞き取りが崩れている箇所。「will wow you guys」か）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "round robin",
+     "meaning": "総当たり戦"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
+  },
+  {
+   "id": "2026-12-02-tVH7fm3Rkag-0",
+   "date": "2026-12-02",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": "Lavendaire",
+   "title": "You're allowed to choose again | Diary of Becoming",
+   "videoId": "tVH7fm3Rkag",
+   "startSec": 0,
+   "endSec": 120,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 3,
+     "en": "[music] October 27th, 2026.",
+     "ja": "[音楽] 2026年10月27日。",
+     "notes": []
+    },
+    {
+     "tSec": 7,
+     "en": "My dearest love, I hope this year has been treating you kindly.",
+     "ja": "愛しいあなたへ。今年はあなたに優しくしてくれていますように。",
+     "notes": [
+      {
+       "text": "my dearest love",
+       "meaning": "愛しいあなたへ（手紙の書き出し風）",
+       "dailyVocab": false
+      },
+      {
+       "text": "treat 〜 kindly",
+       "meaning": "〜に優しくしてくれる",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 12,
+     "en": "How has it already reached the end of 2026?",
+     "ja": "もう2026年の終わりだなんて、どうしてこんなに早いの？",
+     "notes": [
+      {
+       "text": "reach the end of 〜",
+       "meaning": "〜の終わりに達する",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 16,
+     "en": "In these final months, I'm reflecting on a year of change, a year of internal shifts, a year of letting go, letting go of who I used to be and what I used to care about, and what I used to hold on to so tightly.",
+     "ja": "この最後の数か月、変化の1年、内面の変化の1年、手放しの1年を振り返っているの。昔の自分や、昔大切にしていたもの、昔あんなに強くしがみついていたものを手放す1年。",
+     "notes": [
+      {
+       "text": "reflect on 〜",
+       "meaning": "〜を振り返る",
+       "dailyVocab": false
+      },
+      {
+       "text": "internal shifts",
+       "meaning": "内面の変化",
+       "dailyVocab": false
+      },
+      {
+       "text": "let go of 〜",
+       "meaning": "〜を手放す",
+       "dailyVocab": true
+      },
+      {
+       "text": "hold on to 〜",
+       "meaning": "〜にしがみつく",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 34,
+     "en": "It was just my birthday this past week. I spent it a bit quieter this year. A small lunch with my closest family.",
+     "ja": "先週、ちょうど私の誕生日だったの。今年は少し静かに過ごした。一番近い家族との小さなランチ。",
+     "notes": [
+      {
+       "text": "this past week",
+       "meaning": "先週",
+       "dailyVocab": false
+      },
+      {
+       "text": "a bit quieter",
+       "meaning": "少し静かに",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 42,
+     "en": "I've also been seeing friends throughout the week.",
+     "ja": "週を通して友達にも会っていたよ。",
+     "notes": [
+      {
+       "text": "throughout the week",
+       "meaning": "週を通して",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 45,
+     "en": "Last year, I threw a big party and we were also going through a major, very hectic, very stressful warehouse move.",
+     "ja": "去年は大きなパーティーを開いて、しかも大規模で、すごくバタバタして、すごくストレスの多い倉庫の引っ越しの真っ最中だった。",
+     "notes": [
+      {
+       "text": "threw a big party",
+       "meaning": "大きなパーティーを開いた",
+       "dailyVocab": false
+      },
+      {
+       "text": "hectic",
+       "meaning": "バタバタした・慌ただしい",
+       "dailyVocab": false
+      },
+      {
+       "text": "going through 〜",
+       "meaning": "〜の真っ最中である",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 50,
+     "en": "This year, I chose more peace, calm, and simple delights with the people I love.",
+     "ja": "今年は、愛する人たちと過ごす、もっと平和で、穏やかで、シンプルな楽しみを選んだの。",
+     "notes": [
+      {
+       "text": "delights",
+       "meaning": "楽しみ・喜び",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 57,
+     "en": "Honestly, I find so much joy these days just being home with Togi. My heart is full. I don't really need much else.",
+     "ja": "正直、今はトギと家にいるだけで、すごく幸せを感じるの。心が満たされている。他にあまり何もいらない。",
+     "notes": [
+      {
+       "text": "find joy in 〜",
+       "meaning": "〜に喜びを感じる",
+       "dailyVocab": false
+      },
+      {
+       "text": "My heart is full",
+       "meaning": "心が満たされている",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 70,
+     "en": "I haven't shown up online as much as I wanted to this year, and I realized that perhaps I've been overthinking it.",
+     "ja": "今年は思っていたほどオンラインに出られなくて、考えすぎていたのかもしれないと気づいたの。",
+     "notes": [
+      {
+       "text": "show up online",
+       "meaning": "オンラインに出る・姿を見せる",
+       "dailyVocab": false
+      },
+      {
+       "text": "overthinking",
+       "meaning": "考えすぎ",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 75,
+     "en": "I have too many ideas that get added to a list and then eventually abandoned. Ideas that have expired past their energetic shelf life.",
+     "ja": "アイデアが多すぎて、リストに追加されては、結局放っておかれる。エネルギーの賞味期限を過ぎてしまったアイデアたち。",
+     "notes": [
+      {
+       "text": "eventually abandoned",
+       "meaning": "結局放っておかれる",
+       "dailyVocab": false
+      },
+      {
+       "text": "shelf life",
+       "meaning": "賞味期限・（比喩で）有効期間",
+       "dailyVocab": false
+      },
+      {
+       "text": "energetic",
+       "meaning": "エネルギーの・勢いのある",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 86,
+     "en": "By that, I mean that I typically feel inspired by an idea for a time frame. I'll add it to my notes and tell myself I'll get to it when I finish the other things on my top priority list.",
+     "ja": "つまり、ふつう私はある期間、アイデアにインスピレーションを感じるの。メモに追加して、優先リストの他のことを終えたら取り掛かる、と自分に言い聞かせる。",
+     "notes": [
+      {
+       "text": "By that, I mean",
+       "meaning": "つまり〜ということ",
+       "dailyVocab": false
+      },
+      {
+       "text": "feel inspired by 〜",
+       "meaning": "〜にインスピレーションを感じる",
+       "dailyVocab": false
+      },
+      {
+       "text": "get to it",
+       "meaning": "それに取り掛かる",
+       "dailyVocab": false
+      },
+      {
+       "text": "top priority list",
+       "meaning": "最優先リスト",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 100,
+     "en": "But, as time goes on, the inspiration fades, the energy dissipates, and the idea becomes stale. And it just doesn't feel the same to work on it anymore.",
+     "ja": "でも、時間が経つにつれて、インスピレーションは薄れ、エネルギーは消えていって、アイデアは新鮮さを失う。もう取り組んでも同じ感じがしなくなるの。",
+     "notes": [
+      {
+       "text": "as time goes on",
+       "meaning": "時間が経つにつれて",
+       "dailyVocab": false
+      },
+      {
+       "text": "fades",
+       "meaning": "薄れる",
+       "dailyVocab": false
+      },
+      {
+       "text": "dissipates",
+       "meaning": "消えていく・拡散する",
+       "dailyVocab": false
+      },
+      {
+       "text": "stale",
+       "meaning": "新鮮さを失った",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 110,
+     "en": "Unfortunately, I let this happen too often.",
+     "ja": "残念ながら、私はこれを何度も起こしてしまう。",
+     "notes": [
+      {
+       "text": "unfortunately",
+       "meaning": "残念ながら",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 116,
+     "en": "I get more ideas that I could ever have the time to execute. That's just a part...",
+     "ja": "実行できる時間がある以上に、アイデアがどんどん浮かんでくるの。それはただ……（2:00で区間終了）",
+     "notes": [
+      {
+       "text": "execute",
+       "meaning": "実行する",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "let go of 〜",
+     "meaning": "〜を手放す"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
+  },
+  {
+   "id": "2026-12-02-zNceebht9TM-723",
+   "date": "2026-12-02",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠B",
+   "channel": "Harmonic Horizons Podcast",
+   "title": "Omri Cohen: Modular Synthesis, VCV Rack and Fungi | Harmonic Horizons 04",
+   "videoId": "zNceebht9TM",
+   "startSec": 723,
+   "endSec": 843,
+   "chapter": "Improvised patching",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 718,
+     "en": "And is still my excuse to learn and experiment and so the first videos I did were, they were called, um, improvised patch tutorials, so it was basically me opening VCV and improvising a patch.",
+     "ja": "それは今でも学んで実験するための口実でね。だから最初に作った動画は、いわば即興パッチのチュートリアルで、基本的に VCV を開いてパッチを即興で組む、というものだったんだ。",
+     "notes": [
+      {
+       "text": "excuse",
+       "meaning": "口実・きっかけ",
+       "dailyVocab": false
+      },
+      {
+       "text": "improvised",
+       "meaning": "即興の",
+       "dailyVocab": false
+      },
+      {
+       "text": "patch",
+       "meaning": "（モジュラーシンセの）パッチ＝配線で組んだ音の仕組み",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 730,
+     "en": "After a while I started concentrating on specific modules, but basically building a patch, learning while making the video.",
+     "ja": "しばらくしてからは特定のモジュールに集中するようになったけど、基本的にはパッチを作りながら、動画を作りながら学んでいく、という感じだった。",
+     "notes": [
+      {
+       "text": "module",
+       "meaning": "モジュール（シンセの部品）",
+       "dailyVocab": false
+      },
+      {
+       "text": "concentrate on 〜",
+       "meaning": "〜に集中する",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 740,
+     "en": "It's one of the best ways to learn, honestly, if you're showing something or doing something with it.",
+     "ja": "正直、それは学ぶための一番いい方法の一つだよ。何かを見せたり、それを使って何かをしたりするならね。",
+     "notes": [
+      {
+       "text": "honestly",
+       "meaning": "正直に言うと",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 747,
+     "en": "Yeah, exactly. Yeah, there's a saying, if you want to learn something, teach it, you know.",
+     "ja": "うん、まさにその通り。「何かを学びたければ、それを教えなさい」という格言があるよね。",
+     "notes": [
+      {
+       "text": "there's a saying",
+       "meaning": "格言がある",
+       "dailyVocab": false
+      },
+      {
+       "text": "if you want to learn something, teach it",
+       "meaning": "何かを学びたければ、それを教えなさい",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 750,
+     "en": "Exactly. So yeah, so that's what I thought. I thought I would just, my excuse to make videos, and through the videos I could spend a lot of time doing it, and I will have also a drive, you know, something that excites me, that he, yeah, I can share my experience with others, and that way I can learn, and it was great for you.",
+     "ja": "まさにその通り。だから、そう思ったんだ。動画を作る口実にするだけで、動画を通してそれにたくさん時間をかけて、やる気も持てる。自分をワクワクさせるものがあって、経験を他の人と共有できて、そうやって学べる。君にとってもすごくよかった。",
+     "notes": [
+      {
+       "text": "drive",
+       "meaning": "やる気・原動力",
+       "dailyVocab": false
+      },
+      {
+       "text": "excites me",
+       "meaning": "私をワクワクさせる",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 768,
+     "en": "Was there a point for you where you, uh, you first open up this program, when you first get VCV, right, and you're kind of looking at it, and it can be pretty daunting for when you first look at it?",
+     "ja": "VCV を初めて開いたとき、最初はこんな感じで見ていると、すごく気が重くなるような瞬間ってあった？",
+     "notes": [
+      {
+       "text": "daunting",
+       "meaning": "気が重くなるような・圧倒されるような",
+       "dailyVocab": true
+      }
+     ]
+    },
+    {
+     "tSec": 780,
+     "en": "You see these modules and these lines connected, you see some of the example patches, you're like, oh my God, what is this?",
+     "ja": "モジュールとつながった線が見えて、サンプルパッチを見て、「なんてこった、これは何だ？」ってなるよね。",
+     "notes": [
+      {
+       "text": "you're like",
+       "meaning": "〜ってなるよね（反応を表す口語）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 786,
+     "en": "And then you look on the website, there's so many modules to pick from. Was there a spot for you where you basically almost figured it out, where you can kind of fly on your own?",
+     "ja": "それからウェブサイトを見ると、選べるモジュールが山ほどある。だいたい分かってきて、自分一人で飛べるようになった、という地点はあった？",
+     "notes": [
+      {
+       "text": "pick from",
+       "meaning": "〜の中から選ぶ",
+       "dailyVocab": false
+      },
+      {
+       "text": "figure it out",
+       "meaning": "分かる・解明する",
+       "dailyVocab": false
+      },
+      {
+       "text": "fly on your own",
+       "meaning": "自分一人でやっていける",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 793,
+     "en": "Cuz in the first time you're kind of just thinking, how do I do this, how does this work, inputs, outputs, you're kind of thinking in signal flow, what, when did that point come for you, when you're kind of like, I can now do this on my own and start experimenting, when you felt comfortable with it?",
+     "ja": "だって最初は「どうやるんだ？ どう動くんだ？ 入力、出力」とか、信号の流れを考えている感じでしょ。「もう自分でできる、実験を始められる」って思えたのはいつ？ 慣れたなと感じたのはいつ？",
+     "notes": [
+      {
+       "text": "cuz",
+       "meaning": "because の口語",
+       "dailyVocab": false
+      },
+      {
+       "text": "signal flow",
+       "meaning": "信号の流れ",
+       "dailyVocab": false
+      },
+      {
+       "text": "comfortable with it",
+       "meaning": "それに慣れている",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 806,
+     "en": "Um, so I felt comfortable right away. I mean, it didn't take any time for this. It's not like I knew what I'm doing, but it's just, it felt right. Again, I felt at home in this environment, so I was not afraid, I was not scared, I was excited, I was happy, so I just went to it, you know.",
+     "ja": "うーん、僕はすぐに慣れたよ。つまり、時間はかからなかったんだ。何をしているか分かっていたわけじゃないけど、ただ、しっくりきたんだ。繰り返すけど、この環境ではくつろげたから、怖くもなかったし、ワクワクして嬉しくて、ただそれに飛び込んだんだよね。",
+     "notes": [
+      {
+       "text": "right away",
+       "meaning": "すぐに",
+       "dailyVocab": false
+      },
+      {
+       "text": "it felt right",
+       "meaning": "しっくりきた",
+       "dailyVocab": false
+      },
+      {
+       "text": "feel at home",
+       "meaning": "くつろげる・居心地がいい",
+       "dailyVocab": false
+      },
+      {
+       "text": "went to it",
+       "meaning": "それに飛び込んだ・取り掛かった",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 822,
+     "en": "At the beginning, I didn't, I remember, I couldn't understand how I make the sound stop, why there is always sound, you know, there is something that everyone struggled with at the beginning, how do I make the sound stop, why do I have to do, you know, and then you realize that and you go forward step by step.",
+     "ja": "最初は覚えているんだけど、音をどうやって止めるのか分からなくて、なぜいつも音が鳴っているのか分からなかった。最初はみんなが苦労することなんだよ。「音をどう止めるんだ？」ってね。それに気づいて、一歩ずつ進んでいくんだ。",
+     "notes": [
+      {
+       "text": "struggled with 〜",
+       "meaning": "〜に苦労した",
+       "dailyVocab": false
+      },
+      {
+       "text": "step by step",
+       "meaning": "一歩ずつ",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 838,
+     "en": "Uh, there's nothing, there's no magic trick that you can learn everything in one day, you have to take it step by step, and but again, I started making videos, I started...",
+     "ja": "あのね、1日ですべてを学べる魔法の裏ワザなんてないんだ。一歩ずつ進むしかない。で、また動画を作り始めて、僕は……（14:03で区間終了）",
+     "notes": [
+      {
+       "text": "magic trick",
+       "meaning": "魔法の裏ワザ・手品",
+       "dailyVocab": false
+      },
+      {
+       "text": "take it step by step",
+       "meaning": "一歩ずつ進む",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "daunting",
+     "meaning": "気が重くなるような・圧倒されるような"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
+  },
+  {
+   "id": "2026-12-02-oene0e2AoVc-1017",
+   "date": "2026-12-02",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": "HARDLORE",
+   "title": "HardLore's Top 10 Most Important Episodes",
+   "videoId": "oene0e2AoVc",
+   "startSec": 1017,
+   "endSec": 1137,
+   "chapter": "Number 10: HauntLore Salem (With Kurt Ballou)",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1015,
+     "en": "That was awesome. Thank you, Steven. Number 10.",
+     "ja": "最高だったよ。ありがとう、スティーブン。第10位。",
+     "notes": [
+      {
+       "text": "awesome",
+       "meaning": "最高の・すごい",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1020,
+     "en": "[music] Haunt Lore Salem.",
+     "ja": "[音楽] ホーント・ロア、セイラム。",
+     "notes": [
+      {
+       "text": "Haunt Lore",
+       "meaning": "HardLore のハロウィン特別企画シリーズ",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1023,
+     "en": "Welcome back to Haunt Lore stories from tour. What's up, Bo?",
+     "ja": "ツアー中のホーント・ロア話へようこそ。調子はどう、ボー？",
+     "notes": [
+      {
+       "text": "What's up",
+       "meaning": "調子はどう",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1026,
+     "en": "Hey, man. Are you scared yet?",
+     "ja": "やあ。もう怖くなってきた？",
+     "notes": []
+    },
+    {
+     "tSec": 1027,
+     "en": "I'm good. You're about to be. We're live in Salem, Massachusetts at God City Studios with legendary recording engineer and local resident Kurt Ballou.",
+     "ja": "大丈夫だよ。君はこれから怖くなるけどね。今はマサチューセッツ州セイラム、ゴッド・シティ・スタジオから生でお届け。伝説のレコーディング・エンジニアで地元住民のカート・バルーと一緒だよ。",
+     "notes": [
+      {
+       "text": "I'm good",
+       "meaning": "大丈夫だよ",
+       "dailyVocab": false
+      },
+      {
+       "text": "You're about to be",
+       "meaning": "これから（怖く）なるよ",
+       "dailyVocab": false
+      },
+      {
+       "text": "legendary",
+       "meaning": "伝説の",
+       "dailyVocab": false
+      },
+      {
+       "text": "recording engineer",
+       "meaning": "レコーディング・エンジニア",
+       "dailyVocab": false
+      },
+      {
+       "text": "local resident",
+       "meaning": "地元住民",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1040,
+     "en": "Spooky, scary.",
+     "ja": "不気味で怖いね。",
+     "notes": [
+      {
+       "text": "spooky",
+       "meaning": "不気味な",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1043,
+     "en": "Now, I know what you may be thinking, what? A, what is that? B, what do you mean? Haunt Lore Salem was something Bo and I talked about all the time because it has so much. It is part Converge episode, it is part local tour of a city, part ghost hunt.",
+     "ja": "さて、みんなが何を考えているか分かるよ。「えっ、A、それって何？ B、どういう意味？」ってね。ホーント・ロア・セイラムは、ボーと僕がいつも話していたものなんだ。詰まってるものが多すぎてね。コンバージのエピソードでもあり、街のご当地ツアーでもあり、幽霊探しでもある。",
+     "notes": [
+      {
+       "text": "ghost hunt",
+       "meaning": "幽霊探し",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1063,
+     "en": "So, where we're going now is an old old cemetery in Salem where not only potential witches were buried after being burned and flogged and mauled. We wrote a whole skit.",
+     "ja": "さて、今から行くのはセイラムのすごく古い墓地で、そこには魔女とされた人たちが焼かれたり鞭打たれたりした後に埋められている。丸ごとコントも書いたよ。",
+     "notes": [
+      {
+       "text": "cemetery",
+       "meaning": "墓地",
+       "dailyVocab": false
+      },
+      {
+       "text": "flogged",
+       "meaning": "鞭打たれた",
+       "dailyVocab": false
+      },
+      {
+       "text": "skit",
+       "meaning": "短いコント・寸劇",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1076,
+     "en": "Last time we were out of town doing this kind of thing, Colin tried to mess with me. As you'll remember from Birmingham, knocked on my door. Uh, he might be trying to mess with me again. But, he also might have a tummy ache.",
+     "ja": "前に遠出してこういうことをやったとき、コリンが僕をからかおうとしたんだ。バーミンガムのときを覚えていると思うけど、ドアをノックしてね。今回もまたからかおうとしているのかもしれない。でも、腹痛かもしれないしね。",
+     "notes": [
+      {
+       "text": "out of town",
+       "meaning": "遠出して・出張して",
+       "dailyVocab": false
+      },
+      {
+       "text": "mess with 〜",
+       "meaning": "〜をからかう・いじる",
+       "dailyVocab": false
+      },
+      {
+       "text": "tummy ache",
+       "meaning": "腹痛",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1090,
+     "en": "Lord knows he gets tummy aches. So, we can't be too careful.",
+     "ja": "神のみぞ知るってくらい、彼はよく腹痛になるからね。だから、用心しすぎることはないよ。",
+     "notes": [
+      {
+       "text": "Lord knows",
+       "meaning": "神のみぞ知る（強調の言い回し）",
+       "dailyVocab": false
+      },
+      {
+       "text": "we can't be too careful",
+       "meaning": "用心しすぎることはない",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1095,
+     "en": "But, Sean's with me to document, obviously, his shenanigans. Whatever you want to call it.",
+     "ja": "でも、ショーンが一緒にいて、彼のいたずらを記録してくれるよ。なんて呼べばいいかは置いといて。",
+     "notes": [
+      {
+       "text": "document",
+       "meaning": "記録する",
+       "dailyVocab": false
+      },
+      {
+       "text": "shenanigans",
+       "meaning": "いたずら・悪ふざけ",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1106,
+     "en": "Hey. This was just like such a fun day for us that we talked about it so often and made us feel so lucky to do what we do.",
+     "ja": "ねえ、本当に楽しい一日で、僕らはそれを何度も話して、自分たちがやってることをこんなに幸運に感じたんだ。",
+     "notes": [
+      {
+       "text": "feel so lucky to do 〜",
+       "meaning": "〜できることを幸運に感じる",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1118,
+     "en": "If you have not seen this, most people I don't think have seen like most people that watch our show have never seen this. And that's a crime to me because I think it is so fun. Haunt Lore Salem with Kurt Ballou at God City Studios and then all around Salem and then it ends at our hotel in Boston. Kurt was such a trooper, he's so funny, he's so naturally funny that it...",
+     "ja": "まだ見てない人は、僕らの番組を見ている人のほとんどが見たことないと思う。それは僕にとっては犯罪だよ。だってすごく面白いんだから。カート・バルーとのホーント・ロア・セイラム、ゴッド・シティ・スタジオからセイラム中を回って、最後はボストンのホテルで終わるんだ。カートは本当にいいやつで、すごく面白くて、生まれつき面白いもんだから……（18:57で区間終了）",
+     "notes": [
+      {
+       "text": "that's a crime to me",
+       "meaning": "（冗談で）それは犯罪だよ＝見てないのはもったいない",
+       "dailyVocab": false
+      },
+      {
+       "text": "trooper",
+       "meaning": "文句を言わず頑張ってくれるいいやつ",
+       "dailyVocab": false
+      },
+      {
+       "text": "naturally funny",
+       "meaning": "生まれつき面白い",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [],
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   }
  ],
  "bonuses": [
@@ -9216,6 +10230,42 @@
    "sourceVideoId": "D7vlRUuC9A0",
    "sourceSec": null,
    "sourceLabel": "D7vlRUuC9A0（Sajam、タイトル「The Most Absurd Fighting Game Combos of the Year」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v171",
+   "date": "2026-12-02",
+   "text": "round robin",
+   "meaning": "総当たり戦",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "pAWCT3YsFbs",
+   "sourceSec": 48,
+   "sourceLabel": "pAWCT3YsFbs（Sajam、0:48〜「four teams with 16 players total, nice little round robin」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v172",
+   "date": "2026-12-02",
+   "text": "daunting",
+   "meaning": "気が重くなるような・圧倒されるような",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "zNceebht9TM",
+   "sourceSec": 777,
+   "sourceLabel": "zNceebht9TM（Harmonic Horizons Podcast、12:57〜「it can be pretty daunting」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v173",
+   "date": "2026-12-02",
+   "text": "let go of 〜",
+   "meaning": "〜を手放す",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "tVH7fm3Rkag",
+   "sourceSec": 16,
+   "sourceLabel": "tVH7fm3Rkag（Lavendaire、0:16〜「a year of letting go」）",
    "encounterCount": 1
   }
  ]
