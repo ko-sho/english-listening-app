@@ -294,6 +294,61 @@ function transferTranslations(capSents, origSents) {
   return unmatched;
 }
 
+// 字幕の誤り修正（errata）: tools/caption-fixes.json の {segmentId: [{tSec, en?, drop?, match?, startsWith?}]}
+// を文に適用する。再生成しても消えないよう生成側で持つ。tSec は ±2 秒で照合し、match / startsWith で文を特定する。
+const FIXES_PATH = join(HERE, 'caption-fixes.json');
+let captionFixes = {};
+try { captionFixes = JSON.parse(readFileSync(FIXES_PATH, 'utf8')); } catch { captionFixes = {}; }
+function applyCaptionFixes(segId, sents) {
+  const fixes = captionFixes[segId];
+  if (!fixes || !fixes.length) return sents;
+  const used = new Set();
+  const out = [...sents];
+  for (const f of fixes) {
+    const idx = out.findIndex((s, i) => {
+      if (!s || used.has(i)) return false;
+      if (Math.abs(s.tSec - f.tSec) > 2) return false;
+      if (f.match && !s.en.includes(f.match)) return false;
+      if (f.startsWith && !s.en.startsWith(f.startsWith)) return false;
+      return true;
+    });
+    if (idx < 0) continue;
+    used.add(idx);
+    if (f.drop) {
+      const dropped = out[idx];
+      out[idx] = null;
+      // 落とした文が訳・語注を持っていたら、訳のない隣の文へ移して訳を失わないようにする
+      if (dropped.ja || (dropped.notes && dropped.notes.length)) {
+        const near = [...out.slice(0, idx)].reverse().find(s => s && !s.ja) || out.slice(idx + 1).find(s => s && !s.ja);
+        if (near) {
+          if (!near.ja && dropped.ja) near.ja = dropped.ja;
+          if (dropped.notes && dropped.notes.length) near.notes = (near.notes || []).concat(dropped.notes);
+        }
+      }
+    }
+    else if (f.en) out[idx] = { ...out[idx], en: f.en, fixed: true };
+  }
+  return out.filter(Boolean);
+}
+
+// 自動字幕の「怪しい文」フラグ（試験範囲は SUSPECT_VIDEO_IDS の動画だけ。2026-12-01 は HardLore で試行）。
+// gap = 伏せ字・欠落（[ __ ]）、dup = 直前の文とほぼ同じ（ASR の二重出力っぽい）。
+const SUSPECT_VIDEO_IDS = new Set(['ilz9He2bgSE']);
+function flagSuspects(seg) {
+  if (!SUSPECT_VIDEO_IDS.has(seg.videoId)) return;
+  let prev = null;
+  for (const s of seg.sentences) {
+    const reasons = [];
+    if (/\[\s*__\s*\]/.test(s.en)) reasons.push('gap');
+    if (prev) {
+      const a = normText(prev.en), b = normText(s.en);
+      if (a && b && (textSimilarity(a, b) >= 0.55 || (a.length >= 25 && b.includes(a)) || (b.length >= 25 && a.includes(b)))) reasons.push('dup');
+    }
+    if (reasons.length) s.suspect = reasons;
+    prev = s;
+  }
+}
+
 function mergeCaptionsInto(seg) {
   seg.captionTrack = null;
   seg.fullSubtitles = false;
@@ -303,6 +358,8 @@ function mergeCaptionsInto(seg) {
   if (!capSents.length) return;
   const unmatched = transferTranslations(capSents, seg.sentences);
   seg.sentences = capSents.concat(unmatched).sort((a, b) => a.tSec - b.tSec);
+  seg.sentences = applyCaptionFixes(seg.id, seg.sentences);
+  flagSuspects(seg);
   seg.captionTrack = cap.track && cap.track.kind ? cap.track.kind : null;
   seg.fullSubtitles = true;
   seg.hasTranscript = seg.sentences.length > 0;
