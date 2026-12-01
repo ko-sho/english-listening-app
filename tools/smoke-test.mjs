@@ -1,0 +1,200 @@
+#!/usr/bin/env node
+// smoke-test.mjs — ローカルサーブ確認 + アプリのスモークテスト。
+// ブラウザ実機の代替として、index.html のインラインスクリプトを Node VM 上で
+// 偽DOM・偽IndexedDB・偽YouTube API と一緒に実行し、次を確認する:
+//   - HTTP配信で index.html / data.json が相対パス（サブパス配下）で取れる
+//   - 起動して今日のキューが実データで描画される
+//   - 学習フローが ステップ1→2→3→思い出し→評価 まで進み、進捗が保存される
+//   - ラダー計算のサンプル（評価→次回日）が仕様通り
+//   - ドリルが1問進み、ラダーが保存される
+//   - 同期マージの競合ルール（updatedAt が新しい方）と base64 往復
+// YouTube の実際の再生はここでは検証できない（実機確認が必要）。
+// 使い方: node tools/smoke-test.mjs （終了コード 0=合格 / 1=不合格）
+import { readFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { spawn } from 'node:child_process';
+import vm from 'node:vm';
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+const ROOT = join(HERE, '..');
+const WS = join(ROOT, '..');
+let failures = 0;
+const ok = (cond, msg) => { console.log(`${cond ? 'PASS' : 'FAIL'}  ${msg}`); if (!cond) failures++; };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+/* ---------- 1. HTTP配信（サブパス想定） ---------- */
+async function httpCheck() {
+  const port = 18741;
+  const srv = spawn('python3', ['-m', 'http.server', String(port), '--bind', '127.0.0.1'], { cwd: WS, stdio: 'ignore' });
+  try {
+    await sleep(700);
+    const base = `http://127.0.0.1:${port}/english-listening-app-build`;
+    const r1 = await fetch(`${base}/index.html`);
+    const html = await r1.text();
+    ok(r1.status === 200 && html.includes('英語リスニング学習'), 'HTTP: サブパス配下で index.html が 200 で取れる');
+    const r2 = await fetch(`${base}/data.json`);
+    const dj = await r2.json();
+    ok(r2.status === 200 && dj.segments.length > 0, 'HTTP: 相対パスで data.json が取れて区間が入っている');
+  } finally { srv.kill(); }
+}
+
+/* ---------- 2. VMハーネス ---------- */
+function buildSandbox(dataJsonText) {
+  // 偽 IndexedDB（open/get/put の最小実装）
+  const stores = new Map();
+  const mkReq = () => ({ result: undefined, onsuccess: null, onerror: null, onupgradeneeded: null });
+  const fakeIDB = {
+    open() {
+      const req = mkReq();
+      const db = {
+        createObjectStore(n) { if (!stores.has(n)) stores.set(n, new Map()); },
+        transaction() {
+          return { objectStore() {
+            const m = stores.get('kv');
+            return {
+              get(k) { const r = mkReq(); queueMicrotask(() => { r.result = m.get(k); r.onsuccess && r.onsuccess(); }); return r; },
+              put(v, k) { const r = mkReq(); queueMicrotask(() => { m.set(k, structuredClone(v)); r.onsuccess && r.onsuccess(); }); return r; },
+            };
+          } };
+        },
+      };
+      queueMicrotask(() => { req.result = db; req.onupgradeneeded && req.onupgradeneeded(); req.onsuccess && req.onsuccess(); });
+      return req;
+    },
+  };
+  // 偽 YouTube API
+  class FakePlayer {
+    constructor(id, cfg) { this.cfg = cfg; this.loaded = null; queueMicrotask(() => cfg.events.onReady && cfg.events.onReady()); }
+    loadVideoById(o) { this.loaded = o; }
+    getCurrentTime() { return 0; }
+    seekTo() {} playVideo() {} pauseVideo() {} destroy() {} setPlaybackRate() {}
+  }
+  // 偽 DOM
+  const listeners = {};
+  const els = new Map();
+  const makeEl = id => ({ id, innerHTML: '', hidden: false, dataset: {}, style: {}, value: '', checked: false, classList: { toggle() {} }, querySelectorAll: () => [], closest: () => null });
+  const documentStub = {
+    addEventListener(t, fn) { (listeners[t] = listeners[t] || []).push(fn); },
+    getElementById(id) { if (!els.has(id)) els.set(id, makeEl(id)); return els.get(id); },
+    querySelectorAll: () => [],
+  };
+  const sandbox = {
+    console, setTimeout, clearTimeout, setInterval, clearInterval, queueMicrotask,
+    TextEncoder, TextDecoder, btoa, atob, structuredClone,
+    indexedDB: fakeIDB,
+    navigator: { storage: { persist: async () => true, persisted: async () => true } },
+    document: documentStub,
+    YT: { Player: FakePlayer },
+    fetch: async url => {
+      if (String(url).endsWith('data.json')) return { ok: true, status: 200, json: async () => JSON.parse(dataJsonText) };
+      throw new Error('unexpected fetch: ' + url);
+    },
+  };
+  sandbox.window = sandbox;
+  sandbox.globalThis = sandbox;
+  return { sandbox, listeners, els };
+}
+const fireClick = async (listeners, action, id) => {
+  const ev = { target: { closest: sel => sel === '[data-action]' ? { dataset: { action, id } } : null } };
+  for (const fn of listeners.click || []) await fn(ev);
+  await sleep(30);
+};
+const fireTab = async (listeners, tab) => {
+  const ev = { target: { closest: sel => sel === '#tabs button' ? { dataset: { tab } } : null } };
+  for (const fn of listeners.click || []) await fn(ev);
+  await sleep(30);
+};
+
+async function vmChecks() {
+  const html = readFileSync(join(ROOT, 'index.html'), 'utf8');
+  const m = html.match(/\/\*APP-SCRIPT-START\*\/([\s\S]*?)\/\*APP-SCRIPT-END\*\//);
+  ok(!!m, 'index.html からアプリスクリプトを抽出できる');
+  const dataJsonText = readFileSync(join(ROOT, 'data.json'), 'utf8');
+  const data = JSON.parse(dataJsonText);
+  const { sandbox, listeners, els } = buildSandbox(dataJsonText);
+  vm.createContext(sandbox);
+  vm.runInContext(m[1], sandbox, { filename: 'app-script.js' });
+  await sleep(150); // boot() の完了待ち
+  const ELA = sandbox.ELA;
+  ok(!!ELA && !!ELA.Core, 'スクリプトがエラーなく初期化され Core が公開される');
+  const viewHtml = () => els.get('view').innerHTML;
+
+  /* --- キュー描画 --- */
+  const today = ELA.Core.todayStr();
+  const latestSeg = data.segments.filter(s => s.date === '2026-12-01')[0];
+  ok(viewHtml().includes('今日のキュー'), '起動後に今日のキューが描画される');
+  // タイトル中の " はHTMLエスケープされるため、エスケープされない断片で照合する
+  ok(viewHtml().includes('The Most Absurd Fighting Game Combos'), `キューに最新配信分（${latestSeg.date}）の区間が出る`);
+  ok(viewHtml().includes('訂正カウント'), 'キューの見出しに訂正カウント（時間ではない）が出る');
+
+  /* --- ラダー計算サンプル --- */
+  const C = ELA.Core, T = '2026-12-01';
+  const eq = (got, exp, msg) => ok(JSON.stringify(got) === JSON.stringify(exp), `ラダー: ${msg} → ${JSON.stringify(got)}`);
+  eq(C.applyRating(null, 'got', T), { rung: 2, nextDue: '2026-12-08' }, '新規+拾えた=7日後');
+  eq(C.applyRating(null, 'half', T), { rung: 1, nextDue: '2026-12-04' }, '新規+半分=3日後');
+  eq(C.applyRating(null, 'lost', T), { rung: 0, nextDue: '2026-12-02' }, '新規+置いていかれた=1日後');
+  eq(C.applyRating(3, 'got', T), { rung: 4, nextDue: null }, '14日段+拾えた=卒業');
+  eq(C.applyRating(0, 'lost', T), { rung: 0, nextDue: '2026-12-02' }, '1日段+置いていかれた=最低段維持');
+  eq(C.applyRating(2, 'half', T), { rung: 2, nextDue: '2026-12-08' }, '7日段+半分=同段維持');
+  eq(C.applyDrillResult(null, 'got', T), { rung: 1, nextDue: '2026-12-04' }, 'ドリル新規+分かった=3日後');
+
+  /* --- 学習フロー: ステップを進めて評価まで --- */
+  const seg = data.segments.find(s => s.date === '2026-12-01' && s.hasTranscript);
+  await fireClick(listeners, 'open-seg', seg.id);
+  await sleep(120);
+  const body = () => els.get('study-body').innerHTML;
+  ok(body().includes('字幕なしで聞いてください') && !body().includes(seg.sentences[0].ja), 'ステップ1: 訳が一切出ていない（先見できない）');
+  await fireClick(listeners, 'step-next');
+  // 英文中の ' はHTMLエスケープされるため、最初の ' より前の断片で照合する
+  ok(body().includes('タップで訳・語注を開く') && body().includes(seg.sentences[0].en.split("'")[0]), 'ステップ2: 英語のみ表示で訳はタップ開示');
+  await fireClick(listeners, 'sent-reveal', '0');
+  ok(body().includes(seg.sentences[0].ja.split('。')[0]), 'ステップ2: タップした文の訳が開く');
+  await fireClick(listeners, 'step-next');
+  ok(body().includes('字幕なしで通して'), 'ステップ3: 聞き直しに進む');
+  await fireClick(listeners, 'step-next');
+  ok(body().includes('全部閉じた状態で'), '思い出し確認: 最初は塊リストが隠れている');
+  await fireClick(listeners, 'recall-open');
+  ok(body().includes('落とした塊にチェック'), '思い出し確認: リストを開いて照合できる');
+  await fireClick(listeners, 'step-next');
+  ok(body().includes('置いていかれた') && body().includes('拾えた'), '評価: 3択が出る');
+  await fireClick(listeners, 'rate', 'lost');
+  let st = ELA.App.state;
+  ok(st.sessions.length === 1 && st.sessions[0].rating === 'lost', '評価が実施記録として保存される');
+  ok(st.seg[seg.id] && st.seg[seg.id].rung === 0 && st.seg[seg.id].nextDue === C.addDays(today, 1), '新規+置いていかれた → 1日後に再会予定が立つ');
+
+  /* --- 再会フロー: 改善したら訂正カウントに乗る --- */
+  st.seg[seg.id] = { rung: 1, nextDue: today, lastRating: 'lost', lastDate: '2026-11-28', missed: ['__chunk__'], prevMissed: [], updatedAt: 1 };
+  ok(viewHtml().includes('再会'), '期限到来の区間がキューの再会分に出る');
+  await fireClick(listeners, 'open-seg', seg.id); await sleep(120);
+  for (let i = 0; i < 4; i++) await fireClick(listeners, 'step-next');
+  await fireClick(listeners, 'rate', 'got');
+  st = ELA.App.state;
+  const last = st.sessions[st.sessions.length - 1];
+  ok(last.improved === true && last.correctedChunks === 1, '再会で改善+落とした塊を拾えた → 訂正として記録される');
+  ok(ELA.Core.correctionsTotal(st) === 2, '訂正カウント = 改善1 + 塊の訂正1 = 2');
+  ok(st.seg[seg.id].rung === 2 && st.seg[seg.id].nextDue === C.addDays(today, 7), '再会+拾えた → ラダーが上がり7日後');
+
+  /* --- ドリル: 1問進む --- */
+  await fireTab(listeners, 'drill');
+  ok(viewHtml().includes('音なしドリル'), 'ドリル画面が描画される');
+  await fireClick(listeners, 'drill-reveal');
+  ok(viewHtml().includes('分かった'), 'ドリル: 答えを見ると自己判定が出る');
+  await fireClick(listeners, 'drill-judge', 'got');
+  const drillEntries = Object.entries(ELA.App.state.drill);
+  ok(drillEntries.length === 1 && drillEntries[0][1].nextDue === C.addDays(today, 3), 'ドリル: 判定がラダー（3日後）で保存される');
+
+  /* --- 同期マージ & エンコード --- */
+  const a = C.emptyState(); a.seg.x = { rung: 1, updatedAt: 100 };
+  const b = C.emptyState(); b.seg.x = { rung: 3, updatedAt: 200 }; b.sessions.push({ id: 's1', at: '2026-12-01T00:00:00Z', date: '2026-12-01', rating: 'got', missed: [], correctedChunks: 0, improved: false });
+  const merged = C.mergeStates(a, b);
+  ok(merged.seg.x.rung === 3 && merged.sessions.length === 1, '同期マージ: updatedAt が新しいレコードが勝ち、セッションは和集合');
+  const rt = ELA.Sync.__test.dec(ELA.Sync.__test.enc({ t: '日本語テスト' }));
+  ok(rt.t === '日本語テスト', '同期スナップショットの base64(UTF-8) 往復ができる');
+  ok(ELA.Sync.enabled === false, '未ログインでは同期は無効（完全オフライン）');
+}
+
+await httpCheck();
+await vmChecks();
+console.log(failures ? `\n${failures} 件失敗` : '\n全チェック合格');
+process.exit(failures ? 1 : 0);

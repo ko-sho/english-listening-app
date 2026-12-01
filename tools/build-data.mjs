@@ -1,0 +1,260 @@
+#!/usr/bin/env node
+// build-data.mjs — 英語リスニング学習アプリ（静的版）の data.json 生成スクリプト
+//
+// 入力（実データのみ。創作・補完はしない）:
+//   1. ~/workspace/your_files/english-bilingual/english-bilingual-YYYY-MM-DD.md
+//      … 対訳md（区間・文・訳・語注）。区間の正データはこちらを優先する。
+//   2. ~/workspace/goals/goal/hidden_files/delivered-videos.md
+//      … 配信履歴。対訳mdのない日（〜2026-11-18）の区間を補う（文はなし＝対訳なし）。
+//        おまけ・長尺枠は bonuses（学習対象外リンク）へ。チャット手動追加分は対象外。
+//   3. ~/workspace/goals/goal/hidden_files/vocab-log.md
+//      … 単語ログ。全行を1件として取り込む。出典が動画IDで始まるものは動画出典、
+//        それ以外（本人のチャット質問／他AI一問一答）は動画リンクなし。
+//
+// 出力: ../data.json
+// 使い方: node tools/build-data.mjs
+// 日次更新: 対訳mdとvocab-logが増えたら再実行するだけで data.json が再生成される。
+
+import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+const HOME_WS = join(HERE, '..', '..'); // ~/workspace
+const BILINGUAL_DIR = join(HOME_WS, 'your_files', 'english-bilingual');
+const DELIVERED = join(HOME_WS, 'goals', 'goal', 'hidden_files', 'delivered-videos.md');
+const VOCAB_LOG = join(HOME_WS, 'goals', 'goal', 'hidden_files', 'vocab-log.md');
+const OUT = join(HERE, '..', 'data.json');
+
+// ---------- 時刻ユーティリティ ----------
+function parseTime(str) {
+  // "0:16" / "56:05" / "1:28:00" -> seconds
+  const parts = str.split(':').map(Number);
+  if (parts.some(Number.isNaN)) return null;
+  if (parts.length === 2) return parts[0] * 60 + parts[1];
+  if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2];
+  return null;
+}
+function parseDurationJa(str) {
+  // "約2分" "約1分48秒" "約1分5秒" "約2時間20分40秒" -> seconds (概算)
+  if (!str) return null;
+  let total = 0, hit = false;
+  const h = str.match(/(\d+)\s*時間/); if (h) { total += +h[1] * 3600; hit = true; }
+  const m = str.match(/(\d+)\s*分/); if (m) { total += +m[1] * 60; hit = true; }
+  const s = str.match(/(\d+)\s*秒/); if (s) { total += +s[1]; hit = true; }
+  return hit ? total : null;
+}
+const TIME_RE = /\d{1,2}:\d{2}(?::\d{2})?/;
+
+// ---------- 枠（スロット）の正規化 ----------
+function slotKey(label) {
+  if (/格ゲー/.test(label)) return 'fighting-game';
+  if (/バンド|音楽系/.test(label)) return 'music';
+  if (/ローテーション枠/.test(label)) return 'rotation';
+  if (/日常会話|教材系/.test(label)) return 'daily-conversation';
+  if (/メイン/.test(label)) return 'main';
+  return 'other';
+}
+
+// ---------- 1. 対訳md ----------
+function parseBilingualFile(path, date) {
+  const text = readFileSync(path, 'utf8');
+  const lines = text.split(/\r?\n/);
+  const segments = [];
+  let cur = null;      // 現在の区間
+  let block = null;    // 現在の文ブロック {tSec, lines:[], notes:[]}
+  const flushBlock = () => {
+    if (cur && block) {
+      // 対訳mdの文ブロックは「英語行→日本語行」が空行なしで並ぶ形式。
+      // 1行目=英語、以降で日本語を含む最初の行=訳、それ以外の行は英語側へ連結。
+      const lines = block.lines;
+      const en = lines[0] || '';
+      const jaIdx = lines.slice(1).findIndex(p => /[぀-ヿ一-鿿]/.test(p));
+      const ja = jaIdx >= 0 ? lines[1 + jaIdx] : '';
+      const extraEn = lines.slice(1).filter((_, i) => i !== jaIdx).join(' ');
+      cur.sentences.push({ tSec: block.tSec, en: extraEn ? en + ' ' + extraEn : en, ja, notes: block.notes });
+    }
+    block = null;
+  };
+  const flushSeg = () => { flushBlock(); if (cur) segments.push(cur); cur = null; };
+
+  for (const raw of lines) {
+    const line = raw.trimEnd();
+    const h = line.match(/^##\s+(?:\d+\.\s*)?(.+?)\s*—\s*(.+?)「(.*)」\s*$/);
+    if (h) {
+      flushSeg();
+      cur = {
+        id: null, date, slot: slotKey(h[1]), slotLabel: h[1].trim(),
+        channel: h[2].trim(), title: h[3].trim(), videoId: null,
+        startSec: 0, endSec: 0, chapter: null, hasTranscript: true,
+        sentences: [], dailyVocab: [], source: 'bilingual',
+      };
+      continue;
+    }
+    if (!cur) continue;
+    if (/^#/.test(line) && !/^##/.test(line)) { flushSeg(); continue; }
+
+    const segLine = line.match(/^練習区間：\s*(.+)$/);
+    if (segLine) {
+      const rest = segLine[1];
+      const tm = rest.match(new RegExp(`^(${TIME_RE.source})\\s*〜\\s*(${TIME_RE.source})?`));
+      if (tm) {
+        cur.startSec = parseTime(tm[1]) ?? 0;
+        if (tm[2]) cur.endSec = parseTime(tm[2]) ?? cur.startSec + 120;
+        else {
+          const dur = parseDurationJa(rest);
+          cur.endSec = cur.startSec + (dur ?? 120);
+        }
+      }
+      const ch = rest.match(/「([^」]+)」/);
+      if (ch) cur.chapter = ch[1];
+      continue;
+    }
+    const url = line.match(/youtube\.com\/watch\?v=([A-Za-z0-9_-]{11})/);
+    if (url) { cur.videoId = url[1]; continue; }
+
+    const ts = line.match(/^\*\*\[(\d{1,2}:\d{2}(?::\d{2})?)\]\*\*/);
+    if (ts) {
+      flushBlock();
+      block = { tSec: parseTime(ts[1]) ?? cur.startSec, lines: [], notes: [] };
+      continue;
+    }
+    if (block) {
+      const note = line.match(/^-\s*(.+?)\s*[:：]\s*(.*)$/);
+      if (note && !/^\d{4}-/.test(note[1])) {
+        let meaning = note[2].trim();
+        let dailyVocab = false;
+        const dv = meaning.match(/[（(]今日出会う単語[^）)]*[）)]/);
+        if (dv) { dailyVocab = true; meaning = meaning.replace(dv[0], '').trim(); }
+        const n = { text: note[1].trim(), meaning, dailyVocab };
+        block.notes.push(n);
+        if (dailyVocab && !cur.dailyVocab.some(v => v.text === n.text)) {
+          cur.dailyVocab.push({ text: n.text, meaning: n.meaning });
+        }
+        continue;
+      }
+      if (line.trim() && !/^---$/.test(line.trim()) && !/^※/.test(line.trim())) {
+        block.lines.push(line.trim());
+        continue;
+      }
+    }
+  }
+  flushSeg();
+  for (const s of segments) {
+    s.id = `${s.date}-${s.videoId || 'novid'}-${s.startSec}`;
+    // 文ブロックが1つもないセクションは、原mdで「字幕が取得できず対訳なし」の区間
+    s.hasTranscript = s.sentences.length > 0;
+  }
+  return segments.filter(s => s.videoId);
+}
+
+// ---------- 2. 配信履歴（対訳のない日の補完＋おまけ） ----------
+function parseDelivered(coveredDates) {
+  const text = readFileSync(DELIVERED, 'utf8');
+  const segments = [], bonuses = [];
+  let skippedChat = 0, skippedNoVideo = 0;
+  for (const raw of text.split(/\r?\n/)) {
+    const m = raw.match(/^-\s*(\d{4}-\d{2}-\d{2})（(.+?)）\s*\/\s*(\S+)\s*\/\s*(.+?)\s*\/\s*(.+)$/);
+    if (!m) continue;
+    const [, date, label, videoId, title, desc] = m;
+    if (/おまけ|長尺/.test(label)) {
+      if (videoId !== 'なし') bonuses.push({ date, videoId, title, label });
+      continue;
+    }
+    if (/チャット/.test(label)) { skippedChat++; continue; }
+    if (videoId === 'なし' || !/^[A-Za-z0-9_-]{11}$/.test(videoId)) { skippedNoVideo++; continue; }
+    if (coveredDates.has(date)) continue; // 対訳mdがある日はそちらが正
+    const tm = desc.match(new RegExp(`(${TIME_RE.source})\\s*〜`));
+    const startSec = tm ? (parseTime(tm[1]) ?? 0) : 0;
+    const dur = parseDurationJa(desc) ?? 120;
+    const chMatch = desc.replace(new RegExp(`^${TIME_RE.source}\\s*〜\\s*`), '').match(/^([^（※]+)/);
+    segments.push({
+      id: `${date}-${videoId}-${startSec}`, date,
+      slot: slotKey(label), slotLabel: label.replace(/^平日・/, ''),
+      channel: null, title, videoId,
+      startSec, endSec: startSec + dur, chapter: chMatch ? chMatch[1].trim() || null : null,
+      hasTranscript: false, sentences: [], dailyVocab: [], source: 'delivered',
+    });
+  }
+  return { segments, bonuses, skippedChat, skippedNoVideo };
+}
+
+// ---------- 3. 単語ログ ----------
+function parseVocab() {
+  const text = readFileSync(VOCAB_LOG, 'utf8');
+  const items = [];
+  for (const raw of text.split(/\r?\n/)) {
+    const m = raw.match(/^-\s*(\d{4}-\d{2}-\d{2})\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*(\d+)\s*$/);
+    if (m) {
+      const [, date, wordText, meaning, source, count] = m;
+      const vid = source.match(/^([A-Za-z0-9_-]{11})（/);
+      let sourceSec = null;
+      if (vid) {
+        const t = source.match(/(\d{1,2}):(\d{2})(?::(\d{2}))?\s*〜/) || source.match(/[、，]\s*(\d{1,2}):(\d{2})(?::(\d{2}))?\s*[〜～]/);
+        if (t) sourceSec = t[3] !== undefined ? (+t[1]) * 3600 + (+t[2]) * 60 + (+t[3]) : (+t[1]) * 60 + (+t[2]);
+      }
+      items.push({
+        id: `v${items.length + 1}`, date, text: wordText, meaning,
+        extraNote: '',
+        sourceType: vid ? 'video' : (/チャット/.test(source) ? 'chat' : 'other'),
+        sourceVideoId: vid ? vid[1] : null,
+        sourceSec,
+        sourceLabel: source,
+        encounterCount: parseInt(count, 10),
+      });
+      continue;
+    }
+    // 継続行（ニュアンス追記など）は直前の項目に付ける
+    const cont = raw.match(/^\s+-\s*(.+)$/);
+    if (cont && items.length) {
+      const prev = items[items.length - 1];
+      prev.extraNote = prev.extraNote ? prev.extraNote + '\n' + cont[1].trim() : cont[1].trim();
+    }
+  }
+  return items;
+}
+
+// ---------- 実行 ----------
+const files = readdirSync(BILINGUAL_DIR).filter(f => /^english-bilingual-\d{4}-\d{2}-\d{2}\.md$/.test(f)).sort();
+let segments = [];
+const coveredDates = new Set();
+for (const f of files) {
+  const date = f.match(/(\d{4}-\d{2}-\d{2})/)[1];
+  const segs = parseBilingualFile(join(BILINGUAL_DIR, f), date);
+  if (segs.length) coveredDates.add(date);
+  segments = segments.concat(segs);
+}
+const del = parseDelivered(coveredDates);
+segments = segments.concat(del.segments);
+segments.sort((a, b) => a.date.localeCompare(b.date) || a.startSec - b.startSec);
+const vocab = parseVocab();
+
+const out = {
+  generatedAt: new Date().toISOString(),
+  generator: 'tools/build-data.mjs',
+  notes: [
+    '文は対訳mdの抜粋であり区間の全文ではない。',
+    '文の時刻は字幕ブロック先頭の概略時刻。',
+    '対訳mdのない日の区間は配信履歴から補完し、文は空（対訳なし）。時刻・長さは概算。',
+  ],
+  segments,
+  bonuses: del.bonuses,
+  vocab,
+};
+writeFileSync(OUT, JSON.stringify(out, null, 1) + '\n');
+
+const nSent = segments.reduce((n, s) => n + s.sentences.length, 0);
+const nNotes = segments.reduce((n, s) => n + s.sentences.reduce((a, x) => a + x.notes.length, 0), 0);
+console.log(JSON.stringify({
+  bilingualFiles: files.length,
+  segments: segments.length,
+  segmentsWithTranscript: segments.filter(s => s.hasTranscript).length,
+  segmentsFromDeliveredOnly: segments.filter(s => s.source === 'delivered').length,
+  sentences: nSent, notes: nNotes,
+  bonuses: del.bonuses.length,
+  vocab: vocab.length,
+  vocabWithVideo: vocab.filter(v => v.sourceVideoId).length,
+  vocabWithSec: vocab.filter(v => v.sourceSec != null).length,
+  skippedChatEntries: del.skippedChat, skippedNoVideo: del.skippedNoVideo,
+  dates: [...new Set(segments.map(s => s.date))],
+}, null, 2));
