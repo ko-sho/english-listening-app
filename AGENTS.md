@@ -1,0 +1,211 @@
+# AGENTS.md — 英語リスニング学習アプリ（静的版）
+
+このファイルは、このプロジェクトを引き継ぐエージェント（Muse / 別AI / 人間）向けの正典ドキュメント。
+作業前に必ず通読すること。仕様の詳細は `~/workspace/goals/goal/files/english-learning-app-spec-v0.1.md`（Muse側の作業仕様書）も参照。
+
+## 1. 目的と学習設計の正典
+
+個人（輿石翔）専用の英語リスニング学習アプリ。通勤中、iPhone Safari、片手操作、1回15〜20分を想定。
+一覧ビューアではなく、学習法を画面遷移で強制する「学習する場所」であることが存在理由。朝のチャット配信は「届く場所」として併存する。
+
+学習設計の正典は X 記事「Learn Anything So Fast People Think You're Cheating」（msclz、2026-11-30）の7ステップ。
+要約と機能対応（アプリ内「学習パターン」画面にも同じ対応を表示している）:
+
+| # | 原則（要約） | アプリの機能 |
+|---|---|---|
+| 1 | スキルと正直な判定者を1つ選ぶ | 対象はリスニングのみ。判定者は対訳と耳での自己評価。称賛・ストリーク等の甘い演出はしない |
+| 2 | 退屈な基礎から始める | 再利用率の高い塊だけを扱う。「今日出会う単語」は区間ごとに少数 |
+| 3 | 勉強する前にまずやってみる | ステップ1は字幕なし視聴。視聴前表現・訳はステップ1の前に**絶対に出さない** |
+| 4 | 短く学び、全部閉じて思い出す | 最終視聴後に「思い出し確認」（テキスト全隠し→塊リストと照合）。落とした塊が次回の重点 |
+| 5 | その日のうちに訂正を受ける | 答え合わせと自己評価は同セッションで完結。評価しないと区間は完了にならない |
+| 6 | 忘れる直前に戻る | 再会ラダー 1→3→7→14日→卒業（自己評価で昇降）。期限分はキューの先頭。古いものと新しいものを混ぜる |
+| 7 | 時間ではなく訂正の回数を数える | 進歩指標は**訂正カウント**（半分／置いていかれた区間が後日改善した数＋落とした塊を再会で拾えた数）。学習時間・連続日数は数えない |
+
+その他の不変条件:
+- 自己評価は3択（拾えた／半分／置いていかれた）。ラダー規則: 新規区間の初回再会は3日後。拾えた=1段上げ、半分=同段維持、置いていかれた=1段下げ（最低1日）。
+- 「今日は軽くする」トグル: その日は再会分のみ（なければ最短1区間）。ペナルティなし。
+- 文は対訳mdの**抜粋**であり全文ではない。UIでもその前提を崩さない。文の時刻は概略。
+- セリフ・訳・単語を創作・補完しない。データは実ソースからの機械変換のみ。
+
+## 2. アーキテクチャ全体図
+
+```
+[Muse側の日次ジョブ] 毎朝の配信で生成
+  delivered-videos.md / 対訳md (your_files/english-bilingual/) / vocab-log.md
+        │  tools/build-data.mjs で変換
+        ▼
+  data.json ──push──► [GitHub: ko-sho/english-listening-app (Public)]
+                            │ GitHub Pages（main / ルートから自動公開）
+                            ▼
+                     https://ko-sho.github.io/english-listening-app/
+                            │ fetch(data.json) 相対パス
+                            ▼
+  [iPhone Safari 等] index.html（単一ファイル SPA）
+        ├─ 進捗の正: IndexedDB (ela-db / kv ストア) ← localStorage は使わない
+        └─ 同期（任意）: スナップショットを別リポジトリへ push/pull
+              [GitHub: {username}/english-listening-app-data (Private)] / progress.json
+              認証: fine-grained PAT。アプリは保持しない（下記 §6）
+```
+
+- アプリは完全静的。サーバー・DB・ビルド工程なし。`index.html` 1ファイル（CSS/JSインライン）＋ `data.json`。
+- パスはすべて相対（サブパス `/english-listening-app/` 配下で動くこと）。
+
+## 3. なぜ Muse Space 版を諦めたか（経緯・実証拠）
+
+同等アプリを Muse Space（slug: ying-yu-risuninguxue-xi）として先に作ったが、YouTube 埋め込みが再生できず撤退した。
+ユーザー本人が Windows Chrome のコンソールで取得した実証拠:
+
+- Space は origin が `'null'` になるサンドボックス化 iframe 内で動作し、YouTube 埋め込みとの postMessage 照合が失敗する
+  （`The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('null')`）。
+- `caches` も sandbox（allow-same-origin なし）のため SecurityError。
+- 素の埋め込みに戻してもプレイヤーは真っ黒のまま。同じ Safari でトップレベルの通常ページ（他サイトの埋め込みサンプル）は正常再生できたため、原因はホスト構造側と切り分け済み。
+- Muse チームへ broken-behavior フィードバック送信済み（subject: spaces-youtube-embed、2026-12-01、ユーザー承認済み）。
+
+教訓: プレイヤー側の工夫（overlay / shield / facade / postMessage 制御など5世代試した）では解決しない構造問題だった。
+**静的版ではプレイヤーに余計な仕掛けを足さないこと**（§8 禁止事項）。
+
+## 4. リポジトリ構成とデプロイ手順
+
+公開リポジトリ: `ko-sho/english-listening-app`（Public、GitHub Pages 有効化済み、main ブランチ／ルートから公開）。
+サイト: https://ko-sho.github.io/english-listening-app/ （稼働確認済み）
+
+このフォルダ（english-listening-app-build/）がそのままリポジトリのルート構成になる:
+
+```
+index.html      アプリ本体（単一ファイル）
+data.json       生成済み学習データ（tools/build-data.mjs の出力）
+AGENTS.md       本ファイル
+MANIFEST.md     納品記録（件数・検証結果・未検証事項）
+tools/          build-data.mjs / check-data.mjs / smoke-test.mjs
+```
+
+デプロイ手順:
+1. このフォルダの内容をリポジトリのルートに配置する。
+2. `main` へ push する → GitHub Pages が自動で再公開する（数分）。
+3. 公開後、iPhone Safari でサイトを開き、最初の1区間がアプリ内再生できるか実機確認する（この確認だけは自動化できない）。
+
+## 5. 日次データ更新の手順
+
+前提: Muse 側の毎朝配信（cron `english-listening-daily-video`）が、その日の対訳md・配信履歴・単語ログを更新していること。
+
+1. Muse 側で当日分の対訳md（`~/workspace/your_files/english-bilingual/english-bilingual-YYYY-MM-DD.md`）、
+   `delivered-videos.md`、`vocab-log.md` が最新であることを確認する。
+2. `node tools/build-data.mjs` を実行し、`data.json` を再生成する（標準出力に件数サマリが出る）。
+3. `node tools/check-data.mjs` で生成元との件数突き合わせが全 PASS であることを確認する。
+4. `node tools/smoke-test.mjs` でスモークチェックが全 PASS であることを確認する。
+5. `data.json`（と、必要なら `index.html` / `tools/`）をリポジトリへ push する。Pages が自動公開する。
+
+注意: build-data.mjs は対訳mdのある日を正とし、配信履歴側の同日分は使わない。対訳mdのない古い日（〜2026-11-18）は配信履歴から文なし区間として補完される。
+
+## 6. 同期プロトコル（progress.json）
+
+- ローカルの正は IndexedDB。同期はそのスナップショットの push/pull であり、リアルタイム同期ではない。
+- 同期先: `{username}/english-listening-app-data`（Private）の `progress.json` 1ファイル。設定画面で owner/repo の上書きが可能（任意）。
+- 認証（ユーザー決定）: **トークンはアプリ側に保存しない。**
+  - 設定画面の `<form>`（username フィールド `autocomplete="username"`、token フィールド `type="password" autocomplete="current-password"`）で入力する。
+  - ブラウザのパスワード保存・自動入力に委ねる。再訪時は自動入力で1タップが前提。
+  - トークンはセッション中メモリにのみ保持し、ページを閉じたら消える。IndexedDB・localStorage・同期ファイルのどこにも書かない。
+  - 必要スコープ: fine-grained personal access token、対象リポジトリ限定、**Contents: Read and write**。
+  - 未ログイン時は完全オフライン動作（同期なし）でよい。
+- 手順:
+  - 起動時ではなく、フォーム送信（同期有効化）時に pull する: Contents API `GET /repos/{owner}/{repo}/contents/progress.json`。
+  - 進捗が変わったら debounce（3秒）して push する。push は「GET で最新 sha と中身を取得 → マージ → `PUT`（sha つき）」。sha 不一致（409/422）なら1回だけ再試行する。
+  - 手動同期ボタン（設定画面「今すぐ同期」）も同じ push 経路。
+- 競合ルール: **レコード単位で `updatedAt`（epoch ミリ秒）が新しい方を勝ち**とする。
+  - `seg` / `drill` はキーごとに updatedAt 比較。`sessions` は追記専用なので id の和集合。`lightDay` は updatedAt 比較。
+  - マージ実装は `Core.mergeStates`（index.html 内）。変更する場合は smoke-test のマージ検証も更新すること。
+- 同期の状態・最終同期時刻は設定画面にだけ出す。学習画面（キュー／学習／ドリル／履歴）にトークンや同期の詳細を出さない。
+
+## 7. スキーマ
+
+### data.json（生成物。手で編集しない）
+
+```jsonc
+{
+  "generatedAt": "ISO日時",
+  "generator": "tools/build-data.mjs",
+  "notes": ["データの前提（抜粋であること等）"],
+  "segments": [{
+    "id": "2026-12-01-D7vlRUuC9A0-0",   // {date}-{videoId}-{startSec}
+    "date": "2026-12-01",
+    "slot": "fighting-game",            // fighting-game|music|rotation|daily-conversation|main|other
+    "slotLabel": "格ゲー",               // 表示用ラベル（配信時の枠名）
+    "channel": "Sajam",                 // 配信履歴由来の区間は null のことがある
+    "title": "...", "videoId": "D7vlRUuC9A0",
+    "startSec": 0, "endSec": 120,       // 秒。概略
+    "chapter": "Rules & Intro",         // なければ null
+    "hasTranscript": true,              // false = 対訳なし（ステップ2は「対訳なし」表示）
+    "sentences": [{ "tSec": 16, "en": "...", "ja": "...",
+                    "notes": [{ "text": "...", "meaning": "...", "dailyVocab": false }] }],
+    "dailyVocab": [{ "text": "...", "meaning": "..." }],  // 語注の「今日出会う単語」印から抽出
+    "source": "bilingual"               // bilingual|delivered
+  }],
+  "bonuses": [{ "date": "...", "videoId": "...", "title": "...", "label": "..." }],  // 長尺おまけ（学習対象外リンク）
+  "vocab": [{
+    "id": "v1", "date": "2026-11-10", "text": "grey life", "meaning": "...",
+    "extraNote": "",                    // ログの継続行（ニュアンス追記）
+    "sourceType": "video",              // video|chat|other
+    "sourceVideoId": "g-N2gsky7qo",     // video のときのみ。それ以外は null（=「出典で聞く」を出さない）
+    "sourceSec": 115,                   // ログに時刻があるときのみ。それ以外は null（区間開始で代替）
+    "sourceLabel": "元の出典表記",
+    "encounterCount": 1
+  }]
+}
+```
+
+### progress.json（同期スナップショット = IndexedDB の `state` キーの中身）
+
+```jsonc
+{
+  "version": 1,
+  "seg":   { "<segmentId>": { "rung": 0, "nextDue": "2026-12-02", "lastRating": "lost",
+                              "lastDate": "2026-12-01", "missed": ["塊"], "prevMissed": [], "updatedAt": 1730000000000 } },
+  "drill": { "<vocabId>":   { "rung": 0, "nextDue": "2026-12-04", "fmt": 1, "last": "got", "updatedAt": 1730000000000 } },
+  "sessions": [{ "id": "s...", "segId": "...", "at": "ISO日時", "date": "2026-12-01",
+                 "rating": "got|half|lost", "missed": ["塊"], "correctedChunks": 0, "improved": false }],
+  "lightDay": { "date": "2026-12-01", "on": false, "updatedAt": 1730000000000 },
+  "exportedAt": "ISO日時"   // push 時に付ける。マージ対象ではない
+}
+```
+
+- `rung`: 0..3 がラダー段（間隔は [1,3,7,14] 日）、4 = 卒業（nextDue は null）。
+- IndexedDB の他のキー: `syncMeta`（最終同期時刻・状態。認証情報は含まない）。**トークンのキーは存在しない**（§6）。
+
+## 8. 禁止事項
+
+- トークン・秘密情報をリポジトリ、コード、data.json、progress.json に書かない。同期ファイルに認証情報を含めない。
+- 進捗の保存先を localStorage に戻さない（容量・構造化・保持の堅牢性のため IndexedDB が正。使えない環境ではメモリ内のみ＋画面通知が仕様）。
+- YouTube プレイヤーに overlay / shield / facade / postMessage による再生制御などの仕掛けを足さない。素の埋め込み＋ IFrame API（playsinline=1、区間 start/end、文タップ seek、速度、ループ）が仕様。Space 版の失敗の二の舞を踏まない。
+- 学習データを創作・補完しない（セリフ、訳、語注、単語、時刻）。原ソースにないものは「なし」として扱う。
+- ステップ1（字幕なし視聴）より前に訳・視聴前表現・単語を出す変更をしない（学習設計の正典 §1-3）。
+- 進歩指標を学習時間・連続日数・ストリークに変えない。数えるのは訂正カウントのみ。
+
+## 9. 検証ハーネス（tools/）
+
+前提: Node.js（v24 で確認）。追加依存なし。
+
+```bash
+node tools/check-data.mjs   # data.json のスキーマ・件数を生成元ファイルと突き合わせ
+node tools/smoke-test.mjs   # ローカルサーブ確認 + VM上でアプリを実行してスモークチェック
+```
+
+- check-data.mjs: 区間・文・単語のスキーマと、生成元（対訳md のセクション数・文ブロック数、単語ログの項目行数）との件数一致を検証する。
+- smoke-test.mjs: python3 の http.server でサブパス配信を再現し、index.html のインラインスクリプトを Node VM（偽DOM・偽IndexedDB・偽YouTube API）で実行して、
+  起動→キュー描画→学習フロー（ステップ1で訳が出ないこと、タップ開示、思い出し、評価、再会と訂正カウント）→ドリル1問→ラダー計算サンプル→同期マージ/base64 を検証する。
+- **検証できないもの**: YouTube の実際の再生（この環境からは確認不能）。デプロイ後に実機（iPhone Safari）で1区間再生して初めて確認できる。MANIFEST.md の未検証事項を参照。
+
+## 10. STATUS（2026-12-01 時点）
+
+完了:
+- 静的版アプリ本体（index.html）と実データの data.json を生成し、ハーネス全 PASS。
+- データ: 区間97件（対訳md由来40件＝文あり35＋原mdで対訳なし明記5、配信履歴のみ57）、文351件、語注446件、単語170件、おまけ9件。
+- 進捗保存は IndexedDB＋navigator.storage.persist() リクエスト実装済み。
+- GitHub 同期（progress.json、メモリ内トークン＋フォーム認証）実装済み。ただし同期先リポジトリ `{username}/english-listening-app-data` は作成中であり、実トークンでの疎通は未検証。
+- 公開リポジトリと Pages は用意済み（サイトは README のみ表示の状態）。
+
+残タスク:
+- [ ] このフォルダの内容を `ko-sho/english-listening-app` の main へ push して公開する（このVMには git 認証情報がないため未実施）。
+- [ ] デプロイ後、iPhone Safari 実機で YouTube 再生（区間ループ・文タップ seek・速度）を1区間確認する。
+- [ ] 同期先 Private リポジトリを作成し、fine-grained PAT（Contents: Read and write）で pull/push を実地確認する。
+- [ ] 日次更新の運用開始（§5）。当面は手動実行。
+- [ ] （任意）Space 版のアプリ内取り込みジョブ・Space 自体の扱いは別途判断（本プロジェクトの対象外）。
