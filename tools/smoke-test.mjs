@@ -119,6 +119,7 @@ async function vmChecks() {
   ok(html.includes('function studyCardHtml') && html.includes('data-action="card-ja"'), 'カード表示モード: 再生連動の文カードと訳トグルがある');
   ok(html.includes("classList.toggle('cardview'") && html.includes('#study-root.cardview .playerwrap'), 'カード専用ビュー: 動画上部固定＋カード領域拡張のレイアウトがある');
   ok(html.includes('function cardSents') && html.includes('字幕と一致しなかった'), 'mdOnly文: 字幕と一致しない対訳メモ文を明示し、カード自動切替から外す');
+  ok(html.includes('function scrollCardToCurrent') && html.includes('data-action="card-goto"'), 'カード専用ビュー: 現在の文が先頭に来るよう自動スクロールし、過去の文へも辿れる');
   const data = JSON.parse(dataJsonText);
   const { sandbox, listeners, els } = buildSandbox(dataJsonText);
   vm.createContext(sandbox);
