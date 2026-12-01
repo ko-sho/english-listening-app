@@ -95,6 +95,8 @@
 <script>
 /*APP-SCRIPT-START*/
 'use strict';
+/* アプリの版スタンプ。version.json と必ず一致させる（コミット時に両方を同じ新しい値へ更新する。AGENTS.md §5）。 */
+const APP_VERSION = '20261201-1927';
 /* ============================================================
    英語リスニング学習（静的版）
    - 学習コンテンツ: data.json（tools/build-data.mjs で生成）
@@ -724,6 +726,7 @@ function viewSettings() {
   h += `<div class="card"><b>保存先</b>
     <div class="kv"><span>この端末の保存</span><span>IndexedDB${DB.usingFallback ? '（利用不可のためメモリ内のみ・再読込で消えます）' : ''}</span></div>
     <div class="kv"><span>永続化（ブラウザに保持を要求）</span><span>${App.persisted == null ? '未確認' : App.persisted ? '許可済み' : '未許可'}</span></div>
+    <div class="kv"><span>アプリのバージョン</span><span>${APP_VERSION}</span></div>
     <button class="btn" data-action="persist-req" style="margin-top:8px">永続化をリクエスト</button>
     <div class="small" style="margin-top:6px">進捗（自己評価・ラダー・訂正カウント・ドリル状態）はこの端末のIndexedDBが正です。同期はそのスナップショットのコピーです。</div></div>`;
   h += `<div class="card"><b>GitHub同期（任意）</b>
@@ -820,6 +823,27 @@ document.addEventListener('change', async e => {
   }
 });
 
+/* ---------------- 版チェック（ページ更新の検知） ---------------- */
+async function checkUpdate() {
+  try {
+    const res = await fetch('version.json', { cache: 'no-store' });
+    if (!res.ok) return;
+    const v = await res.json();
+    if (!v || !v.version || v.version === APP_VERSION) return;
+    if (document.getElementById('update-banner')) return;
+    const b = document.createElement('div');
+    b.id = 'update-banner';
+    b.setAttribute('style', 'position:fixed;left:12px;right:12px;bottom:calc(var(--tabh,64px) + env(safe-area-inset-bottom,0px) + 10px);z-index:60;background:#1d2735;border:1px solid #3b82f6;border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:center;box-shadow:0 6px 24px rgba(0,0,0,.45)');
+    b.innerHTML = '<span style="flex:1;font-size:14px">新しいバージョンがあります</span>';
+    const btn = document.createElement('button');
+    btn.className = 'btn primary';
+    btn.textContent = '更新する';
+    btn.addEventListener('click', () => { location.href = location.pathname + '?v=' + Date.now(); });
+    b.appendChild(btn);
+    document.body.appendChild(b);
+  } catch (e) { /* 版チェックは任意機能。失敗しても学習は止めない */ }
+}
+
 /* ---------------- 起動 ---------------- */
 async function boot() {
   const bootEl = document.getElementById('boot');
@@ -838,6 +862,7 @@ async function boot() {
     setTab('queue');
     await Sync.init(App); // トークンがある場合のみ pull してマージ
     App.render();
+    checkUpdate();
   } catch (e) {
     bootEl.innerHTML = '読み込みに失敗しました: ' + esc(String(e.message || e)) + '<br><span class="small">data.json が同じフォルダにあるか、http(s) で配信されているか確認してください。</span>';
   }

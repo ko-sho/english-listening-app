@@ -111,6 +111,9 @@ async function vmChecks() {
   const m = html.match(/\/\*APP-SCRIPT-START\*\/([\s\S]*?)\/\*APP-SCRIPT-END\*\//);
   ok(!!m, 'index.html からアプリスクリプトを抽出できる');
   const dataJsonText = readFileSync(join(ROOT, 'data.json'), 'utf8');
+  const vm2 = html.match(/const APP_VERSION = '([^']+)'/);
+  const verJson = JSON.parse(readFileSync(join(ROOT, 'version.json'), 'utf8'));
+  ok(!!vm2 && verJson.version === vm2[1], '版スタンプ: version.json と index.html の APP_VERSION が一致する');
   const data = JSON.parse(dataJsonText);
   const { sandbox, listeners, els } = buildSandbox(dataJsonText);
   vm.createContext(sandbox);
