@@ -96,7 +96,7 @@
 /*APP-SCRIPT-START*/
 'use strict';
 /* アプリの版スタンプ。version.json と必ず一致させる（コミット時に両方を同じ新しい値へ更新する。AGENTS.md §5）。 */
-const APP_VERSION = '20261201-2012';
+const APP_VERSION = '20261201-2020';
 /* ============================================================
    英語リスニング学習（静的版）
    - 学習コンテンツ: data.json（tools/build-data.mjs で生成）
@@ -848,7 +848,7 @@ async function checkUpdate() {
 async function boot() {
   const bootEl = document.getElementById('boot');
   try {
-    const res = await fetch('data.json');
+    const res = await fetch('data.json', { cache: 'no-store' });
     if (!res.ok) throw new Error('data.json を読み込めませんでした (' + res.status + ')');
     App.data = await res.json();
     const saved = await DB.get('state');
