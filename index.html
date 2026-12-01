@@ -103,7 +103,7 @@
 /*APP-SCRIPT-START*/
 'use strict';
 /* アプリの版スタンプ。version.json と必ず一致させる（コミット時に両方を同じ新しい値へ更新する。AGENTS.md §5）。 */
-const APP_VERSION = '20261201-2133';
+const APP_VERSION = '20261201-2058';
 /* ============================================================
    英語リスニング学習（静的版）
    - 学習コンテンツ: data.json（tools/build-data.mjs で生成）
@@ -488,7 +488,7 @@ function studyChunks(seg) {
 }
 async function openSeg(id) {
   const seg = App.segById(id); if (!seg) return;
-  App.study = { seg, step: 1, loop: true, speed: 1, revealed: new Set(), recallOpen: false, missed: new Set(), playerError: false, cardMode: false, cardJa: false, cardIdx: -1 };
+  App.study = { seg, step: 1, loop: true, speed: 1, revealed: new Set(), recallOpen: false, missed: new Set(), playerError: false, cardMode: false, cardJa: false, cardIdx: -1, cardLoop: false };
   // プレイヤーは固定スケルトンに1回だけ作り、以降は本文(#study-body)だけを描き替える
   view().innerHTML = `<div id="study-root"><button class="btn" data-action="study-close">← キューに戻る</button>
   <h2 class="cardview-hide" style="margin:10px 0 2px;font-size:17px">${esc(seg.title)}</h2>
@@ -507,13 +507,23 @@ async function openSeg(id) {
     if (!App.study || !mainPlayer || !mainPlayer.getCurrentTime) return;
     try {
       const t = mainPlayer.getCurrentTime();
-      if (t >= App.study.seg.endSec - 0.3) {
+      const stw = App.study;
+      // カード表示・1文ループ: 現在の文の終わりで文頭へ戻す（区間ループより優先）
+      let cardLooped = false;
+      if (stw.cardMode && stw.step === 2 && stw.cardLoop && stw.cardIdx >= 0) {
+        const cs = cardSents(stw.seg);
+        const curS = cs[stw.cardIdx];
+        if (curS) {
+          const sentEnd = cs[stw.cardIdx + 1] ? cs[stw.cardIdx + 1].tSec : stw.seg.endSec;
+          if (t >= sentEnd - 0.15) { mainPlayer.seekTo(curS.tSec, true); cardLooped = true; }
+        }
+      }
+      if (!cardLooped && t >= App.study.seg.endSec - 0.3) {
         if (App.study.loop) mainPlayer.seekTo(App.study.seg.startSec, true);
         else mainPlayer.pauseVideo();
       }
-      // カード表示モード: 再生位置に合わせて現在の文を切り替える
-      const stw = App.study;
-      if (stw.cardMode && stw.step === 2 && stw.seg.sentences && stw.seg.sentences.length) {
+      // カード表示モード: 再生位置に合わせて現在の文を切り替える（1文ループ中は自動で進まない）
+      if (!stw.cardLoop && stw.cardMode && stw.step === 2 && stw.seg.sentences && stw.seg.sentences.length) {
         let idx = -1;
         cardSents(stw.seg).forEach((s, i) => { if (s.tSec <= t + 0.2) idx = i; });
         if (idx >= 0 && idx !== stw.cardIdx) { stw.cardIdx = idx; renderStudyBody(); }
@@ -567,6 +577,7 @@ function renderStudyBody() {
   if (inCard) {
     body.innerHTML = `<div class="row" style="position:sticky;top:0;z-index:3;background:var(--bg);padding:6px 0;margin-bottom:6px">
       <button class="btn" data-action="card-ja">訳: ${st.cardJa ? '表示中（タップで隠す）' : '非表示（タップで表示）'}</button>
+      <button class="btn" data-action="card-loop" ${st.cardLoop ? 'style="border-color:var(--accent);color:var(--accent);font-weight:700"' : ''}>1文ループ: ${st.cardLoop ? 'ON' : 'OFF'}</button>
       <button class="btn" data-action="card-toggle">リスト表示に戻る</button>
       <button class="btn" data-action="step-next">聞き直しへ →</button></div>`
       + studyCardHtml(st, seg)
@@ -870,6 +881,23 @@ document.addEventListener('click', async e => {
     else if (a === 'sent-reveal') { const i = +id; App.study.revealed.has(i) ? App.study.revealed.delete(i) : App.study.revealed.add(i); App.render(); }
     else if (a === 'card-toggle') { App.study.cardMode = !App.study.cardMode; if (App.study.cardMode) App.study.cardIdx = -1; App.render(); window.scrollTo(0, 0); }
     else if (a === 'card-ja') { App.study.cardJa = !App.study.cardJa; App.render(); }
+    else if (a === 'card-loop') {
+      App.study.cardLoop = !App.study.cardLoop;
+      if (App.study.cardLoop) {
+        // ループ開始: 現在の文を特定して、その文頭から再生する
+        const sents = cardSents(App.study.seg);
+        let idx = App.study.cardIdx;
+        if ((idx < 0 || idx >= sents.length) && mainPlayer && mainPlayer.getCurrentTime) {
+          const t = mainPlayer.getCurrentTime(); idx = 0;
+          sents.forEach((s, i) => { if (s.tSec <= t + 0.2) idx = i; });
+        }
+        if (idx < 0) idx = 0;
+        App.study.cardIdx = idx;
+        const s = sents[idx];
+        if (mainPlayer && mainPlayer.seekTo && s) { mainPlayer.seekTo(Math.min(s.tSec, App.study.seg.endSec - 2), true); mainPlayer.playVideo(); }
+      }
+      App.render();
+    }
     else if (a === 'card-goto') {
       const sents = cardSents(App.study.seg);
       const i = Math.min(Math.max(+id, 0), sents.length - 1);
