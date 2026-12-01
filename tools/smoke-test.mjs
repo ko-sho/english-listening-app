@@ -117,6 +117,7 @@ async function vmChecks() {
   ok(html.includes('function findSentencesFor') && html.includes('drillex'), 'ドリル: 答えの前に英語の例文を複数出す仕組みがある');
   ok(html.includes('data-action="check-update"'), '設定: 手動のバージョン確認ボタンがある');
   ok(html.includes('function studyCardHtml') && html.includes('data-action="card-ja"'), 'カード表示モード: 再生連動の文カードと訳トグルがある');
+  ok(html.includes("classList.toggle('cardview'") && html.includes('#study-root.cardview .playerwrap'), 'カード専用ビュー: 動画上部固定＋カード領域拡張のレイアウトがある');
   const data = JSON.parse(dataJsonText);
   const { sandbox, listeners, els } = buildSandbox(dataJsonText);
   vm.createContext(sandbox);
