@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T11:27:47.180Z",
+ "generatedAt": "2026-12-01T11:45:22.456Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳・語注は対訳md由来の文だけに付き、それ以外の文は ja: null。",
@@ -2088,7 +2088,8 @@
      "tSec": 955,
      "en": "No, I won't give you bands people might know.",
      "ja": "いや、みんなが知ってそうなバンドは挙げないよ。",
-     "notes": []
+     "notes": [],
+     "mdOnly": true
     },
     {
      "tSec": 956,
@@ -2109,7 +2110,8 @@
        "meaning": "スカとハードコアを混ぜたジャンル（自動字幕の \"scar core\" を補正）",
        "dailyVocab": false
       }
-     ]
+     ],
+     "mdOnly": true
     },
     {
      "tSec": 971,
@@ -2154,7 +2156,8 @@
        "meaning": "ひどく・恐ろしいほどに",
        "dailyVocab": false
       }
-     ]
+     ],
+     "mdOnly": true
     },
     {
      "tSec": 986,
@@ -2255,6 +2258,7 @@
        "dailyVocab": false
       }
      ],
+     "mdOnly": true,
      "suspect": [
       "dup"
      ]
@@ -2284,7 +2288,8 @@
      "tSec": 1056,
      "en": "Yeah.",
      "ja": "そう。",
-     "notes": []
+     "notes": [],
+     "mdOnly": true
     },
     {
      "tSec": 1057,
@@ -2314,7 +2319,8 @@
        "meaning": "（東海岸に）定住した",
        "dailyVocab": false
       }
-     ]
+     ],
+     "mdOnly": true
     }
    ],
    "dailyVocab": [
@@ -6463,7 +6469,8 @@
        "meaning": "一時停止する",
        "dailyVocab": false
       }
-     ]
+     ],
+     "mdOnly": true
     },
     {
      "tSec": 17,
@@ -6498,7 +6505,8 @@
        "meaning": "通貨・お金",
        "dailyVocab": false
       }
-     ]
+     ],
+     "mdOnly": true
     },
     {
      "tSec": 40,
@@ -6522,7 +6530,8 @@
      "tSec": 51,
      "en": "We're doing a little bit of King of Fighters.",
      "ja": "キング・オブ・ファイターズを少しやるよ。",
-     "notes": []
+     "notes": [],
+     "mdOnly": true
     },
     {
      "tSec": 54,
@@ -6540,7 +6549,8 @@
      "tSec": 63,
      "en": "You don't even know what game this is. What game is this?",
      "ja": "このゲームが何かも知らないだろう。何のゲームだと思う？",
-     "notes": []
+     "notes": [],
+     "mdOnly": true
     },
     {
      "tSec": 64,
@@ -6570,7 +6580,8 @@
        "meaning": "最高のもの・名作",
        "dailyVocab": false
       }
-     ]
+     ],
+     "mdOnly": true
     },
     {
      "tSec": 89,
@@ -6630,7 +6641,8 @@
        "meaning": "ここではゲージ（1本分）",
        "dailyVocab": false
       }
-     ]
+     ],
+     "mdOnly": true
     },
     {
      "tSec": 119,
@@ -6922,7 +6934,8 @@
        "meaning": "トリップホップ（音楽ジャンル）",
        "dailyVocab": false
       }
-     ]
+     ],
+     "mdOnly": true
     },
     {
      "tSec": 2834,
@@ -6941,7 +6954,8 @@
        "meaning": "リフレイン・繰り返しの部分",
        "dailyVocab": false
       }
-     ]
+     ],
+     "mdOnly": true
     },
     {
      "tSec": 2847,
@@ -6964,7 +6978,8 @@
        "meaning": "連続で",
        "dailyVocab": true
       }
-     ]
+     ],
+     "mdOnly": true
     },
     {
      "tSec": 2862,
@@ -7091,7 +7106,8 @@
        "meaning": "理解する・解明する",
        "dailyVocab": false
       }
-     ]
+     ],
+     "mdOnly": true
     }
    ],
    "dailyVocab": [

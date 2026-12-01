@@ -103,7 +103,7 @@
 /*APP-SCRIPT-START*/
 'use strict';
 /* アプリの版スタンプ。version.json と必ず一致させる（コミット時に両方を同じ新しい値へ更新する。AGENTS.md §5）。 */
-const APP_VERSION = '20261201-2105';
+const APP_VERSION = '20261201-2118';
 /* ============================================================
    英語リスニング学習（静的版）
    - 学習コンテンツ: data.json（tools/build-data.mjs で生成）
@@ -515,15 +515,17 @@ async function openSeg(id) {
       const stw = App.study;
       if (stw.cardMode && stw.step === 2 && stw.seg.sentences && stw.seg.sentences.length) {
         let idx = -1;
-        stw.seg.sentences.forEach((s, i) => { if (s.tSec <= t + 0.2) idx = i; });
+        cardSents(stw.seg).forEach((s, i) => { if (s.tSec <= t + 0.2) idx = i; });
         if (idx >= 0 && idx !== stw.cardIdx) { stw.cardIdx = idx; renderStudyBody(); }
       }
     } catch (e) { /* プレイヤー未準備 */ }
   }, 500);
 }
+/* カード表示で使う文（字幕に一致しなかった対訳メモ文は自動切替の対象から外す） */
+function cardSents(seg) { return seg.sentences.filter(s => !s.mdOnly); }
 /* カード表示モード（ステップ2・全文区間用）: 再生位置に合わせて文カードを切り替える */
 function studyCardHtml(st, seg) {
-  const sents = seg.sentences;
+  const sents = cardSents(seg);
   let idx = st.cardIdx;
   if (idx < 0 || idx >= sents.length) idx = 0;
   const cur = sents[idx];
@@ -591,7 +593,7 @@ function renderStudyBody() {
         const open = st.revealed.has(i);
         const enHtml = esc(sent.en);
         return `<div class="sent"><div class="en"><span class="tm" data-action="sent-seek" data-id="${i}">[${fmtT(sent.tSec)}]</span><span data-action="sent-reveal" data-id="${i}">${enHtml}</span></div>
-        ${sent.suspect ? `<div class="small" style="color:#e0a63f">⚠ 自動字幕が怪しいかも（${sent.suspect.map(r => r === 'gap' ? '伏せ字・欠落' : '直前と重複っぽい').join('・')}）時刻タップで聞いて確認を</div>` : ''}${sent.fixed ? `<div class="small">（字幕の誤りを修正済み）</div>` : ''}
+        ${sent.suspect ? `<div class="small" style="color:#e0a63f">⚠ 自動字幕が怪しいかも（${sent.suspect.map(r => r === 'gap' ? '伏せ字・欠落' : '直前と重複っぽい').join('・')}）時刻タップで聞いて確認を</div>` : ''}${sent.fixed ? `<div class="small">（字幕の誤りを修正済み）</div>` : ''}${sent.mdOnly ? `<div class="small" style="color:#e0a63f">⚠ 字幕と一致しなかった対訳メモの文（時刻は目安）</div>` : ''}
         ${open ? `<div class="ja">${esc(sent.ja) || '<span class="hidden-answer">（訳なし）</span>'}${sent.notes.map(n => `<div class="note"><b>${esc(n.text)}</b>: ${esc(n.meaning)}${n.dailyVocab ? ' ・今日出会う単語' : ''}</div>`).join('')}</div>` : `<div class="hidden-answer" data-action="sent-reveal" data-id="${i}">タップで訳・語注を開く</div>`}
         </div>`;
       }).join('');
@@ -860,7 +862,7 @@ document.addEventListener('click', async e => {
     else if (a === 'card-toggle') { App.study.cardMode = !App.study.cardMode; if (App.study.cardMode) App.study.cardIdx = -1; App.render(); window.scrollTo(0, 0); }
     else if (a === 'card-ja') { App.study.cardJa = !App.study.cardJa; App.render(); }
     else if (a === 'card-prev' || a === 'card-next' || a === 'card-replay') {
-      const sents = App.study.seg.sentences; let idx = App.study.cardIdx < 0 ? 0 : App.study.cardIdx;
+      const sents = cardSents(App.study.seg); let idx = App.study.cardIdx < 0 ? 0 : App.study.cardIdx;
       if (a === 'card-prev') idx = Math.max(0, idx - 1);
       if (a === 'card-next') idx = Math.min(sents.length - 1, idx + 1);
       App.study.cardIdx = idx;
