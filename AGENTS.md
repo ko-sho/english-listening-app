@@ -90,6 +90,8 @@ tools/          build-data.mjs / check-data.mjs / smoke-test.mjs
 
 ## 5. 日次データ更新の手順
 
+運用形態（2026-12-02本人決定）: この手順は毎朝の配信cron（`english-listening-daily-video`）の末尾に組み込まれ、配信の後処理として自動実行される。取り込みが失敗しても配信自体は止めない（字幕取得の失敗は字幕なしで取り込む劣化扱い、build-data／ハーネスの失敗時はコミットせず配信メッセージに1行で明記）。手動で更新する場合も同じ手順を踏む。
+
 前提: Muse 側の毎朝配信（cron `english-listening-daily-video`）が、その日の対訳md・配信履歴・単語ログを更新していること。
 
 1. Muse 側で当日分の対訳md（`~/workspace/your_files/english-bilingual/english-bilingual-YYYY-MM-DD.md`）、
@@ -218,10 +220,11 @@ node tools/smoke-test.mjs   # ローカルサーブ確認 + VM上でアプリを
 - フル字幕化パイプライン（tools/fetch-subtitles.py → .cache/subtitles → build-data マージ）を実装済み。ただし 2026-12-01 時点でこのVMの出口IPが YouTube の bot 判定（LOGIN_REQUIRED）を受け、字幕の一括取得は未完了。方針（本人決定）：旧データはそのまま、2026-12-01 分の4区間だけ先行取得を試み、全区間の再チャレンジは翌日以降。
 - 公開リポジトリと Pages は用意済み。2026-12-01 に GitHub API 経由で単位コミット（index.html / data.json / tools/ / AGENTS.md・MANIFEST.md / README の5コミット）し、Pages への反映を確認済み（サイト・data.json とも 200、タイトル「英語リスニング学習」）。
 - 同期先 Private リポジトリ `ko-sho/english-listening-app-data` は作成済み。
+- 日次データ更新の自動化（2026-12-02）: 配信cronの末尾に §5 の取り込み手順（字幕取得→build-data→ハーネス→版スタンプ更新→単位コミット→Pages確認）を組み込み済み。同日朝に手動で 12/2 配信分を取り込み（区間97→101件、単語170→173件、コミット d49b675、Pages反映確認済み）。
 
 残タスク:
 - [x] デプロイ後、実機で YouTube 再生を確認する → 2026-12-01 にユーザー本人が GitHub Pages版でのブラウザ内再生を確認済み。
 - [x] 同期用 fine-grained PAT（対象: english-listening-app-data、Contents: Read and write）で pull/push を実地確認する → 2026-12-01 実機で「同期済み」を確認済み。
 - [ ] フル字幕の一括取得（全97区間）。2026-12-01 は bot 判定で未完了。翌日以降に tools/fetch-subtitles.py で再チャレンジする。
-- [ ] 日次更新の運用開始（§5）。当面は手動実行。
+- [x] 日次更新の運用開始（§5）→ 2026-12-02 に配信cron（english-listening-daily-video）の末尾へ取り込み手順を組み込み、自動化済み。
 - [ ] （任意）Space 版のアプリ内取り込みジョブ・Space 自体の扱いは別途判断（本プロジェクトの対象外）。
