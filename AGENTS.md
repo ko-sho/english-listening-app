@@ -86,6 +86,8 @@ tools/          build-data.mjs / check-data.mjs / smoke-test.mjs
 2. `main` へ push する → GitHub Pages が自動で再公開する（数分）。
 3. 公開後、iPhone Safari でサイトを開き、最初の1区間がアプリ内再生できるか実機確認する（この確認だけは自動化できない）。
 
+版スタンプのルール（必須）: index.html または data.json を変更するコミットでは、index.html 内の `APP_VERSION` と `version.json` の `version` を同じ新しいスタンプ（`YYYYMMDD-HHMM` 形式）に更新し、version.json を同一コミットに含めること。アプリは起動時に version.json を no-store で取得して自前の APP_VERSION と比較し、違えば「新しいバージョンがあります／更新する」バナーを出す（端末側キャッシュによる版ズレの検知用）。設定画面にも現在の APP_VERSION を表示する。smoke-test が両者の一致を検証する。
+
 ## 5. 日次データ更新の手順
 
 前提: Muse 側の毎朝配信（cron `english-listening-daily-video`）が、その日の対訳md・配信履歴・単語ログを更新していること。
