@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>英語リスニング学習</title>
 <style>
   :root{
@@ -15,7 +15,8 @@
   }
   *{ box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
   html,body{ margin:0; padding:0; }
-  body{ background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif; font-size:16px; line-height:1.55; }
+  body{ background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif; font-size:16px; line-height:1.55; touch-action:manipulation; }
+  button{ touch-action:manipulation; }
   #app{ max-width:640px; margin:0 auto; padding:12px 14px 92px; }
   header.top{ padding:8px 0 4px; }
   header.top h1{ font-size:20px; margin:0 0 2px; }
@@ -38,8 +39,11 @@
   .row > *{ flex:0 0 auto; }
   .toggle{ display:flex; align-items:center; gap:8px; font-size:14px; }
   nav.tabs{ position:fixed; left:0; right:0; bottom:0; background:var(--surface); border-top:1px solid var(--border); display:flex; z-index:30; padding-bottom:env(safe-area-inset-bottom); }
-  nav.tabs button{ flex:1; appearance:none; border:0; background:none; color:var(--muted); font-size:12px; padding:10px 2px 12px; cursor:pointer; }
+  nav.tabs button{ flex:1; appearance:none; border:0; background:none; color:var(--muted); font-size:11px; line-height:1.25; padding:8px 2px 9px; cursor:pointer; display:flex; flex-direction:column; align-items:center; gap:3px; }
+  nav.tabs button svg{ width:24px; height:24px; display:block; }
   nav.tabs button.on{ color:var(--accent); font-weight:700; }
+  .iconbtn{ appearance:none; border:0; background:none; color:var(--muted); padding:6px; cursor:pointer; line-height:0; }
+  .iconbtn svg{ width:26px; height:26px; display:block; }
   .playerwrap{ position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:var(--radius); overflow:hidden; }
   .playerwrap iframe, .playerwrap > div{ position:absolute; inset:0; width:100%; height:100%; }
   .steps{ display:flex; gap:6px; margin:12px 0; }
@@ -77,16 +81,15 @@
   <div id="boot" class="card">読み込み中…</div>
   <main id="view" hidden></main>
 </div>
-<div id="drill-dock" hidden style="position:fixed;left:0;right:0;bottom:calc(58px + env(safe-area-inset-bottom));z-index:40;background:var(--surface);border-top:1px solid var(--border);padding:8px 12px;">
+<div id="drill-dock" hidden style="position:fixed;left:0;right:0;bottom:calc(62px + env(safe-area-inset-bottom));z-index:40;background:var(--surface);border-top:1px solid var(--border);padding:8px 12px;">
   <div class="playerwrap" style="max-width:640px;margin:0 auto"><div id="yt-drill"></div></div>
   <div style="max-width:640px;margin:6px auto 0;text-align:right"><button class="btn" data-action="drill-stop">プレイヤーを閉じる</button></div>
 </div>
 <nav class="tabs" id="tabs" hidden>
-  <button data-tab="queue">今日のキュー</button>
-  <button data-tab="drill">ドリル</button>
-  <button data-tab="history">履歴・再会待ち</button>
-  <button data-tab="pattern">学習パターン</button>
-  <button data-tab="settings">設定</button>
+  <button data-tab="queue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.2 8.2 8 4 9.8z" fill="currentColor" stroke="none"/><path d="M11 6.5h9M11 12h9M11 17.5h9"/><circle cx="5" cy="12" r="1.15" fill="currentColor" stroke="none"/><circle cx="5" cy="17.5" r="1.15" fill="currentColor" stroke="none"/></svg><span>キュー</span></button>
+  <button data-tab="drill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h10M7 14h6"/></svg><span>ドリル</span></button>
+  <button data-tab="history"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 2.5-6"/><path d="M3.5 3.8v4.7h4.7"/><path d="M12 7.8V12l3 1.8"/></svg><span>履歴</span></button>
+  <button data-tab="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.1"/><path d="M12 3.2v2.6M12 18.2v2.6M3.2 12h2.6M18.2 12h2.6M5.8 5.8l1.8 1.8M16.4 16.4l1.8 1.8M18.2 5.8l-1.8 1.8M7.6 16.4l-1.8 1.8"/></svg><span>設定</span></button>
 </nav>
 <script src="https://www.youtube.com/iframe_api"></script>
 <script>
@@ -348,7 +351,7 @@ const Sync = (() => {
 const App = {
   data: null, state: Core.emptyState(),
   tab: 'queue', study: null, drill: null,
-  pastDate: null, persisted: null,
+  pastOpen: false, pastPage: 0, persisted: null,
   today() { return Core.todayStr(); },
   async save() { await DB.set('state', this.state); Sync.schedulePush(); },
   async applyMerged(merged) { this.state = merged; await DB.set('state', this.state); },
@@ -402,7 +405,7 @@ function setTab(tab) {
 App.render = function () {
   const v = view(); if (!v) return;
   if (App.study) { if (document.getElementById('study-body')) renderStudyBody(); return; }
-  if (App.tab === 'queue') v.innerHTML = viewQueue();
+  if (App.tab === 'queue') v.innerHTML = App.pastOpen ? viewPast() : viewQueue();
   else if (App.tab === 'drill') { if (!App.drill) startDrill(); v.innerHTML = viewDrill(); }
   else if (App.tab === 'history') v.innerHTML = viewHistory();
   else if (App.tab === 'pattern') v.innerHTML = viewPattern();
@@ -428,7 +431,7 @@ function viewQueue() {
   const totalMin = [...q.reviews, ...q.news].reduce((n, s) => n + (s.endSec - s.startSec), 0) / 60;
   const wk = Core.correctionsThisWeek(App.state, today);
   const tot = Core.correctionsTotal(App.state);
-  let h = `<header class="top"><h1>今日のキュー</h1><div class="sub">${today} ／ 合計 約${Math.round(totalMin)}分（目安15〜20分）</div>
+  let h = `<header class="top"><div class="row" style="justify-content:space-between"><h1>今日のキュー</h1><button class="iconbtn" data-action="open-pattern" aria-label="学習パターンを開く"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M12 11v5.2"/><circle cx="12" cy="7.9" r="1.25" fill="currentColor" stroke="none"/></svg></button></div><div class="sub">${today} ／ 合計 約${Math.round(totalMin)}分（目安15〜20分）</div>
   <div class="corrections">訂正カウント： 今週 <b>${wk}</b> 件 ／ 通算 ${tot} 件<div class="small">進歩の物差しは時間ではなく「訂正できた回数」。半分／置いていかれた区間が後日改善した数と、落とした塊を再会で拾えた数を数える。</div></div></header>`;
   h += `<div class="card row" style="justify-content:space-between"><span class="toggle"><input type="checkbox" id="lightToggle" data-action-change="light" ${lightOn ? 'checked' : ''} style="width:20px;height:20px"> 今日は軽くする</span><span class="small">再会分のみ（なければ最短1区間）。ペナルティなし。</span></div>`;
   if (q.reviews.length) { h += `<h2 class="sec">再会分（期限到来）</h2>` + q.reviews.map(s => segRow(s, 'review')).join(''); }
@@ -438,15 +441,31 @@ function viewQueue() {
   if (bonuses.length) {
     h += `<h2 class="sec">長尺おまけ（学習対象外）</h2>` + bonuses.map(b => `<div class="card"><a href="${watchUrl(b.videoId, 0)}" target="_blank" rel="noopener">${esc(b.title)}</a><div class="small">${esc(b.date)}</div></div>`).join('');
   }
-  // 過去分
-  const dates = [...new Set(App.data.segments.map(s => s.date))].sort().reverse();
+  // 過去分（専用ビューへの入口だけを置き、一覧は viewPast でページ単位に描く）
   h += `<h2 class="sec">過去の配信から選ぶ</h2>`;
-  if (App.pastDate) {
-    h += `<div class="card"><b>${esc(App.pastDate)}</b> <button class="btn" data-action="past-close">閉じる</button></div>`;
-    h += App.data.segments.filter(s => s.date === App.pastDate).map(s => segRow(s, 'past')).join('');
-  } else {
-    h += `<div class="card">` + dates.map(d => `<button class="btn" data-action="past-open" data-id="${d}" style="margin:0 6px 6px 0">${d}</button>`).join('') + `</div>`;
-  }
+  h += `<div class="card"><button class="btn big" data-action="past-open">過去の配信一覧を開く（全${App.data.segments.length}件）</button><div class="small" style="margin-top:6px">配信日の新しい順に、ページ単位で表示します。</div></div>`;
+  return h;
+}
+
+/* -------- 過去の配信（専用ビュー・ページング） -------- */
+const PAST_PAGE_SIZE = 20;
+function pastSegmentsSorted() {
+  return [...App.data.segments].sort((a, b) => b.date.localeCompare(a.date) || a.startSec - b.startSec);
+}
+function viewPast() {
+  const all = pastSegmentsSorted();
+  const totalPages = Math.max(1, Math.ceil(all.length / PAST_PAGE_SIZE));
+  if (App.pastPage >= totalPages) App.pastPage = totalPages - 1;
+  if (App.pastPage < 0) App.pastPage = 0;
+  const pageSegs = all.slice(App.pastPage * PAST_PAGE_SIZE, (App.pastPage + 1) * PAST_PAGE_SIZE);
+  let h = `<header class="top"><h1>過去の配信</h1><div class="sub">配信日の新しい順 ／ 全${all.length}件</div></header>`;
+  h += `<button class="btn" data-action="past-close">← 今日のキューに戻る</button><div style="height:10px"></div>`;
+  h += pageSegs.map(s => segRow(s, 'past')).join('');
+  h += `<div class="row" style="justify-content:space-between;margin-top:4px">
+    <button class="btn" data-action="past-prev" ${App.pastPage === 0 ? 'disabled' : ''}>← 前へ</button>
+    <span class="small">${App.pastPage + 1} / ${totalPages} ページ</span>
+    <button class="btn" data-action="past-next" ${App.pastPage >= totalPages - 1 ? 'disabled' : ''}>次へ →</button>
+  </div>`;
   return h;
 }
 
@@ -507,7 +526,9 @@ function renderStudyBody() {
     if (!seg.hasTranscript || !seg.sentences.length) {
       h += `<div class="card">この区間は対訳がありません（字幕の抜粋を用意できていない区間）。聞き直しに進んでください。</div>`;
     } else {
-      h += `<div class="small" style="margin-bottom:8px">文は抜粋です（全文ではありません）。時刻は概略です。タップした文だけ訳と語注が開きます。時刻タップでその位置へジャンプ。</div>`;
+      h += seg.fullSubtitles
+        ? `<div class="small" style="margin-bottom:8px">全文の字幕です${seg.captionTrack === 'asr' ? '（自動生成字幕）' : ''}。訳・語注がある文はタップで開きます。時刻タップでその位置へジャンプ。</div>`
+        : `<div class="small" style="margin-bottom:8px">文は抜粋です（全文ではありません）。時刻は概略です。タップした文だけ訳と語注が開きます。時刻タップでその位置へジャンプ。</div>`;
       h += seg.sentences.map((sent, i) => {
         const open = st.revealed.has(i);
         const enHtml = esc(sent.en);
@@ -691,7 +712,7 @@ function viewPattern() {
     ['6. 忘れる直前に戻る', '再会間隔は自己評価で動くラダー（1→3→7→14日→卒業）。期限分は新規より先にキューへ出る。ドリルも同じラダーで、形式と順序を変えて混ぜる。'],
     ['7. 時間ではなく訂正の回数を数える', '進歩指標は訂正カウント（半分／置いていかれた区間が後日改善した数＋落とした塊を再会で拾えた数）。学習時間や連続日数は数えない。'],
   ];
-  let h = `<header class="top"><h1>学習パターン</h1><div class="sub">このアプリの学習手順の土台（X記事「Learn Anything So Fast People Think You're Cheating」の7段階を、このアプリの機能に対応づけたもの）</div></header>`;
+  let h = `<button class="btn" data-action="close-pattern">← 今日のキューに戻る</button><div style="height:10px"></div><header class="top"><h1>学習パターン</h1><div class="sub">このアプリの学習手順の土台（X記事「Learn Anything So Fast People Think You're Cheating」の7段階を、このアプリの機能に対応づけたもの）</div></header>`;
   h += rows.map(r => `<div class="card"><b>${esc(r[0])}</b><div style="margin-top:4px">${esc(r[1])}</div></div>`).join('');
   h += `<div class="card"><b>その他の原則</b><div style="margin-top:4px">「見て分かる」と「耳で拾える」は別物として扱う。評価は読解ではなく聴き取りで付ける。疲れている日は「今日は軽くする」で再会分だけに減らしてよく、ペナルティはない。</div></div>`;
   return h;
@@ -726,14 +747,19 @@ function viewSettings() {
     </form>`}
     <div class="small" style="margin-top:8px">トークンはアプリ側に保存されません。メモリにだけ保持され、このページを閉じると消えます。再訪時はブラウザのパスワード保存・自動入力で1タップ入力する前提です。未ログインの場合は完全オフラインで動作します。競合した場合はレコード単位で更新時刻が新しい方を採用します。</div></div>`;
   h += `<div class="card"><b>データ</b>
-    <div class="kv"><span>区間</span><span>${App.data.segments.length}件（対訳あり ${App.data.segments.filter(s => s.hasTranscript).length}件）</span></div>
-    <div class="kv"><span>文（抜粋）</span><span>${App.data.segments.reduce((n, s) => n + s.sentences.length, 0)}件</span></div>
+    <div class="kv"><span>区間</span><span>${App.data.segments.length}件（文あり ${App.data.segments.filter(s => s.hasTranscript).length}件）</span></div>
+    <div class="kv"><span>文</span><span>${App.data.segments.reduce((n, s) => n + s.sentences.length, 0)}件</span></div>
     <div class="kv"><span>単語・塊</span><span>${App.data.vocab.length}件</span></div>
     <div class="kv"><span>data.json生成</span><span>${esc(App.data.generatedAt || '-')}</span></div></div>`;
   return h;
 }
 
 /* ---------------- イベント ---------------- */
+// ピンチズーム抑止（Safari 独自のジェスチャイベント）。縦スクロールには触らない。
+// なお Safari タブでは iOS 10 以降 user-scalable=no が無視されるため完全には止められず、
+// 主な対象はホーム画面アプリ（standalone）での利用（AGENTS.md §2 参照）。
+document.addEventListener('gesturestart', e => e.preventDefault());
+document.addEventListener('gesturechange', e => e.preventDefault());
 document.addEventListener('click', async e => {
   const el = e.target.closest('[data-action]');
   if (el) {
@@ -748,8 +774,12 @@ document.addEventListener('click', async e => {
     else if (a === 'sent-seek') { const sent = App.study.seg.sentences[+id]; if (mainPlayer && mainPlayer.seekTo && sent) { mainPlayer.seekTo(Math.min(sent.tSec, App.study.seg.endSec - 2), true); mainPlayer.playVideo(); } }
     else if (a === 'recall-open') { App.study.recallOpen = true; App.render(); }
     else if (a === 'rate') finishRating(id);
-    else if (a === 'past-open') { App.pastDate = id; App.render(); }
-    else if (a === 'past-close') { App.pastDate = null; App.render(); }
+    else if (a === 'open-pattern') { setTab('pattern'); }
+    else if (a === 'close-pattern') { setTab('queue'); }
+    else if (a === 'past-open') { App.pastOpen = true; App.pastPage = 0; App.render(); }
+    else if (a === 'past-close') { App.pastOpen = false; App.render(); }
+    else if (a === 'past-prev') { if (App.pastPage > 0) App.pastPage--; App.render(); }
+    else if (a === 'past-next') { const tp = Math.ceil(App.data.segments.length / PAST_PAGE_SIZE); if (App.pastPage < tp - 1) App.pastPage++; App.render(); }
     else if (a === 'drill-reveal') { App.drill.phase = 'revealed'; App.render(); }
     else if (a === 'drill-judge') drillJudge(id);
     else if (a === 'drill-restart') { App.drill = null; App.render(); }
@@ -762,7 +792,7 @@ document.addEventListener('click', async e => {
   }
   const tabBtn = e.target.closest('#tabs button');
   if (tabBtn) {
-    App.study = null; destroyMainPlayer();
+    App.study = null; App.pastOpen = false; destroyMainPlayer();
     const dock = document.getElementById('drill-dock'); if (dock) dock.hidden = true;
     if (drillPlayer && drillPlayer.pauseVideo) drillPlayer.pauseVideo();
     if (tabBtn.dataset.tab === 'drill') App.drill = null;
