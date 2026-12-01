@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T11:07:16.894Z",
+ "generatedAt": "2026-12-01T11:27:47.180Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳・語注は対訳md由来の文だけに付き、それ以外の文は ja: null。",
@@ -2058,13 +2058,13 @@
     {
      "tSec": 938,
      "en": "for, you know. Could you could you give me a quick rundown of all those bands?",
-     "ja": null,
+     "ja": "うん、そこまでの復讐は望んでなかったよ。",
      "notes": []
     },
     {
      "tSec": 943,
      "en": "the UK ones or bands in general?",
-     "ja": null,
+     "ja": "何もリリースしなかったけど、高校時代の最初のバンドだったんだ。",
      "notes": []
     },
     {
@@ -2094,7 +2094,10 @@
      "tSec": 956,
      "en": ">> First band ever. No, I won't give you bands people might know. I had I had a scar core band was my first band. You never released anything, but that was my first band in high school. then",
      "ja": "一番最初のバンドね。",
-     "notes": []
+     "notes": [],
+     "suspect": [
+      "dup"
+     ]
     },
     {
      "tSec": 958,
@@ -2109,20 +2112,15 @@
      ]
     },
     {
-     "tSec": 962,
-     "en": "You never released anything, but that was my first band in high school.",
-     "ja": "何もリリースしなかったけど、高校時代の最初のバンドだったんだ。",
-     "notes": []
-    },
-    {
      "tSec": 971,
-     "en": "Viatrophy and then a metal Cory band.",
+     "en": "Viatrophy and then a metalcore band.",
      "ja": "それから Viatrophy、それからメタルコアのバンド。",
-     "notes": []
+     "notes": [],
+     "fixed": true
     },
     {
      "tSec": 973,
-     "en": "Then Viatrophe which was my death metal band which is like the first band that had an actual release.",
+     "en": "Then Viatrophy, which was my death metal band, which is like the first band that had an actual release.",
      "ja": "それから Viatrophe。デスメタルのバンドで、実際にリリースを出した最初のバンドだった。",
      "notes": [
       {
@@ -2130,7 +2128,8 @@
        "meaning": "ちゃんとしたリリース（actual = 実際の）",
        "dailyVocab": false
       }
-     ]
+     ],
+     "fixed": true
     },
     {
      "tSec": 979,
@@ -2140,9 +2139,10 @@
     },
     {
      "tSec": 979,
-     "en": ">> And then from Viatrophe I did a Sumerian records band called the Heart Machine.",
+     "en": ">> And then from Viatrophy I did a Sumerian records band called the Heart Machine.",
      "ja": "それから Viatrophe の後に、Sumerian Records の The Heart Machine っていうバンドをやった。",
-     "notes": []
+     "notes": [],
+     "fixed": true
     },
     {
      "tSec": 983,
@@ -2176,8 +2176,14 @@
     {
      "tSec": 1000,
      "en": "the drums on the album because I quit.",
-     "ja": null,
-     "notes": []
+     "ja": "復讐しすぎるくらい復讐してやったよ。",
+     "notes": [
+      {
+       "text": "revenge",
+       "meaning": "復讐・仕返し",
+       "dailyVocab": true
+      }
+     ]
     },
     {
      "tSec": 1002,
@@ -2194,18 +2200,9 @@
        "meaning": "ここは「いい気味だ」の皮肉",
        "dailyVocab": false
       }
-     ]
-    },
-    {
-     "tSec": 1006,
-     "en": "I got so much revenge that I got too much revenge.",
-     "ja": "復讐しすぎるくらい復讐してやったよ。",
-     "notes": [
-      {
-       "text": "revenge",
-       "meaning": "復讐・仕返し",
-       "dailyVocab": true
-      }
+     ],
+     "suspect": [
+      "gap"
      ]
     },
     {
@@ -2233,16 +2230,13 @@
      ]
     },
     {
-     "tSec": 1016,
-     "en": "No, I didn't want that much revenge. Yeah.",
-     "ja": "うん、そこまでの復讐は望んでなかったよ。",
-     "notes": []
-    },
-    {
      "tSec": 1020,
      "en": ">> Um, and then after that I did >> Dead Swans, >> Bridge Nine, >> big band, >> great [ __ ] that band.",
      "ja": "えーっと、それから Dead Swans をやった。Bridge Nine の、でかいバンドでさ、最高のバンドだったよ。",
-     "notes": []
+     "notes": [],
+     "suspect": [
+      "gap"
+     ]
     },
     {
      "tSec": 1030,
@@ -2260,13 +2254,19 @@
        "meaning": "よくあったパターン",
        "dailyVocab": false
       }
+     ],
+     "suspect": [
+      "dup"
      ]
     },
     {
      "tSec": 1045,
      "en": "bad, but Benny went to This is hell and they were like, \"Who the [ __ ] do we get?",
      "ja": "いや、Benny は下手じゃなかった。でも Benny が This Is Hell に行っちゃって、みんな「一体誰を連れてくればいいんだ？」ってなってさ。",
-     "notes": []
+     "notes": [],
+     "suspect": [
+      "gap"
+     ]
     },
     {
      "tSec": 1049,
@@ -4526,15 +4526,22 @@
     },
     {
      "tSec": 4081,
-     "en": ">> You need to go from holding the sticks to [ __ ] paradittles to f basic rock beat. Then you get them then you get them to enjoy a band which is also the most [ __ ] satisfying thing in the world is you show a kid a band and then",
+     "en": ">> You need to go from holding the sticks to [ __ ] paradiddles to basic rock beat. Then you get them then you get them to enjoy a band which is also the most [ __ ] satisfying thing in the world is you show a kid a band and then",
      "ja": null,
-     "notes": []
+     "notes": [],
+     "fixed": true,
+     "suspect": [
+      "gap"
+     ]
     },
     {
      "tSec": 4097,
      "en": "it becomes their entire identity and you watch them grow up and it's like I [ __ ] did that.",
      "ja": null,
-     "notes": []
+     "notes": [],
+     "suspect": [
+      "gap"
+     ]
     },
     {
      "tSec": 4102,
@@ -4731,7 +4738,10 @@
      "tSec": 5301,
      "en": ">> I I'm I mean, I'm I'm saying bands. I think those people who are coming into the genre as young fans who are psyched to be there, start bands and write great songs. Look at the [ __ ] look at the look at 198687.",
      "ja": null,
-     "notes": []
+     "notes": [],
+     "suspect": [
+      "gap"
+     ]
     },
     {
      "tSec": 5315,
@@ -4773,13 +4783,17 @@
      "tSec": 5364,
      "en": ">> That's very rare in hardcore. I will say, you know, >> if we're talking about generally in that [ __ ] is crazy cuz then it's just like >> we're going to bring to this >> and I mean in hardcore you would be",
      "ja": null,
-     "notes": []
+     "notes": [],
+     "suspect": [
+      "gap"
+     ]
     },
     {
      "tSec": 5374,
-     "en": "ridiculled straight away. I feel like the the internet is so not indicative of an actual show and the actual vibe of the show. And I don't know how to fix that or if it's worth fixing or because",
+     "en": "ridiculed straight away. I feel like the the internet is so not indicative of an actual show and the actual vibe of the show. And I don't know how to fix that or if it's worth fixing or because",
      "ja": null,
-     "notes": []
+     "notes": [],
+     "fixed": true
     },
     {
      "tSec": 5388,
@@ -5032,7 +5046,10 @@
      "tSec": 5544,
      "en": ">> Yeah. But it's too [ __ ] >> Oh, you just said that.",
      "ja": null,
-     "notes": []
+     "notes": [],
+     "suspect": [
+      "gap"
+     ]
     },
     {
      "tSec": 5549,
@@ -5086,7 +5103,10 @@
      "tSec": 5588,
      "en": ">> No.",
      "ja": null,
-     "notes": []
+     "notes": [],
+     "suspect": [
+      "dup"
+     ]
     },
     {
      "tSec": 5589,
@@ -5110,7 +5130,10 @@
      "tSec": 5596,
      "en": "And we played with [ __ ] >> a lot of UK hardcore bands that are like considered goats. But TUI was probably the the first",
      "ja": null,
-     "notes": []
+     "notes": [],
+     "suspect": [
+      "gap"
+     ]
     },
     {
      "tSec": 5610,
@@ -5122,7 +5145,10 @@
      "tSec": 5624,
      "en": ">> Yeah.",
      "ja": null,
-     "notes": []
+     "notes": [],
+     "suspect": [
+      "dup"
+     ]
     },
     {
      "tSec": 5625,
@@ -6862,7 +6888,10 @@
      "tSec": 2815,
      "en": ">> One song.",
      "ja": "1曲だけね。",
-     "notes": []
+     "notes": [],
+     "suspect": [
+      "dup"
+     ]
     },
     {
      "tSec": 2816,
@@ -6878,9 +6907,10 @@
     },
     {
      "tSec": 2826,
-     "en": ">> Yeah, you did send me that and that was beautiful stuff. I actually thought you were going to say Storm Keep. No, I do love Stormkeep, >> which you also sent me.",
+     "en": ">> Yeah, you did send me that and that was beautiful stuff. I actually thought you were going to say Stormkeep. No, I do love Stormkeep, >> which you also sent me.",
      "ja": "うん、送ってくれたよね、あれは素晴らしかった。正直、Stormkeepって言うかと思った。いや、Stormkeepも大好きだよ。それも送ってくれたやつだし。",
-     "notes": []
+     "notes": [],
+     "fixed": true
     },
     {
      "tSec": 2826,
@@ -6896,9 +6926,10 @@
     },
     {
      "tSec": 2834,
-     "en": ">> It's like a beautiful 70s Prague song with this female singer absolutely wailing on this thing. And the like rift refrain that happens over and over again and builds every time is so just tickles",
+     "en": ">> It's like a beautiful 70s Prague song with this female singer absolutely wailing on this thing. And the like riff refrain that happens over and over again and builds every time is so just tickles",
      "ja": "70年代プラハの美しい曲みたいで、女性シンガーが全力で歌い上げてるんだ。繰り返されるリフのリフレインがどんどん積み上がっていくのが、もう本当に…",
-     "notes": []
+     "notes": [],
+     "fixed": true
     },
     {
      "tSec": 2841,
@@ -7034,7 +7065,10 @@
      "tSec": 2912,
      "en": ">> Yeah, that makes sense. You don't [ __ ] dude. That's not That just means your your time with Angel Dust is coming because that's the one.",
      "ja": "分かるよ。いや違う、それはつまり君にも『Angel Dust』の時期が来るってことだよ。あれが本命だから。",
-     "notes": []
+     "notes": [],
+     "suspect": [
+      "gap"
+     ]
     },
     {
      "tSec": 2920,
