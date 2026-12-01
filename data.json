@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-01T09:18:37.295Z",
+ "generatedAt": "2026-12-01T10:33:24.492Z",
  "generator": "tools/build-data.mjs",
  "notes": [
-  "文は対訳mdの抜粋であり区間の全文ではない。",
-  "文の時刻は字幕ブロック先頭の概略時刻。",
-  "対訳mdのない日の区間は配信履歴から補完し、文は空（対訳なし）。時刻・長さは概算。"
+  "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳・語注は対訳md由来の文だけに付き、それ以外の文は ja: null。",
+  "字幕のない区間は従来通り対訳mdの抜粋のみ。文の時刻は字幕イベント先頭（概略）。",
+  "対訳mdのない日の区間は配信履歴から補完。字幕もない場合は文は空（対訳なし）。時刻・長さは概算。"
  ],
  "segments": [
   {
@@ -21,7 +21,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-01-r5lyhtdxPJc-0",
@@ -37,7 +39,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-02-r9Pkq6RTebE-0",
@@ -53,7 +57,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-02-ZxlH_rzxTls-97",
@@ -69,7 +75,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-02-Uh4Cjcfg4Sc-376",
@@ -85,7 +93,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-02-7gWuL_RkxCw-741",
@@ -101,7 +111,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-03-It4ocpoHHSE-0",
@@ -117,7 +129,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-03-XSHa9RtQn84-0",
@@ -133,7 +147,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-03-0AlV2mnVpNE-0",
@@ -149,7 +165,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-03-icrY_LURPY4-330",
@@ -165,7 +183,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-04-prbeAOwUi28-0",
@@ -181,7 +201,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-04-vUPsHj95xyk-0",
@@ -197,7 +219,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-04-LSJ3aIMnFnE-0",
@@ -213,7 +237,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-04-9SlEI77keVU-9",
@@ -229,7 +255,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-05-xKpETXIuPL4-0",
@@ -245,7 +273,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-05-raJ5HrnblK4-35",
@@ -261,7 +291,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-05-8_-XowCIiDY-36",
@@ -277,7 +309,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-05-Xuicadu8xZw-180",
@@ -293,7 +327,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-06-6wkDr0oU2H0-0",
@@ -309,7 +345,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-06-ifvZO8Z3ALA-0",
@@ -325,7 +363,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-06-hJndn33WEyY-0",
@@ -341,7 +381,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-06-LbFOYphE_1I-1947",
@@ -357,7 +399,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-07-sfKPGCCbE9w-128",
@@ -373,7 +417,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-08-aEmaJfI3m4A-0",
@@ -389,7 +435,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-09-IrB7EUmMEQc-0",
@@ -405,7 +453,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-09-U0HBDxlnrX0-9",
@@ -421,7 +471,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-09-j35YsO-5ct4-135",
@@ -437,7 +489,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-09-fgDo7ZROKu0-574",
@@ -453,7 +507,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-10-38Qpopqw3_0-0",
@@ -469,7 +525,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-10-IU3GwrViHxY-0",
@@ -485,7 +543,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-10-g-N2gsky7qo-68",
@@ -501,7 +561,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-10-iG-oqvj4Tqk-225",
@@ -517,7 +579,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-11-4Lwmz23PN5M-0",
@@ -533,7 +597,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-11-0is7ii_OQi4-0",
@@ -549,7 +615,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-11-fgDo7ZROKu0-8109",
@@ -565,7 +633,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-12-65RDDTUrNvg-115",
@@ -581,7 +651,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-12-KIvqFsXu4xg-584",
@@ -597,7 +669,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-12-Uh4Cjcfg4Sc-3931",
@@ -613,7 +687,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-12-GzEtAm20Z9E-12317",
@@ -629,7 +705,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-13-gbocsQMQORo-0",
@@ -645,7 +723,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-13-D7HWbjGNVV8-0",
@@ -661,7 +741,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-13-Y2Un9HHcJ3I-0",
@@ -677,7 +759,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-13-6y-OUVZlgzs-208",
@@ -693,7 +777,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-14-bfxNqzhiPsg-115",
@@ -709,7 +795,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-15-SgJAIbZ-JCY-3755",
@@ -725,7 +813,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-16-kaPgGH5HC0w-0",
@@ -741,7 +831,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-16-R7Dcex1VWA8-120",
@@ -757,7 +849,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-16-zNceebht9TM-432",
@@ -773,7 +867,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-16-gHWep2QyQeg-2960",
@@ -789,7 +885,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-17-GfgYPJhNixc-170",
@@ -805,7 +903,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-17-j35YsO-5ct4-380",
@@ -821,7 +921,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-17-gHWep2QyQeg-4022",
@@ -837,7 +939,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-17-GzEtAm20Z9E-11974",
@@ -853,7 +957,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-18-NPqyeRixGRw-27",
@@ -869,7 +975,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-18-TohhWD8EO_c-103",
@@ -885,7 +993,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-18-QG5jR-lKKCU-1478",
@@ -901,7 +1011,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-18-SgJAIbZ-JCY-2568",
@@ -917,7 +1029,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "delivered"
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-19-dWl-U6KR11Q-0",
@@ -1002,7 +1116,9 @@
      "meaning": "へとへとに疲れさせる"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-19-6y-OUVZlgzs-716",
@@ -1221,7 +1337,9 @@
     }
    ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-19-ifvZO8Z3ALA-1399",
@@ -1366,7 +1484,9 @@
     }
    ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-19-SgJAIbZ-JCY-3365",
@@ -1694,7 +1814,9 @@
     }
    ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-20-Jc7qNzz1Ruw-53",
@@ -1710,7 +1832,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-20-pVU3Wl9fT_Q-60",
@@ -1914,7 +2038,9 @@
     }
    ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-20-ilz9He2bgSE-943",
@@ -1930,8 +2056,20 @@
    "hasTranscript": true,
    "sentences": [
     {
+     "tSec": 938,
+     "en": "for, you know. Could you could you give me a quick rundown of all those bands?",
+     "ja": null,
+     "notes": []
+    },
+    {
      "tSec": 943,
-     "en": "You could give me, in general, ones I and the listeners would know, because you're such a prolific drummer at this point, you know, but you've had a storied career.",
+     "en": "the UK ones or bands in general?",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 946,
+     "en": ">> You could give me in general. Ones I ones I and the listeners would know because you're such a prolific drummer at this point, you know, but you've done you've you've had a storied career.",
      "ja": "ざっくりでいいよ、俺もリスナーも知ってるバンドを挙げてくれれば。だって君は今やものすごく多作なドラマーだし、波乱万丈のキャリアを歩んできたわけだしね。",
      "notes": [
       {
@@ -1947,15 +2085,15 @@
      ]
     },
     {
-     "tSec": 953,
-     "en": "First band ever.",
-     "ja": "一番最初のバンドね。",
-     "notes": []
-    },
-    {
      "tSec": 955,
      "en": "No, I won't give you bands people might know.",
      "ja": "いや、みんなが知ってそうなバンドは挙げないよ。",
+     "notes": []
+    },
+    {
+     "tSec": 956,
+     "en": ">> First band ever. No, I won't give you bands people might know. I had I had a scar core band was my first band. You never released anything, but that was my first band in high school. then",
+     "ja": "一番最初のバンドね。",
      "notes": []
     },
     {
@@ -1977,14 +2115,14 @@
      "notes": []
     },
     {
-     "tSec": 967,
-     "en": "Then Viatrophy, and then a metalcore band.",
+     "tSec": 971,
+     "en": "Viatrophy and then a metal Cory band.",
      "ja": "それから Viatrophy、それからメタルコアのバンド。",
      "notes": []
     },
     {
-     "tSec": 970,
-     "en": "Then Viatrophe, which was my death metal band, which is like the first band that had an actual release.",
+     "tSec": 973,
+     "en": "Then Viatrophe which was my death metal band which is like the first band that had an actual release.",
      "ja": "それから Viatrophe。デスメタルのバンドで、実際にリリースを出した最初のバンドだった。",
      "notes": [
       {
@@ -1995,14 +2133,14 @@
      ]
     },
     {
-     "tSec": 977,
-     "en": "Right.",
+     "tSec": 979,
+     "en": ">> Right.",
      "ja": "なるほど。",
      "notes": []
     },
     {
-     "tSec": 978,
-     "en": "And then from Viatrophe I did a Sumerian Records band called The Heart Machine.",
+     "tSec": 979,
+     "en": ">> And then from Viatrophe I did a Sumerian records band called the Heart Machine.",
      "ja": "それから Viatrophe の後に、Sumerian Records の The Heart Machine っていうバンドをやった。",
      "notes": []
     },
@@ -2019,8 +2157,8 @@
      ]
     },
     {
-     "tSec": 987,
-     "en": "And the guy who was the main problem why I quit — they hid, basically, that I recorded, produced, engineered, played the drums on the album, because I quit.",
+     "tSec": 986,
+     "en": ">> The Heart Machine went >> which went horrifically wrong. And the guy who is now who was the main problem why I quit, they they hid basically that I recorded, produced, engineered, played",
      "ja": "で、俺が辞めた原因の張本人だったやつがいてさ。俺が辞めたもんだから、連中は俺があのアルバムで録音もプロデュースもエンジニアもドラムも全部やったってことを、基本的に隠したんだよ。",
      "notes": [
       {
@@ -2036,8 +2174,14 @@
      ]
     },
     {
-     "tSec": 999,
-     "en": "That guy is now an actual paranoid schizophrenic. I like it.",
+     "tSec": 1000,
+     "en": "the drums on the album because I quit.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 1002,
+     "en": ">> That guy is now an actual paranoid schizophren I like it. I got so much revenge that I got too much revenge. Like it's all out there and it's public and I was like I [ __ ] hate this guy. And then that",
      "ja": "あいつは今やガチのパラノイドだよ。ざまあみろって感じ。",
      "notes": [
       {
@@ -2065,8 +2209,8 @@
      ]
     },
     {
-     "tSec": 1009,
-     "en": "Like, it's all out there and it's public, and I was like, \"I [ __ ] hate this guy.\" - [ __ ] は自動字幕で伏せられた強い言葉",
+     "tSec": 1015,
+     "en": "happened and I was like, \"Oh, >> I love this.\"",
      "ja": "だってもう全部表に出てるし、公になってるから。俺は「あいつがマジで嫌いだ」って感じでさ。",
      "notes": [
       {
@@ -2077,8 +2221,8 @@
      ]
     },
     {
-     "tSec": 1013,
-     "en": "And then that happened, and I was like, \"Oh, I love this.\" I didn't want that much.",
+     "tSec": 1016,
+     "en": ">> I didn't want that much. No, I didn't want that much revenge. Yeah.",
      "ja": "で、そういうことが起きて、俺は「おお、いいね」って思った。そこまで望んでたわけじゃないけどね。",
      "notes": [
       {
@@ -2095,14 +2239,14 @@
      "notes": []
     },
     {
-     "tSec": 1018,
-     "en": "Um, and then after that I did Dead Swans, Bridge Nine, big band, great [ __ ] band.",
+     "tSec": 1020,
+     "en": ">> Um, and then after that I did >> Dead Swans, >> Bridge Nine, >> big band, >> great [ __ ] that band.",
      "ja": "えーっと、それから Dead Swans をやった。Bridge Nine の、でかいバンドでさ、最高のバンドだったよ。",
      "notes": []
     },
     {
-     "tSec": 1028,
-     "en": "I didn't play on the record.",
+     "tSec": 1030,
+     "en": ">> I didn't play on the record. This is a a thing that happened a lot in my life where it was just like, >> especially in punk and hardcore scene, early 2000s, mid 2000s was like the drummers would be bad. No, Benny wasn't",
      "ja": "レコードでは叩いてないけどね。",
      "notes": []
     },
@@ -2119,20 +2263,20 @@
      ]
     },
     {
-     "tSec": 1042,
-     "en": "No, Benny wasn't bad, but Benny went to This Is Hell, and they were like, \"Who the [ __ ] do we get?\"",
+     "tSec": 1045,
+     "en": "bad, but Benny went to This is hell and they were like, \"Who the [ __ ] do we get?",
      "ja": "いや、Benny は下手じゃなかった。でも Benny が This Is Hell に行っちゃって、みんな「一体誰を連れてくればいいんだ？」ってなってさ。",
      "notes": []
     },
     {
-     "tSec": 1046,
-     "en": "And then we were like, let's get — What is up with New Yorkers picking up?",
+     "tSec": 1049,
+     "en": "And then we were like, let's get >> What is up with New Yorkers picking up?",
      "ja": "で、俺らは「じゃあ誰を…」ってなってさ。——ニューヨーカーって、なんでああいうのを拾っちゃうんだろうね？",
      "notes": []
     },
     {
-     "tSec": 1052,
-     "en": "Long Island specifically.",
+     "tSec": 1055,
+     "en": ">> Long Island specifically. Long Island specific.",
      "ja": "特にロングアイランドだよ。",
      "notes": []
     },
@@ -2144,7 +2288,7 @@
     },
     {
      "tSec": 1057,
-     "en": "What is up with Long Islanders and Brits?",
+     "en": ">> Yeah. What is up with Long Islanders and Brits?",
      "ja": "ロングアイランドの人とイギリス人って、どうなってるんだろうね？",
      "notes": [
       {
@@ -2155,8 +2299,8 @@
      ]
     },
     {
-     "tSec": 1058,
-     "en": "I had this conversation yesterday with Pain of Truth.",
+     "tSec": 1060,
+     "en": ">> I had this conversation yesterday with Pain of Truth. We we think it's that the distance across the ocean is so is like one of the shortest there is that the",
      "ja": "昨日、Pain of Truth とこの話をしたんだ。",
      "notes": []
     },
@@ -2183,7 +2327,9 @@
      "meaning": "復讐・仕返し"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true
   },
   {
    "id": "2026-11-20-j35YsO-5ct4-993",
@@ -2465,7 +2611,9 @@
      "meaning": "後回しにされる"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-21-oshai2ENkgo-0",
@@ -2901,7 +3049,9 @@
      "meaning": "パーフェクトパリィ"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-22-SgJAIbZ-JCY-602",
@@ -3250,7 +3400,9 @@
      "meaning": "多作な・精力的に活躍している"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-23-wqAEwgxBUrs-28",
@@ -3415,7 +3567,9 @@
      "meaning": "（食べ物などを）無性に欲しがる・食べたい"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-23-yl67qJsNotA-1549",
@@ -3582,7 +3736,9 @@
     }
    ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-23-TohhWD8EO_c-2087",
@@ -3807,7 +3963,9 @@
     }
    ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-23-j5EjdmB-k-4-2863",
@@ -4010,7 +4168,9 @@
      "meaning": "モグラたたき（次々出る問題を叩く比喩）"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-24-98w2FzHyS1A-0",
@@ -4026,7 +4186,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-24-zNceebht9TM-1551",
@@ -4225,7 +4387,9 @@
      "meaning": "菌糸体"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-24-SgJAIbZ-JCY-3505",
@@ -4241,7 +4405,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-24-ilz9He2bgSE-3993",
@@ -4254,10 +4420,139 @@
    "startSec": 3993,
    "endSec": 4113,
    "chapter": "Day Jobs and Being A Musician",
-   "hasTranscript": false,
-   "sentences": [],
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 3991,
+     "en": ">> Yeah.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 3992,
+     "en": ">> Here we go.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 3993,
+     "en": ">> Sorry. This is like therapy. Thank you.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 3994,
+     "en": ">> It is. No. No. It's good. I I feel all these things. What are the best day jobs to have when trying to be a full-time musician? Whole Foods.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4004,
+     "en": "They'll let you be tatted and tour, and that's important. Trader Joe's.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4010,
+     "en": "Barber.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4012,
+     "en": ">> There it is. There's the balloons again.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4013,
+     "en": "I hope they come up on >> uh tattooer. any kind of >> but that do you think you could actively I guess you could have done it >> they do it but do they you know >> yeah you couldn't be successful either",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4028,
+     "en": ">> uh I'm going to raise one uh I taught the drums was my main job after I worked in a warehouse so zero hour contracts is another good one they are terrible for society however if you're a touring",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4043,
+     "en": "artist kind of wonderful hey I want to work this many I was this week on these days.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4048,
+     "en": ">> Um, but I taught the drums.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4052,
+     "en": ">> Um, and that was it just meant I was a full-time musician, but some of it was just teaching the drums. And >> Yeah. But you're really good.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4060,
+     "en": ">> Yeah. But here's >> many people aren't teacher good.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4064,
+     "en": ">> You can teach anyone below your skill level >> as long as you don't go outside your box. Like if you can play in a band, you can teach a kid.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4076,
+     "en": ">> Yeah.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4077,
+     "en": ">> For like at least 3 years.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4080,
+     "en": ">> Yeah. Oh yeah, that's true.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4081,
+     "en": ">> You need to go from holding the sticks to [ __ ] paradittles to f basic rock beat. Then you get them then you get them to enjoy a band which is also the most [ __ ] satisfying thing in the world is you show a kid a band and then",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4097,
+     "en": "it becomes their entire identity and you watch them grow up and it's like I [ __ ] did that.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4102,
+     "en": ">> Yeah.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 4102,
+     "en": ">> But you can you and then as long as you're progressing that kid's never going to overtake you. Sometimes they do. Rainman types. Um and then >> dude isn't it crazy how you can tell a prodigy is a prodigy like immediately?",
+     "ja": null,
+     "notes": []
+    }
+   ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true
   },
   {
    "id": "2026-11-25-4i4TqW9LR2Q-0",
@@ -4313,7 +4608,9 @@
      "meaning": "やることリスト"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-25-SgJAIbZ-JCY-1015",
@@ -4347,7 +4644,9 @@
     }
    ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-25-j35YsO-5ct4-1305",
@@ -4381,7 +4680,9 @@
     }
    ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-25-ilz9He2bgSE-5280",
@@ -4397,8 +4698,20 @@
    "hasTranscript": true,
    "sentences": [
     {
-     "tSec": 5286,
-     "en": "I want young people who are great at writing songs.",
+     "tSec": 5276,
+     "en": ">> But but that but they are most people.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5279,
+     "en": ">> Oh, yeah. They are. What do you look forward to for the future of the genre genre? Meaning hard, you know, we could say hardcore, death metal, metal. What would you like to see in these huge new influx of people coming to the genre? I",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5290,
+     "en": "just want I want young people who are great at writing songs.",
      "ja": "曲作りがうまい若い人たちが見たいんだ。",
      "notes": [
       {
@@ -4407,10 +4720,78 @@
        "dailyVocab": false
       }
      ]
+    },
+    {
+     "tSec": 5298,
+     "en": ">> Oh, we're talking about bands, not fans.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5301,
+     "en": ">> I I'm I mean, I'm I'm saying bands. I think those people who are coming into the genre as young fans who are psyched to be there, start bands and write great songs. Look at the [ __ ] look at the look at 198687.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5315,
+     "en": "You know, it's six guys in New York, six eight guys in California starting five bands. Each guy is the leader of a different one of those bands and are all unbelievable. Where are these guys?",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5328,
+     "en": ">> Here's what I want to see. I want to see if I go on Spotify or whatever platform and I go to credits, I want to see",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5341,
+     "en": "more. I want to see the band's name in those songwriting credits or I want to see two, three members of the band.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5351,
+     "en": ">> Yeah.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5352,
+     "en": ">> I don't want to see the singer's name and then a person who is not in the band.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5357,
+     "en": ">> Yeah. which is the minute I see that you're not coming on my show.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5364,
+     "en": ">> That's very rare in hardcore. I will say, you know, >> if we're talking about generally in that [ __ ] is crazy cuz then it's just like >> we're going to bring to this >> and I mean in hardcore you would be",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5374,
+     "en": "ridiculled straight away. I feel like the the internet is so not indicative of an actual show and the actual vibe of the show. And I don't know how to fix that or if it's worth fixing or because",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5388,
+     "en": "like I go there's a place in Nashville called Dark Matter. It's like a tiny it's a tiny venue like and if a band is playing in Dark Matter I'm so much more likely to go to Dark Matter than I am to go to Brooklyn Bowl or one of those",
+     "ja": null,
+     "notes": []
     }
    ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true
   },
   {
    "id": "2026-11-26-jTiwMsFznuk-0",
@@ -4483,7 +4864,9 @@
      "meaning": "100本先取"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-26-YyANDkdxaIE-0",
@@ -4551,7 +4934,9 @@
      "meaning": "目を覚まさせる出来事・きっかけ"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-26-QG5jR-lKKCU-2403",
@@ -4567,7 +4952,9 @@
    "hasTranscript": false,
    "sentences": [],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-26-ilz9He2bgSE-5506",
@@ -4583,8 +4970,20 @@
    "hasTranscript": true,
    "sentences": [
     {
+     "tSec": 5502,
+     "en": "That's what I want. Change my answer.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5504,
+     "en": "More penis. [laughter] There's not enough.",
+     "ja": null,
+     "notes": []
+    },
+    {
      "tSec": 5506,
-     "en": "I think that just leaves me with one last question for you, Craig. Craig Reynolds, could you tell me your top four hardcore records of all time?",
+     "en": ">> I think that just leaves me with one last question for you, Craig. Craig Reynolds, could you tell me your top four hardcore records of all time?",
      "ja": "最後に一つだけ質問が残っているよ、Craig。Craig Reynolds、君の史上ベスト4のハードコア・レコードを教えてくれないか？",
      "notes": [
       {
@@ -4595,8 +4994,20 @@
      ]
     },
     {
+     "tSec": 5518,
+     "en": ">> Listen, there are honorary mentions that are like the cool like the cool guy answers and people like I don't know he knew that. There were I when I was doing this I was like",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5532,
+     "en": "I need to actually answer Yeah.",
+     "ja": null,
+     "notes": []
+    },
+    {
      "tSec": 5534,
-     "en": "For like the four that are genuinely my favorite and still go back to.",
+     "en": ">> for like the four that are genuinely my favorite and still go back to. But then when I'm going through what I really like I'm like there's bands here with like 300 monthly listeners.",
      "ja": "本当に一番好きで、今でも聴き返している4枚、という意味でね。",
      "notes": [
       {
@@ -4612,9 +5023,111 @@
      ]
     },
     {
+     "tSec": 5543,
+     "en": ">> That's good though.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5544,
+     "en": ">> Yeah. But it's too [ __ ] >> Oh, you just said that.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5549,
+     "en": ">> Like you know what I mean? So three of mine you're just going to be like you've probably heard it 400 times.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5554,
+     "en": ">> Good. And then I got one which is like arguable. There's an argument.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5560,
+     "en": ">> Okay. I mean, this is supposed to be personal. Deeply personal.",
+     "ja": null,
+     "notes": []
+    },
+    {
      "tSec": 5564,
-     "en": "Big Kiss Good Night. It's just the perfect one. It's the perfect hardcore record.",
+     "en": ">> Big Kiss Good Night.",
      "ja": "「Big Kiss Good Night」。ただただ完璧な1枚だ。完璧なハードコア・レコードだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 5568,
+     "en": ">> It's just It's just the perfect one.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5570,
+     "en": "It's the perfect hardcore record. It was one of those things when I So, I you know, grew up in punk bands. Hardcore band called Liu Kang that you can get on Spotify. It's just horrible. called Liu Kang.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5584,
+     "en": ">> You were in Liu Kang.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5586,
+     "en": ">> Do you know what Liu Kang is?",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5588,
+     "en": ">> No.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5589,
+     "en": ">> Oh, right.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5590,
+     "en": ">> But I'm I'm blown away that you were in a band called Liu Kang.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5593,
+     "en": ">> Yeah. And it And it's just a huggle man.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5596,
+     "en": "And we played with [ __ ] >> a lot of UK hardcore bands that are like considered goats. But TUI was probably the the first",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5610,
+     "en": "hardcore record that I heard and I was like, \"No, this is like a black album in terms of like everything to do with the genre.\" Yeah. With rock music black album. I'm not talking thrash or black album. Just like this is the best.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5624,
+     "en": ">> Yeah.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 5625,
+     "en": ">> Constantly on gym rotation still. Just",
+     "ja": null,
      "notes": []
     }
    ],
@@ -4624,7 +5137,9 @@
      "meaning": "史上ベスト4の〜"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true
   },
   {
    "id": "2026-11-27-VSkzYhpll8A-0",
@@ -4726,7 +5241,9 @@
     }
    ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-27-SgJAIbZ-JCY-1346",
@@ -4832,7 +5349,9 @@
      "meaning": "全力を尽くす"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-27-zNceebht9TM-1734",
@@ -4916,7 +5435,9 @@
      "meaning": "木々の地下ネットワークの愛称"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-27-GzEtAm20Z9E-7171",
@@ -5003,7 +5524,9 @@
     }
    ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-28-M6dUEuW6cxQ-2168",
@@ -5136,7 +5659,9 @@
      "meaning": "大成功する"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-29-404B8o3aeUE-0",
@@ -5336,7 +5861,9 @@
      "meaning": "ゲームの保存・保全"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-30-1hpzxzGiSzA-0",
@@ -5466,7 +5993,9 @@
     }
    ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-30-bgOIjq_hmyc-1312",
@@ -5595,7 +6124,9 @@
     }
    ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-30-j35YsO-5ct4-1620",
@@ -5724,7 +6255,9 @@
      "meaning": "レンダリング（CGで完成予想図を作ること）"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-11-30-SgJAIbZ-JCY-2922",
@@ -5860,7 +6393,9 @@
      "meaning": "準決勝へ"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-12-01-D7vlRUuC9A0-0",
@@ -5876,16 +6411,16 @@
    "hasTranscript": true,
    "sentences": [
     {
-     "tSec": 16,
-     "en": "It is time for the show. It's been a little while. If you don't remember how the show works, it's very straightforward.",
-     "ja": "ショーの時間だ。久しぶりだね。ルールを忘れた人のために説明すると、すごくシンプルだよ。",
-     "notes": [
-      {
-       "text": "straightforward",
-       "meaning": "分かりやすい・単純な",
-       "dailyVocab": false
-      }
-     ]
+     "tSec": 0,
+     "en": "Will it kill is legal again after the midterms? What like woke 3.0 is back? Is that how it works?",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 6,
+     "en": "They're like, wait a minute. That we could all get into this. Okay. [music] I got to get our finest outerwear on.",
+     "ja": null,
+     "notes": []
     },
     {
      "tSec": 16,
@@ -5905,6 +6440,24 @@
      ]
     },
     {
+     "tSec": 17,
+     "en": "It is time for the show. It's been a little while. If you don't remember how the show works, it's very straightforward. I show you a clip. I pause it when a character gets hit and then you tell me if the character is",
+     "ja": "ショーの時間だ。久しぶりだね。ルールを忘れた人のために説明すると、すごくシンプルだよ。",
+     "notes": [
+      {
+       "text": "straightforward",
+       "meaning": "分かりやすい・単純な",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 27,
+     "en": "going to perish or not and you bet channel point. Let the record show that all of the channel points involved in this are between you and the other chatters. Okay, don't bring me into this. I'm not handling any currency or",
+     "ja": null,
+     "notes": []
+    },
+    {
      "tSec": 36,
      "en": "Don't bring me into this. I'm not handling any currency or anything like that.",
      "ja": "俺を巻き込まないでくれ。お金は扱ってないからね。",
@@ -5922,8 +6475,14 @@
      ]
     },
     {
+     "tSec": 40,
+     "en": "anything like that. Don't give me implicated in anything you're doing.",
+     "ja": null,
+     "notes": []
+    },
+    {
      "tSec": 43,
-     "en": "Anyway, it's about time for our very first clip of the show.",
+     "en": "Anyway, it's about time for our very first clip of the show. Obviously, it's been a little while so you've had time to stock up, store up. Our very first clip of the show, it's about that time.",
      "ja": "さて、ショー最初のクリップの時間だ。",
      "notes": [
       {
@@ -5940,9 +6499,39 @@
      "notes": []
     },
     {
+     "tSec": 54,
+     "en": "Whoops. You know the deal. You know it makes sense what game was first. You guys get the gist of this. It's time.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 60,
+     "en": ">> She's going to work on it. She's got two bars on the three in the corner.",
+     "ja": null,
+     "notes": []
+    },
+    {
      "tSec": 63,
      "en": "You don't even know what game this is. What game is this?",
      "ja": "このゲームが何かも知らないだろう。何のゲームだと思う？",
+     "notes": []
+    },
+    {
+     "tSec": 64,
+     "en": ">> You don't even know which character got the hit yet, bro.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 66,
+     "en": ">> It's miss >> Alrighty then chat room. You know the vibe. This character has been on the show many times. This character has got a lot of meter. It's a jab starter. At this point, I feel like you've probably",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 79,
+     "en": "seen more KOF on this show than anywhere else. It really feels like this game is always good when it's at like big international events and less and less events are running it for some reason, but every time they do, it's a banger",
+     "ja": null,
      "notes": []
     },
     {
@@ -5958,8 +6547,14 @@
      ]
     },
     {
-     "tSec": 98,
-     "en": "61% of the vote is in on yes. 39% of the vote is in on no. Let's find out.",
+     "tSec": 89,
+     "en": "game. God damn, it seems right out of the gate. It's a lot of yes, which if there's a character in the game that kills people, it's definitely this one, but it's going to end on not 6-7 I think. 61% of the vote is in on yes. 39%",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 102,
+     "en": "of the vote is in on no. Let's find out.",
      "ja": "賛成61%、反対39%の投票が入っている。さあ、結果を見てみよう。",
      "notes": [
       {
@@ -5968,6 +6563,36 @@
        "dailyVocab": false
       }
      ]
+    },
+    {
+     "tSec": 106,
+     "en": "A little jab starter, nice and simple, so pedestrian. You know what I mean?",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 110,
+     "en": "Just a little jab starter, hit confirm, spend the punish.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 114,
+     "en": ">> He's going to go all the way in.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 116,
+     "en": ">> A lot of meter.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 118,
+     "en": "Looped.",
+     "ja": null,
+     "notes": []
     },
     {
      "tSec": 118,
@@ -5980,10 +6605,18 @@
        "dailyVocab": false
       }
      ]
+    },
+    {
+     "tSec": 119,
+     "en": ">> Oh my god. Don't talk >> Can't say nothing.",
+     "ja": null,
+     "notes": []
     }
    ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true
   },
   {
    "id": "2026-12-01-eGZfnqI6cGw-0",
@@ -6071,7 +6704,9 @@
     }
    ],
    "dailyVocab": [],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-12-01-75oLgeje_GA-900",
@@ -6200,7 +6835,9 @@
      "meaning": "ゼロから"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": null,
+   "fullSubtitles": false
   },
   {
    "id": "2026-12-01-ilz9He2bgSE-2811",
@@ -6216,8 +6853,20 @@
    "hasTranscript": true,
    "sentences": [
     {
+     "tSec": 2806,
+     "en": "life and they will give you love like you have never experienced before. Back to the episode. Favorite track released so far this year. One song.",
+     "ja": null,
+     "notes": []
+    },
+    {
      "tSec": 2815,
-     "en": "It would be the song Silhouette from the Never After Dark original soundtrack.",
+     "en": ">> One song.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 2816,
+     "en": ">> Mine would This is easy for me and I sent this to you the other day. It would be the song Silhouette from the Never After Dark original soundtrack.",
      "ja": "「Silhouette」という曲だね。『Never After Dark』のオリジナルサウンドトラックの曲。",
      "notes": [
       {
@@ -6226,6 +6875,12 @@
        "dailyVocab": false
       }
      ]
+    },
+    {
+     "tSec": 2826,
+     "en": ">> Yeah, you did send me that and that was beautiful stuff. I actually thought you were going to say Storm Keep. No, I do love Stormkeep, >> which you also sent me.",
+     "ja": null,
+     "notes": []
     },
     {
      "tSec": 2826,
@@ -6240,6 +6895,12 @@
      ]
     },
     {
+     "tSec": 2834,
+     "en": ">> It's like a beautiful 70s Prague song with this female singer absolutely wailing on this thing. And the like rift refrain that happens over and over again and builds every time is so just tickles",
+     "ja": null,
+     "notes": []
+    },
+    {
      "tSec": 2841,
      "en": "I love the refrain that happens at the end. It's just so good.",
      "ja": "最後に出てくるリフレインが大好きなんだ。本当にいい。",
@@ -6250,6 +6911,12 @@
        "dailyVocab": false
       }
      ]
+    },
+    {
+     "tSec": 2847,
+     "en": "such a specific part of my brain that if I'm in the car, that's the first thing on of late. Not only not just because it's at the top of my Apple Music and it happens to be right there, but something about this song, man, is just",
+     "ja": null,
+     "notes": []
     },
     {
      "tSec": 2850,
@@ -6269,8 +6936,8 @@
      ]
     },
     {
-     "tSec": 2859,
-     "en": "Something about this song, man, is just so infectious.",
+     "tSec": 2862,
+     "en": "so infectious.",
      "ja": "この曲の何かが、本当に人を惹きつけるんだ。",
      "notes": [
       {
@@ -6281,8 +6948,8 @@
      ]
     },
     {
-     "tSec": 2862,
-     "en": "The first track on the new Cult of Luna record, which is probably my song of the year.",
+     "tSec": 2863,
+     "en": ">> Uh the first track on the new Cult of Luna record, which is probably my song of the year because it sounds like and I know um the guy main guy from the band is a big he",
      "ja": "新しいCult of Lunaのレコードの1曲目。それが今年のベストソングかも。",
      "notes": [
       {
@@ -6298,21 +6965,81 @@
      ]
     },
     {
-     "tSec": 2879,
-     "en": "It just sounds like, you know, the Dune 3 trailer music.",
+     "tSec": 2876,
+     "en": "makes movie trailer music, makes movies and stuff >> so it's cinematic. Uh, it just sounds like, you know, the Dune 3 trailer music.",
      "ja": "まるで『Dune 3』の予告編音楽みたいなんだ。",
      "notes": []
     },
     {
      "tSec": 2886,
-     "en": "What if Neurosis did the Dune soundtrack?",
+     "en": ">> Yeah.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 2887,
+     "en": ">> It sounds like what if someone made a post metal song? Well, what if Neurosis did the Dune soundtrack?",
      "ja": "もしNeurosisが『Dune』のサントラを作ったら、って感じ。",
      "notes": []
     },
     {
+     "tSec": 2894,
+     "en": ">> I'll dive in. I'm going to dive in.",
+     "ja": null,
+     "notes": []
+    },
+    {
      "tSec": 2895,
-     "en": "Are you a Faith No More guy?",
+     "en": ">> Some uh Are you a Faith No More guy?",
      "ja": "Faith No More派？",
+     "notes": []
+    },
+    {
+     "tSec": 2898,
+     "en": "[clears throat] >> I'm a king for a day.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 2902,
+     "en": ">> That makes sense.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 2904,
+     "en": ">> And um penis.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 2905,
+     "en": ">> That's very penis.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 2906,
+     "en": ">> Yeah.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 2907,
+     "en": ">> Sans's keyboard, you know. And I think and and the real thing.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 2912,
+     "en": ">> Yeah, that makes sense. You don't [ __ ] dude. That's not That just means your your time with Angel Dust is coming because that's the one.",
+     "ja": null,
+     "notes": []
+    },
+    {
+     "tSec": 2920,
+     "en": ">> Yeah, I think maybe I listen. I think to get real penisy, by the time Angel Dust came out, I was on to Bungle. I was I was on my penis arc. Th >> It's time to dive in because I I think",
+     "ja": null,
      "notes": []
     },
     {
@@ -6339,7 +7066,9 @@
      "meaning": "連続で"
     }
    ],
-   "source": "bilingual"
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true
   }
  ],
  "bonuses": [
