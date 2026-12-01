@@ -103,7 +103,7 @@
 /*APP-SCRIPT-START*/
 'use strict';
 /* アプリの版スタンプ。version.json と必ず一致させる（コミット時に両方を同じ新しい値へ更新する。AGENTS.md §5）。 */
-const APP_VERSION = '20261201-2058';
+const APP_VERSION = '20261201-2217';
 /* ============================================================
    英語リスニング学習（静的版）
    - 学習コンテンツ: data.json（tools/build-data.mjs で生成）
@@ -698,6 +698,10 @@ function findSentencesFor(v, limit) {
   }
   return out;
 }
+/* ドリル例文1件の表示。出す前は英語のみ、答えを開いた後は訳も付けて残す */
+function drillExHtml(enHtml, sent, withJa) {
+  return `<div class="cloze drillex">${enHtml}${withJa && sent.ja ? `<div class="ja">${esc(sent.ja)}</div>` : ''}</div>`;
+}
 function startDrill() {
   const today = App.today();
   const queue = Core.buildDrillQueue(App.data, App.state, today);
@@ -733,18 +737,27 @@ function viewDrill() {
     h += `<div class="drillword">${esc(v.text)}</div><div class="drillq">意味を思い出してください</div>`;
     if (d.phase === 'ask') {
       const exs = findSentencesFor(v, 3);
-      if (exs.length) h += exs.map(x => `<div class="cloze drillex">${esc(x.sent.en)}</div>`).join('');
+      if (exs.length) h += exs.map(x => drillExHtml(esc(x.sent.en), x.sent, false)).join('');
     }
-    if (d.phase === 'revealed') h += `<div class="card" style="text-align:center"><b>${esc(v.meaning)}</b>${v.extraNote ? `<div class="small" style="margin-top:6px">${esc(v.extraNote)}</div>` : ''}</div>`;
+    if (d.phase === 'revealed') {
+      h += `<div class="card" style="text-align:center"><b>${esc(v.meaning)}</b>${v.extraNote ? `<div class="small" style="margin-top:6px">${esc(v.extraNote)}</div>` : ''}</div>`;
+      const exs = findSentencesFor(v, 3);
+      if (exs.length) h += exs.map(x => drillExHtml(esc(x.sent.en), x.sent, true)).join('');
+    }
   } else if (fmt === 1) {
     if (found) {
       const blanked = esc(found.sent.en).replace(new RegExp(found.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), '<span class="blank">?</span>');
       h += `<div class="drillq">穴埋め： 空欄に入る語・塊は？</div><div class="cloze">${blanked}</div>`;
       if (d.phase === 'ask') {
         const exs = findSentencesFor(v, 3).filter(x => x.sent.en !== found.sent.en).slice(0, 2);
-        if (exs.length) h += exs.map(x => `<div class="cloze drillex">${esc(x.sent.en).replace(new RegExp(x.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), '<span class="blank">?</span>')}</div>`).join('');
+        if (exs.length) h += exs.map(x => drillExHtml(esc(x.sent.en).replace(new RegExp(x.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), '<span class="blank">?</span>'), x.sent, false)).join('');
       }
-      if (d.phase === 'revealed') h += `<div class="card"><b>${esc(v.text)}</b> — ${esc(v.meaning)}</div>`;
+      if (d.phase === 'revealed') {
+        h += `<div class="card"><b>${esc(v.text)}</b> — ${esc(v.meaning)}</div>`;
+        h += drillExHtml(esc(found.sent.en), found.sent, true);
+        const exs = findSentencesFor(v, 3).filter(x => x.sent.en !== found.sent.en).slice(0, 2);
+        if (exs.length) h += exs.map(x => drillExHtml(esc(x.sent.en), x.sent, true)).join('');
+      }
     } else {
       h += `<div class="drillq">出典文がないため逆向き： 意味から英語を思い出してください</div><div class="drillword" style="font-size:20px">${esc(v.meaning)}</div>`;
       if (d.phase === 'revealed') h += `<div class="card" style="text-align:center"><b>${esc(v.text)}</b></div>`;
@@ -755,9 +768,14 @@ function viewDrill() {
       h += `<div class="drillq">別文脈： 出典の文の中で意味を思い出してください</div><div class="cloze">${hl}</div>`;
       if (d.phase === 'ask') {
         const exs = findSentencesFor(v, 3).filter(x => x.sent.en !== found.sent.en).slice(0, 2);
-        if (exs.length) h += exs.map(x => `<div class="cloze drillex">${esc(x.sent.en).replace(new RegExp(x.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), m => `<mark class="chunk">${m}</mark>`)}</div>`).join('');
+        if (exs.length) h += exs.map(x => drillExHtml(esc(x.sent.en).replace(new RegExp(x.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), m => `<mark class="chunk">${m}</mark>`), x.sent, false)).join('');
       }
-      if (d.phase === 'revealed') h += `<div class="card"><b>${esc(v.text)}</b> — ${esc(v.meaning)}</div>`;
+      if (d.phase === 'revealed') {
+        h += `<div class="card"><b>${esc(v.text)}</b> — ${esc(v.meaning)}</div>`;
+        h += drillExHtml(esc(found.sent.en), found.sent, true);
+        const exs = findSentencesFor(v, 3).filter(x => x.sent.en !== found.sent.en).slice(0, 2);
+        if (exs.length) h += exs.map(x => drillExHtml(esc(x.sent.en), x.sent, true)).join('');
+      }
     } else {
       h += `<div class="drillq">出典文がないため逆向き： 意味から英語を思い出してください</div><div class="drillword" style="font-size:20px">${esc(v.meaning)}</div>`;
       if (d.phase === 'revealed') h += `<div class="card" style="text-align:center"><b>${esc(v.text)}</b></div>`;
