@@ -11,11 +11,19 @@
 //      … 単語ログ。全行を1件として取り込む。出典が動画IDで始まるものは動画出典、
 //        それ以外（本人のチャット質問／他AI一問一答）は動画リンクなし。
 //
+//   4. .cache/subtitles/<videoId>.json
+//      … tools/fetch-subtitles.py が取得した英語字幕（フル）のキャッシュ。
+//        ある動画については字幕文で区間を全文化し、対訳md由来の文の訳・語注は
+//        時刻近接＋文面類似でマッチした字幕文へ移す。マッチしなかった対訳文は
+//        そのまま残す（訳を失わない）。字幕文の訳は作らない（ja: null）。
+//        キャッシュはローカルのみで、リポジトリには含めない。
+//
 // 出力: ../data.json
 // 使い方: node tools/build-data.mjs
-// 日次更新: 対訳mdとvocab-logが増えたら再実行するだけで data.json が再生成される。
+// 日次更新: 先に python3 tools/fetch-subtitles.py で字幕キャッシュを更新し、
+//   対訳mdとvocab-logが増えたら再実行するだけで data.json が再生成される。
 
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -214,6 +222,92 @@ function parseVocab() {
   return items;
 }
 
+// ---------- 4. 字幕キャッシュのマージ ----------
+const SUB_CACHE_DIR = join(HERE, '..', '.cache', 'subtitles');
+
+function loadCaptions(videoId) {
+  const p = join(SUB_CACHE_DIR, `${videoId}.json`);
+  if (!existsSync(p)) return null;
+  try {
+    const c = JSON.parse(readFileSync(p, 'utf8'));
+    return c.status === 'ok' && Array.isArray(c.events) && c.events.length ? c : null;
+  } catch { return null; }
+}
+
+// 字幕イベント列を文単位にまとめる（文末記号／長い間隔／長さ上限で区切る）
+function captionSentences(events, startSec, endSec) {
+  const evs = events.filter(e => e.t + e.d > startSec - 1 && e.t < endSec + 1);
+  const sents = [];
+  let cur = null;
+  const flush = () => {
+    if (cur && cur.text.trim()) {
+      sents.push({ tSec: Math.round(cur.t), en: cur.text.trim(), ja: null, notes: [] });
+    }
+    cur = null;
+  };
+  for (const e of evs) {
+    if (cur && e.t - cur.end > 2.0) flush();
+    if (!cur) cur = { t: e.t, text: '', end: e.t };
+    cur.text = cur.text ? cur.text + ' ' + e.text : e.text;
+    cur.end = e.t + e.d;
+    const txt = cur.text.trim();
+    if (/[.!?…]["'”’)]?$/.test(txt) || cur.end - cur.t >= 16 || txt.length >= 200) flush();
+  }
+  flush();
+  return sents.filter(s => s.tSec >= startSec - 5 && s.tSec < endSec);
+}
+
+function normText(s) {
+  return (s || '').toLowerCase().replace(/[^a-z0-9\s']/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function textSimilarity(a, b) {
+  if (!a || !b) return 0;
+  if (a.length >= 10 && (a.includes(b) || b.includes(a))) return 1;
+  const A = new Set(a.split(' ')), B = new Set(b.split(' '));
+  let inter = 0;
+  for (const w of A) if (B.has(w)) inter++;
+  return inter / (A.size + B.size - inter || 1);
+}
+
+// 対訳md由来の文の ja / notes を、時刻近接＋文面類似で字幕文へ移す。
+// 移せなかった文は呼び出し側でそのまま残す（訳を失わないため）。
+function transferTranslations(capSents, origSents) {
+  const used = new Set();
+  const unmatched = [];
+  for (const o of origSents) {
+    const oNorm = normText(o.en);
+    let best = -1, bestScore = 0;
+    capSents.forEach((c, i) => {
+      if (used.has(i)) return;
+      if (Math.abs(c.tSec - o.tSec) > 8) return;
+      const score = textSimilarity(oNorm, normText(c.en));
+      if (score > bestScore) { bestScore = score; best = i; }
+    });
+    if (best >= 0 && bestScore >= 0.3) {
+      capSents[best].ja = o.ja;
+      capSents[best].notes = o.notes;
+      used.add(best);
+    } else {
+      unmatched.push(o);
+    }
+  }
+  return unmatched;
+}
+
+function mergeCaptionsInto(seg) {
+  seg.captionTrack = null;
+  seg.fullSubtitles = false;
+  const cap = loadCaptions(seg.videoId);
+  if (!cap) return;
+  const capSents = captionSentences(cap.events, seg.startSec, seg.endSec);
+  if (!capSents.length) return;
+  const unmatched = transferTranslations(capSents, seg.sentences);
+  seg.sentences = capSents.concat(unmatched).sort((a, b) => a.tSec - b.tSec);
+  seg.captionTrack = cap.track && cap.track.kind ? cap.track.kind : null;
+  seg.fullSubtitles = true;
+  seg.hasTranscript = seg.sentences.length > 0;
+}
+
 // ---------- 実行 ----------
 const files = readdirSync(BILINGUAL_DIR).filter(f => /^english-bilingual-\d{4}-\d{2}-\d{2}\.md$/.test(f)).sort();
 let segments = [];
@@ -227,15 +321,16 @@ for (const f of files) {
 const del = parseDelivered(coveredDates);
 segments = segments.concat(del.segments);
 segments.sort((a, b) => a.date.localeCompare(b.date) || a.startSec - b.startSec);
+for (const s of segments) mergeCaptionsInto(s);
 const vocab = parseVocab();
 
 const out = {
   generatedAt: new Date().toISOString(),
   generator: 'tools/build-data.mjs',
   notes: [
-    '文は対訳mdの抜粋であり区間の全文ではない。',
-    '文の時刻は字幕ブロック先頭の概略時刻。',
-    '対訳mdのない日の区間は配信履歴から補完し、文は空（対訳なし）。時刻・長さは概算。',
+    '字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳・語注は対訳md由来の文だけに付き、それ以外の文は ja: null。',
+    '字幕のない区間は従来通り対訳mdの抜粋のみ。文の時刻は字幕イベント先頭（概略）。',
+    '対訳mdのない日の区間は配信履歴から補完。字幕もない場合は文は空（対訳なし）。時刻・長さは概算。',
   ],
   segments,
   bonuses: del.bonuses,
@@ -245,12 +340,19 @@ writeFileSync(OUT, JSON.stringify(out, null, 1) + '\n');
 
 const nSent = segments.reduce((n, s) => n + s.sentences.length, 0);
 const nNotes = segments.reduce((n, s) => n + s.sentences.reduce((a, x) => a + x.notes.length, 0), 0);
+const nJa = segments.reduce((n, s) => n + s.sentences.filter(x => x.ja).length, 0);
 console.log(JSON.stringify({
   bilingualFiles: files.length,
   segments: segments.length,
   segmentsWithTranscript: segments.filter(s => s.hasTranscript).length,
   segmentsFromDeliveredOnly: segments.filter(s => s.source === 'delivered').length,
-  sentences: nSent, notes: nNotes,
+  segmentsWithFullSubtitles: segments.filter(s => s.fullSubtitles).length,
+  captionTracks: {
+    manual: segments.filter(s => s.captionTrack === 'manual').length,
+    asr: segments.filter(s => s.captionTrack === 'asr').length,
+    none: segments.filter(s => !s.captionTrack).length,
+  },
+  sentences: nSent, sentencesWithJa: nJa, notes: nNotes,
   bonuses: del.bonuses.length,
   vocab: vocab.length,
   vocabWithVideo: vocab.filter(v => v.sourceVideoId).length,

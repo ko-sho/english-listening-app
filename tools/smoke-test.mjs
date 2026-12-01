@@ -128,6 +128,25 @@ async function vmChecks() {
   ok(viewHtml().includes('The Most Absurd Fighting Game Combos'), `キューに最新配信分（${latestSeg.date}）の区間が出る`);
   ok(viewHtml().includes('訂正カウント'), 'キューの見出しに訂正カウント（時間ではない）が出る');
 
+  /* --- タブバー: アイコン＋短ラベル（4タブ） --- */
+  const navBlock = (html.split('id="tabs"')[1] || '').split('</nav>')[0];
+  ok((navBlock.match(/<svg/g) || []).length >= 4, 'タブバー: 4タブすべてにアイコン（inline SVG）がある');
+  ok(['キュー', 'ドリル', '履歴', '設定'].every(l => navBlock.includes(`<span>${l}</span>`)), 'タブバー: 短いラベル（キュー/ドリル/履歴/設定）が付いている');
+  ok(!navBlock.includes('履歴・再会待ち'), 'タブバー: 長い旧ラベル（履歴・再会待ち）は使っていない');
+  ok(!navBlock.includes('data-tab="pattern"'), 'タブバー: 学習パターンのタブは無い（導線はキュー画面のインフォアイコンへ移動）');
+
+  /* --- ピンチズーム抑止 --- */
+  ok(html.includes('maximum-scale=1') && html.includes('user-scalable=no'), 'ピンチズーム抑止: viewport meta に maximum-scale=1 / user-scalable=no がある');
+  ok(html.includes("addEventListener('gesturestart'") && html.includes("addEventListener('gesturechange'"), 'ピンチズーム抑止: gesturestart/gesturechange の preventDefault が登録されている');
+  ok(html.includes('touch-action:manipulation') || html.includes('touch-action: manipulation'), 'ピンチズーム抑止: touch-action: manipulation が指定されている');
+
+  /* --- 学習パターン: キュー画面のインフォアイコンから開く --- */
+  ok(viewHtml().includes('data-action="open-pattern"'), 'パターン導線: キュー画面にインフォアイコンがある');
+  await fireClick(listeners, 'open-pattern');
+  ok(viewHtml().includes('学習パターン') && viewHtml().includes('時間ではなく訂正の回数を数える'), 'パターン導線: 学習パターン画面が開き、内容が従来通り出る');
+  await fireClick(listeners, 'close-pattern');
+  ok(viewHtml().includes('今日のキュー'), 'パターン導線: キューへ戻れる');
+
   /* --- ラダー計算サンプル --- */
   const C = ELA.Core, T = '2026-12-01';
   const eq = (got, exp, msg) => ok(JSON.stringify(got) === JSON.stringify(exp), `ラダー: ${msg} → ${JSON.stringify(got)}`);
@@ -141,15 +160,19 @@ async function vmChecks() {
 
   /* --- 学習フロー: ステップを進めて評価まで --- */
   const seg = data.segments.find(s => s.date === '2026-12-01' && s.hasTranscript);
+  // フル字幕化で先頭文は訳なし（ja: null）の字幕文になりうる。訳の開示確認は
+  // 「訳のある最初の文」を対象にする。
+  const jaIdx = seg.sentences.findIndex(x => x.ja);
+  const jaSent = seg.sentences[jaIdx];
   await fireClick(listeners, 'open-seg', seg.id);
   await sleep(120);
   const body = () => els.get('study-body').innerHTML;
-  ok(body().includes('字幕なしで聞いてください') && !body().includes(seg.sentences[0].ja), 'ステップ1: 訳が一切出ていない（先見できない）');
+  ok(body().includes('字幕なしで聞いてください') && !body().includes(jaSent.ja), 'ステップ1: 訳が一切出ていない（先見できない）');
   await fireClick(listeners, 'step-next');
   // 英文中の ' はHTMLエスケープされるため、最初の ' より前の断片で照合する
   ok(body().includes('タップで訳・語注を開く') && body().includes(seg.sentences[0].en.split("'")[0]), 'ステップ2: 英語のみ表示で訳はタップ開示');
-  await fireClick(listeners, 'sent-reveal', '0');
-  ok(body().includes(seg.sentences[0].ja.split('。')[0]), 'ステップ2: タップした文の訳が開く');
+  await fireClick(listeners, 'sent-reveal', String(jaIdx));
+  ok(body().includes(jaSent.ja.split('。')[0]), 'ステップ2: タップした文の訳が開く');
   await fireClick(listeners, 'step-next');
   ok(body().includes('字幕なしで通して'), 'ステップ3: 聞き直しに進む');
   await fireClick(listeners, 'step-next');
@@ -174,6 +197,25 @@ async function vmChecks() {
   ok(last.improved === true && last.correctedChunks === 1, '再会で改善+落とした塊を拾えた → 訂正として記録される');
   ok(ELA.Core.correctionsTotal(st) === 2, '訂正カウント = 改善1 + 塊の訂正1 = 2');
   ok(st.seg[seg.id].rung === 2 && st.seg[seg.id].nextDue === C.addDays(today, 7), '再会+拾えた → ラダーが上がり7日後');
+
+  /* --- 過去の配信ビュー: ページングと学習フローへの接続 --- */
+  await fireClick(listeners, 'past-open');
+  const countRows = () => (viewHtml().match(/data-action="open-seg"/g) || []).length;
+  ok(viewHtml().includes('過去の配信') && viewHtml().includes('1 / '), '過去ビュー: 専用ビューが開いてページ位置が出る');
+  ok(countRows() === 20, `過去ビュー: 1ページ目の描画は20件に限られる（実際 ${countRows()} 件）`);
+  const page1Html = viewHtml();
+  await fireClick(listeners, 'past-next');
+  ok(viewHtml().includes('2 / ') && countRows() === 20 && viewHtml() !== page1Html, '過去ビュー: 次ページへ進み、描画はページ分のみで内容が変わる');
+  await fireClick(listeners, 'past-prev');
+  ok(viewHtml().includes('1 / '), '過去ビュー: 前ページへ戻れる');
+  const firstPast = [...data.segments].sort((a, b) => b.date.localeCompare(a.date) || a.startSec - b.startSec)[0];
+  await fireClick(listeners, 'open-seg', firstPast.id);
+  await sleep(120);
+  ok(body().includes('字幕なしで聞いてください'), '過去ビュー: 区間を選ぶと通常の学習フロー（ステップ1）に入る');
+  await fireClick(listeners, 'study-close');
+  ok(viewHtml().includes('過去の配信'), '過去ビュー: 学習を閉じると過去ビューに戻る');
+  await fireClick(listeners, 'past-close');
+  ok(viewHtml().includes('今日のキュー'), '過去ビュー: 閉じると今日のキューに戻る');
 
   /* --- ドリル: 1問進む --- */
   await fireTab(listeners, 'drill');
