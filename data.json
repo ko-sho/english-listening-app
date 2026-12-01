@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T10:33:24.492Z",
+ "generatedAt": "2026-12-01T11:07:16.894Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳・語注は対訳md由来の文だけに付き、それ以外の文は ja: null。",
@@ -6413,13 +6413,13 @@
     {
      "tSec": 0,
      "en": "Will it kill is legal again after the midterms? What like woke 3.0 is back? Is that how it works?",
-     "ja": null,
+     "ja": "中間選挙が終わったらまた合法になるの？ woke 3.0が戻ってきた、みたいな？ そういう仕組み？",
      "notes": []
     },
     {
      "tSec": 6,
      "en": "They're like, wait a minute. That we could all get into this. Okay. [music] I got to get our finest outerwear on.",
-     "ja": null,
+     "ja": "みんな「ちょっと待て、これは全員ハマれるやつだ」って感じ。よし。[音楽] 一張羅のアウターを着なきゃ。",
      "notes": []
     },
     {
@@ -6454,7 +6454,7 @@
     {
      "tSec": 27,
      "en": "going to perish or not and you bet channel point. Let the record show that all of the channel points involved in this are between you and the other chatters. Okay, don't bring me into this. I'm not handling any currency or",
-     "ja": null,
+     "ja": "死ぬか生きるかにチャンネルポイントを賭けるんだ。はっきり言っておくけど、この賭けのポイントは全部、君と他のチャッター同士の話だからね。俺を巻き込まないで。俺は通貨なんて扱ってないし、",
      "notes": []
     },
     {
@@ -6477,7 +6477,7 @@
     {
      "tSec": 40,
      "en": "anything like that. Don't give me implicated in anything you're doing.",
-     "ja": null,
+     "ja": "そういうの一切なし。君らのやってることに俺を共犯にしないでくれ。",
      "notes": []
     },
     {
@@ -6501,13 +6501,13 @@
     {
      "tSec": 54,
      "en": "Whoops. You know the deal. You know it makes sense what game was first. You guys get the gist of this. It's time.",
-     "ja": null,
+     "ja": "おっと。お約束だね。どのゲームが最初かは分かるでしょ。要領は掴めたはず。さあ、行くよ。",
      "notes": []
     },
     {
      "tSec": 60,
      "en": ">> She's going to work on it. She's got two bars on the three in the corner.",
-     "ja": null,
+     "ja": "彼女が攻めていく。画面端でゲージは2本、相手は3本。",
      "notes": []
     },
     {
@@ -6519,19 +6519,19 @@
     {
      "tSec": 64,
      "en": ">> You don't even know which character got the hit yet, bro.",
-     "ja": null,
+     "ja": "どのキャラが当てたか、まだ分かってないだろ。",
      "notes": []
     },
     {
      "tSec": 66,
      "en": ">> It's miss >> Alrighty then chat room. You know the vibe. This character has been on the show many times. This character has got a lot of meter. It's a jab starter. At this point, I feel like you've probably",
-     "ja": null,
+     "ja": "ミスった。よし、チャットのみんな、ノリは分かるでしょ。このキャラはこの番組に何度も出てる。ゲージもたっぷりある。小パン始動だ。この時点で思うんだけど、君らは多分…",
      "notes": []
     },
     {
      "tSec": 79,
      "en": "seen more KOF on this show than anywhere else. It really feels like this game is always good when it's at like big international events and less and less events are running it for some reason, but every time they do, it's a banger",
-     "ja": null,
+     "ja": "…この番組ほどKOFを見てる場所は他にないんじゃないか。このゲームは大きな国際大会だと本当に面白くて、なぜか開催する大会は減ってるけど、やるたびに神試合になるんだ。",
      "notes": []
     },
     {
@@ -6549,7 +6549,7 @@
     {
      "tSec": 89,
      "en": "game. God damn, it seems right out of the gate. It's a lot of yes, which if there's a character in the game that kills people, it's definitely this one, but it's going to end on not 6-7 I think. 61% of the vote is in on yes. 39%",
-     "ja": null,
+     "ja": "神ゲーだよ。いきなり「yes」が大量に来てる。このゲームで人を殺せるキャラがいるとしたら間違いなくこのキャラ。でも決着は6-7にはならないと思う。投票はyesが61%、39%は…",
      "notes": []
     },
     {
@@ -6567,31 +6567,31 @@
     {
      "tSec": 106,
      "en": "A little jab starter, nice and simple, so pedestrian. You know what I mean?",
-     "ja": null,
+     "ja": "小パン始動、きれいでシンプル、実に平凡。分かる？",
      "notes": []
     },
     {
      "tSec": 110,
      "en": "Just a little jab starter, hit confirm, spend the punish.",
-     "ja": null,
+     "ja": "小パン始動からヒット確認、パニッシュにゲージを使う。",
      "notes": []
     },
     {
      "tSec": 114,
      "en": ">> He's going to go all the way in.",
-     "ja": null,
+     "ja": "全部入れにいく。",
      "notes": []
     },
     {
      "tSec": 116,
      "en": ">> A lot of meter.",
-     "ja": null,
+     "ja": "ゲージたっぷり。",
      "notes": []
     },
     {
      "tSec": 118,
      "en": "Looped.",
-     "ja": null,
+     "ja": "ループした。",
      "notes": []
     },
     {
@@ -6609,7 +6609,7 @@
     {
      "tSec": 119,
      "en": ">> Oh my god. Don't talk >> Can't say nothing.",
-     "ja": null,
+     "ja": "やばい。言うなって。何も言えない。",
      "notes": []
     }
    ],
@@ -6855,13 +6855,13 @@
     {
      "tSec": 2806,
      "en": "life and they will give you love like you have never experienced before. Back to the episode. Favorite track released so far this year. One song.",
-     "ja": null,
+     "ja": "人生で、味わったことのないような愛をくれるよ。さて番組に戻ろう。今年ここまで出た中で一番好きな曲。1曲だけ。",
      "notes": []
     },
     {
      "tSec": 2815,
      "en": ">> One song.",
-     "ja": null,
+     "ja": "1曲だけね。",
      "notes": []
     },
     {
@@ -6879,7 +6879,7 @@
     {
      "tSec": 2826,
      "en": ">> Yeah, you did send me that and that was beautiful stuff. I actually thought you were going to say Storm Keep. No, I do love Stormkeep, >> which you also sent me.",
-     "ja": null,
+     "ja": "うん、送ってくれたよね、あれは素晴らしかった。正直、Stormkeepって言うかと思った。いや、Stormkeepも大好きだよ。それも送ってくれたやつだし。",
      "notes": []
     },
     {
@@ -6897,7 +6897,7 @@
     {
      "tSec": 2834,
      "en": ">> It's like a beautiful 70s Prague song with this female singer absolutely wailing on this thing. And the like rift refrain that happens over and over again and builds every time is so just tickles",
-     "ja": null,
+     "ja": "70年代プラハの美しい曲みたいで、女性シンガーが全力で歌い上げてるんだ。繰り返されるリフのリフレインがどんどん積み上がっていくのが、もう本当に…",
      "notes": []
     },
     {
@@ -6915,7 +6915,7 @@
     {
      "tSec": 2847,
      "en": "such a specific part of my brain that if I'm in the car, that's the first thing on of late. Not only not just because it's at the top of my Apple Music and it happens to be right there, but something about this song, man, is just",
-     "ja": null,
+     "ja": "脳の特定の部分をくすぐるんだ。車に乗ったら最近はまずこれ。Apple Musicの一番上にあって目につくから、ってだけじゃなくて、この曲の何かが本当に…",
      "notes": []
     },
     {
@@ -6973,7 +6973,7 @@
     {
      "tSec": 2886,
      "en": ">> Yeah.",
-     "ja": null,
+     "ja": "うん。",
      "notes": []
     },
     {
@@ -6985,7 +6985,7 @@
     {
      "tSec": 2894,
      "en": ">> I'll dive in. I'm going to dive in.",
-     "ja": null,
+     "ja": "じゃあ俺も飛び込むよ。本気で聴きにいく。",
      "notes": []
     },
     {
@@ -6997,49 +6997,49 @@
     {
      "tSec": 2898,
      "en": "[clears throat] >> I'm a king for a day.",
-     "ja": null,
+     "ja": "[咳払い] 俺は『King for a Day』派だね。",
      "notes": []
     },
     {
      "tSec": 2902,
      "en": ">> That makes sense.",
-     "ja": null,
+     "ja": "なるほどね。",
      "notes": []
     },
     {
      "tSec": 2904,
      "en": ">> And um penis.",
-     "ja": null,
+     "ja": "で、あの、ペニスだ。",
      "notes": []
     },
     {
      "tSec": 2905,
      "en": ">> That's very penis.",
-     "ja": null,
+     "ja": "すごくペニスだ。",
      "notes": []
     },
     {
      "tSec": 2906,
      "en": ">> Yeah.",
-     "ja": null,
+     "ja": "うん。",
      "notes": []
     },
     {
      "tSec": 2907,
      "en": ">> Sans's keyboard, you know. And I think and and the real thing.",
-     "ja": null,
+     "ja": "Sansのキーボードとかさ。で、本物ってそういうことだと思う。",
      "notes": []
     },
     {
      "tSec": 2912,
      "en": ">> Yeah, that makes sense. You don't [ __ ] dude. That's not That just means your your time with Angel Dust is coming because that's the one.",
-     "ja": null,
+     "ja": "分かるよ。いや違う、それはつまり君にも『Angel Dust』の時期が来るってことだよ。あれが本命だから。",
      "notes": []
     },
     {
      "tSec": 2920,
      "en": ">> Yeah, I think maybe I listen. I think to get real penisy, by the time Angel Dust came out, I was on to Bungle. I was I was on my penis arc. Th >> It's time to dive in because I I think",
-     "ja": null,
+     "ja": "うん、多分俺は聴いてたと思う。本気で「ペニス」になる頃には、『Angel Dust』が出た頃にはもうBungleに移ってた。俺のペニス期はね。さあ、飛び込む時間だ。俺が思うに…",
      "notes": []
     },
     {
