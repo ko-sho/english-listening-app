@@ -201,11 +201,11 @@ node tools/smoke-test.mjs   # ローカルサーブ確認 + VM上でアプリを
 - データ: 区間97件（対訳md由来40件＝文あり35＋原mdで対訳なし明記5、配信履歴のみ57）、文351件、語注446件、単語170件、おまけ9件。
 - 進捗保存は IndexedDB＋navigator.storage.persist() リクエスト実装済み。
 - GitHub 同期（progress.json、メモリ内トークン＋フォーム認証）実装済み。ただし同期先リポジトリ `{username}/english-listening-app-data` は作成中であり、実トークンでの疎通は未検証。
-- 公開リポジトリと Pages は用意済み（サイトは README のみ表示の状態）。
+- 公開リポジトリと Pages は用意済み。2026-12-01 に GitHub API 経由で単位コミット（index.html / data.json / tools/ / AGENTS.md・MANIFEST.md / README の5コミット）し、Pages への反映を確認済み（サイト・data.json とも 200、タイトル「英語リスニング学習」）。
+- 同期先 Private リポジトリ `ko-sho/english-listening-app-data` は作成済み。
 
 残タスク:
-- [ ] このフォルダの内容を `ko-sho/english-listening-app` の main へ push して公開する（このVMには git 認証情報がないため未実施）。
 - [ ] デプロイ後、iPhone Safari 実機で YouTube 再生（区間ループ・文タップ seek・速度）を1区間確認する。
-- [ ] 同期先 Private リポジトリを作成し、fine-grained PAT（Contents: Read and write）で pull/push を実地確認する。
+- [ ] 同期用 fine-grained PAT（対象: english-listening-app-data、Contents: Read and write）で pull/push を実地確認する。
 - [ ] 日次更新の運用開始（§5）。当面は手動実行。
 - [ ] （任意）Space 版のアプリ内取り込みジョブ・Space 自体の扱いは別途判断（本プロジェクトの対象外）。
