@@ -72,7 +72,28 @@ for (const f of files) {
 const fromBilingual = data.segments.filter(s => s.source === 'bilingual');
 ok(fromBilingual.length === srcSections, `対訳md由来の区間数 = セクション数 (${fromBilingual.length} / ${srcSections})`);
 const jaSents = data.segments.reduce((n, s) => n + s.sentences.filter(x => x.ja).length, 0);
-ok(jaSents === srcSentences, `訳つき文数 = 対訳mdの文ブロック数 (${jaSents} / ${srcSentences})（字幕マージで訳が1件も失われていないこと）`);
+// ja-extra.json（配信履歴のみ由来の区間などの追加訳）も訳の供給元。訳つき文数 = 対訳mdの文ブロック数 + ja-extra適用数。
+let jaExtra = {};
+try { jaExtra = JSON.parse(readFileSync(join(ROOT, 'tools', 'ja-extra.json'), 'utf8')); } catch { jaExtra = {}; }
+const jaExtraTotal = Object.values(jaExtra).reduce((n, a) => n + (Array.isArray(a) ? a.length : 0), 0);
+ok(jaSents === srcSentences + jaExtraTotal, `訳つき文数 = 対訳mdの文ブロック数 + ja-extra (${jaSents} / ${srcSentences} + ${jaExtraTotal})（字幕マージで訳が1件も失われていないこと）`);
+// ja-extra の各エントリが data.json の文に正しく付いていること
+const segById = new Map(data.segments.map(s => [s.id, s]));
+let jaExtraBad = 0;
+for (const [segId, entries] of Object.entries(jaExtra)) {
+  const seg = segById.get(segId);
+  if (!seg) { jaExtraBad += entries.length; continue; }
+  for (const e of entries) {
+    const hit = seg.sentences.find(x => x.tSec === e.tSec && x.ja === e.ja);
+    if (!hit) jaExtraBad++;
+  }
+}
+ok(jaExtraBad === 0, `ja-extra の全エントリが data.json の文に付いている（不一致 ${jaExtraBad} 件 / 全 ${jaExtraTotal} 件）`);
+// フル字幕区間は全文化訳つき（ja: null の文が残っていないこと）
+const fullSegs = data.segments.filter(s => s.fullSubtitles);
+const fullUntranslated = fullSegs.filter(s => s.sentences.some(x => x.ja === null));
+const fullNullSents = fullSegs.reduce((n, s) => n + s.sentences.filter(x => x.ja === null).length, 0);
+ok(fullUntranslated.length === 0, `フル字幕区間は全文化訳つき（訳なし文あり ${fullUntranslated.length} 区間・${fullNullSents} 文）`);
 const nNotes = data.segments.reduce((n, s) => n + s.sentences.reduce((a, x) => a + x.notes.length, 0), 0);
 ok(nNotes === srcNotes, `語注数 = 対訳mdの語注数 (${nNotes} / ${srcNotes})`);
 

@@ -349,6 +349,35 @@ function flagSuspects(seg) {
   }
 }
 
+// 配信履歴のみ由来の区間などの追加訳: tools/ja-extra.json の {segmentId: [{tSec, en?, ja}]}
+// を、字幕マージ後の文に tSec（同秒の文が複数ある場合は en も）で照合して適用する。
+// 対訳mdに由来しない区間の訳はここが供給元。build-data の再実行で消えない。
+// 既に訳のある文は上書きしない（対訳md由来の訳を壊さない）。
+const JA_EXTRA_PATH = join(HERE, 'ja-extra.json');
+let jaExtra = {};
+try { jaExtra = JSON.parse(readFileSync(JA_EXTRA_PATH, 'utf8')); } catch { jaExtra = {}; }
+let jaExtraApplied = 0, jaExtraMissed = 0;
+function applyJaExtra(segments) {
+  for (const s of segments) {
+    const entries = jaExtra[s.id];
+    if (!entries || !entries.length) continue;
+    for (const e of entries) {
+      if (!e.ja) { jaExtraMissed++; continue; }
+      const cands = s.sentences.filter(x => x.tSec === e.tSec && x.ja === null);
+      let target = null;
+      if (cands.length === 1) target = cands[0];
+      else if (cands.length > 1 && e.en) target = cands.find(x => x.en === e.en) || null;
+      else if (cands.length === 0 && e.en) {
+        // tSec がずれている場合の救済: 同文面の訳なし文が1件だけならそれに付ける
+        const byEn = s.sentences.filter(x => x.en === e.en && x.ja === null);
+        if (byEn.length === 1) target = byEn[0];
+      }
+      if (target) { target.ja = e.ja; jaExtraApplied++; }
+      else jaExtraMissed++;
+    }
+  }
+}
+
 function mergeCaptionsInto(seg) {
   seg.captionTrack = null;
   seg.fullSubtitles = false;
@@ -382,13 +411,14 @@ const del = parseDelivered(coveredDates);
 segments = segments.concat(del.segments);
 segments.sort((a, b) => a.date.localeCompare(b.date) || a.startSec - b.startSec);
 for (const s of segments) mergeCaptionsInto(s);
+applyJaExtra(segments);
 const vocab = parseVocab();
 
 const out = {
   generatedAt: new Date().toISOString(),
   generator: 'tools/build-data.mjs',
   notes: [
-    '字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳・語注は対訳md由来の文だけに付き、それ以外の文は ja: null。',
+    '字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。',
     '字幕のない区間は従来通り対訳mdの抜粋のみ。文の時刻は字幕イベント先頭（概略）。',
     '対訳mdのない日の区間は配信履歴から補完。字幕もない場合は文は空（対訳なし）。時刻・長さは概算。',
   ],
@@ -413,6 +443,8 @@ console.log(JSON.stringify({
     none: segments.filter(s => !s.captionTrack).length,
   },
   sentences: nSent, sentencesWithJa: nJa, notes: nNotes,
+  jaExtraEntries: Object.values(jaExtra).reduce((n, a) => n + a.length, 0),
+  jaExtraApplied, jaExtraMissed,
   bonuses: del.bonuses.length,
   vocab: vocab.length,
   vocabWithVideo: vocab.filter(v => v.sourceVideoId).length,

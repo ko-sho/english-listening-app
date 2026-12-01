@@ -1,0 +1,4581 @@
+{
+ "2026-10-31-O7KeLYuL8pM-62": [
+  {
+   "tSec": 68,
+   "en": "to be match ups where she is very strong. So far there are some match ups that seem brutal. I think Bison versus Ingrid looks hard. I think Ken looks like it might be hard. I think Cammy looks like it could be a little",
+   "ja": "彼女がとても強い相性になるケースがありそう。今のところエグそうな相性もいくつかある。バイソン対イングリッドはキツそう。ケンもキツそう。キャミィもちょっと"
+  },
+  {
+   "tSec": 77,
+   "en": "annoying. I think Bison is like really bad. I think Sagat looks like it could be bad too. Her fireballs don't interact very well against Terry either. But then there are match ups where like she just puts out the fireball or she gets on the",
+   "ja": "やっかいそう。バイソンはほんとに悪い。サガットも悪そう。彼女の弾はテリー相手にもあんまり噛み合わない。でも、弾を出したり画面に乗ったりする相性だと、相手はかなり"
+  },
+  {
+   "tSec": 88,
+   "en": "screen and it's pretty hard for them to like And her damage output and snowball potential is so hot. She seems quite good against most standard characters. I think she'll end up being like a pretty strong character. My question is is the",
+   "ja": "きつくなる。火力とスノーボール性能がすごく高い。ほとんどのスタンダードなキャラにはかなり強いと思う。最終的にはかなり強いキャラになりそう。問題は、彼女が苦手になる相性が、"
+  },
+  {
+   "tSec": 100,
+   "en": "match ups that she ends up being bad in, are they bad and are they bad enough for her not to be viable in tournament?",
+   "ja": "どれだけ悪いか、そして大会で通用しなくなるほど悪いかどうかだね。"
+  },
+  {
+   "tSec": 106,
+   "en": "Because if you get beat up by like Bison and Sagat, that could be tough because they're so popular and so good. The other thing about her is she's not as difficult as I expected. She's actually pretty straightforward. Being correct",
+   "ja": "だってバイソンやサガットにボコられたらキツいよ、人気も実力もあるキャラだし。あと彼女は思ってたより難しくない。実はかなり素直。正確に"
+  },
+  {
+   "tSec": 118,
+   "en": "with your conversions about how many stocks you have looks like it's going to take expertise. And her level two, you don't have to do complicated stuff. I also think her level two is maybe worse on block than JP's and some of the other",
+   "ja": "ストック数を意識したコンバージョンができるかどうかが上達のポイントになりそう。レベル2は複雑なことをしなくていい。あとレベル2はガードされたとき、JPや他のキャラのより弱いかも。"
+  },
+  {
+   "tSec": 131,
+   "en": "ones. There's like the initial mix-up is very scary and then it gets a little weaker, but I do think the drive gauge damage is very high on it and I do think the reward for just hit confirming into a regular is very good. But yeah, I",
+   "ja": "とかね。最初の択はすごく怖くて、その後は少し弱くなるんだけど、ドライブゲージへのダメージはすごく大きいと思うし、ヒット確認から通常技につなげるだけのリターンもすごくいいと思う。でもまあ、"
+  },
+  {
+   "tSec": 142,
+   "en": "think the character is strong, interesting, and has valid weaknesses so far. Her normals are pretty great. Like her stand medium kick into this pretty good. Her crouch heavy is a safe on block heavy that on drive rush into this",
+   "ja": "今のところキャラは強いし面白いし、ちゃんと弱点もあると思う。通常技はかなり優秀。立ち中キックからこれにつながるのがいい。しゃがみ大はガードされても安全な大技で、ドライブラッシュからこれにつなげると"
+  },
+  {
+   "tSec": 155,
+   "en": "is a true string. And her stand heavy kick is just really belligerent. You can just like throw this out and if it's close enough for a light to combo, you can do this and then on counter hit she gets this. Her stand heavy punches",
+   "ja": "真の連携になる。立ち大キックはとにかく攻撃的。とりあえず振っておいて、弱でコンボになる距離ならこれがつながって、カウンターヒットだとこれが入る。立ち大パンチも"
+  },
+  {
+   "tSec": 168,
+   "en": "belligerent. This move is really good.",
+   "ja": "攻撃的。この技はほんとに強い。"
+  },
+  {
+   "tSec": 170,
+   "en": "Her problem is that her lights are a little stubby. Her main game plan is to have one or two stocks, which you get by doing corsicle back punch, right? This is her heavy beam by itself. This is the EX version.",
+   "ja": "問題は弱がちょっと短いこと。メインのゲームプランはストックを1〜2個持つことで、ストックはコーシクル・バックパンチで取れるよね？これが単体のヘビービーム。これがEX版。"
+  }
+ ],
+ "2026-11-01-r5lyhtdxPJc-0": [
+  {
+   "tSec": 1,
+   "en": "[music] >> All right, today I'm going to try to do my best to help you guys beat Arjun.",
+   "ja": "（音楽） さて、今日はみんながアルジュンに勝てるよう、できる限り手伝っていくよ。"
+  },
+  {
+   "tSec": 9,
+   "en": "Now, this might be the single most requested counter play guide I have ever received for any character in Street Fighter history and it makes sense because I think Arjun might have the most knowledge checks of any character",
+   "ja": "さて、これはストリートファイター史上、どのキャラについても今までで一番リクエストの多かった対策ガイドかもしれない。アルジュンはどのキャラよりも知識チェックが多いと思うから、納得だね"
+  },
+  {
+   "tSec": 22,
+   "en": "in Street Fighter 6. Usually it takes me a couple weeks to put my notes together for these counter guides, but this one seemed like an emergency with the way people are talking about Arjun. So, if you find these tips helpful, please",
+   "ja": "ストリートファイター6でね。こういう対策ガイドは普通、メモをまとめるのに数週間かかるんだけど、今回はみんなのアルジュンについての話しぶりからして緊急事態みたいだった。だから、もしこのコツが役に立ったら、ぜひ"
+  },
+  {
+   "tSec": 34,
+   "en": "consider hitting that subscribe button.",
+   "ja": "チャンネル登録ボタンを押すことを検討してみて。"
+  },
+  {
+   "tSec": 35,
+   "en": "It helps me out a lot and let's get on with the video. So, most of what I'm going to talk about today is definitely going to be focused on Arjun's special moves, but we're going to go over a couple of normals first to get everyone",
+   "ja": "すごく助かるよ。じゃあ本編に入ろう。今日話すことのほとんどは間違いなくアルジュンの必殺技が中心になるけど、まずみんなに"
+  },
+  {
+   "tSec": 45,
+   "en": "up to speed. The only normal Arjun has which is plus on block by default is his stand jab.",
+   "ja": "基本を押さえてもらうために、通常技をいくつか先に見ていくよ。アルジュンの通常技で、デフォルトでガードさせて有利なのは立ち弱パンチだけだよ。"
+  },
+  {
+   "tSec": 52,
+   "en": "So, this thing is plus one on block.",
+   "ja": "つまり、これはガードさせて+1フレームなんだ。"
+  },
+  {
+   "tSec": 54,
+   "en": "Other than this, he has no other plus on block normals.",
+   "ja": "これ以外に、ガードさせて有利な通常技は他にないよ。"
+  },
+  {
+   "tSec": 58,
+   "en": "Um and in terms of like poking this character in the mid-range, like if you want to play footsies with him, I think one of one of Arjun's like small weaknesses is that he only really has like two good buttons to worry about in",
+   "ja": "それで、中距離でこのキャラを牽制するって意味では、もし彼と地上戦をやりたいなら、アルジュンの小さな弱点のひとつは、中距離で気にしなきゃいけない良いボタンが実質2つしかないことだと思うんだ"
+  },
+  {
+   "tSec": 70,
+   "en": "the mid-range. So, like stand medium punch is good.",
+   "ja": "中距離ではね。だから、立ち中パンチは良い技だよ。"
+  },
+  {
+   "tSec": 75,
+   "en": "And uh crouch heavy kick is good cuz this thing is special cancelable, but basically like Arjun's optimal poking range is like here and if you stand a little bit further away about here, it's difficult for him to get anything",
+   "ja": "それと、しゃがみ大キックも良いよ。必殺技にキャンセルできるからね。でも基本的に、アルジュンの最適な牽制の間合いはこのへんで、もしもう少し離れてこのあたりに立つと、彼が何かを始めるのは難しくなるんだ"
+  },
+  {
+   "tSec": 87,
+   "en": "started cuz he can't really threaten you from like this distance. So, if you want to like position yourself outside of Arjun's threatening ranges, I would say like this is kind of the distance you want to be at",
+   "ja": "この距離からだと、彼は君を脅かすことができないからね。だから、アルジュンの脅威になる間合いの外に位置取りたいなら、このくらいの距離にいるのがいいと思うよ"
+  },
+  {
+   "tSec": 97,
+   "en": "cuz most of this stuff will whiff. Um and the last thing I just want to mention in terms of normals because this is another knowledge check that's been getting some people is this.",
+   "ja": "だって、このあたりの技はほとんど空振りするからね。それと、通常技について最後にもうひとつだけ言っておきたいことがあって、これは人を引っかけているもうひとつの知識チェックなんだ。これだよ。"
+  },
+  {
+   "tSec": 105,
+   "en": "So, this is heavy punch heavy punch target combo. I've seen a lot of people just flailing this thing. Now, this target combo is actually minus 11 if he goes to the second hit. So, like that. The reason that I bring up",
+   "ja": "これは大パンチ、大パンチのターゲットコンボだよ。みんながこれをただ振り回しているのをたくさん見てきた。このターゲットコンボは、2段目まで出すと実は-11フレームなんだ。こんな感じでね。これを持ち出す理由は"
+  },
+  {
+   "tSec": 119,
+   "en": "this target combo as well is one other thing to mention is this target combo in",
+   "ja": "このターゲットコンボについて、もうひとつ言っておきたいことがあるんだ。このターゲットコンボは"
+  }
+ ],
+ "2026-11-02-7gWuL_RkxCw-741": [
+  {
+   "tSec": 737,
+   "en": "ask about physical media in general, given how connected they seem to be to it.",
+   "ja": "フィジカルメディア全般について、彼らがそれとどれほど深く結びついているかを考えると、聞いてみたいんです。"
+  },
+  {
+   "tSec": 742,
+   "en": ">> Physical media, the new platforms and maybe even future platforms, we don't know [music] if they will support the physical media. We're going to do our best as long as it allows us technically",
+   "ja": "フィジカルメディアや、新しいプラットフォーム、さらには将来のプラットフォームがフィジカルメディアに対応するかどうかは分かりません（音楽）。技術的に許す限り、私たちは最善を尽くします"
+  },
+  {
+   "tSec": 756,
+   "en": "to preserve the physical media [music] because the archive today exists because of physical media, and we want the archive to continue existing for 10, 20, 30 years in the future. And without physical",
+   "ja": "フィジカルメディアを守るために（音楽）。今のアーカイブがあるのはフィジカルメディアのおかげですし、これから10年、20年、30年とアーカイブが存続し続けてほしいんです。フィジカルメディアがなければ"
+  },
+  {
+   "tSec": 772,
+   "en": "media, [music] what would happen? So, that's what we want to do and bring the old to the new and also the new game and still release it as a physi- as physical as well because that's the only way to preserve it. Not",
+   "ja": "どうなってしまうでしょう？（音楽）だからこそ私たちがやりたいのは、古いものを新しいものへとつなぐこと、そして新しいゲームもフィジカルでもリリースすることです。それが保存する唯一の方法だからです。アーカイブのためだけではなく"
+  },
+  {
+   "tSec": 787,
+   "en": "just for the archive, but for consumers, for the fans, for collectors. Of course, there is a difference having a massive digital library on your Steam or elsewhere. Compare that to these",
+   "ja": "消費者、ファン、コレクターのためにも。もちろん、Steamなどに巨大なデジタルライブラリを持つのとでは違いますよね。これらの棚と比べてみてください"
+  },
+  {
+   "tSec": 802,
+   "en": "shelves, right?",
+   "ja": "棚ですよね？"
+  },
+  {
+   "tSec": 804,
+   "en": "So, it's it's a completely different experience to have that feeling that >> [music] >> in 20 years time you can still play the same game on your console as long as it doesn't require internet connection.",
+   "ja": "だから、20年後もインターネット接続さえ不要なら、同じゲームを自分のコンソールでまだ遊べるという感覚は（音楽）、まったく別次元の体験なんです。"
+  },
+  {
+   "tSec": 818,
+   "en": "So yeah, that [music] that's the goal to keep the physical media alive and continue [music] as long as it's possible.",
+   "ja": "そう、それがフィジカルメディアを生かし続け、可能な限り続けていくという目標なんです（音楽）。"
+  }
+ ],
+ "2026-11-02-Uh4Cjcfg4Sc-376": [
+  {
+   "tSec": 372,
+   "en": "they could have been done better or not in the movie at all. All right.",
+   "ja": "もっと上手くやれたはずだし、そもそも映画に入れる必要すらなかった。さて。"
+  },
+  {
+   "tSec": 377,
+   "en": ">> Uh so, why why don't we cover the basic general plot and then I do want to talk about the individual characters cuz I think that's going to be a big part of it if it's how if you're a fan of Street",
+   "ja": "えーっと、じゃあまず基本的なあらすじを押さえて、それから個々のキャラクターについて話したいんだ。だって、ストリートファイターのファンなら、そこが大きなポイントになるはずだから"
+  },
+  {
+   "tSec": 385,
+   "en": "Fighter, you're going to be looking at the characterization of the the actual game characters in the movie. But, like the basic plot beat, it is the Street Fighter 2 plot, right? Like as much as you can pull from the individual",
+   "ja": "映画の中でのゲームキャラの描かれ方をチェックすることになるよね。でも基本的な筋書きとしては、ストリートファイター2のストーリーだよね？　ストリートファイター2の個々の"
+  },
+  {
+   "tSec": 397,
+   "en": "character stories of Street Fighter 2 and uh the opening it it it continues from Street Fighter 1. And the best part of the movie for myself, I think and a lot of people, is the anime segments that they used to bridge the gaps for",
+   "ja": "キャラクターストーリーから引っ張れる限りのものって感じで、オープニングはストリートファイター1の続きになってるんだ。そして俺的にも、多くの人にとっても、映画で一番よかったのは、回想シーンの"
+  },
+  {
+   "tSec": 408,
+   "en": "all the flashbacks, right? It opens with the anime scene covering the uh the Street Fighter 1 tournament where in the end Ryu defeats Sagat, which is the plot of Street Fighter 1 and and makes sense for Street Fighter 2. Uh the twist",
+   "ja": "つなぎに使われたアニメパートだよね？　オープニングはアニメシーンで、ストリートファイター1の大会を描いてて、最後にリュウがサガットを倒すっていうのがストリートファイター1の筋書きで、ストリートファイター2にもつながる。で、ひねりとしては"
+  },
+  {
+   "tSec": 421,
+   "en": "being, of course, like the motivating factor for Ryu, his character arc, is him battling uh the the Hado, right?",
+   "ja": "もちろん、リュウの動機になってるのは、彼のキャラクターアークとして、波動と戦うことだよね？"
+  },
+  {
+   "tSec": 428,
+   "en": "They they are incorporating the evil Ryu sort of Dark Hado inside of him and he incorporates that and how he defeats Sagat. So, I don't believe that was part of the original plot. I don't think that was a concept really in this when Street",
+   "ja": "いわゆる邪悪なリュウ、内なる暗黒波動みたいなものを取り込んでて、それを使ってサガットを倒す。だから、これは元の筋書きにはなかったと思う。ストリート"
+  },
+  {
+   "tSec": 440,
+   "en": "Fighter 1 released. So, you can see the flash of the red in his eyes when he defeats Sagat. And the anime sequence in the opening for the flashbacks for the Street Fighter 1 tournament, um the training arc with with Ken, and then, of",
+   "ja": "ファイター1が出た当時には、そういうコンセプトは本当になかったと思う。だからサガットを倒すときに彼の目に赤い閃光が見えるんだ。オープニングのアニメシーンは、ストリートファイター1の大会の回想と、ケンとの修行編で、もちろん"
+  },
+  {
+   "tSec": 453,
+   "en": "course, Akuma is showing up because whenever Ryu taps into the Dark Hado, it summons Akuma or or Akuma is sort of like the manifestation of the Dark Hado. And that's the they went with a bit more of a spiritual",
+   "ja": "豪鬼も出てくる。リュウが暗黒波動に触れるたびに豪鬼が現れる、というか豪鬼は暗黒波動の化身みたいなものだからね。そこはちょっとスピリチュアルな"
+  },
+  {
+   "tSec": 465,
+   "en": "representation. Akuma was Gouken's brother, but he doesn't exist in the physical realm unless there is like great conflict. So that's the idea of Akuma they went with. And yeah, I think the anime opening was kind of",
+   "ja": "描き方をしてた。豪鬼は豪拳の弟だったけど、大きな争いがない限り現実の世界には存在しない。そういう豪鬼の捉え方だった。で、やっぱりアニメのオープニングは"
+  },
+  {
+   "tSec": 479,
+   "en": "one of the best parts of the whole movie.",
+   "ja": "映画全体の中でも最高のパートの一つだったと思う。"
+  },
+  {
+   "tSec": 481,
+   "en": ">> The all the all the anime transitions during the movie, even when they were just showing like, you know, all like like a flashback or what I like actually happened cuz, you know, when they were showing what happened to Gouken or like",
+   "ja": "映画中のアニメへの切り替えは全部、回想を見せてるだけのときでも、豪拳に何が起きたかとかケンが何をしてたかとか修行してたところとか、俺はアニメパートが映画のカッコいい部分だったと思うんだけど"
+  },
+  {
+   "tSec": 493,
+   "en": "what Ken was doing or like them training. I think the anime parts was like the the cool part of the movie, but",
+   "ja": "ケンが何をしてたかとか、修行してるところとか。アニメパートは映画のカッコいい部分だったと思うんだけど"
+  }
+ ],
+ "2026-11-02-ZxlH_rzxTls-97": [
+  {
+   "tSec": 97,
+   "en": ">> So after leaving Black Flag in 1979, you pretty much immediately start The Circle Jerks. My story varies from Greg's story.",
+   "ja": "1979年にブラック・フラッグを脱退した後、君はほぼすぐにサークル・ジャークスを始めたわけだね。僕の話はグレッグの話とはちょっと違うんだ"
+  },
+  {
+   "tSec": 109,
+   "en": ">> Okay.",
+   "ja": "なるほど"
+  },
+  {
+   "tSec": 110,
+   "en": ">> My story was I was still living in the church after I'd quit Black Flag. Ron, who had quit Red Cross,",
+   "ja": "僕の話だと、ブラック・フラッグを辞めた後もまだ教会に住んでたんだ。で、レッド・クロスを辞めたロンがさ"
+  },
+  {
+   "tSec": 125,
+   "en": "was living in the basement >> and Red Cross rehearsed in the basement.",
+   "ja": "地下に住んでて、レッド・クロスは地下でリハーサルしてたんだ"
+  },
+  {
+   "tSec": 134,
+   "en": "They auditioned Lucky and didn't like Lucky cuz Lucky was >> just too >> Yeah, Lucky was Yeah, Lucky was just too",
+   "ja": "ラッキーをオーディションしたんだけど、気に入らなかったんだ。ラッキーがあまりにも……そう、ラッキーはあまりにも……"
+  },
+  {
+   "tSec": 149,
+   "en": "proficient. And you know the going from um Ron playing drums who's just your basic >> street rock >> straightforward.",
+   "ja": "上手すぎたんだよ。で、ほら、ロンがドラムを叩いてて、ロンは基本のストリートロックでシンプルな感じでさ"
+  },
+  {
+   "tSec": 161,
+   "en": "Keep a beat. Don't get too wild. Don't get too crazy. Yeah.",
+   "ja": "ビートをキープして、暴れすぎない、やりすぎない、みたいなね。そう"
+  },
+  {
+   "tSec": 166,
+   "en": ">> To auditioning Lucky was like two different worlds.",
+   "ja": "そこからラッキーのオーディションってなると、もう別世界だったんだ"
+  },
+  {
+   "tSec": 172,
+   "en": ">> He's like centuries ahead of his time.",
+   "ja": "彼は時代の何世紀も先を行ってたからね"
+  },
+  {
+   "tSec": 174,
+   "en": "And they um the brothers, the McDonald brothers didn't like Lucky. I see Greg and Lucky coming out of Ron's space because I'm sitting there. I I've got nothing to do. It's like a Saturday",
+   "ja": "で、マクドナルド兄弟はラッキーを気に入らなかったんだ。グレッグとラッキーがロンの部屋から出てくるのが見えたんだよ、僕はそこに座ってて。何もすることがなくて、土曜の午後みたいな感じでさ"
+  },
+  {
+   "tSec": 190,
+   "en": "afternoon. I'm just drinking beer and listening to them play with Lucky. and Lucky and Greg come out and they're both kind of like that was really cool but",
+   "ja": "午後。ただビールを飲みながら、彼らがラッキーと演奏するのを聴いてたんだ。で、ラッキーとグレッグが出てきて、二人とも「あれはすごくよかったけど」って感じで"
+  },
+  {
+   "tSec": 204,
+   "en": "the McDonald brothers didn't like Lucky and Greg was pissed off but Greg didn't have the position >> or the pull the pull",
+   "ja": "マクドナルド兄弟はラッキーを気に入らなかったし、グレッグは腹を立ててたけど、グレッグには立場も影響力もなかったんだ"
+  }
+ ],
+ "2026-11-02-r9Pkq6RTebE-0": [
+  {
+   "tSec": 6,
+   "en": "When I first was on Stranger Things, it said on my Wikipedia that I was from Costa Rica.",
+   "ja": "ストレンジャー・シングスに出たばかりの頃、ウィキペディアに僕はコスタリカ出身って書かれてたんだ。"
+  },
+  {
+   "tSec": 15,
+   "en": "When I first was on Stranger Things, it said on my Wikipedia that I was from Costa Rica.",
+   "ja": "ストレンジャー・シングスに出たばかりの頃、ウィキペディアに僕はコスタリカ出身って書かれてたんだ。"
+  },
+  {
+   "tSec": 25,
+   "en": "When I first was on Stranger Things, it said on my Wikipedia that I was from Costa Rica.",
+   "ja": "ストレンジャー・シングスに出たばかりの頃、ウィキペディアに僕はコスタリカ出身って書かれてたんだ。"
+  },
+  {
+   "tSec": 34,
+   "en": "So, that's not right. The other thing is my birthday is wrong.",
+   "ja": "だから、それは間違い。もうひとつ、誕生日も間違ってるんだ。"
+  },
+  {
+   "tSec": 42,
+   "en": "So, that's not right. The other thing is my birthday is wrong.",
+   "ja": "だから、それは間違い。もうひとつ、誕生日も間違ってるんだ。"
+  },
+  {
+   "tSec": 50,
+   "en": "So, that's not right. The other thing is my birthday is wrong.",
+   "ja": "だから、それは間違い。もうひとつ、誕生日も間違ってるんだ。"
+  },
+  {
+   "tSec": 58,
+   "en": "But, I actually really like that.",
+   "ja": "でも、実はそれ、けっこう気に入ってるんだ。"
+  },
+  {
+   "tSec": 62,
+   "en": "But, I actually really like that.",
+   "ja": "でも、実はそれ、けっこう気に入ってるんだ。"
+  },
+  {
+   "tSec": 66,
+   "en": "But, I actually really like that.",
+   "ja": "でも、実はそれ、けっこう気に入ってるんだ。"
+  },
+  {
+   "tSec": 70,
+   "en": "So, I'm like, this is good. This is good. Maybe like So, I'm like, this is good. This is good. Maybe like So, I'm like, this is good. This is good. Maybe like Like someone can't steal my identity or",
+   "ja": "だからさ、これはいいなって。いいよね。もしかしたら、みたいな……誰かが僕の身分やパスワードを盗めない、みたいな"
+  },
+  {
+   "tSec": 86,
+   "en": "my passwords.",
+   "ja": "僕のパスワードを。"
+  },
+  {
+   "tSec": 90,
+   "en": "Like someone can't steal my identity or my passwords.",
+   "ja": "誰かが僕の身分やパスワードを盗めない、みたいな。"
+  },
+  {
+   "tSec": 95,
+   "en": "Like someone can't steal my identity or my passwords.",
+   "ja": "誰かが僕の身分やパスワードを盗めない、みたいな。"
+  },
+  {
+   "tSec": 100,
+   "en": "Cuz all my passwords are just my birthday, by the way.",
+   "ja": "だってちなみに、僕のパスワードは全部誕生日なんだよ。"
+  },
+  {
+   "tSec": 105,
+   "en": "Cuz all my passwords are just my birthday, by the way.",
+   "ja": "だってちなみに、僕のパスワードは全部誕生日なんだよ。"
+  },
+  {
+   "tSec": 109,
+   "en": "Cuz all my passwords are just my birthday, by the way.",
+   "ja": "だってちなみに、僕のパスワードは全部誕生日なんだよ。"
+  },
+  {
+   "tSec": 114,
+   "en": "We're so far down the rabbit hole now that even people close to me are like, \"Hey bud, happy birthday.\"",
+   "ja": "もうすっかり深みにはまっちゃって、親しい人まで「やあ、誕生日おめでとう」って言ってくるんだ。"
+  }
+ ],
+ "2026-11-03-0AlV2mnVpNE-0": [
+  {
+   "tSec": 6,
+   "en": "Which celebrity did you appear alongside in a '9s Abberrombi campaign?",
+   "ja": "90年代のアバクロンビーのキャンペーンで、あなたはどのセレブと一緒に登場しましたか？"
+  },
+  {
+   "tSec": 18,
+   "en": "Which celebrity did you appear alongside in a '9s Abbercrombie campaign?",
+   "ja": "90年代のアバクロンビーのキャンペーンで、あなたはどのセレブと一緒に登場しましたか？"
+  },
+  {
+   "tSec": 30,
+   "en": "Which celebrity did you appear alongside in a '9s Abbercrombie campaign?",
+   "ja": "90年代のアバクロンビーのキャンペーンで、あなたはどのセレブと一緒に登場しましたか？"
+  },
+  {
+   "tSec": 42,
+   "en": "Lindsay Lohan. We've preserved the shopping bag where it's me, Lindsay Lohan, and my sister is on it, too.",
+   "ja": "リンジー・ローハン。私とリンジー・ローハンと妹が写っているショッピングバッグを大切に保管してあるの。"
+  },
+  {
+   "tSec": 55,
+   "en": "Lindsay Lohan. We preserved the shopping bag where it's me, Lindsay Lohan, and my sister is on it, too.",
+   "ja": "リンジー・ローハン。私とリンジー・ローハンと妹が写っているショッピングバッグを大切に保管してあるの。"
+  },
+  {
+   "tSec": 67,
+   "en": "Lindsay Lohan. We've preserved the shopping bag where it's me, Lindsay Lohan, and my sister is on it, too.",
+   "ja": "リンジー・ローハン。私とリンジー・ローハンと妹が写っているショッピングバッグを大切に保管してあるの。"
+  },
+  {
+   "tSec": 80,
+   "en": "We were very excited because also Lindsay went to school with my cousins.",
+   "ja": "すごくワクワクしたの。リンジーが私のいとこたちと同じ学校に通っていたから。"
+  },
+  {
+   "tSec": 90,
+   "en": "We were very excited because also Lindsay went to school with my cousins.",
+   "ja": "すごくワクワクしたの。リンジーが私のいとこたちと同じ学校に通っていたから。"
+  },
+  {
+   "tSec": 100,
+   "en": "We were very excited because also Lindsay went to school with my cousins.",
+   "ja": "すごくワクワクしたの。リンジーが私のいとこたちと同じ学校に通っていたから。"
+  },
+  {
+   "tSec": 110,
+   "en": "And at the time they were all in the same play, Cinderella.",
+   "ja": "その頃、みんな同じ劇『シンデレラ』に出ていたの。"
+  },
+  {
+   "tSec": 117,
+   "en": "And at the time they were all in the same play, Cinderella.",
+   "ja": "その頃、みんな同じ劇『シンデレラ』に出ていたの。"
+  }
+ ],
+ "2026-11-03-It4ocpoHHSE-0": [
+  {
+   "tSec": 4,
+   "en": "A.K.I.N. has now been out for a week and I still have absolutely no idea how strong this character is. This is probably the single hardest character when it comes to figuring out his like competitive potential I have ever seen",
+   "ja": "A.K.I.はもう出て1週間経つけど、このキャラがどれだけ強いのかいまだにまったく分からない。競技的なポテンシャルを見極めるのが一番難しいキャラかもしれない"
+  },
+  {
+   "tSec": 17,
+   "en": "because some rounds with this character I just maul my opponent and they do not get to play. Like it looks unfair. Other rounds happen where I can't get anything started. His normal sometimes feel kind",
+   "ja": "このキャラでやるラウンドは、相手をボコボコにして何もさせないこともある。まるで不公平に見えるくらい。でも別のラウンドでは何も始められないこともある。通常技がときどき短くて使いづらく感じる。みんな何でもパリィしてくる。このキャラが強いのか、それとも初期の不慣れに助けられてるだけなのか、見極めるのがすごく難しかった。すごくカオスな"
+  },
+  {
+   "tSec": 30,
+   "en": "of stubby and hard to use. People just parry everything. It's been so difficult for me to like figure out if this character is strong or not or if he's just being carried by like early unfamiliarity. He is a very chaotic",
+   "ja": "キャラだから、まだ検証中なんだ。"
+  },
+  {
+   "tSec": 41,
+   "en": "character so I'm still working this out.",
+   "ja": "まだA.K.I.を理解しようとしてるところ。"
+  },
+  {
+   "tSec": 44,
+   "en": "I'm still trying to understand A.K.I.N.",
+   "ja": "もう少し理解しようとしてる。取り組んでることのひとつに、すごくクールなテクニックがあって、界隈で話題になってるやつがある。"
+  },
+  {
+   "tSec": 46,
+   "en": "a bit better. One thing that I've been working on is there's a really cool bit of tech which has been floating around.",
+   "ja": "みんな見たか分からないけど、A.K.I.で苦労してたことのひとつは、ヒットを取ってドライブラッシュに行こうとすると、こうなっちゃうこと。"
+  },
+  {
+   "tSec": 51,
+   "en": "I don't know if you guys saw this which is that like one thing I was struggling with with A.K.I.N. is that when I finally land like a hit and I go for like a drive rush and then this happens.",
+   "ja": "これで困ってた。みんなドライブリバーサルで俺の攻めを返してきて、何も始められなかった。でも便利なテクニックが話題になってて、これで基本的にドライブ"
+  },
+  {
+   "tSec": 62,
+   "en": "I was having trouble with this. People would just drive reversing my pressure and I couldn't really get anything started but there's this useful bit of tech that's been going around which can basically make you immune to drive",
+   "ja": "リバーサルに無敵になれる。相手がすごく遅らせてやらない限りね。やり方は、DRCから、立ち中パンチのDRCから下中キックを押して、ニュートラルに戻して、下大キックを特定のタイミングで押すと、実際にA.K.I.のカウンターを"
+  },
+  {
+   "tSec": 71,
+   "en": "reversal here unless they do it super delayed. So what you do is off like a DRC like off stand medium punch DRC if you press down medium kick and then neutral and then down heavy kick with a specific timing it will actually option",
+   "ja": "オプションセレクトできるんだ。"
+  },
+  {
+   "tSec": 87,
+   "en": "select A.K.I.N.'s counter like that.",
+   "ja": "ダミーをランダムドライブリバーサルに設定して、どうなるか見てて。"
+  },
+  {
+   "tSec": 92,
+   "en": "If I set the dummy to random drive reversal, watch what happens here.",
+   "ja": "相手がドライブリバーサルしなければ、ドライブラッシュしゃがみ中キックを出してプラスフレームを取るだけ。"
+  },
+  {
+   "tSec": 98,
+   "en": "So if they don't drive reversal, I just do drive rush crouch medium kick and I get plus frames.",
+   "ja": "相手がやればカウンターが取れて、グレー体力をたくさん奪える。これほんとに強いと思う。すごくいいオプションセレクトだよ。試合で決めてみるよ、だって"
+  },
+  {
+   "tSec": 103,
+   "en": "And if they do then I get the counter and I get a bunch of gray life. This is actually really powerful I think. This is a really good option select. Let me see if I can try and land this in a match cuz I think",
+   "ja": "すごくクールだと思うから。"
+  },
+  {
+   "tSec": 112,
+   "en": "it's pretty cool.",
+   "ja": "すごくクールだと思う。"
+  }
+ ],
+ "2026-11-03-XSHa9RtQn84-0": [
+  {
+   "tSec": 6,
+   "en": "okay [Music]",
+   "ja": "はい（音楽）"
+  },
+  {
+   "tSec": 25,
+   "en": "hi we're turn style and you're watching narvar's video ball",
+   "ja": "こんにちは、僕たちはターンスタイルで、君はナードワーのビデオボールを見ているよ"
+  },
+  {
+   "tSec": 34,
+   "en": "[Music]",
+   "ja": "（音楽）"
+  },
+  {
+   "tSec": 46,
+   "en": "who are you i'm brendan with turnstyle brendan of turnstile welcome to vancouver british columbia canada neptune records neptune records brandon who do you have beside you we have pat pat",
+   "ja": "君は誰？僕はブレンダン、ターンスタイルのブレンダンだよ。バンクーバー、ブリティッシュコロンビア、カナダへようこそ。ネプチューン・レコード、ネプチューン・レコード。ブレンダン、隣にいるのは誰？パットがいるよ、パット"
+  },
+  {
+   "tSec": 59,
+   "en": "franz freaky and daniel hi what's up and all together your turn style now i actually have encountered you guys before what can you say about this picture",
+   "ja": "フランツ、フリーキー、それにダニエル。やあ、元気？そしてみんなそろって君たちはターンスタイル。実は前に君たちに会ったことがあるんだ。この写真について何か言える？"
+  },
+  {
+   "tSec": 74,
+   "en": "right there can you hold that what what is what is happening right there i don't know what i can say about it is that uh i have the exact same memory for you the same gift for you this was at uh south by southwest 2016.",
+   "ja": "そこ、持っててくれる？何が、何がそこで起こってるの？何て言えばいいか分からないんだけど、君にぴったり同じ思い出があるんだ、同じプレゼントもあるよ。これは2016年のサウス・バイ・サウスウェストでのことだった"
+  },
+  {
+   "tSec": 89,
+   "en": "and we were trying to get into a sheer mag show at the mo the small room of the mohawk and we couldn't get in we were just getting rejected it was crammed so we're sitting out by the hot dog stand and we saw you walking down we",
+   "ja": "で、僕たちはモホークの小さい部屋でのシアー・マグのショーに入ろうとしてたんだけど、入れなくて、ずっと断られてて、ぎゅうぎゅうだったから、ホットドッグの屋台のそばに座ってて、君が歩いてくるのを見たんだ。そしたら僕たちは"
+  },
+  {
+   "tSec": 100,
+   "en": "introduced ourselves who is in the picture right there friends cause you're not in a picture i i think that i was across the street with my friends in the van power trip i'm pretty sure but this right here is dan this is brendan this",
+   "ja": "自己紹介したんだ。写真に写ってるのは誰？友達だよ、だって君は写真にいないから。僕はたぶん、通りの向こうで友達とバンにいたんだと思う、パワー・トリップの。でもここに写ってるのがダン、こっちがブレンダン、こっちが"
+  },
+  {
+   "tSec": 114,
+   "en": "is my man nardwar and this is my man pat stage right all together as turn style and thank you so much for bringing a framed picture i had to frame",
+   "ja": "僕の相棒ナードワー、それに僕の相棒パット、ステージ右。みんなそろってターンスタイル。額入りの写真を持ってきてくれて本当にありがとう、額に入れなきゃいけなかったんだ"
+  }
+ ],
+ "2026-11-03-icrY_LURPY4-330": [
+  {
+   "tSec": 336,
+   "en": "of treat this thing this thing kind of like like this thing instead of thinking of of a website as actually a place what if we think about it as a bouncing",
+   "ja": "このものを、ウェブサイトを場所として考えるんじゃなくて、弾む"
+  },
+  {
+   "tSec": 350,
+   "en": "signal that we can play around with and so so I started experimenting with this idea about two and a half years ago or something and so what this is is",
+   "ja": "信号みたいなものとして考えたらどうだろうって思って遊べるものとして。で、このアイデアを実験し始めたのは2年半くらい前かな。で、これは基本的に"
+  },
+  {
+   "tSec": 363,
+   "en": "basically here I'm using WebRTC to send a video signal between various browser windows so here I'm sending this in this",
+   "ja": "ここではWebRTCを使って、いろんなブラウザウィンドウの間でビデオ信号を送ってる。ここではこのビデオをこのウィンドウに送って"
+  },
+  {
+   "tSec": 376,
+   "en": "video to this window and compositing them with each other and then I'm sending this video in this video here and compositing them with each other over here and these are all happened to be on the same computer to kind of show",
+   "ja": "お互いに合成して、それからこのビデオをこっちのビデオに送って、こっちでお互いに合成してる。これらはたまたま同じコンピュータ上で動いてるから"
+  },
+  {
+   "tSec": 391,
+   "en": "the idea but they could be you know when one window could be in China and one somewhere else one here but this is I don't know why this was interesting to me it was just let me explore this idea and because I",
+   "ja": "アイデアを示すためなんだけど、もちろん、1つのウィンドウが中国にあって、もう1つがどこか別の場所にあって、もう1つがここに、なんてこともできる。なんでこれが面白いと思ったのか自分でも分からないけど、とにかくこのアイデアを探求してみたくなって、だって"
+  },
+  {
+   "tSec": 404,
+   "en": "didn't know what I wanted to do with it instead of actually making a user interface as I was experimenting with it I just live coded in the console kind of playing around with different things and seeing what happened just with this sort",
+   "ja": "何に使うか分からなかったから、実験しながらユーザーインターフェースを作る代わりに、コンソールでライブコーディングして、いろんなことを試して何が起きるか見てたんだ。インターネットを通してビデオストリームをルーティングするっていう"
+  },
+  {
+   "tSec": 419,
+   "en": "of routing video streams and throughout the Internet [Music]",
+   "ja": "感じのことをね（音楽）"
+  },
+  {
+   "tSec": 436,
+   "en": "yeah",
+   "ja": "うん"
+  },
+  {
+   "tSec": 442,
+   "en": "and so Daniel sand in the creator of that synthesizer that I was just showing key he said the modules are designed to",
+   "ja": "で、さっき見せたシンセサイザーの作者、ダニエル・サンが言ってたんだけど、そのモジュールはこう設計されてるんだって"
+  }
+ ],
+ "2026-11-04-9SlEI77keVU-9": [
+  {
+   "tSec": 9,
+   "en": "Hi Vogue, it's Hailey and I'm going to be showing you guys my everyday morning routine and go-to look.",
+   "ja": "こんにちは、Vogue。ヘイリーです。今日は私の毎日の朝のルーティンと定番のメイクをお見せしますね。"
+  },
+  {
+   "tSec": 21,
+   "en": "Hi Vogue, it's Hailey and I'm going to be showing you guys my everyday morning routine and go-to look.",
+   "ja": "こんにちは、Vogue。ヘイリーです。今日は私の毎日の朝のルーティンと定番のメイクをお見せしますね。"
+  },
+  {
+   "tSec": 32,
+   "en": "Hi Vogue, it's Hailey and I'm going to be showing you guys my everyday morning routine and go-to look.",
+   "ja": "こんにちは、Vogue。ヘイリーです。今日は私の毎日の朝のルーティンと定番のメイクをお見せしますね。"
+  },
+  {
+   "tSec": 44,
+   "en": "So, in terms of my skin care, I like to keep it super super simple in the daytime.",
+   "ja": "スキンケアについては、日中はとにかくシンプルにするのが好きなんです。"
+  },
+  {
+   "tSec": 54,
+   "en": "So, in terms of my skin care, I like to keep it super super simple in the daytime.",
+   "ja": "スキンケアについては、日中はとにかくシンプルにするのが好きなんです。"
+  },
+  {
+   "tSec": 64,
+   "en": "So, in terms of my skin care, I like to keep it super super simple in the daytime.",
+   "ja": "スキンケアについては、日中はとにかくシンプルにするのが好きなんです。"
+  }
+ ],
+ "2026-11-04-LSJ3aIMnFnE-0": [
+  {
+   "tSec": 0,
+   "en": "[Music]",
+   "ja": "（音楽）"
+  },
+  {
+   "tSec": 11,
+   "en": "[Music]",
+   "ja": "（音楽）"
+  },
+  {
+   "tSec": 20,
+   "en": "[Music] welcome to design louder episode 1 today I talk with Ben who's a brilliant motion",
+   "ja": "（音楽）デザイン・ラウダー第1回へようこそ。今日はベンと話します。彼は素晴らしいモーション"
+  },
+  {
+   "tSec": 35,
+   "en": "and 3D designer and of course the Mastermind behind the knob keyboard whoa hold on oh man I just got a new project on [Music] Contra sorry about that here's my",
+   "ja": "と3Dデザイナーで、もちろんノブ・キーボードの生みの親でもあります。おっと、待って。ああ、今ちょうどコントラで新しいプロジェクトが来た。すみません。こちらが僕の"
+  },
+  {
+   "tSec": 50,
+   "en": "conversation with Ben I mean starting with the first question why did you decide to design and actually build a keyboard uh so it kind of came about just flow of work uh I'm I'm not an",
+   "ja": "ベンとの対談です。まず最初の質問、そもそもなぜキーボードをデザインして、実際に作ろうと思ったんですか？　ええと、きっかけは仕事の流れみたいなもので、僕は別に"
+  },
+  {
+   "tSec": 64,
+   "en": "industrial designer by any means um but I have you know i' I I like beautiful technology and and I kind of was challenging myself to model like these little devices that might never exist so",
+   "ja": "インダストリアルデザイナーじゃないんですけど、でも、ほら、美しいテクノロジーが好きで、それで、実在しないかもしれない小さなデバイスをモデリングすることに自分なりに挑戦してたんです。だから"
+  },
+  {
+   "tSec": 77,
+   "en": "I was thinking during the process like what would happen if I designed a keyboard and I started like I think the tweet I put out was like how hard can it be and it was like a like a keycaps like a the original keycap design that I had",
+   "ja": "その過程で、もしキーボードをデザインしたらどうなるかって考えてて、確か出したツイートは「どれだけ難しいんだろう」みたいな感じで、それはキーキャップみたいな、僕が作った最初のキーキャップデザインで"
+  },
+  {
+   "tSec": 92,
+   "en": "made uh and that was in July of last year 2023 so oh wow here we are less than a year later and pre-orders are open it's going great excited about it crazy that's awesome so I mean that's",
+   "ja": "それが去年の7月、2023年のことでした。だから、おお、すごい、ここまで1年も経たないうちに予約受付が始まって、順調で、ワクワクしてます。すごいですね、それは素晴らしい。つまり、それは"
+  },
+  {
+   "tSec": 106,
+   "en": "perfect uh next next question is is is this your first physical product ever then yes uh it is crazy and and definitely not my last I'll say that that's great great to hear I mean the keyboard so give some back like I'm was",
+   "ja": "完璧ですね。次の質問は、これは初めての物理的な製品ですか？　はい、そうです。すごいですね。でも間違いなく最後じゃないですよ、それは言えます。それは素晴らしい、聞けてよかったです。つまりキーボードは、ちょっと戻ると、僕は"
+  }
+ ],
+ "2026-11-04-prbeAOwUi28-0": [
+  {
+   "tSec": 1,
+   "en": "[Music]",
+   "ja": "（音楽）"
+  },
+  {
+   "tSec": 9,
+   "en": "All right. Today I want to talk about the worst balance changes in Street Fighter. And when I say worst, I'm actually going to use two different definitions of worst. So, I'm sure we've all experienced a bad balance patch. One",
+   "ja": "よし。今日はストリートファイター史上最悪のバランス調整について話したい。最悪と言っても、実は2つの意味で使うよ。みんなも経験があると思うけど、ひどいバランスパッチっていうのは、キャラが強くなりすぎたり弱くなりすぎたりするものだよね。でも"
+  },
+  {
+   "tSec": 24,
+   "en": "that makes a character way too strong or way too weak. But when I say the worst changes, what I mean is either changes that made a move way too good. I'm also going to cover nerfs which I feel not",
+   "ja": "僕が言う最悪の変更っていうのは、技を強くしすぎた変更のこと。それだけじゃなくて、キャラを弱くしただけじゃなくて"
+  },
+  {
+   "tSec": 40,
+   "en": "only made a character weaker but also broke them on a fun level. They stopped being fun to play and became very frustrating. Just badly thought out changes. In my opinion, these changes represent both ends of the spectrum. So",
+   "ja": "楽しさの面でもキャラを壊してしまった弱体化も取り上げるよ。使っていて楽しくなくなって、すごくイライラするものになった。ほんとに考えなしの変更だね。僕の意見では、これらの変更は両極端を表しているんだ。つまり"
+  },
+  {
+   "tSec": 55,
+   "en": "moves that were buffed for no good reason and made way too good and also moves that were nerfed I think excessively and damaged the character on a fundamental level. So as always please hit subscribe and let's get on with the",
+   "ja": "理由もなく強化されて強くなりすぎた技と、やりすぎなくらい弱体化されてキャラの根幹を損なった技だよ。というわけでいつも通り、チャンネル登録をよろしく。さっそく本題に入ろう"
+  },
+  {
+   "tSec": 69,
+   "en": "video. All right, the first one on my list is Street Fighter 5 season 3 Abigail. But I'm going to go in a different direction here than what you're expecting because you're probably expecting me to talk about the",
+   "ja": "まず最初はストリートファイター5 シーズン3のアビゲイル。でも、みんなが予想しているのとは違う方向で話すよ。たぶんみんな、僕があの"
+  },
+  {
+   "tSec": 84,
+   "en": "ridiculous buffs that season 3 Abigail got that made him one of the most obnoxious characters in Street Fighter history. But actually, I'm going to talk about a nerf that Abigail got that was hidden among all of the buffs. He got",
+   "ja": "シーズン3のアビゲイルが受けたとんでもない強化の話をして、ストリートファイター史上最も鬱陶しいキャラの一人になった話を期待しているだろうけど、実は僕が話したいのは、数々の強化に隠れていたアビゲイルの弱体化のことなんだ。彼は"
+  },
+  {
+   "tSec": 100,
+   "en": "one nerf which I feel was a terrible nerf that actually hurt him way more in the long run. So, this is the season 3 arcade edition changes that Abigail got right here. This this section of the",
+   "ja": "1つだけ弱体化を受けたんだけど、僕はそれがひどい弱体化で、長い目で見ると彼をずっと苦しめたと思っているんだ。これがシーズン3 アーケードエディションでアビゲイルが受けた変更だよ。ここ、スーパーコンボのページのこの部分"
+  },
+  {
+   "tSec": 113,
+   "en": "page on super combo, and it's a enormous list of buffs. This is this is a lot of the stuff that made him extremely strong",
+   "ja": "なんだけど、強化のリストがものすごい量なんだ。これだけのものが彼をめちゃくちゃ強くしたんだよ"
+  }
+ ],
+ "2026-11-04-vUPsHj95xyk-0": [
+  {
+   "tSec": 1,
+   "en": "[music]",
+   "ja": "（音楽）"
+  },
+  {
+   "tSec": 6,
+   "en": "[music]",
+   "ja": "（音楽）"
+  },
+  {
+   "tSec": 12,
+   "en": "[music] >> Back from the rock pit here. Thanks for checking in.",
+   "ja": "（音楽） ロック・ピットから戻ってきました。チェックしてくれてありがとう。"
+  },
+  {
+   "tSec": 16,
+   "en": ">> Of course.",
+   "ja": "もちろん。"
+  },
+  {
+   "tSec": 17,
+   "en": ">> Big news. Fantastic tour coming up.",
+   "ja": "ビッグニュースだね。素晴らしいツアーが控えているよ。"
+  },
+  {
+   "tSec": 19,
+   "en": "Double header. The Cam Screamers Australian tour next year. And of course we've got the latest album from you guys. Awesome. Fantastic. I think it's one of my favorites and seven albums in you don't often find yourself saying",
+   "ja": "ダブルヘッダーだね。来年のカム・スクリーマーズのオーストラリア・ツアー。そしてもちろん、君たちの最新アルバムもある。最高だよ。素晴らしい。僕のお気に入りのひとつだと思うし、7枚目のアルバムでこんなふうに言うことはめったにないんだけど"
+  },
+  {
+   "tSec": 32,
+   "en": "that to to a band.",
+   "ja": "バンドにこんなことはね。"
+  },
+  {
+   "tSec": 34,
+   "en": ">> Thank you. It We don't often hear that.",
+   "ja": "ありがとう。そんなことはめったに言われないよ。"
+  },
+  {
+   "tSec": 36,
+   "en": "Most bands don't.",
+   "ja": "ほとんどのバンドは言われないよ。"
+  },
+  {
+   "tSec": 37,
+   "en": ">> What still excites you about making new music? I mean the last album was wonderful. I wanted to touch on that later, but um this one sort of really grabbed me.",
+   "ja": "新しい音楽を作ることで、今でも何がワクワクする？　つまり、前作も素晴らしかったよ。後でそれにも触れたかったんだけど、このアルバムは本当に心をつかまれたんだ。"
+  },
+  {
+   "tSec": 46,
+   "en": ">> We've been hearing that a lot actually and it's it's surprising because I was saying this in in the last interview making an album especially as you get older and you learn more about making music and you learn more about",
+   "ja": "実はそれをよく言われるんだ。驚きだよ。前回のインタビューでも言ったんだけど、アルバムを作るっていうのは、特に年を重ねて音楽作りについてもっと学んで、もっと分かるようになると"
+  },
+  {
+   "tSec": 62,
+   "en": "making albums and production and all of that the bar you know you you raise the bar.",
+   "ja": "アルバム作りやプロダクションについてもね、ハードルが上がるんだよ。分かるだろ、ハードルを上げるんだ。"
+  },
+  {
+   "tSec": 69,
+   "en": "Not not just because of what you have to live up to but because of what you understand is possible and the old saying an album is never finished it's just abandoned is something that definitely applied to",
+   "ja": "期待に応えなきゃいけないからだけじゃなくて、何が可能か分かってくるからさ。「アルバムは完成することはなく、ただ放棄されるだけだ」っていう古い格言が、このアルバムにはまさに当てはまったんだ"
+  },
+  {
+   "tSec": 82,
+   "en": "this album because of how because of how the production schedule worked. We were back and forth from LA from Los Angeles and we're in St. Louis so it's not like we could just go down the street and you know oh let me fix that",
+   "ja": "制作スケジュールの都合でね。ロサンゼルスと行ったり来たりしてたし、僕らはセントルイスにいるから、通りの向こうに行って「ちょっとここを直そう」なんてことはできなかったんだ"
+  },
+  {
+   "tSec": 95,
+   "en": "one little part or we should add this.",
+   "ja": "ちょっとした部分を直したり、これを追加したりね。"
+  },
+  {
+   "tSec": 97,
+   "en": "We didn't have those opportunities because you know it's a 4-hour flight back and forth. So there were some things that we we felt like damn I wish we would have had time to do this or this.",
+   "ja": "そういう機会がなかったんだ。だって往復4時間のフライトだからね。だから「ああ、これをやる時間があればよかったのに」って思ったことがいくつかあったんだ。"
+  },
+  {
+   "tSec": 108,
+   "en": "And despite that we released this album and people start going crazy for it and talking about maybe it's our best album and all this kind of stuff. So we've really had to say, \"Okay, maybe we were just",
+   "ja": "それなのにアルバムをリリースしたら、みんなが夢中になって、もしかしたらこれが僕らの最高のアルバムかもって言い出して、そんな話になって。だから本当に「なるほど、もしかしたら僕らはただ」って言わざるを得なかったんだ"
+  }
+ ],
+ "2026-11-05-8_-XowCIiDY-36": [
+  {
+   "tSec": 32,
+   "en": "in how storytelling and narrative could be done.",
+   "ja": "ストーリーテリングや物語の語り方がどうあるべきか、という点でね"
+  },
+  {
+   "tSec": 37,
+   "en": "That game is Gabriel Knight: Sins of the Fathers.",
+   "ja": "そのゲームが『ガブリエル・ナイト：父の罪』だ"
+  },
+  {
+   "tSec": 40,
+   "en": "If you haven't played this classic designed by Jane Jensen, be prepared for an incredible ride.",
+   "ja": "ジェーン・ジェンセンがデザインしたこの名作をまだプレイしていないなら、すごい旅になる覚悟をしておいてほしい"
+  },
+  {
+   "tSec": 48,
+   "en": "You play as Gabriel Knight, a struggling New Orleans bookshop owner and writer.",
+   "ja": "君はガブリエル・ナイトを演じる。ニューオーリンズの売れない本屋の店主で作家だ"
+  },
+  {
+   "tSec": 55,
+   "en": "who one day gets pulled into investigating a dark string of voodoo murderers.",
+   "ja": "ある日、ブードゥー教の連続殺人事件の捜査に巻き込まれていく"
+  },
+  {
+   "tSec": 61,
+   "en": "And as he entangles himself in the mystery further and further, he also uncovers some dark secrets about his family.",
+   "ja": "そして謎にどんどん深く絡んでいくうちに、自分の家族についての暗い秘密も暴いていく"
+  },
+  {
+   "tSec": 71,
+   "en": "This mature, gripping story also happens to be star-studded with a Hollywood voice cast.",
+   "ja": "この大人向けで引き込まれる物語は、ハリウッドの声優陣が勢ぞろいしているのも見どころだ"
+  },
+  {
+   "tSec": 79,
+   "en": "If you are a fan of iconic 80s space operas or cult classic 90s horror films, you will definitely recognize these legendary voices.",
+   "ja": "80年代の象徴的なスペースオペラや90年代のカルトホラーのファンなら、きっとこのレジェンドたちの声に気づくはずだ"
+  },
+  {
+   "tSec": 91,
+   "en": "Every dialogue is voice acted.",
+   "ja": "すべての会話に声が付いている"
+  },
+  {
+   "tSec": 94,
+   "en": "and that was something very, very uncommon back in the day.",
+   "ja": "当時としては、とてもとても珍しいことだったんだ"
+  },
+  {
+   "tSec": 97,
+   "en": "And Sins of the Fathers is just the beginning of a story that sprawls over a trilogy of games where each entry is wildly different from the last.",
+   "ja": "そして『父の罪』は、3部作に広がる物語の始まりにすぎない。各作品が前作と大きく違うんだ"
+  }
+ ],
+ "2026-11-05-Xuicadu8xZw-180": [
+  {
+   "tSec": 176,
+   "en": "we only are playing Street Fighter. I'm doing this. I'm like oo that feels a little doomed. Vegas also won't be like that. like Street Fighter will be huge, but like some of the other games will have quite big brackets. The other thing",
+   "ja": "俺たちはストリートファイターしかやってない。俺はこんな感じで「うーん、ちょっと先行きが暗いな」って思ってる。ベガスもそんな感じにはならないだろうけど。ストリートファイターは巨大になるだろうけど、他のゲームもかなり大きなトーナメント表になるだろうし。もう一つ"
+  },
+  {
+   "tSec": 186,
+   "en": "is like EVO itself, you know, I've been going to EVO since 2014, and I'm not going now because of the buyout. And before you like type anything, I'm like, \"Yeah, man. If the US Army bought EVO, I would also not",
+   "ja": "EVO自体について言うと、俺は2014年からEVOに行ってて、今は買収のせいで行かないんだ。何か書き込む前に言っておくと、「ああ、もし米軍がEVOを買収したら、俺も行かないよ」って話"
+  },
+  {
+   "tSec": 200,
+   "en": "go.\" If you're like, \"Oh, there's a lot of evil corporations out there.\" You know, Twitch, which is owned by Amazon.",
+   "ja": "「世の中には悪い企業がたくさんある」って言うなら、Twitchだってそうだよ。TwitchはAmazonが所有してるんだから"
+  },
+  {
+   "tSec": 204,
+   "en": "Amazon's evil ass company. Evil corporations purchasing or owning the things you like always sucks. But the difference I think for most people here is the purpose of the ownership and then what exactly they're doing with it. It's",
+   "ja": "Amazonは邪悪なクソ企業だよ。悪い企業が自分の好きなものを買収したり所有したりするのはいつだって最悪だ。でも、ほとんどの人にとっての違いは、所有の目的と、それで実際に何をするかだと思う。単に"
+  },
+  {
+   "tSec": 216,
+   "en": "not just like the Saudi government owns EVO. It's like the Saudi government owns EVO and lots of other things with the express intention of using these as a vehicle. They promote tourism and sports wash and like they're not investing in",
+   "ja": "サウジ政府がEVOを所有してるってだけじゃないんだ。サウジ政府がEVOや他のたくさんのものを所有してて、それらを手段として使うっていう明確な意図がある。観光を促進したり、スポーツウォッシングをしたりしてる。彼らがこれらに投資してるのは、単に"
+  },
+  {
+   "tSec": 229,
+   "en": "these things because they just like believe [snorts] in them as a capital.",
+   "ja": "こういうものに投資してるのは、単に資本としてそれを信じてるからじゃないんだ"
+  },
+  {
+   "tSec": 232,
+   "en": "It's like divesting because of oil and sports washing to gain social capital, right? They try to get you to go to Baseland. and you got to pull up and check out Mr. Beasteland. It's a pretty big deal for me as a human. I don't",
+   "ja": "石油から手を引くためと、社会的信用を得るためのスポーツウォッシングなんだ。彼らは君をベースランドに行かせて、ミスター・ビーストランドをチェックしに来いって言う。人間として、俺にとってはかなり大きな問題なんだ"
+  },
+  {
+   "tSec": 243,
+   "en": "think it'll affect EVO at all. I don't think they care, but I've been doing the finals for EVO like every year. I've done it for Street Fighter and Dragon Ball and Strive and now Street Fighter 6 and I think it's very likely if I went",
+   "ja": "EVOに影響するとは思わない。彼らは気にしないと思うけど、俺は毎年EVOの決勝をやってきた。ストリートファイターもドラゴンボールもストライヴも、今はストリートファイター6もやってて、今年行ってたら"
+  },
+  {
+   "tSec": 257,
+   "en": "this year I would do Street Fighter or 2X KO finals and so now I'm just not going to be there. I just will not be doing and EVO is a lot of the real estate of the community and it is bad for business. It's bad for me",
+   "ja": "ストリートファイターか2XKOの決勝をやることになってたと思う。だから今は行かない。ただ行かないだけなんだ。EVOはコミュニティの不動産の大部分を占めてて、ビジネス的にも悪い。俺にとって"
+  },
+  {
+   "tSec": 269,
+   "en": "financially not to attend. It means I'm not going to EVO Vegas. It means I'm not going to EVO France. Means I'm not going to EVO Singapore. It means when they open the one up in Saudi Arabia eventually, I'm sure I'm not going to be",
+   "ja": "経済的にも行かないのは損だ。EVOベガスに行かないってことだ。EVOフランスにも行かない。EVOシンガポールにも行かない。いずれサウジアラビアにできるやつにも、きっと行かない"
+  },
+  {
+   "tSec": 279,
+   "en": "going to that one. And each EVO attending it has like big value as a commentator because whenever I go, I like get paid and then I also get paid to do other things there on the show floor. I also get to try out characters",
+   "ja": "そこに行くこともない。EVOに行くたびに、コメンテーターとしての価値は大きい。行けばギャラがもらえるし、会場で他の仕事ももらえる。キャラクターを"
+  },
+  {
+   "tSec": 290,
+   "en": "early or things early or like meet with developers that has like a big hit on my content and channels and stuff because like I can't do that. And even things like, you know, I have a deal with Chipotle. Part of my deal with Chipotle",
+   "ja": "先に試したり、開発者に会ったりできるから、俺のコンテンツやチャンネルに大きな影響があるんだ。そういうことができなくなる。あと、例えばチポトレとの契約がある。チポトレとの契約の一部として"
+  }
+ ],
+ "2026-11-05-raJ5HrnblK4-35": [
+  {
+   "tSec": 33,
+   "en": ">> [music] >> Uh well, you recently broke the internet because you got to star in a BTS music video.",
+   "ja": ">> （音楽） >> あの、最近ネットを騒がせたよね、BTSのミュージックビデオに出演したから。"
+  },
+  {
+   "tSec": 43,
+   "en": "Uh well, you recently broke the internet because you got to star in a BTS music video. Uh",
+   "ja": "あの、最近ネットを騒がせたよね、BTSのミュージックビデオに出演したから。あの"
+  },
+  {
+   "tSec": 54,
+   "en": "I love swim. That's my favorite song in the album.",
+   "ja": "「Swim」が大好き。アルバムで一番好きな曲。"
+  },
+  {
+   "tSec": 56,
+   "en": ">> That's so good.",
+   "ja": ">> すごくいいね。"
+  },
+  {
+   "tSec": 58,
+   "en": ">> I love swim. That's my favorite song in the album.",
+   "ja": ">> 「Swim」が大好き。アルバムで一番好きな曲。"
+  },
+  {
+   "tSec": 60,
+   "en": ">> That's so good.",
+   "ja": ">> すごくいいね。"
+  },
+  {
+   "tSec": 64,
+   "en": ">> Did you know that they were fans of yours? How did you hook up with them?",
+   "ja": ">> 彼らがあなたのファンだって知ってた？どうやって一緒にやることになったの？"
+  },
+  {
+   "tSec": 67,
+   "en": "Did you know that they were fans of yours? How did you hook up with them?",
+   "ja": "彼らがあなたのファンだって知ってた？どうやって一緒にやることになったの？"
+  },
+  {
+   "tSec": 73,
+   "en": ">> They're I I mean I I was sent a DM by their creative director and thank god I I opened it.",
+   "ja": ">> 彼らのクリエイティブ・ディレクターからDMをもらったの。ありがたいことに開いたんだよね。"
+  },
+  {
+   "tSec": 81,
+   "en": "They're I I mean I I was sent a DM by their creative director and thank god I I opened it.",
+   "ja": "彼らのクリエイティブ・ディレクターからDMをもらったの。ありがたいことに開いたんだよね。"
+  },
+  {
+   "tSec": 93,
+   "en": "But I I I hope they would have been more formal without me having Imagine if I never opened the DM.",
+   "ja": "でも、もっと正式な連絡がほしかったな、私が開かなかったらって思うと。想像してみて、DMを開かなかったら。"
+  },
+  {
+   "tSec": 98,
+   "en": ">> Yes.",
+   "ja": ">> そうだね。"
+  },
+  {
+   "tSec": 99,
+   "en": ">> But I I hope they would have been more formal without me having Imagine if I never opened the DM.",
+   "ja": ">> でも、もっと正式な連絡がほしかったな、私が開かなかったらって思うと。想像してみて、DMを開かなかったら。"
+  },
+  {
+   "tSec": 105,
+   "en": ">> Yes.",
+   "ja": ">> そうだね。"
+  },
+  {
+   "tSec": 111,
+   "en": ">> Do you normally open your DMs?",
+   "ja": ">> 普段DMを開く？"
+  },
+  {
+   "tSec": 114,
+   "en": "Do you normally open your DMs?",
+   "ja": "普段DMを開く？"
+  },
+  {
+   "tSec": 119,
+   "en": ">> Um, it's a good question. Every now There's scary stuff in there. So, I I tend to shy away from that. But Um, it's a good question. Every now There's scary stuff in there. So, I I tend to shy away from that. But",
+   "ja": ">> あの、いい質問だね。時々ね、怖いものが入ってるから。だから避けがちなんだけど。でも、あの、いい質問だね。時々ね、怖いものが入ってるから。だから避けがちなんだけど。でも"
+  },
+  {
+   "tSec": 137,
+   "en": "But, um, but yeah, I was I He had seen my show Hal and Harper and really was a fan of it.",
+   "ja": "でも、あの、そう、私は、彼が私の番組『Hal and Harper』を見てて、本当にファンだったんだ。"
+  },
+  {
+   "tSec": 143,
+   "en": "But, um, but yeah, I was I He had seen my show Hal and Harper and really was a fan of it.",
+   "ja": "でも、あの、そう、私は、彼が私の番組『Hal and Harper』を見てて、本当にファンだったんだ。"
+  }
+ ],
+ "2026-11-05-xKpETXIuPL4-0": [
+  {
+   "tSec": 2,
+   "en": "[Music]",
+   "ja": "（音楽）"
+  },
+  {
+   "tSec": 14,
+   "en": "who are you I am bein Makai in Makai thank you for joining the Nardo are to humans serving at radio show I think actually for our fourth interview",
+   "ja": "あなたは誰ですか？　僕はイアン・マッケイです。イアン・マッケイです。ナードワーのヒューマン・サーヴィング・アット・ラジオ・ショーに来てくれてありがとう。確か4回目のインタビューだと思います"
+  },
+  {
+   "tSec": 27,
+   "en": "although third official interview okay do you remember any of the other encounters that we had at all in well of course I mean I think the first time we met I don't know if it was a show you",
+   "ja": "3回目の公式インタビューだけど。ねえ、これまでの出会いを覚えてますか？　もちろん、覚えてますよ。最初に会ったのは、確かバンクーバーのホッケーリンクで僕らのためにあなたが企画したショーだったと思います。それが初めてあなたに会った時だったかもしれません。でも、もしかしたらあなたに会ったのは……何年だったっけ？　90年だった。1991年で、そこで初めてあなたに会ったんだ。なるほど、そうか、じゃあ"
+  },
+  {
+   "tSec": 43,
+   "en": "put on for us at the hockey rink in Vancouver that might have been the first time I met you although I might have met you what year was I was at 90 that was 1991 and that's where you first met me okay yeah so then",
+   "ja": "バンクーバーのホッケーリンクで僕らのためにあなたが企画してくれたショーで、たぶんそれが初めてあなたに会った時だったと思います。でも、もしかしたらあなたに会ったのは……何年だったっけ？　90年だった。1991年で、そこで初めてあなたに会ったんだ。なるほど、そうか、じゃあ"
+  },
+  {
+   "tSec": 55,
+   "en": "there's that before the IPU international pop underground in Olympia yep just before it right so you came down for that as well so I met you at that show Moe's name at that uh was at West Van hockey it was at the North fan",
+   "ja": "その前はIPU、インターナショナル・ポップ・アンダーグラウンドがオリンピアであって、ええ、その直前でしたね。そう、あなたもそのために来たんだ。だから、そのショーであなたに会ったんです。モーの名前は、その……ウエストバンのホッケー場で、ノースファンの"
+  },
+  {
+   "tSec": 69,
+   "en": "rec center it was not all I know it was called Abu Devo muumuu I actually didn't make it down to the pop explosion to pop underground thing because I was still recovering from the gig and I guess in",
+   "ja": "レクセンターでした。違った、名前はアブ・デヴォ・ムームーだった。実はポップ・エクスプロージョン、ポップ・アンダーグラウンドのやつには行けなかったんです。ギグからまだ回復中だったから。それで、確か"
+  },
+  {
+   "tSec": 83,
+   "en": "one of our last interviews we discussed that gig and I played some footage from that gig yeah and then I guess over the years we would run into each other mostly in Olympia I guess and then we",
+   "ja": "前回のインタビューのひとつで、そのギグについて話して、そのギグの映像を流したんですよね。ええ、それから年月が経って、僕らはほとんどオリンピアで会うことが多かったと思います。それから"
+  },
+  {
+   "tSec": 99,
+   "en": "saw I saw you again in Vancouver in the early 2000s yes I saw you again at Yoyogi ogo 1997 and my friend Scott took a picture of me and you and Cynthia talking I tried to get right to do a",
+   "ja": "バンクーバーでまたあなたに会ったのは2000年代初めで、ええ、1997年の代々木でもまたあなたに会いました。友達のスコットが僕とあなたとシンシアが話している写真を撮ってくれて、ステーションIDを録らせてもらおうとしたんです"
+  },
+  {
+   "tSec": 114,
+   "en": "station ID yes I remember that and I think that over the years you know you and I have I think we know each other I",
+   "ja": "ステーションIDを、ええ、覚えてますよ。長年にわたって、ほら、あなたと僕はお互いを知っているんだと思います"
+  }
+ ],
+ "2026-11-06-6wkDr0oU2H0-0": [
+  {
+   "tSec": 1,
+   "en": "[music] >> How strong is Arjun competitively? It is the question that I have been asked by chat approximately 100 billion times over the last 2 and 1/2 weeks, and I",
+   "ja": "（音楽）アルジュンは競技シーンでどれくらい強いのか？この2週間半、チャットで1000億回くらい聞かれた質問だよ。で、僕は"
+  },
+  {
+   "tSec": 15,
+   "en": "think I'm slightly more confident now in answering that question that I was. Few disclaimers before we start though.",
+   "ja": "今なら前よりは少し自信を持って答えられると思う。でも始める前に、いくつか断っておきたいことがある。"
+  },
+  {
+   "tSec": 22,
+   "en": "Number one, this is just my opinion.",
+   "ja": "1つ目、これはあくまで僕の意見だよ。"
+  },
+  {
+   "tSec": 23,
+   "en": "Opinions vary. I could be completely wrong, who knows. And number two, characters can develop over time. So, new things can be discovered, new tech, and also new counter play. So, these things are kind of in flux. Anyway,",
+   "ja": "意見は人それぞれだし、僕が完全に間違っている可能性もある。誰にも分からない。2つ目、キャラは時間とともに進化する。新しい発見や新しいテクニック、新しい対策も出てくる。だからこういう話は流動的なんだ。まあとにかく"
+  },
+  {
+   "tSec": 37,
+   "en": "let's get into the video. So, after about 2 and 1/2 weeks of grinding this character, I managed to get him up to 2141 MR, which is way higher than I have ever got any previous new character",
+   "ja": "本題に入ろう。このキャラを約2週間半やり込んで、2141MRまで上げることができた。これまでの新キャラの中で一番高いよ"
+  },
+  {
+   "tSec": 51,
+   "en": "ever. Yasmin, I just barely scraped 2K after like 3 weeks. Ingrid, I think I got up to about 2080. So, yeah, this was an unexpectedly fast MR grind. And I do have to say something which may be",
+   "ja": "ヤスミンは3週間かけてようやく2000に届いたくらい。イングリッドは2080くらいまで行ったかな。だから今回は予想外に速くMRを上げられたんだ。で、ちょっと物議をかもすかもしれないことを言わなきゃいけないんだけど"
+  },
+  {
+   "tSec": 65,
+   "en": "slightly controversial, but hear me out first because I need to explain myself.",
+   "ja": "まず最後まで聞いてほしい。説明する必要があるからね。"
+  },
+  {
+   "tSec": 69,
+   "en": "So, I think Arjun is a really fun character, and I actually enjoyed playing him quite a lot, but I also think Arjun is incredibly unhealthy for the game. And I have to be clear, when I say unhealthy, I do not mean he's",
+   "ja": "アルジュンはすごく楽しいキャラだと思うし、実際にプレイしてかなり楽しかった。でも同時に、アルジュンはこのゲームにとってものすごく不健全だとも思う。はっきり言っておくけど、不健全って言っても、強すぎるって意味じゃないんだ"
+  },
+  {
+   "tSec": 82,
+   "en": "overpowered or anything like that. What I mean is that like Arjun's entire design philosophy only functions if both players understand parry as a mechanic, how and when to use it. I always used to",
+   "ja": "僕が言いたいのは、アルジュンのデザインの根本は、両プレイヤーがパリィというシステムを理解して、いつどう使うかを知っている場合にだけ機能する、ということなんだ。昔からずっと"
+  },
+  {
+   "tSec": 95,
+   "en": "say that Honda was the most unhealthy character in the game because Honda is also designed around parry existing. But again, that's not to say he's overpowered, but he is overpowered in that level of play, but not at like",
+   "ja": "本田がこのゲームで一番不健全なキャラだって言ってきたよ。本田もパリィが存在することを前提にデザインされているからね。でもこれも強すぎるって意味じゃなくて、そのレベルのプレイでは確かに強いけど、トップレベルの競技プレイではそうじゃない、って話で"
+  },
+  {
+   "tSec": 108,
+   "en": "world-class competitive play. So, anyway, so I'm going to start off with the things that I think are strong, and then I'll go to the things that I think are weak. And I've also got a few kind of nitpicks as well just about his kit,",
+   "ja": "というわけで、まず僕が強いと思うところから始めて、次に弱いと思うところに行くよ。あと彼の技セットについて、いくつか細かい不満点もあるんだ"
+  }
+ ],
+ "2026-11-06-LbFOYphE_1I-1947": [
+  {
+   "tSec": 1944,
+   "en": ">> classic hair.",
+   "ja": "クラシックな髪型だね"
+  },
+  {
+   "tSec": 1945,
+   "en": ">> Just It was just hair.",
+   "ja": "ただの……ただ髪だったんだよ"
+  },
+  {
+   "tSec": 1947,
+   "en": ">> Lego hair. You You've had such a unique speaking voice from the day I met you.",
+   "ja": "レゴの髪みたいな。君はさ、会った日からずっと、すごく独特な話し声だったよね"
+  },
+  {
+   "tSec": 1951,
+   "en": ">> Yeah.",
+   "ja": "うん"
+  },
+  {
+   "tSec": 1952,
+   "en": ">> Was that a source of adversity for you growing up? You know, it's funny. I've thought about going into this here.",
+   "ja": "それって、育つうえで逆境の原因になった？面白いんだけどさ、ここでその話をしようかと思ったことがあるんだ"
+  },
+  {
+   "tSec": 1961,
+   "en": ">> Let's do it.",
+   "ja": "やろうよ"
+  },
+  {
+   "tSec": 1962,
+   "en": ">> Yeah.",
+   "ja": "うん"
+  },
+  {
+   "tSec": 1963,
+   "en": ">> Because I've never been open about this.",
+   "ja": "だって、これについては今までオープンにしたことがないから"
+  },
+  {
+   "tSec": 1965,
+   "en": ">> Oh.",
+   "ja": "ああ"
+  },
+  {
+   "tSec": 1966,
+   "en": ">> So, I It's It's a condition.",
+   "ja": "だから、えっと……これは症状なんだ"
+  },
+  {
+   "tSec": 1970,
+   "en": ">> Wow.",
+   "ja": "へえ"
+  },
+  {
+   "tSec": 1970,
+   "en": ">> So, throughout all my years, especially being in touch and having to do interviews on the road and every time having to do an interview on the road, my voice is thrashed or whatever. and or",
+   "ja": "だから、ずっとこの何年も、特にトゥシェで活動してて、ツアー中にインタビューを受けなきゃいけなくて、インタビューを受けるたびに声がガラガラになったりするんだ。それで、まあ"
+  },
+  {
+   "tSec": 1985,
+   "en": "just people hear me talk regularly and they're like, \"That guy [ __ ] up his voice.\"",
+   "ja": "普通に話すのを聞いた人たちは「あいつは声をダメにしたんだな」って言うんだ"
+  },
+  {
+   "tSec": 1989,
+   "en": ">> I've always sound You've known me a lot.",
+   "ja": "僕はずっとこういう声なんだ。君は僕のことを長く知ってるよね"
+  },
+  {
+   "tSec": 1991,
+   "en": ">> Yeah, the whole time.",
+   "ja": "うん、ずっとね"
+  },
+  {
+   "tSec": 1992,
+   "en": ">> I've always sounded like this.",
+   "ja": "僕はずっとこんな声だったんだ"
+  },
+  {
+   "tSec": 1994,
+   "en": ">> It is a condition.",
+   "ja": "これは症状なんだよ"
+  },
+  {
+   "tSec": 1995,
+   "en": ">> Okay.",
+   "ja": "なるほど"
+  },
+  {
+   "tSec": 1996,
+   "en": ">> Uh and do you have you ever heard do you know anything about do do you was this leading anywhere? Okay. Okay. Cuz >> I have a record label. It's called Secret Voice.",
+   "ja": "えっと、聞いたことある？何か知ってる？これ、どこかにつながる話だった？なるほど、なるほど。だって、僕はレコードレーベルをやってるんだ。『シークレット・ヴォイス』って言うんだ"
+  },
+  {
+   "tSec": 2008,
+   "en": ">> Uhhuh.",
+   "ja": "うんうん"
+  },
+  {
+   "tSec": 2009,
+   "en": ">> And that's been an inside joke for people closest to me who like know what that is. Okay.",
+   "ja": "それはね、僕に一番近い人たちの間での内輪ネタなんだよ。みんなそれが何か知ってるから。なるほどね"
+  },
+  {
+   "tSec": 2016,
+   "en": ">> Because if I wanted to, I could talk like that.",
+   "ja": "だって、やろうと思えば、僕はこういうふうに話せるんだから"
+  },
+  {
+   "tSec": 2022,
+   "en": ">> You just >> Dude, what?",
+   "ja": "君は今……、おい、なんだよ？"
+  },
+  {
+   "tSec": 2024,
+   "en": ">> I I just jumped out of my >> What?",
+   "ja": "僕は今、飛び上がっちゃったよ……なに？"
+  },
+  {
+   "tSec": 2027,
+   "en": ">> You just scared the hell out of me. So So you've always >> You're Dude, you're like the Incredible Hulk. You're always angry and that's your secret. That's crazy. That was unbelievable.",
+   "ja": "めちゃくちゃ驚いたよ。だから、ずっと……おい、君はまるでインクレディブル・ハルクだよ。いつも怒ってて、それが君の秘密なんだ。すごいな。信じられないよ"
+  },
+  {
+   "tSec": 2040,
+   "en": ">> Who's there? There was a rapper. There was a hip-hop guy recently. Holy [ __ ] >> I thought I thought Taylor just played something that was unreal.",
+   "ja": "誰がいるの？ラッパーがいたんだ。最近ヒップホップの人がいてさ。マジかよ……テイラーが何か信じられないものを流したのかと思ったよ"
+  },
+  {
+   "tSec": 2050,
+   "en": ">> What is the condition? Badass [ __ ] >> God damn, dude. Holy [ __ ] >> This ties in to all to like all things touche.",
+   "ja": "その症状って何なの？すげえな……くそ、マジかよ……これってトゥシェのあらゆることにつながってるんだね"
+  },
+  {
+   "tSec": 2062,
+   "en": ">> Okay.",
+   "ja": "なるほど"
+  },
+  {
+   "tSec": 2064,
+   "en": ">> I can't talk louder than this. Like com.",
+   "ja": "これ以上大きな声では話せないんだ。たとえば……"
+  }
+ ],
+ "2026-11-06-hJndn33WEyY-0": [
+  {
+   "tSec": 7,
+   "en": "Well, I'm never really off stage.",
+   "ja": "まあ、私は本当にステージから降りることはないのよね。"
+  },
+  {
+   "tSec": 13,
+   "en": "Well, I'm never really off stage.",
+   "ja": "まあ、私は本当にステージから降りることはないのよね。"
+  },
+  {
+   "tSec": 19,
+   "en": "Well, I'm never really off stage.",
+   "ja": "まあ、私は本当にステージから降りることはないのよね。"
+  },
+  {
+   "tSec": 24,
+   "en": "I honestly like it didn't really matter to me because it was just kind of an annoying thing [snorts] just like floating around.",
+   "ja": "正直、私にとってはどうでもよかったの。だってただの厄介なものって感じで、ただ漂ってるだけだったから"
+  },
+  {
+   "tSec": 39,
+   "en": "I honestly like it didn't really matter to me because it was just kind of an annoying thing [snorts] just like floating around.",
+   "ja": "正直、私にとってはどうでもよかったの。だってただの厄介なものって感じで、ただ漂ってるだけだったから"
+  },
+  {
+   "tSec": 54,
+   "en": "I honestly like it didn't really matter to me. It was just kind of an annoying thing just like floating around.",
+   "ja": "正直、私にとってはどうでもよかったの。ただの厄介なものって感じで、ただ漂ってるだけだったから"
+  },
+  {
+   "tSec": 69,
+   "en": "Well, let me clarify because it's more that I've I've loved singing more than anything for like my whole life.",
+   "ja": "えっと、はっきり言わせて。だって私が歌うことを何よりも愛してきたのは、もう人生ずっとって感じなんだから"
+  },
+  {
+   "tSec": 89,
+   "en": "Well, let me clarify because it's more that I've I've loved singing more than anything for like my whole life.",
+   "ja": "えっと、はっきり言わせて。だって私が歌うことを何よりも愛してきたのは、もう人生ずっとって感じなんだから"
+  },
+  {
+   "tSec": 109,
+   "en": "Well, let me clarify because it's more that I've I've loved singing more than anything for like my whole life.",
+   "ja": "えっと、はっきり言わせて。だって私が歌うことを何よりも愛してきたのは、もう人生ずっとって感じなんだから"
+  }
+ ],
+ "2026-11-06-ifvZO8Z3ALA-0": [
+  {
+   "tSec": 0,
+   "en": "I guess this was always my interest after I learned electronic music is to find the areas that are new and sort of like the you know it's the optimism of electronic music you can find new sounds",
+   "ja": "たぶんこれがずっと僕の関心だったんだ、電子音楽を学んだ後で。新しい領域を見つけること、つまりほら、電子音楽の楽観主義って、新しい音が見つけられるってことなんだ"
+  },
+  {
+   "tSec": 15,
+   "en": "and if I can find the edges of the instrument and things that are unexpected that's that Discovery that's creating something that you haven't heard before which is amazing that you can still do that this is something",
+   "ja": "そして楽器の端っこを見つけられて、予想外のものが見つかれば、それが発見で、まだ聴いたことのないものを作り出すことなんだ。それが今でもできるなんてすごいよ。これは何か"
+  },
+  {
+   "tSec": 29,
+   "en": "which is open and allows you to really get into the new stuff and allows you to speak through it as [Music]",
+   "ja": "開かれたもので、本当に新しいものに深く入っていけるし、それを通して語ることができるんだ、（音楽）"
+  },
+  {
+   "tSec": 49,
+   "en": "well hey everyone I'm sarahel Reed and welcome back so a little over a year ago I released a video about make noises module spectrophone spectrophone is an oscillator that allows you to analyze and resynthesize Sonic characteristics",
+   "ja": "さて、みなさんこんにちは、サラ・リードです。また戻ってきました。1年ちょっと前に、メイク・ノイズのモジュール、スペクトロフォンについての動画を出しました。スペクトロフォンは、他の音の音響特性を分析して再合成できるオシレーターで、その特性を使って本当にユニークな波形と音色を作り出します"
+  },
+  {
+   "tSec": 64,
+   "en": "of other sounds using those characteristics to create really unique waveforms and tambers with the ability to continuously morph and alter them spectrophone is a complex oscillator for eurorack modular systems designed in",
+   "ja": "それを連続的にモーフィングして変化させることもできます。スペクトロフォンは、ユーロラック・モジュラー・システム用の複雑なオシレーターで、"
+  },
+  {
+   "tSec": 79,
+   "en": "collaboration between make noise and Tom herb from soundhack using a new DSP platform that was developed by Jeff Snider of Snyder phonics",
+   "ja": "メイク・ノイズとサウンドハックのトム・ハーブとのコラボレーションで設計されました。スナイダー・フォニックスのジェフ・スナイダーが開発した新しいDSPプラットフォームを使っています"
+  },
+  {
+   "tSec": 89,
+   "en": "[Music]",
+   "ja": "（音楽）"
+  },
+  {
+   "tSec": 106,
+   "en": "so back in my original video which I'll leave a link to below I mentioned that spectrophone draws inspiration from some early botl devices from the 1970s namely the 259 programmable complex waveform",
+   "ja": "さて、元の動画では、下にリンクを貼っておきますが、スペクトロフォンは1970年代の初期のブークラのデバイスからインスピレーションを得ていると話しました。具体的には259プログラマブル・コンプレックス・ウェーブフォーム"
+  }
+ ],
+ "2026-11-07-sfKPGCCbE9w-128": [
+  {
+   "tSec": 123,
+   "en": "Whiffs the DI.",
+   "ja": "ドライブインパクトが空振りした。"
+  },
+  {
+   "tSec": 125,
+   "en": "Okay. All right. So, now he is rank one Arjun. Broski says this took 3 weeks for Yasmin and Ingrid. He is 2,000 MR on Arjun. This character is very very very",
+   "ja": "よし。さて、今や彼はランク1位のアルジュンだ。ブロスキーによると、ヤスミンとイングリッドには3週間かかったらしい。彼はアルジュンでMR2000だ。このキャラはめちゃくちゃめちゃくちゃ"
+  },
+  {
+   "tSec": 138,
+   "en": "very very easy. Now, long-term, is the character going to be good? The pillar is really good. The fireballs are good.",
+   "ja": "めちゃくちゃ簡単だよ。さて、長期的に見てこのキャラは強くなるのかな？　ピラーは本当に強い。弾も良いよ。"
+  },
+  {
+   "tSec": 145,
+   "en": "His normals are kind of butt, to be honest. And a lot of his like confirms and stuff are pretty weak. He actually doesn't have very good combos. He has like butt jab confirms and like his confirms of mediums also are like kind",
+   "ja": "正直、通常技はかなりダメだよ。それと、ヒット確認とかもかなり弱い。実はあんまり良いコンボがないんだ。弱パンチからの確認もダメだし、中攻撃からの確認もだいたいそんな感じで"
+  },
+  {
+   "tSec": 158,
+   "en": "of whatever. But like he do pillar and he do tackle. He hurt you. So, it's very hard to determine. I don't know. I would assume that there's counterplay for him and that he's not that scary when you are like more comfortable on the game.",
+   "ja": "まあどうでもいい感じ。でも、彼はピラーを出してタックルをする。痛いんだよ。だから判断するのがすごく難しい。分からないけど、対策はあるはずだと思うし、ゲームに慣れてくればそんなに怖くないんじゃないかな。"
+  },
+  {
+   "tSec": 171,
+   "en": "But like who can say? Maybe there's more to Arjun than people know. I I think he's like a very straightforward character. He He literally reminds me of Honda. Yeah, you can check the tackle.",
+   "ja": "でも、誰にも分からないよね。アルジュンにはみんなが知っている以上のものがあるのかもしれない。僕はすごく分かりやすいキャラだと思う。文字通り本田を思い出すよ。そう、タックルはチェックできるよ。"
+  },
+  {
+   "tSec": 179,
+   "en": "The thing is is that he can just like change the timing on the tackle and do an earlier tackle or do something else.",
+   "ja": "問題は、彼がタックルのタイミングを変えて、早めのタックルをしたり、別のことをしたりできるってことだよ。"
+  },
+  {
+   "tSec": 185,
+   "en": "Or just like delay that the timing so that you're not ready. Or he could just throw fireballs at you while you're waiting to check it. Or he can make the pillar hit you so that it's harder to check it. But yeah, I do agree that like",
+   "ja": "タイミングを遅らせて君が準備できないようにしたり、君がチェックしようと待っている間に弾を投げてきたり、ピラーを当ててチェックを難しくしたりできる。でも、確かに"
+  },
+  {
+   "tSec": 194,
+   "en": "just doing pillar into tackle should in theory not be super good. But then if you [ __ ] up one time, you just instantly lose. You just explode. There's things like oh, if he does course of a forward punch and then he does a second one, you",
+   "ja": "ピラーからタックルだけやるのは、理論上はそんなに強くないはずだよ。でも、もし1回でもやらかしたら、その場で即負ける。爆発するんだ。「彼が前パンチを出して、次にもう1発出すなら割り込めるよ」みたいな話もあるけど、君は"
+  },
+  {
+   "tSec": 205,
+   "en": "can interrupt it. He can also space it so that you can't. Or he can just like walk back, let you try to interrupt it, and then do like stand like kick buffer, and then do another one, and then he hits you with it. And then you try to",
+   "ja": "割り込めるよ。でも彼は間合いを調整して割り込めないようにすることもできるし、後ろに下がって君が割り込もうとするのを見てから、立ちキックを仕込んで、もう1発出して、それで君に当てることもできる。そして君が"
+  },
+  {
+   "tSec": 214,
+   "en": "parry the follow up grabs you for 2,000 damage, and then he puts out a pillar, and then he tackles you, and then you take four bars of drive gauge damage, and you're like ah. I would guess in theory, if you're playing on PC and",
+   "ja": "追撃をパリィしようとすると、2000ダメージの投げを食らって、ピラーを出されて、タックルされて、ドライブゲージを4本分削られて、「ああ」ってなるんだ。理論上は、PCでプレイしていて"
+  },
+  {
+   "tSec": 224,
+   "en": "you're playing against the best players in the world who check everything, he's probably not that good. On PS5, in a [ __ ] stuffy ballroom, he might just kill you. I don't know, man. You say the unblockable in the corner is fake",
+   "ja": "世界のトッププレイヤーと対戦して、みんなが全部チェックしているなら、彼はそんなに強くないだろうね。でもPS5で、クソ蒸し暑い宴会場にいたら、彼は君をただ殺すかもしれないよ。分からないよ。君は、端のガード不能はニセモノだって言うけど"
+  },
+  {
+   "tSec": 236,
+   "en": "because you can drive reversal it or EXDP it. Let me ask you a question. What do you think happens if he blocks your drive reversal or blocks your EXDP? You like instantly die. He just [ __ ] deletes you. I think you're supposed to",
+   "ja": "だってドライブリバーサルやEX昇竜で返せるからね。ひとつ聞かせて。もし彼が君のドライブリバーサルやEX昇竜をガードしたら、どうなると思う？　即死だよ。彼は君をただ消し去るんだ。君がやるべきなのは"
+  }
+ ],
+ "2026-11-08-aEmaJfI3m4A-0": [
+  {
+   "tSec": 0,
+   "en": "Oh, this is pretty.",
+   "ja": "おお、これいいね。"
+  },
+  {
+   "tSec": 3,
+   "en": "Like this guy is here.",
+   "ja": "この人がここにいるみたいな。"
+  },
+  {
+   "tSec": 6,
+   "en": ">> It's not looking so free.",
+   "ja": "楽勝って感じじゃないな。"
+  },
+  {
+   "tSec": 11,
+   "en": "What? What?",
+   "ja": "え？え？"
+  },
+  {
+   "tSec": 15,
+   "en": "Oh, wow.",
+   "ja": "おお、すごい。"
+  },
+  {
+   "tSec": 16,
+   "en": ">> Oh, wow.",
+   "ja": "おお、すごい。"
+  },
+  {
+   "tSec": 17,
+   "en": ">> [laughter] >> No, this is crazy. Yo, yo.",
+   "ja": "（笑い声）いや、これはヤバい。おい、おい。"
+  },
+  {
+   "tSec": 22,
+   "en": ">> Yo.",
+   "ja": "おい。"
+  },
+  {
+   "tSec": 24,
+   "en": "I actually know a bit about JP.",
+   "ja": "実はJPについてはちょっと知ってるんだ。"
+  },
+  {
+   "tSec": 31,
+   "en": ">> Do you know more than I know about Marissa?",
+   "ja": "マリーザについて僕が知ってるより詳しいの？"
+  },
+  {
+   "tSec": 33,
+   "en": ">> I think so.",
+   "ja": "たぶんね。"
+  },
+  {
+   "tSec": 34,
+   "en": "Oh.",
+   "ja": "おお。"
+  },
+  {
+   "tSec": 44,
+   "en": ">> Why? You don't know about JP. You ain't do that on purpose.",
+   "ja": "なんで？JPのこと知らないじゃん。わざとやったわけじゃないでしょ。"
+  },
+  {
+   "tSec": 47,
+   "en": ">> Don't think so?",
+   "ja": "そう思わない？"
+  },
+  {
+   "tSec": 51,
+   "en": ">> Bro, that ain't punish my dash still.",
+   "ja": "ねえ、それじゃ僕のダッシュに反撃できないよ。"
+  },
+  {
+   "tSec": 53,
+   "en": "Her dash is trash.",
+   "ja": "彼女のダッシュはクソだよ。"
+  },
+  {
+   "tSec": 59,
+   "en": "Bro.",
+   "ja": "マジで。"
+  },
+  {
+   "tSec": 62,
+   "en": ">> Oops.",
+   "ja": "おっと。"
+  },
+  {
+   "tSec": 72,
+   "en": "Oops.",
+   "ja": "おっと。"
+  },
+  {
+   "tSec": 73,
+   "en": ">> Nice.",
+   "ja": "ナイス。"
+  },
+  {
+   "tSec": 75,
+   "en": ">> [groaning and screaming] >> You got lucky.",
+   "ja": "（うめき声と叫び声）運が良かっただけだろ。"
+  },
+  {
+   "tSec": 77,
+   "en": ">> I got lucky? Bro, I stayed patient and waited.",
+   "ja": "運が良かった？いや、我慢して待ってたんだよ。"
+  },
+  {
+   "tSec": 83,
+   "en": ">> Why did you jump there?",
+   "ja": "なんでそこで跳んだの？"
+  },
+  {
+   "tSec": 85,
+   "en": ">> Bro, what?",
+   "ja": "は？何だよ。"
+  },
+  {
+   "tSec": 87,
+   "en": ">> You parried last time.",
+   "ja": "前回パリィしたじゃん。"
+  },
+  {
+   "tSec": 91,
+   "en": ">> No, I DI'd.",
+   "ja": "いや、DIしたんだよ。"
+  },
+  {
+   "tSec": 94,
+   "en": "All right. I thought that would bear it.",
+   "ja": "よし。あれでいけると思ったんだけどな。"
+  },
+  {
+   "tSec": 98,
+   "en": "All right, nephew. What we talk about yesterday about people who do that?",
+   "ja": "よし、ネフュー。昨日話したよな、そういうことをする人たちのこと。"
+  },
+  {
+   "tSec": 102,
+   "en": "What did you say? You need keep it more simple, right?",
+   "ja": "何て言ったっけ？もっとシンプルにやるべきだって言ったよな？"
+  },
+  {
+   "tSec": 105,
+   "en": ">> Yeah, but this is different.",
+   "ja": "うん、でもこれは別だよ。"
+  },
+  {
+   "tSec": 110,
+   "en": "Ouch.",
+   "ja": "痛っ。"
+  }
+ ],
+ "2026-11-09-IrB7EUmMEQc-0": [
+  {
+   "tSec": 0,
+   "en": "So, I have also entered into the 2K MR club with Arjun. And like many people, I cannot tell if this character is broken or just a gimmick. To be quite honest, it's a little difficult to tell. I'm starting to feel that he is a very",
+   "ja": "それで、俺もアルジュンで2,000MRクラブに入ったんだ。で、多くの人と同じように、このキャラが壊れてるのか、ただのギミックなのか見分けがつかない。正直に言うと、見分けるのはちょっと難しい。彼はかなり"
+  },
+  {
+   "tSec": 15,
+   "en": "strong character. However, it does feel like a lot of people are letting him get away with murder in a lot of aspects of the match-ups. And when that happens, he actually does take advantage of that and",
+   "ja": "強いキャラだって感じ始めてる。でも、対戦相手の多くが、対戦のいろんな場面で彼にやりたい放題させてる感じがするんだ。そうなると、彼は実際にそれを利用して"
+  },
+  {
+   "tSec": 25,
+   "en": "literally murders you. So, I figured what better way to find out if Arjun is actually broken or gimmick than to enter into Tampa Never Sleeps, the largest online weekly tournament for pretty much every game, but especially Street",
+   "ja": "文字通り君を殺しに来る。だから、アルジュンが本当に壊れてるのかギミックなのかを知るには、タンパ・ネバー・スリープスに参加するのが一番だと思ったんだ。ほぼ全てのゲーム、特にストリート"
+  },
+  {
+   "tSec": 39,
+   "en": "Fighter 6. And the logic is simple. If I win Tampa Never Sleeps, then Arjun is broken. And if I lose, then he's garbage low tier, cuz why else would I lose? So, today we're going to enter the tournament and find out just how good",
+   "ja": "ファイター6の最大のオンライン週例大会だ。理屈はシンプルだ。タンパ・ネバー・スリープスで勝てば、アルジュンは壊れてる。負ければ、彼はゴミの低ティアだ。だって、負ける理由が他にないからね。今日は大会に参加して、アルジュンがどれだけ"
+  },
+  {
+   "tSec": 51,
+   "en": "Arjun really is. All right, first match of TNS with Arjun. Will they respect the stone?",
+   "ja": "本当に強いのか確かめるよ。よし、アルジュンでのTNS初戦だ。彼らはストーンを尊重するかな？"
+  },
+  {
+   "tSec": 62,
+   "en": "They did not.",
+   "ja": "しなかった。"
+  },
+  {
+   "tSec": 64,
+   "en": "They did not respect the stone.",
+   "ja": "彼らはストーンを尊重しなかった。"
+  }
+ ],
+ "2026-11-09-U0HBDxlnrX0-9": [
+  {
+   "tSec": 9,
+   "en": "Kylie, my little sister. She was always the social butterfly.",
+   "ja": "カイリー、妹のね。彼女はいつも社交の蝶だったの。"
+  },
+  {
+   "tSec": 18,
+   "en": "Kylie, my little sister. She was always the social butterfly.",
+   "ja": "カイリー、妹のね。彼女はいつも社交の蝶だったの。"
+  },
+  {
+   "tSec": 26,
+   "en": "Kylie, my little sister. She was always the social butterfly.",
+   "ja": "カイリー、妹のね。彼女はいつも社交の蝶だったの。"
+  },
+  {
+   "tSec": 35,
+   "en": "I was always I just liked being to myself.",
+   "ja": "私はいつも、ただ一人でいるのが好きだった。"
+  },
+  {
+   "tSec": 44,
+   "en": "I was always I just liked being to myself.",
+   "ja": "私はいつも、ただ一人でいるのが好きだった。"
+  },
+  {
+   "tSec": 54,
+   "en": "I was always I just liked being to myself.",
+   "ja": "私はいつも、ただ一人でいるのが好きだった。"
+  },
+  {
+   "tSec": 63,
+   "en": "I don't know if that's the Scorpio in me, so it just came naturally or whatever.",
+   "ja": "それが私の中の蠍座のせいなのか分からないけど、自然にそうなったの、みたいな感じ。"
+  },
+  {
+   "tSec": 74,
+   "en": "I don't know if that's the Scorpio in me, so it just came naturally or whatever.",
+   "ja": "それが私の中の蠍座のせいなのか分からないけど、自然にそうなったの、みたいな感じ。"
+  },
+  {
+   "tSec": 84,
+   "en": "I don't know if that's the Scorpio in me, so it just came naturally or whatever.",
+   "ja": "それが私の中の蠍座のせいなのか分からないけど、自然にそうなったの、みたいな感じ。"
+  },
+  {
+   "tSec": 95,
+   "en": "I had a I had a group of friends who I loved, but I just I I like can vividly remember just on the weekends not",
+   "ja": "大好きな友達のグループはいたんだけど、ただ、週末に一人でいるのを、はっきり覚えてるの"
+  }
+ ],
+ "2026-11-09-fgDo7ZROKu0-574": [
+  {
+   "tSec": 571,
+   "en": "three other tattoos, but some of them are >> four is on the way.",
+   "ja": "他に3つタトゥーがあるけど、そのうちのいくつかは >> 4つ目が進行中。"
+  },
+  {
+   "tSec": 575,
+   "en": ">> Let's get into Let's go back in time here. Tell me about early days. Thousand Oaks, finding hardcore and punk through skateboarding.",
+   "ja": ">> さあ、話に入ろう。時間をさかのぼって。初期の頃について教えて。サウザンドオークス、スケートボードを通してハードコアとパンクに出会った頃。"
+  },
+  {
+   "tSec": 582,
+   "en": ">> You know, we grew up Thousand Oaks is a small suburb about 30 minutes north of Los Angeles.",
+   "ja": ">> サウザンドオークスで育ったんだ。ロサンゼルスの北30分くらいの小さな郊外だよ。"
+  },
+  {
+   "tSec": 588,
+   "en": ">> Beautiful town.",
+   "ja": ">> 美しい町だね。"
+  },
+  {
+   "tSec": 589,
+   "en": ">> Yeah. Beautiful, small, boring.",
+   "ja": ">> うん。美しくて、小さくて、退屈な町。"
+  },
+  {
+   "tSec": 591,
+   "en": ">> Um, you know, >> great mall.",
+   "ja": ">> あの、 >> いいモールがあるよ。"
+  },
+  {
+   "tSec": 594,
+   "en": ">> Okay. Mall. Okay. Mall.",
+   "ja": ">> なるほど。モールね。なるほど。モール。"
+  },
+  {
+   "tSec": 597,
+   "en": ">> But at the time when you're a kid, that's all you had there. You had the mall. So, um, >> yeah, I kind of, um, I grew up. I started to get into music probably like third, fourth grade, you know, some of",
+   "ja": ">> でも子供の頃は、それしかなかったんだ。モールがあった。だから、あの、 >> うん、なんか、あの、育って。音楽にハマり始めたのはたぶん小3か小4くらいかな。最初に"
+  },
+  {
+   "tSec": 609,
+   "en": "my first music purchases. Um, I was really into like Run DMC. I was really into Beasty Boys. And I remember I had the first music I bought on my own. I went to Music Plus and Thousand Oaks and I bought uh Depes Mode, a broken frame.",
+   "ja": "最初に買った音楽のいくつか。あの、Run DMCにすごくハマってた。Beasty Boysにすごくハマってた。自分で初めて買った音楽を覚えてる。サウザンドオークスのMusic Plusに行って、Depes Modeの『A Broken Frame』を買ったんだ。"
+  },
+  {
+   "tSec": 624,
+   "en": ">> Banger.",
+   "ja": ">> いい曲だね。"
+  },
+  {
+   "tSec": 624,
+   "en": ">> And then I brought I bought uh Corrosion of Conformity Technocracy. So I had two.",
+   "ja": ">> それからCorrosion of Conformityの『Technocracy』を買った。だから2枚持ってた。"
+  },
+  {
+   "tSec": 629,
+   "en": ">> Why is that?",
+   "ja": ">> どうして？"
+  },
+  {
+   "tSec": 630,
+   "en": ">> Looks sick.",
+   "ja": ">> カッコよさそうだったから。"
+  },
+  {
+   "tSec": 631,
+   "en": ">> I think it looks sick. I think it's something I saw on Thrasher.",
+   "ja": ">> カッコいいと思う。スラッシャーで見たんだと思う。"
+  },
+  {
+   "tSec": 634,
+   "en": ">> That's cool.",
+   "ja": ">> いいね。"
+  },
+  {
+   "tSec": 635,
+   "en": ">> It was like, you know, there there was it was weird. There was certain tapes like if you went to uh Music Plus or Warehouse, there was a very select amount of bands you could get. There was like Black Flag, Minor Threat, you know,",
+   "ja": ">> なんかさ、あの、変な感じだったんだ。Music PlusとかWarehouseに行くと、買えるバンドがすごく限られてて。Black Flag、Minor Threatとか、"
+  },
+  {
+   "tSec": 649,
+   "en": "the big names, Circle Jerks, Suicidal Tendencies. That was kind of the starter pack at the time. So, you would see those in Fagazi, you know, all all the mainstream music spots would have stuff like that. So I got that probably like",
+   "ja": "ビッグネーム、Circle Jerks、Suicidal Tendencies。あれが当時のスターターパックみたいなもんだった。だからFagaziとか、そういうメインストリームの音楽スポットにはそういうのが置いてあった。たぶん"
+  },
+  {
+   "tSec": 663,
+   "en": "fifth, sixth grade. There was a kid in my school who who skated and he was into punk and hardcore. And then once um my my parents uh divorced going into as I",
+   "ja": "小5か小6に買ったんだ。学校にスケートやっててパンクとハードコアにハマってる子がいて。それから、あの、両親が、俺が"
+  },
+  {
+   "tSec": 677,
+   "en": "was going into seventh grade. So they split up. My dad moved into a condo also in Thousand Oaks. My mom lived in a different house. My next door neighbor was an older uh he was a punker. like he played drums in a band. It was like a",
+   "ja": "中学に上がる頃に離婚した。だから別れたんだ。父はサウザンドオークス内のコンドに引っ越した。母は別の家に住んでた。隣の家には年上の、彼はパンク野郎で。バンドでドラムをやってたんだ。なんか"
+  },
+  {
+   "tSec": 692,
+   "en": "it's called Scratch Bongo Wax. Kind of a garage punk band. And he had an",
+   "ja": "Scratch Bongo Waxってバンドで、ガレージパンクみたいなバンドだった。彼が持ってたんだ"
+  }
+ ],
+ "2026-11-09-j35YsO-5ct4-135": [
+  {
+   "tSec": 132,
+   "en": "could maybe buy one of his keyboards. He loved the launch strategy. He said that he was going to probably just continue to shelf the project because he didn't know how to make any hardware. I was really upfront with him in saying that I",
+   "ja": "彼のキーボードを買えるかもしれない。彼はローンチ戦略を気に入ってくれた。ハードウェアの作り方が分からなかったから、プロジェクトは棚上げにし続けるつもりだって言ってた。俺は彼に正直に言ったんだ、俺も"
+  },
+  {
+   "tSec": 143,
+   "en": "didn't know how to make hardware either, but we could do it together. And right then and there on the call, he offered me 50% of whatever work ladder was at that time, which is essentially a render. That was 4 years ago. So, it's",
+   "ja": "ハードウェアの作り方は分からないけど、一緒にやれるって。そしたらその場で、その電話の最中に、彼は当時のワーク・ラウダーの50%をくれるって言ってくれたんだ。当時は基本的にレンダリングだけのものだった。それが4年前のこと。だから"
+  },
+  {
+   "tSec": 155,
+   "en": "been fun ever since. like you guys have done a lot in four years for two guys that didn't even know anything about industrial design and like how to have keyboards actually manufactured. It's pretty wild. Like what's the whirlwind",
+   "ja": "それ以来ずっと楽しいよ。インダストリアルデザインも、キーボードを実際に製造する方法も何も知らなかった2人で、4年間でよくここまでやったよね。すごいよ。どんな怒涛の"
+  },
+  {
+   "tSec": 169,
+   "en": "been like for you? It's honestly been a constant. So for me, just to give some context here, I run all of the business admin and marketing of the company. In the last year, two years I've handed off the manufacturing, assembly, fulfillment",
+   "ja": "4年間だった？　正直に言うと、ずっと変わらなかったよ。俺について少し背景を説明すると、会社のビジネス管理とマーケティングは全部俺がやってる。ここ1〜2年で製造や組み立て、発送は"
+  },
+  {
+   "tSec": 184,
+   "en": "stuff to our partners in China. But I used to do way more than 50% of the company. But I was okay with that because I recognized that Work Louder wasn't my idea to start with. And I just wanted to have a partner that was as",
+   "ja": "中国のパートナーに引き継いだ。でも昔は会社の50%以上を俺がやってた。でもそれでよかったんだ。ワーク・ラウダーはそもそも俺のアイデアじゃなかったって分かってたから。俺が欲しかったのは、俺と同じくらい"
+  },
+  {
+   "tSec": 198,
+   "en": "excited to be building something as me.",
+   "ja": "何かを作ることにワクワクしてくれるパートナーだけだったんだ。"
+  },
+  {
+   "tSec": 200,
+   "en": "So to give you some context on that, Work Louder is not my first startup.",
+   "ja": "だから背景を説明すると、ワーク・ラウダーは俺の初めてのスタートアップじゃないんだ。"
+  },
+  {
+   "tSec": 203,
+   "en": "Most startups fail. And I had spent 7 years prior to work louder building startups that were ultimately failures.",
+   "ja": "ほとんどのスタートアップは失敗する。俺はワーク・ラウダーの前に7年間、最終的には失敗に終わったスタートアップを作ってた。"
+  },
+  {
+   "tSec": 210,
+   "en": "My first one was in education. My second one was in vodka and then my third one was in keyboards. We went from education to keyboards. What a journey that is.",
+   "ja": "最初のは教育分野で、2つ目はウォッカで、3つ目がキーボードだった。教育からキーボードへ。なんて旅だよ。"
+  },
+  {
+   "tSec": 220,
+   "en": "Yeah. My background has nothing to do with design, engineering, or anything like that. I'm technically a pharmacologist, which a lot of people think has to do with animals. It's not.",
+   "ja": "うん。俺のバックグラウンドはデザインやエンジニアリングとは全く関係ないんだ。技術的には薬理学者で、多くの人は動物に関することだと思ってる。違うんだ。"
+  },
+  {
+   "tSec": 230,
+   "en": "It's the study of drugs. So, my dad's a pharmacist. I didn't make it into pharmacy school. I was like a B+ student. You needed to be like an A minus to get in. And so, I got weight listed a bunch of times. And then I was",
+   "ja": "薬の研究なんだ。俺の父は薬剤師だ。俺は薬学部に入れなかった。B+の学生だった。入るにはAマイナスくらい必要だった。だから何度も補欠リストに載って、それで"
+  },
+  {
+   "tSec": 242,
+   "en": "like, h I'm like, this is not for me.",
+   "ja": "俺は「これは俺には向いてないな」って思ったんだ。"
+  },
+  {
+   "tSec": 244,
+   "en": "Being in sciences, there's a lot of memorization. So I was like, I'm like, I'm going to build a tool to like help me study better. And I was like, I'm going to build this tool. And it was essentially a quiz builder. Back then,",
+   "ja": "科学の分野は暗記が多いから、俺は「勉強を助けるツールを作ろう」って思ったんだ。「このツールを作るぞ」って。基本的にクイズを作るツールだった。当時は"
+  },
+  {
+   "tSec": 254,
+   "en": "like there was maybe like Quizlet and like a handful of other tools. Now it's",
+   "ja": "クイズレットとか、他にいくつかのツールがあったくらいで。今は"
+  }
+ ],
+ "2026-11-10-38Qpopqw3_0-0": [
+  {
+   "tSec": 0,
+   "en": "Well, what you what you could have done was you could have taken it and put it in your car >> Mhm.",
+   "ja": "まあ、君ができたことといえば、それを取って車に入れることだったね。"
+  },
+  {
+   "tSec": 6,
+   "en": ">> and forgot that you had put it in your car.",
+   "ja": "それで、車に入れたことを忘れるんだよ。"
+  },
+  {
+   "tSec": 9,
+   "en": ">> Yeah.",
+   "ja": "そうだね。"
+  },
+  {
+   "tSec": 10,
+   "en": ">> You know, so like three or four weeks later you would go, \"Well, wh- where's the rotting smell coming from?\"",
+   "ja": "で、3、4週間後には「おい、この腐った匂いはどこから来てるんだ？」ってなるわけだ。"
+  },
+  {
+   "tSec": 20,
+   "en": ">> [music]",
+   "ja": "（音楽）"
+  },
+  {
+   "tSec": 27,
+   "en": "[music]",
+   "ja": "（音楽）"
+  },
+  {
+   "tSec": 33,
+   "en": "[music]",
+   "ja": "（音楽）"
+  },
+  {
+   "tSec": 39,
+   "en": "[music] >> All right, it says we're in progress there. How's it going, man?",
+   "ja": "（音楽） よし、録画中って出てるね。調子はどうだい？"
+  },
+  {
+   "tSec": 49,
+   "en": ">> I'm doing pretty well. Um I um I I've I've been sick for about the last week and a half, so >> Oh.",
+   "ja": "まあまあ元気だよ。この1週間半くらいずっと体調を崩しててね。だから……ああ。"
+  },
+  {
+   "tSec": 60,
+   "en": ">> um my my voice might be a little bit crunchy.",
+   "ja": "声がちょっとガラガラかもしれない。"
+  },
+  {
+   "tSec": 65,
+   "en": ">> Got you, man. Sorry to hear that. Are you okay? Are you getting better?",
+   "ja": "分かったよ。大変だったね。大丈夫？　良くなってきてる？"
+  },
+  {
+   "tSec": 68,
+   "en": ">> Yeah, I am.",
+   "ja": "うん、良くなってるよ。"
+  },
+  {
+   "tSec": 69,
+   "en": ">> Okay.",
+   "ja": "よかった。"
+  },
+  {
+   "tSec": 71,
+   "en": "Okay.",
+   "ja": "よし。"
+  },
+  {
+   "tSec": 72,
+   "en": "Um so, yeah, you're not on tour right now or anything either at least, right?",
+   "ja": "それで、今はツアー中でもないんだよね、少なくとも？"
+  },
+  {
+   "tSec": 76,
+   "en": ">> We've got got a bit of a break.",
+   "ja": "ちょっと休みをもらってるんだ。"
+  },
+  {
+   "tSec": 79,
+   "en": ">> Okay.",
+   "ja": "なるほど。"
+  },
+  {
+   "tSec": 79,
+   "en": ">> got a got a couple more weeks.",
+   "ja": "あと数週間あるよ。"
+  },
+  {
+   "tSec": 83,
+   "en": "And then it's back into the back into the [ __ ] >> Okay, who's going with you in this time?",
+   "ja": "それからまた例のあれに戻るんだ。……よし、今回は誰が一緒に行くの？"
+  },
+  {
+   "tSec": 91,
+   "en": ">> Say what?",
+   "ja": "何だって？"
+  },
+  {
+   "tSec": 91,
+   "en": ">> Who's going with you this time?",
+   "ja": "今回は誰が一緒に行くの？"
+  },
+  {
+   "tSec": 94,
+   "en": ">> Um our next two shows uh one is a uh benefit for Mike Roche, who's the bass player in TSOL.",
+   "ja": "次の2本のライブは、ひとつはTSOLのベーシスト、マイク・ロッシュのためのベネフィットなんだ。"
+  },
+  {
+   "tSec": 104,
+   "en": ">> Mhm.",
+   "ja": "うん。"
+  },
+  {
+   "tSec": 105,
+   "en": ">> That that that shows uh Adolescents Vandals um Offspring",
+   "ja": "そのライブは、アドレセンツ、ヴァンダルズ、オフスプリングが出るんだ"
+  },
+  {
+   "tSec": 119,
+   "en": "There's like seven more bands. We're all",
+   "ja": "他にも7バンドくらい出るよ。みんな"
+  }
+ ],
+ "2026-11-10-IU3GwrViHxY-0": [
+  {
+   "tSec": 3,
+   "en": "Where's my underwear?",
+   "ja": "私のパンツはどこ？"
+  },
+  {
+   "tSec": 4,
+   "en": ">> English shadow and practice.",
+   "ja": ">> 英語のシャドーイングと練習。"
+  },
+  {
+   "tSec": 7,
+   "en": "First, listen at a normal speed. Then repeat after the slow replay.",
+   "ja": "まず、普通の速さで聞いてください。そのあと、ゆっくりしたリプレイに合わせて繰り返してください。"
+  },
+  {
+   "tSec": 13,
+   "en": "Try to copy the rhythm and pronunciation.",
+   "ja": "リズムと発音をまねてみてください。"
+  },
+  {
+   "tSec": 16,
+   "en": "For the best results, do this twice.",
+   "ja": "いちばん効果を出すには、これを2回やってください。"
+  },
+  {
+   "tSec": 22,
+   "en": ">> Come on, come on. What, you took his underwear? He took my essence. Okay, hold on.",
+   "ja": ">> さあ、さあ。何、君は彼のパンツを取ったの？　彼は僕のエッセンスを取ったんだ。よし、ちょっと待って。"
+  },
+  {
+   "tSec": 28,
+   "en": "You took his underwear?",
+   "ja": "君は彼のパンツを取ったの？"
+  },
+  {
+   "tSec": 30,
+   "en": "He took my essence. Okay, hold on.",
+   "ja": "彼は僕のエッセンスを取ったんだ。よし、ちょっと待って。"
+  },
+  {
+   "tSec": 39,
+   "en": "You took his underwear?",
+   "ja": "君は彼のパンツを取ったの？"
+  },
+  {
+   "tSec": 41,
+   "en": "He took my essence. Okay, hold on.",
+   "ja": "彼は僕のエッセンスを取ったんだ。よし、ちょっと待って。"
+  },
+  {
+   "tSec": 51,
+   "en": "Joey, why why can't you just wear the underwear Why can't you just wear the underwear Why can't you just wear the underwear you're wearing now?",
+   "ja": "ジョーイ、どうしてどうして、ただパンツを履けないの？　どうしてただ今履いてるパンツを履けないの？　どうしてただ今履いてるパンツを履けないの？"
+  },
+  {
+   "tSec": 66,
+   "en": "You're wearing now.",
+   "ja": "今履いてるの。"
+  },
+  {
+   "tSec": 69,
+   "en": "You're wearing now.",
+   "ja": "今履いてるの。"
+  },
+  {
+   "tSec": 72,
+   "en": ">> Cuz I'm not wearing any underwear now.",
+   "ja": ">> だって今はパンツを履いてないから。"
+  },
+  {
+   "tSec": 76,
+   "en": "Cuz I'm not wearing any underwear now.",
+   "ja": ">> だって今はパンツを履いてないから。"
+  },
+  {
+   "tSec": 82,
+   "en": "Cuz I'm not wearing any underwear now.",
+   "ja": ">> だって今はパンツを履いてないから。"
+  },
+  {
+   "tSec": 89,
+   "en": ">> Okay, um then why do you have to wear underwear tonight?",
+   "ja": ">> よし、えーと、じゃあどうして今夜はパンツを履かなきゃいけないの？"
+  },
+  {
+   "tSec": 93,
+   "en": "Then why do you have to wear underwear tonight?",
+   "ja": "じゃあどうして今夜はパンツを履かなきゃいけないの？"
+  },
+  {
+   "tSec": 98,
+   "en": "Then why do you have to wear underwear tonight?",
+   "ja": "じゃあどうして今夜はパンツを履かなきゃいけないの？"
+  },
+  {
+   "tSec": 103,
+   "en": ">> It's a rented tux, okay?",
+   "ja": ">> レンタルのタキシードなの、いい？"
+  },
+  {
+   "tSec": 107,
+   "en": "It's a rented tux, okay?",
+   "ja": ">> レンタルのタキシードなの、いい？"
+  },
+  {
+   "tSec": 113,
+   "en": "It's a rented tux, okay?",
+   "ja": ">> レンタルのタキシードなの、いい？"
+  },
+  {
+   "tSec": 118,
+   "en": "I'm not going to go on another man's fatigue.",
+   "ja": "僕は他人の疲れに乗っかるつもりはないよ。"
+  }
+ ],
+ "2026-11-10-g-N2gsky7qo-68": [
+  {
+   "tSec": 72,
+   "en": "So, first let's talk about gray life.",
+   "ja": "まず、グレイライフについて話そう"
+  },
+  {
+   "tSec": 74,
+   "en": "So, Street Fighter is not new to the concept of gray life. In Street Fighter 5, you can rack up gray life damage from blocking your opponent's attacks or getting hit with V-Reversal. And in Street Fighter 4, you had the focus",
+   "ja": "ストリートファイターにとってグレイライフという概念は新しいものじゃない。ストリートファイター5では、相手の攻撃をガードしたり、Vリバーサルを食らったりすることでグレイライフのダメージがたまる。そしてストリートファイター4ではフォーカスがあって"
+  },
+  {
+   "tSec": 86,
+   "en": "mechanic. There was also characters like Gan who had an ultra that specifically did gray damage, but they were more so an exception than the rule. So, what is the role of gray life in both of these other [music] Street Fighter games?",
+   "ja": "メカニクスがあった。ガンみたいに、特にグレイ・ダメージを与えるウルトラを持つキャラもいたけど、あれはルールというより例外だった。じゃあ、この2つのストリートファイターにおけるグレイライフの役割は何なのか？（音楽）"
+  },
+  {
+   "tSec": 97,
+   "en": "Well, in Street Fighter 5, it is mainly used as an incentive for players to not just sit there and block the whole match. But, Capcom definitely wanted players to be more active in Street Fighter 5. So, if someone was way too",
+   "ja": "ストリートファイター5では、主にプレイヤーが試合中ずっと座ってガードし続けないようにする動機付けとして使われている。カプコンはストリートファイター5でプレイヤーにもっと積極的になってほしかったのは確かだ。だから、誰かがあまりにも"
+  },
+  {
+   "tSec": 109,
+   "en": "passive, they will quickly rack up gray life damage. And the other important thing that gray life does in Street Fighter 5 is make interactions have more stakes. In a typical match, if you eat an opponent's jab, it's not the end of",
+   "ja": "受け身すぎると、すぐにグレイライフのダメージがたまっていく。そしてストリートファイター5におけるグレイライフのもうひとつの重要な役割は、やり取りにより大きなリスクを持たせることだ。典型的な試合では、相手のジャブを食らっても世界の終わりじゃない"
+  },
+  {
+   "tSec": 120,
+   "en": "the world. In the grand scheme of things, it's more like a tax for playing neutral. [music] But, if you have a pretty significant amount of gray life, then that jab is no longer a tax. Eating the stray jab with",
+   "ja": "大局的に見れば、立ち回りをすることへの税金みたいなものだ。（音楽）でも、かなりの量のグレイライフを抱えていたら、そのジャブはもう税金じゃなくなる。グレイライフがある状態で不用意なジャブを食らうと"
+  },
+  {
+   "tSec": 131,
+   "en": "gray life makes the jab have the speed of a fast jab, but the power of a medium [music] attack or even a heavy attack, which to a certain extent can make you feel like you have to play with a certain sense of urgency. You want to",
+   "ja": "グレイライフがあると、そのジャブは速いジャブの速度のまま、中攻撃（音楽）や、場合によっては大攻撃並みの威力になるんだ。ある程度、切迫感を持ってプレイしなきゃいけない気分になる。君は"
+  },
+  {
+   "tSec": 143,
+   "en": "recover the gray life by either getting your offense started or running away [music] so that your opponent can no longer be in range to threaten you. The design of gray life in Street Fighter 5 was meant [music] to force players to be",
+   "ja": "攻めを始めるか、逃げるか（音楽）してグレイライフを回復したい。相手が脅かせる間合いにいられなくなるようにね。ストリートファイター5のグレイライフのデザインは、プレイヤーに（音楽）そうさせるためのものだった"
+  },
+  {
+   "tSec": 154,
+   "en": "more offensive in their approach and disincentivize players from just blocking all the time and playing very defensively oriented. We can then look at Street Fighter 4 and how gray life is used in that game. So, unlike in Street",
+   "ja": "より攻撃的なアプローチを取らせ、ずっとガードして守備的にプレイすることをやめさせるためのものだった。次にストリートファイター4を見て、そのゲームでグレイライフがどう使われているかを見てみよう。ストリートファイター5とは違って"
+  },
+  {
+   "tSec": 167,
+   "en": "Fighter 5 where gray life was meant to force [music] players to be more active and play offensively, in Street Fighter 4 it was more akin to an investment.",
+   "ja": "ストリートファイター5ではグレイライフはプレイヤーにもっと積極的に、攻撃的にプレイさせるためのものだったけど、ストリートファイター4ではどちらかといえば投資に近かったんだ（音楽）"
+  },
+  {
+   "tSec": 175,
+   "en": "See, in Street Fighter 4, players can focus attack to absorb one hit.",
+   "ja": "ストリートファイター4では、プレイヤーはフォーカスアタックで1ヒットを吸収できる"
+  },
+  {
+   "tSec": 178,
+   "en": "Typically, this would be used against an opponent's fireball, [music] so they would avoid taking chip damage. Even though the chip damage wasn't huge, it still dealt permanent damage. There are other uses for focus attack. Some",
+   "ja": "たいていは相手の飛び道具に対して使って、（音楽）削りダメージを避けるためだ。削りダメージは大きくないけど、それでも永続的なダメージにはなる。フォーカスアタックには他にも使い道がある。たとえば"
+  }
+ ],
+ "2026-11-10-iG-oqvj4Tqk-225": [
+  {
+   "tSec": 226,
+   "en": ">> Honestly, it didn't really come from anywhere. I I just thought, what's a cool name to call this? I thought, oh, I like the letter Z. So why not Z as NES?",
+   "ja": ">> 正直、どこから来たわけでもないんだ。ただ、クールな名前を付けたいと思っただけ。Zって文字が好きだったんだ。だからZをNESに、ってね？"
+  },
+  {
+   "tSec": 236,
+   "en": "[music] And that's exactly how I need it. It wasn't anything special. wasn't named after anything. Kind of cool.",
+   "ja": "（音楽）まさにその通りで、それが必要だったんだ。特別なものじゃなかった。何かにちなんだ名前でもない。なかなかクールだよ。"
+  },
+  {
+   "tSec": 243,
+   "en": ">> Wow. So then where did Zass Knight come from? Your name.",
+   "ja": ">> へえ。それでザス・ナイトって名前はどこから来たの？君の名前だよね。"
+  },
+  {
+   "tSec": 249,
+   "en": ">> I didn't name it after the emulator actually because I was working [music] on it. I was thinking what should I call myself? You know, I I I like to call myself a knight, but just calling myself night. It it doesn't really work because",
+   "ja": ">> 実はエミュレータにちなんで付けたんじゃないんだ。だって（音楽）作ってるときに、自分を何と呼ぶべきか考えてたんだ。自分をナイトって呼びたいと思ったんだけど、ただナイトって呼ぶだけじゃ、"
+  },
+  {
+   "tSec": 262,
+   "en": "it's such a common word. So I just appended the two letters set night. And [music] that's pretty much been nickname. interest build on the internet. I'm not always called that. I go through all kinds of pseudo names. I",
+   "ja": "ありふれた単語すぎてあんまりうまくいかないんだ。だからZをナイトにくっ付けたんだ。（音楽）それがだいたいニックネームになった。ネットで注目されるようになって。いつもそう呼ばれてるわけじゃない。いろんな偽名を使ってるよ。"
+  },
+  {
+   "tSec": 276,
+   "en": "think during the NES development, I I went to like a lot of like names like ice choco ball, you know, fire and stuff like that. I'm a big fan of [music] fif.",
+   "ja": "NESの開発中は、アイスクリーム・チョコボールとか、ファイアとか、いろんな名前を使ってたと思う。僕は（音楽）フィフの大ファンなんだ。"
+  },
+  {
+   "tSec": 286,
+   "en": "So, um yeah, I was kind of hiding behind these other pseudo names so that I don't get bugged as much. I guess I just was not that of a social type. So, I I just like hiding. Wow. So I always wondered that you know what came you know the",
+   "ja": "だから、あの、そうだね、こういう別の偽名の裏に隠れてたんだ、あまりつきまとわれないように。たぶん僕はあんまり社交的なタイプじゃなかったんだ。だから隠れるのが好きだったんだ。へえ。だからずっと思ってたんだ、君も知ってるよね、何が先だったのかって"
+  },
+  {
+   "tSec": 301,
+   "en": "whole what came first the chicken or the egg uh question. So it so it was the emulator first and then you named yourself after the emulator.",
+   "ja": "鶏が先か卵が先かって問題だよね。だから、エミュレータが先で、そのあとエミュレータにちなんで自分の名前を付けたってことなんだ。"
+  },
+  {
+   "tSec": 309,
+   "en": ">> Okay. I always wonder that a lot a lot of people wanted to know that one too.",
+   "ja": ">> なるほど。いつも疑問に思ってたんだ。たくさんの人もそれを知りたがってたよ。"
+  },
+  {
+   "tSec": 313,
+   "en": "So then what was it that made you decide to create ZNES?",
+   "ja": "それで、ZSNESを作ろうと決めたきっかけは何だったの？"
+  },
+  {
+   "tSec": 319,
+   "en": "Well so it's an interesting story also.",
+   "ja": "まあ、これも面白い話なんだ。"
+  },
+  {
+   "tSec": 322,
+   "en": "When I was um 16 years old actually um I started learning assembly and I just got so fascinated with optimization tried to make everything as fast as possible. I [music] started inlining everything in",
+   "ja": "16歳のときにね、あの、アセンブリを学び始めて、最適化にすごく夢中になったんだ。すべてをできるだけ速くしようとしてた。（音楽）アセンブリですべてをインライン化し始めて、"
+  },
+  {
+   "tSec": 336,
+   "en": "assembly and you know learning everything about assembly interrupts and ports and stuff like that. And when I [music] was 17 years old had a a good friend of mine is he's actually like a",
+   "ja": "アセンブリや割り込みやポートについて全部学んで。17歳のときに、僕のいい友達がいて、彼は実際"
+  }
+ ],
+ "2026-11-11-0is7ii_OQi4-0": [
+  {
+   "tSec": 5,
+   "en": "I don't know what else I can do.",
+   "ja": "他に何ができるか分からないわ。"
+  },
+  {
+   "tSec": 8,
+   "en": "I don't know what else I can do.",
+   "ja": "他に何ができるか分からないわ。"
+  },
+  {
+   "tSec": 11,
+   "en": "I don't know what else I can do.",
+   "ja": "他に何ができるか分からないわ。"
+  },
+  {
+   "tSec": 14,
+   "en": "Because if I do something right, it's unacknowledged. She doesn't even say thank you.",
+   "ja": "だって、正しいことをしても認めてもらえないの。ありがとうとすら言ってくれないのよ。"
+  },
+  {
+   "tSec": 23,
+   "en": "Because if I do something right, it's unacknowledged. She doesn't even say thank you.",
+   "ja": "だって、正しいことをしても認めてもらえないの。ありがとうとすら言ってくれないのよ。"
+  },
+  {
+   "tSec": 32,
+   "en": "Because if I do something right, it's unacknowledged. She doesn't even say thank you.",
+   "ja": "だって、正しいことをしても認めてもらえないの。ありがとうとすら言ってくれないのよ。"
+  },
+  {
+   "tSec": 41,
+   "en": "But if I do something wrong, she is vicious.",
+   "ja": "でも間違ったことをすると、彼女は容赦ないの。"
+  },
+  {
+   "tSec": 52,
+   "en": "But if I do something wrong, she is vicious.",
+   "ja": "でも間違ったことをすると、彼女は容赦ないの。"
+  },
+  {
+   "tSec": 62,
+   "en": "But if I do something wrong, she is vicious.",
+   "ja": "でも間違ったことをすると、彼女は容赦ないの。"
+  },
+  {
+   "tSec": 73,
+   "en": ">> So quit.",
+   "ja": "じゃあ辞めなさい。"
+  },
+  {
+   "tSec": 74,
+   "en": ">> What?",
+   "ja": "何ですって？"
+  },
+  {
+   "tSec": 75,
+   "en": ">> I can get another girl to take your job in 5 minutes, one who really wants it.",
+   "ja": "5分であなたの仕事を引き継ぐ子を連れて来られるわよ、本当にそれを望んでる子をね。"
+  },
+  {
+   "tSec": 86,
+   "en": "So quit.",
+   "ja": "じゃあ辞めなさい。"
+  },
+  {
+   "tSec": 87,
+   "en": ">> What?",
+   "ja": "何ですって？"
+  },
+  {
+   "tSec": 88,
+   "en": ">> I can get another girl to take your job in 5 minutes, one who really wants it.",
+   "ja": "5分であなたの仕事を引き継ぐ子を連れて来られるわよ、本当にそれを望んでる子をね。"
+  },
+  {
+   "tSec": 99,
+   "en": "So quit.",
+   "ja": "じゃあ辞めなさい。"
+  },
+  {
+   "tSec": 100,
+   "en": ">> What?",
+   "ja": "何ですって？"
+  },
+  {
+   "tSec": 100,
+   "en": ">> I can get another girl to take your job in 5 minutes, one who really wants it.",
+   "ja": "5分であなたの仕事を引き継ぐ子を連れて来られるわよ、本当にそれを望んでる子をね。"
+  },
+  {
+   "tSec": 111,
+   "en": ">> I No, I don't want to quit. That's not fair.",
+   "ja": "いえ、辞めたくないんです。そんなの不公平です。"
+  },
+  {
+   "tSec": 117,
+   "en": "I No, I I to quit. That's not fair.",
+   "ja": "いえ、辞め…辞めたくないんです。そんなの不公平です。"
+  }
+ ],
+ "2026-11-11-4Lwmz23PN5M-0": [
+  {
+   "tSec": 7,
+   "en": "If you guys don't know, somehow I was invited on the Street Fighter League as a member of team bait. So, team bait was Jack, Chris CCH, Chris T, and somehow myself right there on the wall.",
+   "ja": "知らない人のために言うと、なぜか僕はストリートファイターリーグにチーム・ベイトのメンバーとして招待されたんだ。チーム・ベイトはジャック、クリスCCH、クリスT、そしてなぜか僕が壁に並んでいたよ。"
+  },
+  {
+   "tSec": 21,
+   "en": ">> Hey guys, thanks for clicking on the video. Just wanted to let you guys know that I upload every Monday, Wednesday, and Friday. Be sure to hit that subscribe button and enjoy the rest of the video.",
+   "ja": "みんな、動画をクリックしてくれてありがとう。月曜、水曜、金曜に毎回アップロードしてるよ。チャンネル登録ボタンを押して、残りの動画も楽しんでね。"
+  },
+  {
+   "tSec": 31,
+   "en": ">> So, we had to play in a Street Fighter League and I want to go over my matches from this. Starting my first match of the Street Fighter Leagues going up against Shopify Rebellion's own Nephew.",
+   "ja": "で、ストリートファイターリーグで戦うことになって、僕の試合を振り返りたいと思う。最初の試合は、Shopify Rebellionのネフューとの対戦だ。"
+  },
+  {
+   "tSec": 43,
+   "en": ">> He has a weird like philosophy on how this game like >> That was an accident.",
+   "ja": "彼はこのゲームについてちょっと変わった考え方を持っていて……って、あれは事故だった。"
+  },
+  {
+   "tSec": 48,
+   "en": ">> fall into that trap, if you fall into a tsukuyomi, you're going to be stuck there for a hot >> That was a good DP from Nephew. Usually when I hit heavy heavy there, I'm always very weary about people DP'ing there.",
+   "ja": "その罠にはまると、ツクヨミにはまったらしばらく抜け出せないよ。……ネフューのいい昇竜だったな。あそこで大パン大パンって当てたときは、いつも相手の昇竜を警戒してるんだ。"
+  },
+  {
+   "tSec": 56,
+   "en": "That was a good DP. I just didn't think Nephew was going to do it on the first interaction, but that was a good DP.",
+   "ja": "いい昇竜だった。ネフューが最初のやり取りでやってくるとは思わなかったけど、いい昇竜だったよ。"
+  },
+  {
+   "tSec": 63,
+   "en": "Didn't check the drive rush.",
+   "ja": "ドライブラッシュを確認しなかったな。"
+  },
+  {
+   "tSec": 66,
+   "en": "Manon's like that spin being safe is still kind of crazy, even though that was that didn't even go through with Juri's fireball. I don't know why Nephew was smashing perfect parry there.",
+   "ja": "マノンのあの回転が安全なのはいまだにちょっとおかしいよ。ジュリの飛び道具にすら当たらなかったのに。ネフューがなんであそこでパーフェクトパリィを連打してたのか分からない。"
+  },
+  {
+   "tSec": 77,
+   "en": "Yeah, I don't know why Nephew mashed perfect parry there. I don't I don't I I can't even tell you.",
+   "ja": "うん、ネフューがなんであそこでパーフェクトパリィを連打してたのか分からない。ほんとに分からないよ。"
+  },
+  {
+   "tSec": 84,
+   "en": "What punish?",
+   "ja": "何で反撃するの？"
+  },
+  {
+   "tSec": 91,
+   "en": "I thought Nephew was going to DP. Funny enough, I don't even think that works versus Juri.",
+   "ja": "ネフューが昇竜してくると思ったんだ。面白いことに、ジュリ相手にはそれすら機能しないと思うんだよね。"
+  },
+  {
+   "tSec": 96,
+   "en": "Level two.",
+   "ja": "レベル2。"
+  },
+  {
+   "tSec": 98,
+   "en": "Uh uh okay, so I did the level two there to attack the drive.",
+   "ja": "えっと、そう、あそこでレベル2を出したのはドライブを削るためだった。"
+  },
+  {
+   "tSec": 103,
+   "en": "Uh Losing awkward to punish, that's why I committed. But, I got frame trapped from my throw.",
+   "ja": "反撃しにくい負け方だったから、思い切ってやったんだ。でも投げからフレームトラップを食らっちゃった。"
+  },
+  {
+   "tSec": 110,
+   "en": "Uh I really think Nephew could have killed there.",
+   "ja": "ネフューはあそこで倒せたはずだと思うよ。"
+  },
+  {
+   "tSec": 117,
+   "en": "I I like Item's weird philosophy. It's rough.",
+   "ja": "僕はアイテムの変わった考え方が好きだな。厳しいけどね。"
+  }
+ ],
+ "2026-11-11-fgDo7ZROKu0-8109": [
+  {
+   "tSec": 8105,
+   "en": "do them too, but it's like I think it's just so much stronger when you have those other voices.",
+   "ja": "あれもやるけどさ、他の声があるとずっと強くなる気がするんだ"
+  },
+  {
+   "tSec": 8110,
+   "en": ">> After a song like Force of Change, this like truly undeniable straight edge anthem, is there any inkling in your mind that Rick or anyone else in the band will break Edge?",
+   "ja": "『フォース・オブ・チェンジ』みたいな、まさに誰も否定できないストレートエッジのアンセムの後にさ、リックやバンドの誰かがエッジを破るんじゃないかって、頭の片隅にでも思ったことはある？"
+  },
+  {
+   "tSec": 8120,
+   "en": ">> No way.",
+   "ja": "ありえないよ"
+  },
+  {
+   "tSec": 8121,
+   "en": ">> No way. Right.",
+   "ja": "ありえない。だよね"
+  },
+  {
+   "tSec": 8122,
+   "en": ">> No. Why do you think Strife historically gets so much more [ __ ] for that than other bands with members who have broken edge? Because it is like the amount of people I talked to who are like, \"Yeah, but they broke it.\"",
+   "ja": "いや。どうしてストライフは歴史的に、エッジを破ったメンバーがいる他のバンドよりもずっと非難されるんだと思う？話した人の多くが「そう、でも彼らは破ったよね」って言うんだよ"
+  },
+  {
+   "tSec": 8136,
+   "en": "And it's like, dude, so many of those bands.",
+   "ja": "でさ、ほら、そういうバンドはたくさんいるんだよ"
+  },
+  {
+   "tSec": 8138,
+   "en": ">> I mean, it's like >> all of them. All of them. Yeah. It all all of them. Walter Rifles is somewhere drinking a margarita right now, you know?",
+   "ja": "つまりさ、全部だよ。全部。そう。みんなそうなんだ。ウォルター・ライフルズは今どこかでマルガリータを飲んでるよ、ほら"
+  },
+  {
+   "tSec": 8146,
+   "en": ">> Yeah.",
+   "ja": "うん"
+  },
+  {
+   "tSec": 8148,
+   "en": ">> I think like a martini. He's like a martini. He looks like a martini guy.",
+   "ja": "マルティーニだと思うな。彼はマルティーニって感じだよ。マルティーニを飲むタイプに見える"
+  },
+  {
+   "tSec": 8151,
+   "en": "drink and I and we love him.",
+   "ja": "飲んでるよ。僕たちは彼のことが大好きなんだ"
+  },
+  {
+   "tSec": 8153,
+   "en": ">> Coke. Yeah, some amount of coconut maybe. Um, yeah. You know, it it's interesting. It's like, you know, like Strife as a band. We probably have like three straight edge songs. Force of Change, Arms of the Few.",
+   "ja": "コークだよ。うん、ココナッツも少し入ってるかも。えっと、そう。ほら、面白いんだよ。ストライフというバンドとしてさ、たぶんストレートエッジの曲は3曲くらいしかないんだ。『フォース・オブ・チェンジ』と『アームズ・オブ・ザ・フュー』"
+  },
+  {
+   "tSec": 8167,
+   "en": ">> Yes. But that that don't that the amount of songs.",
+   "ja": "そう。でも、その曲の数がさ"
+  },
+  {
+   "tSec": 8171,
+   "en": ">> No, no, no.",
+   "ja": "いやいやいや"
+  },
+  {
+   "tSec": 8172,
+   "en": ">> Yeah. You're a straight edge band.",
+   "ja": "そう。君たちはストレートエッジ・バンドだよ"
+  },
+  {
+   "tSec": 8173,
+   "en": ">> We were a straight edge band. And I'm not saying that, but I'm saying like like >> lyrically we had three songs maybe.",
+   "ja": "僕たちはストレートエッジ・バンドだった。そう言いたいわけじゃないんだけど、歌詞の面ではたぶん3曲くらいだったってことさ"
+  },
+  {
+   "tSec": 8182,
+   "en": ">> Sure.",
+   "ja": "確かに"
+  },
+  {
+   "tSec": 8182,
+   "en": ">> And then you have a band like Judge who like >> how many strange songs do they have? I don't know. But like we definitely got a lot more [ __ ] than Judge did.",
+   "ja": "それでジャッジみたいなバンドがいてさ、彼らはストレートエッジの曲を何曲持ってる？分からないけど、僕たちはジャッジよりずっと多くの非難を受けたのは確かだよ"
+  },
+  {
+   "tSec": 8194,
+   "en": ">> I think you got I think you maybe got the most. It's you and Carry on. I think >> I think that might be because we connected to multiple generations.",
+   "ja": "君たちが一番多かったと思う。君たちとキャリー・オンだよ。たぶんそれは、僕たちが複数の世代とつながったからだと思うんだ"
+  },
+  {
+   "tSec": 8205,
+   "en": ">> So it wasn't like you know like Judge did too, but like Judge broke up in in 90 91.",
+   "ja": "だから、ジャッジもそうだったけどさ、ジャッジは90年か91年に解散したんだ"
+  },
+  {
+   "tSec": 8212,
+   "en": ">> They did one record and they were done two years later.",
+   "ja": "1枚レコードを出して、2年後には終わってたんだ"
+  },
+  {
+   "tSec": 8214,
+   "en": ">> And I think like you know we did multiple LPs and then we came back. You know what I mean? Then we came back. So I think it was like >> we didn't just connect with one or two generations of hardcore kids. We had",
+   "ja": "で、僕たちは複数のLPを出して、それから戻ってきたんだ。分かるだろ？戻ってきたんだよ。だから僕たちは、1、2世代のハードコアキッズだけとつながったわけじゃなかった。僕たちは"
+  },
+  {
+   "tSec": 8225,
+   "en": "multiple kids and and I think >> you broke several decades of hearts in a way.",
+   "ja": "複数の世代のキッズとつながったんだ。ある意味、君たちは何十年もの間、たくさんの心を砕いてきたんだよ"
+  }
+ ],
+ "2026-11-12-65RDDTUrNvg-115": [
+  {
+   "tSec": 111,
+   "en": "practice later.",
+   "ja": "後で練習しよう。"
+  },
+  {
+   "tSec": 113,
+   "en": "Let's start with part one. Part one, answer and keep talking.",
+   "ja": "パート1から始めよう。パート1は、答えて、話し続けること。"
+  },
+  {
+   "tSec": 119,
+   "en": "Someone asks you a question, you answer, and then silence. Let's fix that. Your mission. Don't just answer. Say one more thing or ask one more question. Your",
+   "ja": "誰かが質問して、君が答えて、それから沈黙。これを直そう。君のミッションは、ただ答えるだけじゃないこと。もうひとつ付け加えるか、もうひとつ質問すること。君の"
+  },
+  {
+   "tSec": 134,
+   "en": "friend calls you. He has a question, but you're not sure about your plans yet.",
+   "ja": "友達が電話をかけてくる。質問があるんだけど、君はまだ自分の予定が分からないんだ。"
+  },
+  {
+   "tSec": 139,
+   "en": "This is my friend Mark. He's going to help me show you the conversations today. Mark is your friend and I'm you.",
+   "ja": "こちらは僕の友達のマーク。今日の会話を見せるのを手伝ってくれるよ。マークは君の友達で、僕が君の役だよ。"
+  },
+  {
+   "tSec": 147,
+   "en": "Listen.",
+   "ja": "聞いてみて。"
+  },
+  {
+   "tSec": 150,
+   "en": ">> Hey, are you free this afternoon?",
+   "ja": "ねえ、今日の午後は空いてる？"
+  },
+  {
+   "tSec": 153,
+   "en": ">> I'm not sure yet. What did you have in mind?",
+   "ja": "まだ分からないな。何を考えてたの？"
+  },
+  {
+   "tSec": 156,
+   "en": ">> I was thinking about getting coffee.",
+   "ja": "コーヒーでも飲みに行こうかなと思ってたんだ。"
+  },
+  {
+   "tSec": 158,
+   "en": "There's a new place on Main Street.",
+   "ja": "メインストリートに新しい店ができたんだ。"
+  },
+  {
+   "tSec": 161,
+   "en": ">> Oh, that sounds nice. What time?",
+   "ja": "ああ、いいね。何時？"
+  },
+  {
+   "tSec": 165,
+   "en": "Maybe around 4.",
+   "ja": "4時くらいかな。"
+  },
+  {
+   "tSec": 168,
+   "en": "Let me check my schedule and get back to you.",
+   "ja": "予定を確認して、また連絡するよ。"
+  },
+  {
+   "tSec": 171,
+   "en": ">> Sure, just text me.",
+   "ja": "いいよ、メッセージして。"
+  },
+  {
+   "tSec": 174,
+   "en": ">> Okay, I'll text you in a few minutes.",
+   "ja": "わかった、数分後にメッセージするね。"
+  },
+  {
+   "tSec": 178,
+   "en": ">> Did you hear that? Your friend asked a question and you didn't know the answer yet. So, you said, \"I'm not sure yet.\"",
+   "ja": "聞こえた？　友達が質問して、君はまだ答えが分からなかった。だから君は「まだ分からないな」って言ったんだ。"
+  },
+  {
+   "tSec": 187,
+   "en": "And then you asked a question back. What did you have in mind?",
+   "ja": "それから君は質問を返したんだ。「何を考えてたの？」ってね。"
+  },
+  {
+   "tSec": 192,
+   "en": "And when you need more time, you can say, \"Let me check my schedule and get back to you.\"",
+   "ja": "もっと時間が必要なときは、「予定を確認して、また連絡するよ」って言えるんだ。"
+  },
+  {
+   "tSec": 200,
+   "en": "A quick note, what did you have in mind?",
+   "ja": "ちょっとしたメモだけど、「何を考えてたの？」は"
+  },
+  {
+   "tSec": 203,
+   "en": "Means, what do you want to do? Get back to you means answer you later. Now, say these sentences with me.",
+   "ja": "「何がしたいの？」って意味だよ。「また連絡する」は「後で答える」って意味。今度は一緒にこの文を言ってみよう。"
+  },
+  {
+   "tSec": 216,
+   "en": "I'm not sure yet. What did you have in mind?",
+   "ja": "まだ分からないな。何を考えてたの？"
+  },
+  {
+   "tSec": 221,
+   "en": "I'm not sure yet. What did you have in mind?",
+   "ja": "まだ分からないな。何を考えてたの？"
+  },
+  {
+   "tSec": 228,
+   "en": "I'm not sure yet. What did you have in mind?",
+   "ja": "まだ分からないな。何を考えてたの？"
+  },
+  {
+   "tSec": 233,
+   "en": "Oh, that sounds nice. What time?",
+   "ja": "ああ、いいね。何時？"
+  }
+ ],
+ "2026-11-12-GzEtAm20Z9E-12317": [
+  {
+   "tSec": 12313,
+   "en": ">> Hell yeah. We've had an incredible chat this evening and we have just one final question for you. Kenny Hickey, can you tell us your top four hardcore records of all time?",
+   "ja": ">> その通りです。今夜は素晴らしいお話をありがとうございました。最後にひとつだけ質問があります。ケニー・ヒッキーさん、史上最高のハードコア・レコードを4枚教えてもらえますか？"
+  },
+  {
+   "tSec": 12323,
+   "en": ">> All right. So I was never a super hardcore guy, but um I would say Carnivore and Retaliation.",
+   "ja": ">> わかりました。僕は別にすごいハードコア野郎ってわけじゃなかったんですけど、えーと、カーニヴォアと『リタリエイション』かな。"
+  },
+  {
+   "tSec": 12329,
+   "en": "That's two.",
+   "ja": "それで2枚。"
+  },
+  {
+   "tSec": 12330,
+   "en": "And um I would say Suicidal Tendencies' first record.",
+   "ja": "それと、えーと、スイサイダル・テンデンシーズのファースト・レコード。"
+  },
+  {
+   "tSec": 12334,
+   "en": ">> Self-titled?",
+   "ja": ">> セルフタイトル？"
+  },
+  {
+   "tSec": 12335,
+   "en": ">> Yeah, self-titled. Right? That was very in integral part of, you know, my whole awakening in the '80s, especially going to Lemore, right? And uh Speaking English or Die.",
+   "ja": ">> そう、セルフタイトル。だよね？　それは80年代の僕の目覚めにとって、すごく重要な一部だったんだ、特にレモーアに行くようになって。あと『スピーキング・イングリッシュ・オア・ダイ』。"
+  },
+  {
+   "tSec": 12346,
+   "en": ">> SOD >> Which was the crossover thing, I know.",
+   "ja": ">> SOD >> クロスオーヴァーのやつだよね、知ってるよ。"
+  },
+  {
+   "tSec": 12348,
+   "en": ">> Yeah.",
+   "ja": ">> そう。"
+  },
+  {
+   "tSec": 12348,
+   "en": "Can you tell me a little Do you Do you have a preference between Carnivore, Self-titled, or Retaliation?",
+   "ja": "カーニヴォアのセルフタイトルと『リタリエイション』のどっちが好きか、ちょっと教えてもらえますか？"
+  },
+  {
+   "tSec": 12352,
+   "en": ">> Retaliation.",
+   "ja": ">> 『リタリエイション』。"
+  },
+  {
+   "tSec": 12353,
+   "en": ">> Me too.",
+   "ja": ">> 僕も。"
+  },
+  {
+   "tSec": 12354,
+   "en": ">> The lyrics are [ __ ] out of this world.",
+   "ja": ">> 歌詞がこの世のものとは思えないくらいすごいんだ。"
+  },
+  {
+   "tSec": 12356,
+   "en": ">> Yeah.",
+   "ja": ">> そうだね。"
+  },
+  {
+   "tSec": 12356,
+   "en": ">> That's Peter at his best lyrically.",
+   "ja": ">> それがピーターの作詞のベストだよ。"
+  },
+  {
+   "tSec": 12358,
+   "en": ">> Hm.",
+   "ja": ">> ふむ。"
+  },
+  {
+   "tSec": 12359,
+   "en": ">> Really.",
+   "ja": ">> 本当に。"
+  },
+  {
+   "tSec": 12360,
+   "en": ">> That's Peter at his best.",
+   "ja": ">> それがピーターのベストだよ。"
+  },
+  {
+   "tSec": 12362,
+   "en": ">> Yeah. So yeah.",
+   "ja": ">> そうだね。そうそう。"
+  },
+  {
+   "tSec": 12363,
+   "en": ">> What did you think when they did the the the 2006 reunion? Did you go see them?",
+   "ja": ">> 2006年のリユニオンはどう思った？　見に行った？"
+  },
+  {
+   "tSec": 12368,
+   "en": ">> Uh I was going to do He asked me to do it with you know, but I just felt like we were struggling so much with the Type O stuff I didn't want to start struggling with another band with them, you know.",
+   "ja": ">> えーと、行こうとしてたんだ。彼が僕に一緒にやろうって誘ってくれたんだけど、でも僕らはタイプ・オーのことであんなに苦労してて、別のバンドでもまた苦労し始めたくなかったんだ、わかるでしょ。"
+  },
+  {
+   "tSec": 12377,
+   "en": ">> Great answers. Kenny, uh we've had such incredible time with you.",
+   "ja": ">> すばらしい答えです。ケニー、ほんとに素晴らしい時間を過ごさせてもらいました。"
+  },
+  {
+   "tSec": 12381,
+   "en": "A little over 4 hours I think, right?",
+   "ja": "4時間ちょっとですよね、確か？"
+  },
+  {
+   "tSec": 12383,
+   "en": ">> Oh my god, has it been that long?",
+   "ja": ">> おお、そんなに経ったの？"
+  },
+  {
+   "tSec": 12384,
+   "en": ">> Yeah.",
+   "ja": ">> そうだよ。"
+  },
+  {
+   "tSec": 12384,
+   "en": ">> Yeah.",
+   "ja": ">> そうだよ。"
+  },
+  {
+   "tSec": 12385,
+   "en": ">> Holy [ __ ] >> It flies by.",
+   "ja": ">> マジかよ >> あっという間だよ。"
+  },
+  {
+   "tSec": 12386,
+   "en": ">> Do you edit this stuff? You do?",
+   "ja": ">> これって編集するの？　するの？"
+  },
+  {
+   "tSec": 12387,
+   "en": ">> a little. Very little cuz this is good [ __ ] Uh but this is probably my favorite episode of the show we've ever done.",
+   "ja": ">> ちょっとだけ。ほんの少しだけ、だってこれは最高の内容だから。でもこれはたぶん、今までやった中でいちばん好きなエピソードだよ。"
+  },
+  {
+   "tSec": 12393,
+   "en": ">> Oh cool, thank you.",
+   "ja": ">> おお、いいね、ありがとう。"
+  },
+  {
+   "tSec": 12394,
+   "en": ">> You know, Type O's been my favorite band since I was a little like a little little kid.",
+   "ja": ">> ほら、タイプ・オーは僕がまだほんのちっちゃい頃からずっと好きなバンドなんだ。"
+  },
+  {
+   "tSec": 12398,
+   "en": ">> Yeah.",
+   "ja": ">> そうだね。"
+  },
+  {
+   "tSec": 12398,
+   "en": ">> And uh you know, fortunate that this show has years later brought me to this position where I can chat with you. It's been an honor.",
+   "ja": ">> それで、えーと、この番組が何年も経って、こうしてあなたと話せる立場に僕を連れてきてくれたのは幸運だったよ。本当に光栄でした。"
+  },
+  {
+   "tSec": 12406,
+   "en": "Say whatever things for being here.",
+   "ja": "ここにいてくれて、ありがとうって言って。"
+  },
+  {
+   "tSec": 12407,
+   "en": ">> me.",
+   "ja": ">> 僕も。"
+  },
+  {
+   "tSec": 12407,
+   "en": ">> I want to say something similar too. Uh the only bands that I can compare to is like Black Sabbath and the Misfits where you hear a band and you feel at home.",
+   "ja": ">> 僕も同じことを言いたいよ。えーと、比べられるバンドはブラック・サバスとミスフィッツくらいしかないんだ。バンドを聴いて、家に帰ってきたような気持ちになるんだ。"
+  },
+  {
+   "tSec": 12416,
+   "en": ">> Yeah.",
+   "ja": ">> そうだね。"
+  },
+  {
+   "tSec": 12416,
+   "en": ">> Type O felt like a home. I felt understood. I felt like I understood the humor.",
+   "ja": ">> タイプ・オーは家みたいに感じたんだ。理解された気がした。ユーモアも理解できた気がした。"
+  },
+  {
+   "tSec": 12421,
+   "en": ">> the goal.",
+   "ja": ">> ゴール。"
+  },
+  {
+   "tSec": 12422,
+   "en": ">> I felt like you guys were my friends.",
+   "ja": ">> 君たちが僕の友達みたいに感じたんだ。"
+  },
+  {
+   "tSec": 12423,
+   "en": "The music I got totally lost in it and I can't thank you enough for helping me get lost in that and helping me help me get through my life with your music. So thank you very much.",
+   "ja": "その音楽にすっかり夢中になって、君たちの音楽が僕の人生を乗り越える助けになってくれたことに、感謝してもしきれないよ。だから本当にありがとう。"
+  },
+  {
+   "tSec": 12433,
+   "en": "And the Sun Don't Shine [ __ ] is incredible.",
+   "ja": "そして『アンド・ザ・サン・ドント・シャイン』はすごいよ。"
+  },
+  {
+   "tSec": 12435,
+   "en": ">> Thank you.",
+   "ja": ">> ありがとう。"
+  },
+  {
+   "tSec": 12435,
+   "en": ">> Silver Tone Seven Void is awesome. I've seen all those bands a bunch of times",
+   "ja": ">> 『シルヴァー・トーン・セヴン・ヴォイド』は最高だよ。あのバンドたちは何度も見たよ"
+  }
+ ],
+ "2026-11-12-KIvqFsXu4xg-584": [
+  {
+   "tSec": 580,
+   "en": "something and I think that's ultimately the thing that matters most I'm sort of ambivalent about the concept of luxury as a term right because they're definitely like there's a school of thought about how you market certain",
+   "ja": "何か、それが最終的に一番大事なことだと思う。「ラグジュアリー」という言葉の概念については、ちょっと複雑な気持ちがあるんだ。だって、確かに、ある種の製品をどうマーケティングするかについての考え方があるんだから"
+  },
+  {
+   "tSec": 595,
+   "en": "products and like that is the concept of luxury so if you think about like Louie Vuitton right or like more appropriately the huge mega conglomerate luxury conglomerate LVMH right they've worked out some kind of business formula that",
+   "ja": "製品をどうマーケティングするかについての考え方があって、それがラグジュアリーの概念なんだ。たとえばルイ・ヴィトンを考えてみて。もっと適切に言えば、巨大なメガコングロマリット、ラグジュアリー・コングロマリットのLVMHだよね。彼らは欲望を生み出して、すごく大きなマージンを得られるようなビジネスモデルを確立したんだ。"
+  },
+  {
+   "tSec": 610,
+   "en": "like creates desire and allows them to have really large margins that's not and I and often times a core part of the premise of a luxury product is the OP is",
+   "ja": "欲望を生み出して、すごく大きなマージンを得られるような。そうじゃないんだ。しばしばラグジュアリー製品の前提の核心は、OPだってことなんだ"
+  },
+  {
+   "tSec": 625,
+   "en": "like that thing that I'm saying I fundamentally hate which is status jockeying right and people oftentimes desire products in this that have been marketed in this way or where scarcity",
+   "ja": "僕が根本的に嫌いだと言ってるもの、つまりステータス争いなんだ。よくあることだけど、人々はこういうふうにマーケティングされた製品や、希少性が"
+  },
+  {
+   "tSec": 641,
+   "en": "is imposed artificially because they want to have a fancy thing that other people don't have I don't like that at all I find that sort of deeply unappealing however there is a different way of thinking about luxury",
+   "ja": "人工的に課されている製品を欲しがるんだ。他の人が持ってない派手なものを持ちたいから。僕はそれがまったく好きじゃない。すごく不快に感じる。でも、ラグジュアリーについて考える別の方法があるんだ"
+  },
+  {
+   "tSec": 657,
+   "en": "manufacturing and luxury products in general which i think is is much more reasonable and flattering there's this guy named John the Wildcat flower whose French luxury theorist he works at like a business school and I've read several",
+   "ja": "製造やラグジュアリー製品全般について、僕はもっと合理的で好感の持てる方法だと思う。ジョン・ザ・ワイルドキャット・フラワーっていう人がいて、フランスのラグジュアリー理論家で、ビジネススクールで働いてるんだ。彼の本を何冊か読んだことがあるんだけど、"
+  },
+  {
+   "tSec": 670,
+   "en": "of his books in one of the ways that he talks about what luxury means is it's simply a way of creating a sustainable business model for low volume products low volume manufacturing the only way to",
+   "ja": "彼の本のうち、彼がラグジュアリーの意味について語る方法のひとつは、それは単に、低ボリューム製品のための持続可能なビジネスモデルを作る方法だってことなんだ。低ボリューム製造の唯一の方法は、"
+  },
+  {
+   "tSec": 686,
+   "en": "make super niche things in small quantities given the nature's and efficiencies of like manufacturing at scale is to figure out how to make products that connect with people emotionally sufficiently that they're",
+   "ja": "ニッチなものを少量で作るには、規模の経済と製造の効率性の性質を考えると、製品が人々と感情的に十分につながる方法を考えるしかないんだ。そのつながりが十分に強ければ、人々は"
+  },
+  {
+   "tSec": 700,
+   "en": "willing to pay enough to get that product produced in small volumes",
+   "ja": "少量生産の製品を作るために十分なお金を払う気になるんだ"
+  }
+ ],
+ "2026-11-12-Uh4Cjcfg4Sc-3931": [
+  {
+   "tSec": 3927,
+   "en": "it. And thanks again to Victrix for sponsoring this episode. Okay, back to the discussion. 15 minutes, here we go.",
+   "ja": "以上です。改めて、このエピソードのスポンサー、ヴィクトリックスに感謝します。さて、議論に戻りましょう。15分、行くよ。"
+  },
+  {
+   "tSec": 3932,
+   "en": "A.K.I. in Street Fighter 6, let's knock this one out real quick. So, A.K.I. has been taking over the Street Fighter 6 world. Um no cameo for A.K.I. in Street Fighter 2 the movie. You think there might be a collaboration there, but no.",
+   "ja": "ストリートファイター6のA.K.I.、これをさっと片付けよう。A.K.I.はストリートファイター6の世界を席巻してる。ストリートファイター2 ザ・ムービーにはA.K.I.のカメオ出演はなし。コラボがあるかと思ったけど、なかったね。"
+  },
+  {
+   "tSec": 3944,
+   "en": "Yeah, if people watch Street Fighter 2 the Street Fighter movie, they're not going to know that Street Fighter 6 exists. It's crazy to me that they they there there's zero effort to bridge the gap between the game and the movie,",
+   "ja": "うん、もしストリートファイター2 ザ・ムービーを見たら、ストリートファイター6が存在することすら分からないだろうね。ゲームと映画のギャップを埋めようとする努力がゼロって、俺には信じられないよ"
+  },
+  {
+   "tSec": 3955,
+   "en": "which is still like Capcom USA, I I have so many thoughts about that. I have so many thoughts about the IP being held back in the West for so long. This refusal to move forward, refusal, which is driving me nuts. Driving me nuts.",
+   "ja": "それでもカプコンUSAの話なんだけど、IPが西洋でずっと抑え込まれてきたことについて、俺はたくさん思うところがある。前に進もうとしないこと、前に進むのを拒むことが、俺をイライラさせるんだ。本当にイライラするよ。"
+  },
+  {
+   "tSec": 3968,
+   "en": ">> They didn't even mention it. Like, there could have been like, \"Ooh, what's this game?\" And then somebody picks up like Street Fighter 6 or something. Like, there was like no ad, no nothing, no mention of Street Fighter 6 even",
+   "ja": "彼らは言及すらしなかった。例えば「おや、これは何のゲームだろう？」って誰かがストリートファイター6を手に取るとかさ。広告も何もなくて、ストリートファイター6が"
+  },
+  {
+   "tSec": 3977,
+   "en": "existing.",
+   "ja": "存在することすら言及されてない。"
+  },
+  {
+   "tSec": 3978,
+   "en": ">> No hint of the characters or anything, right? It's just like yeah, it's nuts.",
+   "ja": "キャラクターのヒントすらないよね。ただ、うん、ありえないよ。"
+  },
+  {
+   "tSec": 3981,
+   "en": "But anyways, A.K.I. Street Fighter 6, people are losing their minds on social media about the the big brawler, the gray damage, maybe the hardest hitting character in the entire game ever. I think that's probably true. Has insane",
+   "ja": "とにかく、A.K.I.、ストリートファイター6では、ソーシャルメディアでみんな大騒ぎしてる。デカいブローラー、グレー・ダメージ、おそらくゲーム史上最強の火力キャラだと思う。たぶんその通りだ。すさまじい"
+  },
+  {
+   "tSec": 3995,
+   "en": "gray damage on block, has the pillar putter put up on the ground, people are doing tackles and dying instantly from full screen. But at the end of the day, I am kind of happy he's in the game. I feel like we got a unique character in",
+   "ja": "ブロック時のグレー・ダメージがすごくて、地面にピラーを立てて、みんなタックルしてフル画面から即死してる。でも結局のところ、彼がゲームにいるのは嬉しいよ。ユニークなキャラを手に入れた気がする"
+  },
+  {
+   "tSec": 4010,
+   "en": "the game.",
+   "ja": "ゲームの中でね。"
+  },
+  {
+   "tSec": 4011,
+   "en": ">> I feel like for you, you are the type of person who would enjoy an A.K.I. type character, cuz you like characters like Abigail. You know, to me I was like, yeah, Brian's going to enjoy this character. For us, you know,",
+   "ja": "君にとっては、君はA.K.I.みたいなキャラを楽しむタイプだと思うよ。だってアビゲイルみたいなキャラが好きでしょ。俺から見たら、うん、ブライアンはこのキャラを楽しむだろうなって。俺たちにとっては、ほら"
+  },
+  {
+   "tSec": 4024,
+   "en": "sophisticated, you you well-played, you know, respectful playing characters. Arjun to me is just like, why? That's that's how I see it.",
+   "ja": "洗練された、よくプレイされた、礼儀正しいプレイをするキャラクター。アルジュンに関しては、俺から見たら「なんで？」って感じだよ。"
+  },
+  {
+   "tSec": 4033,
+   "en": "Okay.",
+   "ja": "分かった。"
+  },
+  {
+   "tSec": 4034,
+   "en": ">> But you can admit that he breaks the mold.",
+   "ja": "でも、彼が型を破ってることは認められるでしょ。"
+  },
+  {
+   "tSec": 4037,
+   "en": ">> He does. He does break the SF6 mold. He does break the SF6 mold. But but it's not I I don't think it's for a a good reason. I feel like it's not Yeah.",
+   "ja": "その通りだ。彼はSF6の型を破ってる。彼はSF6の型を破ってる。でも、いい理由でやってるとは思わないんだ。いい理由じゃない気がするんだ。うん。"
+  },
+  {
+   "tSec": 4050,
+   "en": ">> This one person brought up an interesting comparison. Now that's all I",
+   "ja": "ある人が面白い比較を持ち出してきた。まあ、それだけだよ"
+  }
+ ],
+ "2026-11-13-6y-OUVZlgzs-208": [
+  {
+   "tSec": 205,
+   "en": "song. So, uh, >> and here we are. [laughter] >> When when did music begin for you? Um, you know, music has always been in my life because of my dad. My dad is a huge music person. Like just in terms of",
+   "ja": "曲だね。だから、あの、 >> そしてここにいるんだ。（笑い声） >> 音楽はいつから始めたの？あの、音楽はずっと僕の人生にあったんだ、父のおかげでね。父はすごい音楽好きなんだ。ただ"
+  },
+  {
+   "tSec": 219,
+   "en": "listening as a fan, you know, >> we can both relate to that.",
+   "ja": "ファンとして聴くって意味でね、 >> 僕らもそれは共感できるよ。"
+  },
+  {
+   "tSec": 222,
+   "en": ">> Yeah. Like dude, he listened to everything. I mean, he played music, played a little guitar, but not like >> Travis's father or Josh's dad like that.",
+   "ja": ">> うん。だって、彼は何でも聴いてたんだ。つまり、音楽をやってたし、ギターもちょっと弾いてたけど、トラヴィスの父親やジョシュの父親みたいな感じじゃなくて >>"
+  },
+  {
+   "tSec": 231,
+   "en": "You know, these were like music man that >> generational rippers [ __ ] >> Yeah. You know, like um >> Yeah. Like Right. And like but my dad played a little bit but not he wasn't gigging. Okay. You know uh but he",
+   "ja": "ほら、彼らは音楽マンで >> 世代を超えたリッパー（凄腕）で [ __ ] >> うん。ほら、例えばあの、あの、でも父はちょっと弾いてたけど、ライブはやってなかったんだ。なるほど。ほら、あの、でも彼は"
+  },
+  {
+   "tSec": 243,
+   "en": "listened to music and all the time.",
+   "ja": "いつも音楽を聴いてたんだ。"
+  },
+  {
+   "tSec": 245,
+   "en": ">> What was playing?",
+   "ja": ">> 何が流れてたの？"
+  },
+  {
+   "tSec": 246,
+   "en": ">> Uh you know we got Sting Hrix [snorts] he would listen to Latin music but artists I don't even know you know Bellafle and the Fleck tones like uh uh you know uh Jazz guys like you know",
+   "ja": ">> あの、スティング・ヒックス（Sting Hrix）とか [鼻をすする音] ラテン音楽を聴いてたけど、アーティストは僕も知らないような人たち、ベラ・フレック・アンド・ザ・フレックトーンズとか、あの、あの、ジャズの人たちとか、ほら"
+  },
+  {
+   "tSec": 261,
+   "en": "again just things that were always in my sponging all this stuff.",
+   "ja": "また、ただいつも僕の耳に入ってきてたものばかりだった。"
+  },
+  {
+   "tSec": 264,
+   "en": ">> Yeah. Absolutely. So I never So that's the thing is like I mean I as a kid like I would like latch on to certain acts like certain artists but for the most part it was like it was just like I would take things from the stuff that",
+   "ja": ">> うん。まったくその通り。だから僕は、子供の頃は、特定のアーティストにハマることもあったけど、ほとんどは、ただ流れてくるものから取り入れてたんだ。ほら、あの、"
+  },
+  {
+   "tSec": 276,
+   "en": "was just playing me you know and and uh but yeah he listened to so much stuff and still does like um he is a an interesting cat but then my mother on the other side you know she was listening to the8s pop contemporary",
+   "ja": "流れてきたものから取り入れてたんだ、ほら、あの、でも彼はすごくたくさん聴いてて、今でもそうなんだ。あの、彼は面白いやつなんだけど、それで母は反対に、ほら、僕が育つ頃に80年代のポップスや同時代の"
+  },
+  {
+   "tSec": 291,
+   "en": "stuff I was growing up to that he wasn't listening to so I was you It's all in the DNA of >> Yeah. All All of it. Like, um, cool.",
+   "ja": "僕が育つ頃に聴いてたもので、彼は聴いてなかったから、僕は、それは全部DNAに入ってるんだ >> うん。全部。全部だよ。あの、いいね。"
+  },
+  {
+   "tSec": 299,
+   "en": ">> So, uh, >> what about the guitar?",
+   "ja": ">> それで、あの、 >> ギターはどうなの？"
+  },
+  {
+   "tSec": 301,
+   "en": ">> So, the guitar starts. So, um, in middle school, I um, it's funny. This is I, and if you guys know this, I'm so sorry I I that I'm being redundant, but this is kind of a long story, right? So, by all",
+   "ja": ">> そう、ギターが始まるんだ。あの、中学のときに、あの、面白い話なんだ。これは、みんなが知ってたらごめんなさい、繰り返しになっちゃうんだけど、ちょっと長い話なんだよね。だから、ぜひ"
+  },
+  {
+   "tSec": 314,
+   "en": "means.",
+   "ja": "どうぞ。"
+  },
+  {
+   "tSec": 315,
+   "en": ">> So, I get into middle school and, uh, at this time, I'm like I'm starting to develop my own uh, personality with music. And at that time it's rock music.",
+   "ja": ">> そう、中学に入って、あの、その頃は、僕は自分の音楽の好みを育て始めてたんだ。その頃はロック音楽だったんだ。"
+  },
+  {
+   "tSec": 326,
+   "en": "I I it's like contemporary like glam",
+   "ja": "僕は、ほら、現代的なグラムみたいな"
+  }
+ ],
+ "2026-11-13-D7HWbjGNVV8-0": [
+  {
+   "tSec": 2,
+   "en": "[Music] Fall 1996. Will Smith and Jeff Goldblum had saved Earth from the alien invaders of Independence Day. Lost Del Rio invited",
+   "ja": "（音楽）1996年の秋。ウィル・スミスとジェフ・ゴールドブラムが『インデペンデンス・デイ』のエイリアンから地球を救った。ロス・デル・リオがみんなを誘った"
+  },
+  {
+   "tSec": 17,
+   "en": "everyone to dance to the remixed version of the Macarena. And gamers were being treated to the first generation of 3D console games. Titles such as Super Mario 64, Resident Evil, and Tomb Raider would go on to revolutionize the way we",
+   "ja": "マカレナのリミックス版で踊ろうってね。そしてゲーマーたちは、初の3Dコンソールゲームの世代を迎えていた。『スーパーマリオ64』や『バイオハザード』、『トゥームレイダー』といったタイトルが、僕たちのゲームの遊び方を永遠に変えていくことになる"
+  },
+  {
+   "tSec": 33,
+   "en": "played video games forever. On November 9th of that same year, a 16-year-old high school junior had a vision for a website. He wanted to bring back the games of the past, a desire to play video games in a way that",
+   "ja": "1996年の11月9日、16歳の高校2年生がウェブサイトのビジョンを持った。過去のゲームを取り戻したい、つまり"
+  },
+  {
+   "tSec": 48,
+   "en": "was not originally intended when physical media and moving parts had failed. He wanted to bring emulation to the world and shouted from the rooftops.",
+   "ja": "フィジカルメディアや可動部品が壊れてしまった後、本来の意図とは違う形でゲームを遊びたいという願いだった。彼はエミュレーションを世界にもたらしたいと、屋根の上から叫んだんだ。"
+  },
+  {
+   "tSec": 59,
+   "en": "Join us for a look at the history of retro gaming emulation through the eyes of the founder of Zofar's domain. Before we even get into the whole nestical speedrun contest stuff of",
+   "ja": "ゾファーズ・ドメインの創設者の目を通して、レトロゲーム・エミュレーションの歴史を一緒に見ていこう。90年代のネスティクル・スピードランコンテストの話に入る前に"
+  },
+  {
+   "tSec": 74,
+   "en": "the '9s, uh, just wanted to give you a little bit of background on how I got into speedrunning in the first place and why the idea of contest that would allow players to show off how quickly they could beat a game was so appealing to",
+   "ja": "まず、僕がそもそもどうやってスピードランに入ったのか、そしてゲームをどれだけ速くクリアできるかを見せ合うコンテストというアイデアが、なぜそんなに魅力的に思えたのか、その背景を少しお話ししたいんだ"
+  },
+  {
+   "tSec": 87,
+   "en": "me. So, we'd have to go all the way back to uh 1996, same year as Zar's domain was founded. So, uh, I had my Sega Saturn and there was a game that came out called Shining Wisdom, uh, which was, uh, published, uh, translated by",
+   "ja": "1996年まで遡らなきゃいけない。ザーズ・ドメインが設立されたのと同じ年だよ。当時、僕はセガサターンを持っていて、『シャイニング・ウィズダム』というゲームが出たんだ。ワーキング・デザインズが発売して、翻訳したものなんだけど"
+  },
+  {
+   "tSec": 101,
+   "en": "Working Designs. Um, they were, you know, pretty big back in the '90s when it came to translating and localizing RPGs for Sega consoles. Uh, and they had a contest where the grand winner, the grand prize winner, uh, would get",
+   "ja": "ワーキング・デザインズはね、90年代にセガのコンソール向けRPGの翻訳やローカライズではかなり大きな存在だったんだ。で、彼らはコンテストをやっていて、最速でゲームをクリアして、アイテムを一番多く集めた人が優勝すると"
+  },
+  {
+   "tSec": 115,
+   "en": "$10,000, uh, if you beat the game the fastest time possible with the highest percentage of items gathered. So, I",
+   "ja": "1万ドルがもらえるんだ。だから僕は"
+  }
+ ],
+ "2026-11-13-Y2Un9HHcJ3I-0": [
+  {
+   "tSec": 0,
+   "en": "Good morning, guys. It's Sid and welcome back.",
+   "ja": "おはよう、みんな。シドだよ。おかえりなさい。"
+  },
+  {
+   "tSec": 3,
+   "en": "[Music]",
+   "ja": "（音楽）"
+  },
+  {
+   "tSec": 15,
+   "en": "Today I'm vlogging. Also, I got a haircut. Do you guys like it? It's like barely noticeable. I am currently at one of my favorite coffee shops. This place is called Hungry Ghost. I'm sitting next to this random girl. Yeah. Okay.",
+   "ja": "今日はVlogを撮ってるよ。あと髪を切ったの。どうかな？ほとんど分からないくらいだけど。今はお気に入りのカフェのひとつにいるんだ。ここはハングリー・ゴーストっていうお店。隣に見知らぬ女の子が座ってるの。うん、オッケー。"
+  },
+  {
+   "tSec": 28,
+   "en": ">> Who is this girl next to me? Hey guys, this is my friend Sterling.",
+   "ja": "隣にいるこの子は誰？みんな、これは友達のスターリングだよ。"
+  },
+  {
+   "tSec": 33,
+   "en": ">> Hi. Just like I'm on like one of the street interviews.",
+   "ja": "こんにちは。まるで街頭インタビューみたいだね。"
+  },
+  {
+   "tSec": 36,
+   "en": ">> What do you do for a living?",
+   "ja": "お仕事は何をしているの？"
+  },
+  {
+   "tSec": 37,
+   "en": ">> What makes you confident?",
+   "ja": "自信の源は何？"
+  },
+  {
+   "tSec": 39,
+   "en": ">> So, I'm starting out my morning working here. I'm getting some things done. I have like emails and stuff to do. Why do I like this coffee shop? Well, I'm glad you asked. The interior design is beautiful to me. The lighting is",
+   "ja": "というわけで、今日はここで仕事をしながら朝を始めてる。いろいろ片付けてるよ。メールとかやることがあってね。なんでこのカフェが好きかって？聞いてくれてありがとう。インテリアのデザインが私好みで美しいの。照明も"
+  },
+  {
+   "tSec": 51,
+   "en": "amazing. The coffee is also amazing.",
+   "ja": "素晴らしいし、コーヒーも素晴らしいの。"
+  },
+  {
+   "tSec": 54,
+   "en": "They can't have everything though because the one thing that they do lack unfortunately is a restroom. So, I really can only last so long here. I seem to have to pee every 2 seconds. So, after about an hour of doing emails, I",
+   "ja": "でも全部そろってるわけじゃないの。残念ながら唯一足りないのはトイレ。だからここにはそんなに長くいられないの。2秒おきにトイレに行きたくなるんだよね。だからメールを1時間くらいやってから"
+  },
+  {
+   "tSec": 67,
+   "en": "decided to walk back to my apartment.",
+   "ja": "アパートまで歩いて帰ることにしたの。"
+  },
+  {
+   "tSec": 70,
+   "en": "[Music] As I was walking home, I realized I wanted to do a little OOTD. And since I'm working on filming in public, I thought I would do it on the street. So, exposure therapy. Here we go. I can do it.",
+   "ja": "（音楽）家に歩いて帰る途中、今日のコーデをちょっと紹介したいなって思ったの。公共の場での撮影に慣れる練習中だから、通りでやろうと思って。いわば曝露療法だね。さあ行くよ。できるよ。"
+  },
+  {
+   "tSec": 85,
+   "en": "I really just need to show you guys what I'm wearing. Okay, my top is from Aritzia. I love it. It's like this light pink halter top. My bag is from Brandy Melville. I needed like a big tote bag to bring cuz I have my laptop in here.",
+   "ja": "みんなに今日の服をどうしても見せたいの。オッケー、トップスはアリツィアのもの。気に入ってるの。薄いピンクのホルターネックトップみたいな感じ。バッグはブランディ・メルヴィルのもの。ノートパソコンを入れるから大きなトートバッグが必要だったの。"
+  },
+  {
+   "tSec": 98,
+   "en": "My earrings are I can't say. I thrifted this bracelet actually a while back and I love it. And then I'm wearing low-waisted jeans. These are my jeans. I got them at a vintage store in New York.",
+   "ja": "イヤリングは……言えないの。このブレスレットは実はしばらく前に古着屋で買ったもので、気に入ってるの。それからローライズのジーンズを履いてるの。これが私のジーンズ。ニューヨークのヴィンテージショップで買ったの。"
+  },
+  {
+   "tSec": 109,
+   "en": "Guys, that was so easy. That was so easy. I fear that it actually will never get easier. But you know, [Music]",
+   "ja": "みんな、すごく簡単だった。ほんとに簡単だった。これ以上楽になることはないんじゃないかって心配になるくらい。でもね、（音楽）"
+  }
+ ],
+ "2026-11-13-gbocsQMQORo-0": [
+  {
+   "tSec": 0,
+   "en": "Archer is an interesting addition to the Street Fighter 6 cast with his really unorthodox play style. Oh no, my Twitter clip. He lacks what makes a traditionally good Street Fighter 6 character, lacking tools like an OD",
+   "ja": "アーチャーは、すごく型破りなプレイスタイルでストリートファイター6のキャストに加わった面白いキャラだ。ああ、僕のツイッターのクリップが。彼は伝統的に優れたストリートファイター6のキャラに必要なものを欠いている。ODのようなツールがなくて"
+  },
+  {
+   "tSec": 11,
+   "en": "reversal, good buttons to cancel and the drive rush or meterless throw loops, but in return, he gets some crazy tools.",
+   "ja": "リバーサルや、キャンセルできる良いボタン、ドライブラッシュやゲージなしの投げループがない。その代わり、彼はとんでもないツールを手に入れる"
+  },
+  {
+   "tSec": 18,
+   "en": "Where did all my man's health go?",
+   "ja": "あいつの体力はどこへ行っちゃったんだ？"
+  },
+  {
+   "tSec": 20,
+   "en": "[laughter] It's just a traditional jump in, right?",
+   "ja": "（笑い声）ただの普通の飛び込みだよね？"
+  },
+  {
+   "tSec": 24,
+   "en": "Like I'm I'm antiring with my stand heavy kick. That works.",
+   "ja": "僕は立ち大キックで対空してるんだ。それでうまくいくよ"
+  },
+  {
+   "tSec": 29,
+   "en": "I'm sorry that that was generational gap. [laughter] >> That's me. So, um yeah, he has a few strengths that are unique to him. These strengths make him the best scrub killer in the game. And by scrub killer, I mean",
+   "ja": "ごめん、あれは世代の差だったね。（笑い声）それが僕だよ。そう、えっと、彼には彼だけの強みがいくつかあるんだ。これらの強みが、彼をこのゲームで最高の初心者キラーにしてる。初心者キラーってのはさ"
+  },
+  {
+   "tSec": 43,
+   "en": "like if you want to just get to masters as soon as possible, I think this might be your character. I think it used to be Honda. You just spam headbutt and butts slam all over. Uh now we have a we have",
+   "ja": "できるだけ早くマスターに到達したいなら、このキャラがぴったりかもしれない。昔は本田だったと思う。頭突きと百貫落としを連打するだけだった。今は、新しい……"
+  },
+  {
+   "tSec": 53,
+   "en": "a new king of the uh jungle, I guess you could say, which is Arjun. So, why is he go so good at scrub killing? Uh, one, his neutral, at least at like a pretty low level, is really hard to counter, right? He has a pretty decent fireball.",
+   "ja": "ジャングルの新しい王様がいるって言えるかな、それがアーチャーだ。じゃあ、どうして彼は初心者キラーとしてそんなに強いのか？ひとつは、彼の立ち回りが、少なくとも低レベルではカウンターするのがすごく難しいってことだよね。なかなか良い飛び道具を持ってるし"
+  },
+  {
+   "tSec": 67,
+   "en": "You can shoot it forward, you can shoot upwards.",
+   "ja": "前に撃てるし、上向きにも撃てる"
+  },
+  {
+   "tSec": 72,
+   "en": "But really, it comes down to this pillar. This pillar move is crazy. Uh, has three different versions. You can choose where to summon. You can also hold the button, and it it shoots out a little bit later, so it's kind of hard",
+   "ja": "でも本当に重要なのはこの柱だよ。この柱の技はヤバいんだ。3つのバージョンがあって、どこに召喚するか選べる。ボタンを長押しすることもできて、少し遅れて出るから、パリィするのがちょっと難しいんだ"
+  },
+  {
+   "tSec": 83,
+   "en": "to parry.",
+   "ja": "パリィするのがね"
+  },
+  {
+   "tSec": 85,
+   "en": "And you just send this into tackle and you're just doing a crazy amount of chip. And because you're completely safe, you can just kind of like kind of rinse and repeat, right?",
+   "ja": "で、これをタックルにつなげると、すごい量の削りダメージを与えられる。完全に安全だから、基本的に繰り返し使えるんだよね？"
+  },
+  {
+   "tSec": 98,
+   "en": "And if this ever hits, uh, you just go into the armor follow-up and, you know, you chunk their health, right? He just did like 3k. Um, he also has some other things I think are pretty scrubby. Like for example, this move. Uh",
+   "ja": "で、これが当たれば、アーマーの追撃につなげて、相手の体力をごっそり削れるんだよね。今ので3,000くらい与えたよ。他にも初心者っぽいものがあると思う。たとえばこの技とかね"
+  },
+  {
+   "tSec": 112,
+   "en": "this is minus two safe hit confirm and uh you can do this followup and B+. The issue is they can jab in between but uh again if you're just trying to scrub",
+   "ja": "これはマイナス2で安全なヒット確認で、この追撃とB+ができるんだ。問題は、その間にジャブを入れられることだけど、まあ、初心者を倒したいだけなら"
+  }
+ ],
+ "2026-11-14-bfxNqzhiPsg-115": [
+  {
+   "tSec": 111,
+   "en": "more complete list at the lows and the highs, which are probably what most of you guys are here for. Okay, so if you've been following Street Fighter at all, it should be no surprise that Dan Hibiki is the worst character across all",
+   "ja": "下位と上位のより完全なリストは、みんながここに来た理由だろうね。さて、ストリートファイターを少しでも追ってきたなら、ダン・ヒビキが全作品を通して最弱キャラだってことは驚きじゃないはずだよ"
+  },
+  {
+   "tSec": 121,
+   "en": "Street Fighters with a score of 4.6. The reason is he's just pretty much bad in every game that he's in.",
+   "ja": "ストリートファイターでスコア4.6だよ。理由は、出てくるゲームのほとんどでただただ弱いからだね。"
+  },
+  {
+   "tSec": 127,
+   "en": "He's meant to be a joke character, right? So, just look at this character's fireball. Just look at this character's super where he trips and you have all day to punish. In particular, I'm a big fan of the ultra two",
+   "ja": "彼はネタキャラとして作られたんだよね。だから、このキャラの波動を見てみて。このキャラのスーパーを見てみてよ。つまずいて、反撃する時間がたっぷりあるんだ。特に、ウルトラ2の大ファンなんだ"
+  },
+  {
+   "tSec": 140,
+   "en": "where he summons this giant fireball and it does really mean it doesn't even go full screen.",
+   "ja": "巨大な波動を呼び出すんだけど、実際には画面端まで届きもしないんだ。"
+  },
+  {
+   "tSec": 145,
+   "en": "He was designed to be a joke character kind of like a rip-off of old SNK games back when he came out in Street Fighter Alpha. But yeah, he's mostly just bad all around the board from his normals to his specials. But his most notable",
+   "ja": "彼はストリートファイターZEROで登場したとき、昔のSNKゲームのパクリみたいなネタキャラとしてデザインされたんだ。でも、通常技から必殺技まで、全体的にただただ弱いんだよね。でも、彼の最も目立つ"
+  },
+  {
+   "tSec": 155,
+   "en": "strength in both Street Fighter 4 and Street Fighter 5 is pressure is ACTUALLY PRETTY GOOD.",
+   "ja": "強みは、ストリートファイター4でも5でも、プレッシャーが実はかなり良いってことだよ。"
+  },
+  {
+   "tSec": 160,
+   "en": ">> [screaming] >> IN PARTICULAR, HIS DAN KICK. THIS IS PLUS on block with a crouching and spaced. And he can use this to pretty good effect cuz he can do stuff like he can kind of keep looping it and you",
+   "ja": "（絶叫） 特に、彼のダンキックだ。これはしゃがみガードさせて間合いを取ればガード有利になる。彼はこれをかなり効果的に使えるんだ。こうやって繰り返し回したりして、相手に"
+  },
+  {
+   "tSec": 172,
+   "en": "have to make the opponent guess when you're actually going to try to steal a turn. This move is also strong because he can fly across the screen and be safe. But yeah, not a great character.",
+   "ja": "いつターンを奪いに来るのかを当てさせなきゃいけないんだ。この技が強いのは、画面を横切って飛んでいって安全だからでもあるよ。でもまあ、良いキャラじゃないね。"
+  },
+  {
+   "tSec": 180,
+   "en": "Probably his one saving grace is that in Street Fighter 5, there was actually a point where he was considered to be quite strong. And it's back when he had what is called the Dan infinite or Dan infinite. Where basically his fireball,",
+   "ja": "おそらく彼の唯一の救いは、ストリートファイター5で、実際にかなり強いと考えられていた時期があったことだよ。いわゆる「ダン・インフィニット」、ダン無限コンボがあった頃のことだ。基本的には彼の波動は"
+  },
+  {
+   "tSec": 190,
+   "en": "even though it has really short reach, you were able to combo after it and if you had the exact pixel-perfect spacing, you could keep linking it over and over and over again. Eventually, Capcom couldn't have this character be good, so",
+   "ja": "リーチはすごく短いんだけど、その後コンボにつなげられて、ピクセル単位で完璧な間合いがあれば、何度も何度もつなぎ続けられたんだ。最終的に、カプコンはこのキャラを強くしておくわけにはいかなかったから"
+  },
+  {
+   "tSec": 200,
+   "en": "they patched it out. funny, the way they patched it out is they made a randomly one of his fireballs would knock down.",
+   "ja": "パッチで潰したんだ。面白いのは、その潰し方が、彼の波動のうちランダムに1発がダウンを奪うようにしたことだよ。"
+  },
+  {
+   "tSec": 206,
+   "en": "So, it's like a powered fireball, but actually nerfed the character because he could no longer do the infinite. But he was good at least at one point.",
+   "ja": "つまり強化された波動みたいなものだけど、実際にはキャラを弱体化させたんだ。もう無限コンボができなくなったからね。でも、少なくとも一時期は強かったんだよ。"
+  },
+  {
+   "tSec": 213,
+   "en": "All right, next character on the list at score 4.5 is Hugo. Now, this should be no surprise if you know anything about fighting games. In general, the big tall characters, especially the ones that are",
+   "ja": "さて、リストの次のキャラはスコア4.5のヒューゴだよ。格闘ゲームについて何か知っているなら、驚きじゃないはずだね。一般的に、大きくて背の高いキャラ、特に"
+  },
+  {
+   "tSec": 221,
+   "en": "slow, usually tend to be worse because a lot of what makes a good fighting game character in most fighting games is what you do before you get the hit, right?",
+   "ja": "遅いキャラは大体弱い傾向があるんだ。ほとんどの格闘ゲームで良いキャラを決めるのは、ヒットを取る前に何をするかだからね。"
+  },
+  {
+   "tSec": 230,
+   "en": "When you're just in this neutral space.",
+   "ja": "ただこのニュートラルの間合いにいるときにね。"
+  },
+  {
+   "tSec": 232,
+   "en": "And he's just too slow, right? In the game where fireballs are strong and",
+   "ja": "それで彼はただ遅すぎるんだよね。波動が強いゲームではね"
+  }
+ ],
+ "2026-11-15-SgJAIbZ-JCY-3755": [
+  {
+   "tSec": 3750,
+   "en": "against Psycho, wins 2-0. Shaka up against Boost. Boost Lee takes that one 0 and two.",
+   "ja": "サイコに勝って2-0。シャカ対ブースト。ブースト・リーがそれを0対2で取った。"
+  },
+  {
+   "tSec": 3756,
+   "en": "And then we have the most important set and the craziest set of the tournament and maybe one of the craziest rounds of all time. Maybe one of the best street for the six comebacks of all time in my opinion. We had Noah the Prodigy going",
+   "ja": "そして次に、大会で最も重要なセット、そしておそらく史上最もクレイジーなセット、史上最もクレイジーなラウンドの一つ。俺の意見では、史上最高のストリートファイター6の逆転劇の一つかもしれない。ノア・ザ・プロディジーが"
+  },
+  {
+   "tSec": 3770,
+   "en": "up against Blaz and this one's important cuz at this point uh Bandits had 20 points and two game had 40. This set is worth 20 points.",
+   "ja": "ブレイズと対戦する。これは重要なんだ。なぜなら、この時点でバンディッツが20ポイントで、ツーゲームが40ポイントだった。このセットは20ポイントの価値がある。"
+  },
+  {
+   "tSec": 3779,
+   "en": "This is the difference between two game going up to 60 and needing only one more set to win or Bandits tying the set up at 40 to 40 which is, you know, they're in it. They can easily win. So it it goes to an insurmountable position to a",
+   "ja": "これは、ツーゲームが60ポイントに上がって、あと1セット勝てば優勝するのと、バンディッツが40対40でタイに持ち込むのとの違いなんだ。バンディッツはまだいける。簡単に勝てる。だから、勝てない位置から"
+  },
+  {
+   "tSec": 3793,
+   "en": "very winnable position based on this set alone.",
+   "ja": "このセットだけで、十分に勝てる位置になる。"
+  },
+  {
+   "tSec": 3796,
+   "en": "And in this set, Blaz is going with the Jamie against Noah's Luke.",
+   "ja": "そしてこのセットでは、ブレイズはノアのルークに対してジェイミーで行く。"
+  },
+  {
+   "tSec": 3801,
+   "en": "They get down to 2-2. That final game was crazy. Not even the round, but that final game itself was crazy because Noah actually has the first crazy comeback is Noah. Noah on a pixel of life makes a",
+   "ja": "2-2までもつれた。最終ゲームはクレイジーだった。ラウンドだけじゃなくて、最終ゲーム自体がクレイジーだった。なぜなら、ノアが最初のクレイジーな逆転劇を見せたんだ。ノアは体力わずかで"
+  },
+  {
+   "tSec": 3815,
+   "en": "comeback against Blaz with like uh 40% life in a crazy chip out scenario trying to stall for drive gauge, doesn't get the chip before Blaz's drive gauge returns and then the tension the squeals were",
+   "ja": "ブレイズの40%の体力に対して逆転して、ドライブゲージが戻るのを待ってチップで削り切ろうとするクレイジーなチップアウトの展開で、ブレイズのドライブゲージが戻る前にチップで倒し切れず、それから緊張感と歓声が"
+  },
+  {
+   "tSec": 3829,
+   "en": "already going off. And that was for the warm-up round.",
+   "ja": "もう上がってた。そしてそれはウォームアップのラウンドだったんだ。"
+  },
+  {
+   "tSec": 3833,
+   "en": "Cuz the big round is the next one where Blaz on a pixel and then executes one of the most technically proficient comebacks I have ever seen for this game.",
+   "ja": "だって、次のラウンドが本番で、ブレイズは体力わずかで、このゲームで俺が見た中で最も技術的に優れた逆転劇の一つをやってのけたんだ。"
+  },
+  {
+   "tSec": 3845,
+   "en": ">> Yeah, that the the Blaz comeback with Jamie the the perfect parries on the fireballs were like it was it needed to happen cuz he would have actually lost for that. That was a really good round of Street Fighter 6. I know I know",
+   "ja": "うん、ブレイズのジェイミーでの逆転劇は、火の玉へのパーフェクトパリィがすごかった。あれが必要だったんだ。あれがなければ負けてたから。あれは本当にいいストリートファイター6のラウンドだった。分かってる、分かってる"
+  },
+  {
+   "tSec": 3856,
+   "en": "that's going to sound crazy coming from me, but that was a really good round of Street Fighter 6.",
+   "ja": "俺からそんな言葉が出るのはクレイジーに聞こえるだろうけど、あれは本当にいいストリートファイター6のラウンドだった。"
+  },
+  {
+   "tSec": 3861,
+   "en": ">> I saw some like people were talking going crazy on Twitter and I saw some people saying that the best comeback I've ever seen this and that and one person called it Mission Impossible and I'm like yeah,",
+   "ja": "ツイッターでみんなが大騒ぎしてるのを見たよ。最高の逆転劇だって言う人もいて、ある人はそれをミッション・インポッシブルって呼んでた。俺も「うん」って思ったよ"
+  },
+  {
+   "tSec": 3869,
+   "en": "that's what it felt like. It felt like a heist cuz [clears throat] the way he had only one path forward to win and Blaz executed.",
+   "ja": "まさにそんな感じだった。強盗みたいに感じたんだ。だって、勝つための道は一つしかなくて、ブレイズはそれを実行したんだから。"
+  }
+ ],
+ "2026-11-16-R7Dcex1VWA8-120": [
+  {
+   "tSec": 121,
+   "en": "HELLO. WELCOME. It's hard time. How you doing, Bo? What a special week we have here today. I must first introduce of course my guest co-host this evening really in name only because he's also in the van we're going to be talking about",
+   "ja": "こんにちは。ようこそ。ハードタイムだよ。元気？ボー。今週は特別な週だよ。まずもちろん紹介しなきゃいけないのは、今夜のゲスト共同ホストで、名前だけの存在じゃない。だって彼もバンに乗ってて、これから1日かけて話すことになる"
+  },
+  {
+   "tSec": 134,
+   "en": "for the next day [laughter] Anthonyo of ceremony Anthony family cold cave ex youth and I'm sure that was skin like iron for a while >> uh what what am I missing",
+   "ja": "バンドについてね （笑い声）セレモニーのアンソニー、アンソニー・ファミリー・コールド・ケイヴ、元ユース、そしてきっとしばらくはスキン・ライク・アイアンだった >> あの、何を見落としてる？"
+  },
+  {
+   "tSec": 149,
+   "en": ">> that's that's a good that's >> that's the brunt >> yeah sure we'll >> maybe maybe at one maybe one coming up >> maybe one coming up >> we'll And to my right, our illustrious guest, first time ever on the show, one of the",
+   "ja": ">> それは、それはいいよ、それは >> それが大半だね >> うん、確かに、まあ >> たぶん、たぶん次のが来るよ >> たぶん次のが来るよ >> まあ、そして右側には、輝かしいゲスト、初めて番組に出る、2000年代以降のハードコアを代表するヴォーカリストの一人、"
+  },
+  {
+   "tSec": 163,
+   "en": "defining hardcore vocalists of the 2000s and on from Ceremony, fresh off the release of their newest record, Tell Me Your Dream. Please welcome Ross Farrar.",
+   "ja": "セレモニーから、最新作『Tell Me Your Dream』をリリースしたばかりのロス・ファラーをお迎えください。"
+  },
+  {
+   "tSec": 176,
+   "en": ">> Wow.",
+   "ja": ">> わあ。"
+  },
+  {
+   "tSec": 176,
+   "en": ">> Thank you.",
+   "ja": ">> ありがとう。"
+  },
+  {
+   "tSec": 177,
+   "en": ">> What a day.",
+   "ja": ">> なんて日だ。"
+  },
+  {
+   "tSec": 178,
+   "en": ">> Look at him.",
+   "ja": ">> 彼を見て。"
+  },
+  {
+   "tSec": 179,
+   "en": ">> This is This is like >> Look at him.",
+   "ja": ">> これは、これはまるで >> 彼を見て。"
+  },
+  {
+   "tSec": 180,
+   "en": ">> This is like months in the making.",
+   "ja": ">> これは何ヶ月も前から計画してたことだよ。"
+  },
+  {
+   "tSec": 182,
+   "en": ">> Months. Yes. Literally. Literally.",
+   "ja": ">> 何ヶ月も。そう。文字通り。文字通り。"
+  },
+  {
+   "tSec": 184,
+   "en": ">> It It is. We've This is long awaited.",
+   "ja": ">> そうなんだ。僕らは、これは長く待たれてたんだ。"
+  },
+  {
+   "tSec": 186,
+   "en": "So, thanks for for finally being here.",
+   "ja": "だから、やっと来てくれてありがとう。"
+  },
+  {
+   "tSec": 188,
+   "en": ">> Should we get into that at all?",
+   "ja": ">> それについて話すべきかな？"
+  },
+  {
+   "tSec": 189,
+   "en": ">> No, that's They don't want to logistics.",
+   "ja": ">> いや、それは、彼らはロジスティクスを求めてないんだ。"
+  },
+  {
+   "tSec": 192,
+   "en": "That's not what they tuned in.",
+   "ja": "彼らが聴きに来たのはそれじゃないんだ。"
+  },
+  {
+   "tSec": 193,
+   "en": ">> It was We did it. You know, >> I heard it was our first time you had to cancel, though.",
+   "ja": ">> そうだった。僕らはやったんだ。ほら、 >> 初めてキャンセルしなきゃいけなかったって聞いたよ。"
+  },
+  {
+   "tSec": 197,
+   "en": ">> That was the first time I ever had I got CO at our own show and it was the first time I've ever had to cancel, I guess.",
+   "ja": ">> 自分のショーでコロナにかかったのは初めてで、キャンセルしなきゃいけなかったのも初めてだったと思う。"
+  },
+  {
+   "tSec": 204,
+   "en": "So, >> apologies. Thanks for being here.",
+   "ja": "だから、 >> 謝るよ。来てくれてありがとう。"
+  },
+  {
+   "tSec": 208,
+   "en": ">> I'm just happy I didn't get CO. I'm the one person from my show that didn't get CO. your wife, who's and let me say this episode is presented by Heather Bailey's private tattoo studio [laughter] which we are currently in did get it was",
+   "ja": ">> 僕はコロナにかからなくてよかった。自分のショーでコロナにかからなかった唯一の人間だよ。君の奥さんは、そうだね、これを言わせて、このエピソードはヘザー・ベイリーのプライベート・タトゥー・スタジオの提供で （笑い声）僕らが今いる場所なんだけど、彼女はコロナにかかって、"
+  },
+  {
+   "tSec": 222,
+   "en": "was on her ass for a week I hear >> because she was so dehydrated from never drinking water ever >> and thank goodness someone was there to feed and nourish >> right >> yes >> both of us >> and I was just talking to him I got CO",
+   "ja": "1週間ずっとお尻が痛かったって聞いたよ >> だって彼女は水をまったく飲まないから脱水状態だったんだ >> 誰かがそこにいて食べさせてくれて、栄養を補給してくれてよかった >> そうだね >> そう >> 僕ら二人とも >> それで、ちょうど彼と話してたんだ、僕もコロナにかかったんだ"
+  },
+  {
+   "tSec": 235,
+   "en": "as well during >> You did?",
+   "ja": "そのときも >> 本当に？"
+  },
+  {
+   "tSec": 236,
+   "en": ">> Yeah.",
+   "ja": ">> うん。"
+  },
+  {
+   "tSec": 236,
+   "en": ">> So >> I got it right after Monty's.",
+   "ja": ">> だから >> モンティーズの直後にかかったんだ。"
+  },
+  {
+   "tSec": 239,
+   "en": ">> Oh man.",
+   "ja": ">> ああ、ひどいね。"
+  },
+  {
+   "tSec": 239,
+   "en": ">> Yeah. That might have been where it started cuz that was the hottest room",
+   "ja": ">> うん。そこが始まりだったかもしれない。だってあそこは一番暑い部屋だったから"
+  }
+ ],
+ "2026-11-16-gHWep2QyQeg-2960": [
+  {
+   "tSec": 2958,
+   "en": ">> Oh my god.",
+   "ja": "なんてこった"
+  },
+  {
+   "tSec": 2974,
+   "en": ">> [groaning and screaming]",
+   "ja": "（うめき声と叫び声）"
+  },
+  {
+   "tSec": 2987,
+   "en": "[laughter] >> This character, hello. This character is real funny. I'll tell you that. He's for [ __ ] comedians.",
+   "ja": "（笑い声）このキャラ、こんにちは。このキャラは本当に面白いよ。言っておくけど、こいつはクソみたいなコメディアンのためのキャラだ"
+  },
+  {
+   "tSec": 3001,
+   "en": "If that comboed, I probably would have vomited. Oh my. What is this [ __ ] bro?",
+   "ja": "あれがコンボになってたら、たぶん吐いてたよ。うわあ。なんだよこれ、兄弟"
+  },
+  {
+   "tSec": 3020,
+   "en": "whip. Oh, bro. He's just doing [ __ ] >> He's just doing [ __ ] >> Is there silence?",
+   "ja": "ムチだよ。おい、兄弟。あいつはただクソみたいなことをしてるだけだ……ただクソみたいなことをしてるだけだ……静かになった？"
+  },
+  {
+   "tSec": 3046,
+   "en": ">> Please don't hit me.",
+   "ja": "どうか殴らないでくれ"
+  },
+  {
+   "tSec": 3048,
+   "en": "I jumped to bait that.",
+   "ja": "あれを誘うためにジャンプしたんだ"
+  },
+  {
+   "tSec": 3064,
+   "en": "[groaning] >> That doesn't work midcreen, right?",
+   "ja": "（うめき声）画面中央じゃ効かないよね？"
+  },
+  {
+   "tSec": 3078,
+   "en": "This [ __ ] is so crazy, bro. Like, this character is",
+   "ja": "このクソみたいなのはヤバすぎるよ、兄弟。このキャラはさ"
+  }
+ ],
+ "2026-11-16-kaPgGH5HC0w-0": [
+  {
+   "tSec": 0,
+   "en": "[Music] Good morning, guys. Happy Monday.",
+   "ja": "（音楽）おはよう、みんな。ハッピー・マンデー。"
+  },
+  {
+   "tSec": 14,
+   "en": "Today's the first day of my day in the week vlog, and I thought, you know what?",
+   "ja": "今日は今週のVlogの初日なんだけど、思ったの。"
+  },
+  {
+   "tSec": 17,
+   "en": "No, I'm not doing an intro. I think intros can be kind of annoying. So, we're just starting the video. No intro needed. I'm walking. Well, I'm out of breath. Today, I'm starting out the day walking to meet my friend for coffee.",
+   "ja": "いや、イントロはやらない。イントロってちょっと鬱陶しいと思うんだ。だからいきなり動画を始めるよ。イントロは不要。歩いてるの。ああ、息が切れてる。今日は友達とコーヒーを飲むために歩いて会いに行くところから1日を始めるよ。"
+  },
+  {
+   "tSec": 29,
+   "en": "Actually, a lot of you guys know her.",
+   "ja": "実はみんなも彼女のことを知ってる人が多いと思う。"
+  },
+  {
+   "tSec": 30,
+   "en": "It's my friend Liz. She's one of my really good friends here. And we haven't like had a coffee date in a really long time. We've both just been really busy.",
+   "ja": "友達のリズだよ。ここでの本当に仲のいい友達の一人。長いことコーヒーデートしてなかったんだ。お互いずっと忙しくてね。"
+  },
+  {
+   "tSec": 37,
+   "en": "So, we like scheduled this in advance.",
+   "ja": "だから事前に予定を入れたんだ。"
+  },
+  {
+   "tSec": 39,
+   "en": "So, we're going to meet at our favorite place. It's the Brandy [Music]",
+   "ja": "お気に入りの場所で会うことにしたの。ブランディ（音楽）"
+  },
+  {
+   "tSec": 54,
+   "en": "Cafe. Hey guys, Liz and I just got our coffee.",
+   "ja": "カフェだよ。みんな、リズと私はコーヒーを買ったばかりだよ。"
+  },
+  {
+   "tSec": 59,
+   "en": "Guys, so two things changed. I went lighter with my hair and Liz went darker. We're back, guys. So, this is what we did in the coffee shop. Liz had a great idea. My coffee was so sweet, they put way too much vanilla in it. She",
+   "ja": "みんな、2つ変わったことがあるの。私は髪を明るくして、リズは暗くしたの。戻ってきたよ。で、カフェでやったことはね。リズがいいアイデアを出してくれたの。私のコーヒーがすごく甘くて、バニラを入れすぎてたの。彼女は"
+  },
+  {
+   "tSec": 71,
+   "en": "hadn't ordered hers yet. She was like, \"Okay, I'm going to get a regular coffee with no sweetener.\" And then we're going to mix them together. It was like an experiment. It was really smart. The trick is to not, which I saw TikTok on",
+   "ja": "まだ自分の分を注文してなかったの。彼女が「オッケー、甘味料なしの普通のコーヒーにする」って言って、それから2つを混ぜることにしたの。実験みたいだった。すごく賢いやり方だったよ。コツは、TikTokで見たんだけど、氷を出さないことなの"
+  },
+  {
+   "tSec": 83,
+   "en": "this, but not to pour the ice out. Like, you have to drain it in separate cups.",
+   "ja": "氷を注ぎ出さないで、別々のカップに注いで水を切るの。"
+  },
+  {
+   "tSec": 87,
+   "en": "in separate cups and then mix them. And then we fixed the problem. So now we have good coffees that aren't too sweet.",
+   "ja": "別々のカップで水を切ってから混ぜるの。そうやって問題を解決したよ。だから今は甘すぎないおいしいコーヒーがあるの。"
+  },
+  {
+   "tSec": 94,
+   "en": "That was the [Laughter] [Music]",
+   "ja": "それが（笑い声）（音楽）"
+  },
+  {
+   "tSec": 108,
+   "en": "salulu. Okay, guys. I'm back in my apartment. I had so much fun with Liz this morning. We just had a cute little girls morning. Honestly, it's like such a nice Monday morning. I don't usually like do that. So, I've been home for a",
+   "ja": "サルル。オッケー、みんな。アパートに戻ってきたよ。今朝はリズとすごく楽しかった。かわいい女の子同士の朝だったよ。ほんとに素敵な月曜の朝だった。普段はこんなことしないんだけどね。家に帰ってきてから"
+  }
+ ],
+ "2026-11-16-zNceebht9TM-432": [
+  {
+   "tSec": 428,
+   "en": "good point and yeah and then I went back slowly to electronic music and then at one point finally at one point I found out about vcv and my life changed since",
+   "ja": "いい指摘だね。で、ゆっくりとエレクトロニック・ミュージックに戻って、ある時点でついに、ある時点でVCVのことを知って、それ以来俺の人生は変わったんだ"
+  },
+  {
+   "tSec": 443,
+   "en": "then that's it wow after I found out about vcv uh there was no going back that's it I found my home in the modular environment yeah that's that's a question I had for you so there's so",
+   "ja": "それだけだよ。すごいね。VCVのことを知った後、もう後戻りはできなかった。それだけだ。モジュラー環境に自分の居場所を見つけたんだ。うん、それが俺が君に聞きたかった質問なんだ。世の中にはたくさんのソフト"
+  },
+  {
+   "tSec": 456,
+   "en": "many soft sofsense out there right and most people and I've kind of figured this out as well but most people they try vcv wreck and it's it's a deep program there's a lot to it there's all these different modules and you're like",
+   "ja": "シンセがあるよね。ほとんどの人が、俺もそうやって気づいたんだけど、VCVラックを試してみると、深いプログラムで、いろんなモジュールがあって、「何をどうつなげばいいんだ、これどうやって動くんだ」ってなる。だから、もっとシンプルで"
+  },
+  {
+   "tSec": 468,
+   "en": "okay what do I connect together how does this even work so how did that first one speak to you as opposed to something more simplistic and and I guess straightforward for lack of a better term okay so remember I told you that I",
+   "ja": "分かりやすいものじゃなくて、最初にそれが君に響いたのはどうしてなんだろう。分かりやすいって言葉が適切かは分からないけど。分かったよ。覚えてるかな、俺が言ったよね"
+  },
+  {
+   "tSec": 479,
+   "en": "work with cuase and I I couldn't deal anymore with uh with making electronic music it was not fun anymore and back then again I couldn't I didn't understand why but now looking back I",
+   "ja": "キューベースで仕事してたって。もう電子音楽を作ることに耐えられなくなってたんだ。当時は分からなかったけど、今振り返ると"
+  },
+  {
+   "tSec": 491,
+   "en": "knew that it was the Daw it was the Daw it was the timeline it was uh play stop copy paste duplicate cut there was no flow to it for me music",
+   "ja": "DAWだったんだって分かった。DAWだった。タイムラインだった。再生、停止、コピー＆ペースト、複製、カット。そこにはフローがなかったんだ。俺にとって音楽は"
+  },
+  {
+   "tSec": 505,
+   "en": "has a flow it it exists on the on the AIS of time right it moves always with time and when you always stop when you spend half an hour looking for a snare or whatever I just it was not fun for me and then when I found out about VC ver",
+   "ja": "フローがあるものなんだ。時間の軸の上に存在する。いつも時間とともに動いていく。スネアを探すのに30分も費やして止まってばかりいたら、俺にとっては楽しくなかった。で、VCVを知って"
+  },
+  {
+   "tSec": 520,
+   "en": "and you connect an oscillator to the output and it just plays you don't hit space there is no stopping it's always running the sequencer is always running the oscillator is always oscillating yeah there was magic in it for me and of",
+   "ja": "オシレーターをアウトプットにつなぐと、ただ鳴り始める。スペースを押す必要はない。止まることはない。シーケンサーはずっと動いてる。オシレーターはずっと振動してる。うん、そこに魔法があったんだ。もちろん"
+  },
+  {
+   "tSec": 534,
+   "en": "course it took it took a lot of time until I understood what's going on H don't forget it back then then it was like the beta wow 0.3 or something like this now we have vcv 2 back then it was",
+   "ja": "何が起きてるか理解するまでには時間がかかったよ。当時はベータ版だったんだ。0.3とかそんな感じだった。今はVCV2があるけど、当時は"
+  },
+  {
+   "tSec": 546,
+   "en": "2017 it was vcv 0.3 beta something wow so you ran it that early yeah yeah for",
+   "ja": "2017年だった。VCV 0.3ベータとかそんな感じだった。すごいね。そんなに早くから使ってたんだ。うん、うん"
+  }
+ ],
+ "2026-11-17-GfgYPJhNixc-170": [
+  {
+   "tSec": 168,
+   "en": ">> Introduce yourself.",
+   "ja": "自己紹介して。"
+  },
+  {
+   "tSec": 169,
+   "en": ">> Okay, THIS IS RAV.",
+   "ja": "オッケー、こちらはラヴです。"
+  },
+  {
+   "tSec": 170,
+   "en": ">> [screaming] >> WE'RE BOTH ON OUR SOLO DATES.",
+   "ja": "（絶叫） 私たち二人ともソロデート中なの。"
+  },
+  {
+   "tSec": 174,
+   "en": ">> She saw me trying to take pictures of the croissants, and so she gave me hers, the cherry one, cuz it was so cute. And then we started chatting, and [music] you said that you were on a solo date, too. And I was like, I'm on a solo date,",
+   "ja": "彼女は私がクロワッサンの写真を撮ろうとしているのを見て、自分のをくれたの。チェリーのやつ、すごくかわいかったから。それからおしゃべりを始めて、（音楽）君もソロデート中だって言ったよね。私も「私もソロデート中なの」って言って"
+  },
+  {
+   "tSec": 183,
+   "en": "too. Yeah. What's like your favorite solo date?",
+   "ja": "そうなの。うん、君の一番好きなソロデートって何？"
+  },
+  {
+   "tSec": 185,
+   "en": ">> Going to the park, which I did, and I just sat and I looked at the trees, the wind, everything was so nice, and they were doing live music. I just wrote in my journal. It was so nice. That was like perfect thing, and then I came here",
+   "ja": "公園に行くことかな。実際に行って、座って木や風を見て、全部すごく素敵で、生演奏もやってたの。日記を書いたの。すごく素敵だった。完璧って感じで、それからここに来たの"
+  },
+  {
+   "tSec": 194,
+   "en": "for a little coffee.",
+   "ja": "ちょっとコーヒーを飲みにね。"
+  },
+  {
+   "tSec": 195,
+   "en": ">> You found this on TikTok, too, right?",
+   "ja": "君もこれをTikTokで見つけたんだよね？"
+  },
+  {
+   "tSec": 196,
+   "en": "This place.",
+   "ja": "この場所をね。"
+  },
+  {
+   "tSec": 197,
+   "en": ">> I did.",
+   "ja": "そうだよ。"
+  },
+  {
+   "tSec": 198,
+   "en": ">> Me, too. I'm guilty.",
+   "ja": "私も。認めるわ。"
+  },
+  {
+   "tSec": 199,
+   "en": ">> Yeah.",
+   "ja": "うん。"
+  },
+  {
+   "tSec": 200,
+   "en": ">> Sue me.",
+   "ja": "訴えたらいいよ。"
+  },
+  {
+   "tSec": 201,
+   "en": ">> That's how you're going to find things.",
+   "ja": "そういうふうに物を見つけるんだよ。"
+  },
+  {
+   "tSec": 203,
+   "en": "And that's how a lot of places are found, and then we're supporting these businesses by doing that.",
+   "ja": "たくさんの場所がそういうふうに見つかるんだよ。それで、そうすることで私たちはそのお店を応援してるんだ。"
+  },
+  {
+   "tSec": 207,
+   "en": ">> Exactly. Sorry it's TikTok-ified. I don't care. I'm coming. Guys, let this be your sign to go on a solo date, and maybe another girl will also be doing a solo date, and you guys can be friends.",
+   "ja": "その通り。TikTokっぽくなっててごめんね。でも気にしない。行くよ。みんな、これをソロデートに行くきっかけにして。そしたら、他の女の子もソロデートしてるかもしれないし、友達になれるかもしれないよ。"
+  },
+  {
+   "tSec": 216,
+   "en": "Is this Is this like a good message for the vlog?",
+   "ja": "これって、Vlogにふさわしい良いメッセージかな？"
+  },
+  {
+   "tSec": 219,
+   "en": ">> No, this is. This is shows that you'll meet people, and it's your life, and you should take charge of it. You never know who you're going to come across.",
+   "ja": "いや、これでいいよ。これは人に会えるってことを示してるし、これは君の人生で、君が主導権を握るべきだってことだよ。誰に出会うか分からないんだから。"
+  },
+  {
+   "tSec": 233,
+   "en": "Wait, Wait, do that's all your content?",
+   "ja": "待って、待って、それって君のコンテンツって全部それなの？"
+  },
+  {
+   "tSec": 235,
+   "en": "It's just solo dates?",
+   "ja": "ソロデートだけ？"
+  },
+  {
+   "tSec": 236,
+   "en": ">> Um, a lot of it. One of my biggest things is I like to like do things alone and like tell people that they they don't need to like wait for someone else to do them for them. Like you can like do your own thing.",
+   "ja": "うーん、ほとんどそうかな。私の大きなテーマのひとつは、一人で何かをするのが好きで、人に「誰かを待たなくていいよ」って伝えることなんだ。自分のことを自分でやっていいんだよ、みたいにね。"
+  },
+  {
+   "tSec": 245,
+   "en": ">> Like you don't always need a companion.",
+   "ja": "いつも誰かと一緒じゃなくていいんだよ。"
+  },
+  {
+   "tSec": 247,
+   "en": "Even though it's nice. But I think you learn so much whenever you're traveling alone, when you're doing like experiences alone that you were like always so scared of doing and then you when you do it you're like, \"Wow, I'm",
+   "ja": "一緒なのは素敵だけどね。でも、一人で旅行したり、いつも怖がってたような体験を一人でやったりすると、すごくたくさんのことを学ぶと思うんだ。やってみると「わあ、私は」ってなるんだよ"
+  },
+  {
+   "tSec": 257,
+   "en": "learning this about myself.\"",
+   "ja": "自分についてこんなことを学んでる、ってね。"
+  },
+  {
+   "tSec": 258,
+   "en": ">> Yeah, isn't it so empowering? What was your like first solo date? Like were you like nervous?",
+   "ja": "うん、すごく力をもらえる感じじゃない？　君の初めてのソロデートってどんなだった？　緊張した？"
+  },
+  {
+   "tSec": 263,
+   "en": ">> Um, I feel like I've always kind of been a little bit independent.",
+   "ja": "うーん、昔からちょっと自立してた気がするな。"
+  },
+  {
+   "tSec": 266,
+   "en": ">> I feel like it's exposure therapy. Once you like do it alone, it's like no one actually cares. Like I didn't think it was weird that you were sitting by yourself. Take this as your sign to do a solo date and you'll make friends, guys.",
+   "ja": "エクスポージャー療法みたいなものだと思う。一度一人でやってみると、誰も本当は気にしてないんだよ。君が一人で座ってるのを見て、変だなんて思わなかったよ。これをソロデートをするきっかけにして、友達ができるよ、みんな。"
+  },
+  {
+   "tSec": 275,
+   "en": ">> Yes.",
+   "ja": "うん。"
+  },
+  {
+   "tSec": 283,
+   "en": ">> There's nothing better than coming home to a package. Like this feels like",
+   "ja": "家に帰って荷物が届いてるのほど良いものはないよね。こんな感じで"
+  }
+ ],
+ "2026-11-17-GzEtAm20Z9E-11974": [
+  {
+   "tSec": 11972,
+   "en": "maybe?",
+   "ja": "かも？"
+  },
+  {
+   "tSec": 11973,
+   "en": ">> Yeah, it's definitely coming out next year absolutely.",
+   "ja": "うん、来年絶対に出るよ、間違いなく"
+  },
+  {
+   "tSec": 11975,
+   "en": ">> I'm going to I got some rapid fire questions. We're going to wind this down get you to our last question but let's rapid fire this. You ready?",
+   "ja": "ラピッドファイアの質問をいくつか用意したよ。これで締めくくりにして、最後の質問に進むけど、さっそくラピッドファイアでいこう。準備はいい？"
+  },
+  {
+   "tSec": 11982,
+   "en": "Favorites type of song to play live.",
+   "ja": "ライブで演奏するのが一番好きなタイプ・オーの曲は？"
+  },
+  {
+   "tSec": 11985,
+   "en": ">> Gravity.",
+   "ja": "『グラヴィティ』"
+  },
+  {
+   "tSec": 11986,
+   "en": ">> Gravity. With or without Are You Afraid?",
+   "ja": "『グラヴィティ』。『アー・ユー・アフレイド』付きで、それともなしで？"
+  },
+  {
+   "tSec": 11988,
+   "en": ">> With Are You Afraid obviously.",
+   "ja": "『アー・ユー・アフレイド』付きに決まってるよ"
+  },
+  {
+   "tSec": 11990,
+   "en": ">> And the full ending? Not cutting off the ending to gravity?",
+   "ja": "それでフルエンディングも？『グラヴィティ』のエンディングをカットしないで？"
+  },
+  {
+   "tSec": 11993,
+   "en": ">> looks like me absolutely.",
+   "ja": "僕もそう思うよ、絶対に"
+  },
+  {
+   "tSec": 11994,
+   "en": ">> Yeah.",
+   "ja": "うん"
+  },
+  {
+   "tSec": 11996,
+   "en": ">> Uh best all around type of record.",
+   "ja": "えっと、全体的に一番いいタイプ・オーのレコードは？"
+  },
+  {
+   "tSec": 11998,
+   "en": ">> That's really difficult to say.",
+   "ja": "それは本当に言い難いな"
+  },
+  {
+   "tSec": 12002,
+   "en": ">> Most proud of maybe.",
+   "ja": "一番誇りに思ってるのは、かな"
+  },
+  {
+   "tSec": 12004,
+   "en": ">> She's a Slow Deep and Hard world coming down for me personally.",
+   "ja": "僕個人としては『スロー、ディープ・アンド・ハード』と『ワールド・カミング・ダウン』かな"
+  },
+  {
+   "tSec": 12008,
+   "en": ">> Amazing.",
+   "ja": "素晴らしいね"
+  },
+  {
+   "tSec": 12009,
+   "en": "Amazing.",
+   "ja": "素晴らしい"
+  },
+  {
+   "tSec": 12010,
+   "en": ">> The deepest darkest [ __ ] lyric that's that's me It's my style. Yeah.",
+   "ja": "一番深くて暗いクソみたいな歌詞、それが僕だよ。僕のスタイルなんだ。そう"
+  },
+  {
+   "tSec": 12014,
+   "en": ">> Best riff you've ever written?",
+   "ja": "君が書いた最高のリフは？"
+  },
+  {
+   "tSec": 12016,
+   "en": ">> Closing in from the Seven Fold record.",
+   "ja": "『セヴン・フォールド』のレコードの『クロージング・イン』だね"
+  },
+  {
+   "tSec": 12018,
+   "en": ">> [ __ ] yeah.",
+   "ja": "クソ、そうだね"
+  },
+  {
+   "tSec": 12020,
+   "en": "Most underrated type of song?",
+   "ja": "一番過小評価されてるタイプ・オーの曲は？"
+  },
+  {
+   "tSec": 12022,
+   "en": ">> don't know. I don't know. That's a very difficult one too.",
+   "ja": "分からないな。分からないよ。それもすごく難しい質問だ"
+  },
+  {
+   "tSec": 12025,
+   "en": ">> There's a lot of songs.",
+   "ja": "曲はたくさんあるからね"
+  },
+  {
+   "tSec": 12026,
+   "en": ">> What is underrated?",
+   "ja": "過小評価って何だろう？"
+  },
+  {
+   "tSec": 12027,
+   "en": ">> You feel like it could have been a hit, could have been a live banger?",
+   "ja": "ヒットになれたはずとか、ライブで盛り上がる曲になれたはずって感じるやつ？"
+  },
+  {
+   "tSec": 12030,
+   "en": ">> Oh, you know, I would say artistically underrated. I would say we hate everyone.",
+   "ja": "ああ、芸術的に過小評価されてるって意味なら、『ウィ・ヘイト・エヴリワン』だね"
+  },
+  {
+   "tSec": 12034,
+   "en": ">> We hate everyone. Yeah.",
+   "ja": "『ウィ・ヘイト・エヴリワン』。そうだね"
+  },
+  {
+   "tSec": 12036,
+   "en": "Cuz even Pete wanted it off the record, you know?",
+   "ja": "だってピートでさえレコードから外したがってたんだから、ほら"
+  },
+  {
+   "tSec": 12040,
+   "en": "Crazy.",
+   "ja": "すごいね"
+  },
+  {
+   "tSec": 12041,
+   "en": "Most overrated type of song?",
+   "ja": "一番過大評価されてるタイプ・オーの曲は？"
+  },
+  {
+   "tSec": 12043,
+   "en": ">> I don't want to be me. [laughter] I mean, it's fun song. It's great song, but you know.",
+   "ja": "『アイ・ドント・ウォント・トゥ・ビー・ミー』だね。（笑い声）楽しい曲だし、いい曲なんだけどさ、ほら"
+  },
+  {
+   "tSec": 12048,
+   "en": "250 million streams.",
+   "ja": "2億5,000万回再生だよ"
+  },
+  {
+   "tSec": 12050,
+   "en": ">> Crazy.",
+   "ja": "すごいね"
+  },
+  {
+   "tSec": 12051,
+   "en": "Best man you ever toured with?",
+   "ja": "一緒にツアーを回った最高の奴は？"
+  },
+  {
+   "tSec": 12053,
+   "en": ">> You mean greatest guys or the best playing band or?",
+   "ja": "一番すごい奴らってこと？それとも演奏が一番いいバンドってこと？"
+  },
+  {
+   "tSec": 12056,
+   "en": ">> Tell me both.",
+   "ja": "両方教えてよ"
+  },
+  {
+   "tSec": 12057,
+   "en": ">> Pantera, definitely.",
+   "ja": "パンテラ、間違いなく"
+  },
+  {
+   "tSec": 12058,
+   "en": ">> Type O played a lot of enormous festivals and shows all around the world. Which one do you think was the single best experience?",
+   "ja": "タイプ・オーは世界中でたくさんの巨大なフェスやショーをやったよね。その中で一番最高の経験だったのはどれだと思う？"
+  },
+  {
+   "tSec": 12066,
+   "en": ">> Uh, Donington, I think.",
+   "ja": "えっと、ドニントンだと思う"
+  },
+  {
+   "tSec": 12068,
+   "en": "That was probably one of the first, so it was great.",
+   "ja": "あれはたぶん最初の頃のひとつだったから、素晴らしかったよ"
+  },
+  {
+   "tSec": 12071,
+   "en": "I remember What was the other one? The other big one? Bonnie.",
+   "ja": "覚えてるよ。もうひとつは何だったっけ？もうひとつの大きなやつは？ボニー"
+  },
+  {
+   "tSec": 12074,
+   "en": ">> the Wacken where there's looks like there's a billion people there.",
+   "ja": "ヴァッケンだよ、10億人くらいいるように見えたやつ"
+  },
+  {
+   "tSec": 12077,
+   "en": ">> No, there was another one too. There was Donington and what was the one in Holland?",
+   "ja": "いや、もうひとつあったんだ。ドニントンと、オランダのは何だったっけ？"
+  },
+  {
+   "tSec": 12080,
+   "en": ">> Uh, Dynamo.",
+   "ja": "えっと、ダイナモ"
+  },
+  {
+   "tSec": 12081,
+   "en": ">> Dynamo.",
+   "ja": "ダイナモだよ"
+  },
+  {
+   "tSec": 12082,
+   "en": "That was the one.",
+   "ja": "それだよ"
+  },
+  {
+   "tSec": 12083,
+   "en": ">> Yeah.",
+   "ja": "うん"
+  },
+  {
+   "tSec": 12084,
+   "en": ">> That was the one because it was we were co-headlining and there was like 200,000 people there.",
+   "ja": "それがそのやつだよ。だって共同ヘッドライナーで、20万人くらいいたんだから"
+  },
+  {
+   "tSec": 12092,
+   "en": ">> Is this 95?",
+   "ja": "これって95年？"
+  },
+  {
+   "tSec": 12093,
+   "en": ">> Something like that.",
+   "ja": "そんな感じだね"
+  }
+ ],
+ "2026-11-17-gHWep2QyQeg-4022": [
+  {
+   "tSec": 4017,
+   "en": "like the hardest new character to fight of any new character so far. It's legit wild. I don't know if he'll be good at a high level. Can't you just like tap parry when you see the [ __ ] double punch and interrupt [ __ ] and like in a",
+   "ja": "これまで出た新キャラの中でいちばん戦いにくい新キャラだよ。マジでヤバい。ハイレベルで強いかどうかは分からないけど、あのダブルパンチが見えたらパリィをタップして割り込めばいいんじゃないの、みたいな感じで、1か月もすれば"
+  },
+  {
+   "tSec": 4031,
+   "en": "month if you're not like above 1,800 MR, this character is still going to be a terrorist. He's still going to be a [ __ ] nightmare. Day one, he is an MR demon. an MR Barbarian. They re-released Honda. That's actually how he feels cuz",
+   "ja": "MR1800以上じゃなければ、このキャラはまだテロリストだよ。まだ悪夢のままだよ。初日はMRの悪魔だよ。MRの野蛮人だよ。ホンダを再リリースしたんだ。実際そんな感じなんだ、だって"
+  },
+  {
+   "tSec": 4046,
+   "en": "the Honda in this game is a 2023. You know, this is a 2026 Honda Accord. He's rolling off the [ __ ] lot. Like, it's pretty wild. I don't really like him that much, but I think he is kind of fun. Like, he's got",
+   "ja": "このゲームのホンダは2023年製なんだよ。こいつは2026年製のホンダ・アコードだよ。工場から出たばかりって感じだよ。マジでヤバいよ。あんまり好きじゃないけど、けっこう楽しいとは思うよ。ほら、ちょっと"
+  },
+  {
+   "tSec": 4060,
+   "en": "some fun stuff. The thing is, his normals are buns. Like, you got nothing to do. You swing this big fat [ __ ] normal that's is 40 frames total. Oh my god. This move also has terrible recovery and so does this move. You really just",
+   "ja": "楽しい要素があるんだよ。問題は、通常技がクソなんだよ。やることが何もないんだ。このデカいクソみたいな通常技を振るんだけど、全体フレームが40フレームもあるんだ。マジかよ。この技もリカバリーがひどいし、この技もそうだよ。ほんとにただ"
+  },
+  {
+   "tSec": 4075,
+   "en": "do this and afterwards you're plus two on hit and on you're safe on block and you get this out and then do this. You know, this fireball is really good and this is really good. Like getting pillar out is really strong because not only",
+   "ja": "これをやるだけで、そのあとヒットで+2、ガードされても安全で、これを出して、それからこれをやるんだ。ほら、この飛び道具はほんとに強いし、これもほんとに強いよ。ピラーを出すのがほんとに強いのは、タックルを脅せるだけじゃなくて"
+  },
+  {
+   "tSec": 4089,
+   "en": "can you threaten tackle, which is obviously good, but then because you have pillar out and they're scared of tackle, you can just start doing this and like You know, at any point you could just rip this if they try to get over it,",
+   "ja": "ピラーを出してて相手がタックルを怖がってるから、ただこうやり始められるし、ほら、相手が飛び越えようとしたら、いつでもこれをぶっ放せるんだよ。それがめちゃくちゃなんだよ。そう、しゃがみ強キックはいいよ。14フレームの技で、下段に当たって、これにキャンセルすればガードされても安全だよ。しかもこれにキャンセルしても、ドライブラッシュして中段とか"
+  },
+  {
+   "tSec": 4102,
+   "en": "which is like [ __ ] up. Yeah, his down heavy kick is good. It's a 14 frame move, then it hits low and you can cancel into this to be safe on blog. And even if you cancel into this, you can like drive rush and do a medi or",
+   "ja": "そんな感じでやれるんだよね。これをやって、それから上のを撃ってパリィを誘うこともできるよ。ほら、相手のドライブゲージをいじる方法がたくさんあって、これをやって、相手がジャンプしようとしたら、これをやるんだよ。"
+  },
+  {
+   "tSec": 4116,
+   "en": "something, right? You can do this and then shoot the high one to bait parry as well. Like he has lots of ways to like mess with your drive gauge and do this and then when they try to jump or something, you do this.",
+   "ja": "みたいな感じだよね？　これをやって、それから上のを撃ってパリィを誘うこともできるよ。ほら、相手のドライブゲージをいじる方法がたくさんあって、これをやって、相手がジャンプしようとしたら、これをやるんだよ。"
+  },
+  {
+   "tSec": 4127,
+   "en": ">> [screaming] >> and then they just [ __ ] die. A lot of what he he doesn't get knockdowns. He keeps you standing and at this range.",
+   "ja": ">> （絶叫） >> それで相手はただ死ぬんだよ。彼の多くはダウンを取れないんだ。相手を立ったままにして、この間合いを保つんだ。"
+  },
+  {
+   "tSec": 4134,
+   "en": "And standing and at this range is not that awesome generally. You know, you need to do a 26 frame command grab to reach otherwise like he doesn't have a grab threat.",
+   "ja": "立ったままでこの間合いって、一般的にあんまりすごくないんだよ。ほら、届かせるには26フレームのコマンド投げが必要で、そうじゃなきゃ投げの脅威がないんだよ。"
+  }
+ ],
+ "2026-11-17-j35YsO-5ct4-380": [
+  {
+   "tSec": 377,
+   "en": "keyboard originally comes disassembled, so you have to build it yourself.",
+   "ja": "キーボードは最初は分解された状態で届くから、自分で組み立てなきゃいけないんだ。"
+  },
+  {
+   "tSec": 380,
+   "en": "Keyboard hobby stuff, and then staggered regular keyboard, more like this one.",
+   "ja": "キーボード趣味の話で、それから普通のスタッガード配列のキーボード、こっちみたいなやつね。"
+  },
+  {
+   "tSec": 384,
+   "en": "So, this is the Nomad E in the atomic colorway. I've got my Nomad E right here. Oh, let's go. I want to shout out real quick on this. One of my favorite things about you guys and why I'm so excited to chat is that you all are",
+   "ja": "これがアトミックカラーのNomad Eだよ。僕のNomad Eはここにあるよ。おお、行こう。ちょっとだけ言わせて。みんなの好きなところの一つで、話すのがすごく楽しみな理由なんだけど、みんなは"
+  },
+  {
+   "tSec": 398,
+   "en": "gentlemen of the details. And I love that the riser is magnetic. It's really soft rubber. It comes off and it's a ruler, which is great. You guys just seem to be crushing all the small things. Where do you guys find the time",
+   "ja": "ディテールの紳士たちなんだ。ライザーがマグネット式なのが大好きなんだ。すごく柔らかいラバーで、外すと定規になるのが素晴らしい。みんな細かいところを完璧にこなしてるよね。どうやって時間を見つけてるの？"
+  },
+  {
+   "tSec": 414,
+   "en": "to run the whole process of doing framer and Figma partnerships, looking at renders for the knob one and being like, we got to work with that guy to getting into these details, dealing with manufacturing, trying to keep selling",
+   "ja": "FramerやFigmaとのパートナーシップを進めたり、ノブ・ワンのレンダリングを見て「あの人と組まなきゃ」ってなったり、こういう細部にこだわったり、製造と向き合ったり、売り続けるために頑張ったり"
+  },
+  {
+   "tSec": 427,
+   "en": "and shipping keyboards, dealing with tariffs. Like how do you do it, Mike? I think it's a combination of just showing up every day. So like I've never been like one of these people that is like top of their class or like super duper",
+   "ja": "キーボードを出荷したり、関税に対応したり。どうやってやってるの、マイク？毎日顔を出すことの組み合わせだと思うんだ。僕はクラスのトップとか、すごく優秀なタイプの人間じゃなかったけど"
+  },
+  {
+   "tSec": 440,
+   "en": "at anything. I've just been like pretty mid my whole life. But one thing that I have been good at is just showing up.",
+   "ja": "何においてもね。人生ずっとまあまあ普通だったよ。でも一つだけ得意だったことがあるんだ。顔を出すことだよ。"
+  },
+  {
+   "tSec": 446,
+   "en": "Showing up and putting in the work. I'll often joke about the fact that the only award that I won in elementary school when you graduate and like every kid was winning awards and stuff. The only award",
+   "ja": "顔を出して、努力を積み重ねること。よく冗談で言うんだけど、小学校の卒業のときに、みんなが賞をもらっている中で、僕がもらった唯一の賞が"
+  },
+  {
+   "tSec": 456,
+   "en": "that I won, this is like a true millennial thing with like it's essentially a participation award was I won most improved in English and English is my first language. But the silver lining to that award was the irony was",
+   "ja": "これぞまさにミレニアル世代らしい話なんだけど、実質的には参加賞みたいなもので、「英語で最も上達した賞」をもらったんだ。英語が母語なのにね。でもその賞のいいところは、その皮肉さで"
+  },
+  {
+   "tSec": 468,
+   "en": "like I would always read 10 pages every day like for the book that I had to read for in middle school or whatever it was.",
+   "ja": "中学校のときに読まなきゃいけなかった本とか、毎日10ページずつ読んでたんだ。"
+  },
+  {
+   "tSec": 475,
+   "en": "Again, I was never fast reader or whatever. And so I just took that practice straight all the way into university where like in seiz kind of like a only in Quebec kind of thing but it's essentially like a college in",
+   "ja": "繰り返すけど、僕は速読なんてできなかったんだ。だからその習慣をそのまま大学まで持ち込んだんだ。セジェップっていうのはケベックだけの制度みたいなもので、実質的には大学の中のカレッジみたいなものなんだけど"
+  },
+  {
+   "tSec": 487,
+   "en": "college I had in my English classes I'd have to read a 500page book which is essentially a death sentence for somebody like me and the way that I got around it is I just read 10 pages every day right so I started day one of the",
+   "ja": "大学の英語の授業で500ページの本を読まなきゃいけなくて、僕みたいな人間にとっては実質死刑宣告みたいなものだった。でも乗り越え方は、毎日10ページずつ読むことだったんだ。学期の初日から始めて"
+  },
+  {
+   "tSec": 498,
+   "en": "semester and then by day 50 I was done but the semester was longer than 50 days",
+   "ja": "50日目には読み終えたんだ。でも学期は50日より長かったからね"
+  }
+ ],
+ "2026-11-18-NPqyeRixGRw-27": [
+  {
+   "tSec": 22,
+   "en": "Ready? Let's get started.",
+   "ja": "準備はいい？始めましょう。"
+  },
+  {
+   "tSec": 25,
+   "en": ">> [music] >> I was quite young.",
+   "ja": "（音楽）私はかなり若かったの。"
+  },
+  {
+   "tSec": 31,
+   "en": "So I [laughter] I did not know anything about the industry.",
+   "ja": "だから（笑い声）この業界のことは何も知らなかったの。"
+  },
+  {
+   "tSec": 36,
+   "en": "I was quite young.",
+   "ja": "私はかなり若かったの。"
+  },
+  {
+   "tSec": 39,
+   "en": "So I I did not know anything about the industry.",
+   "ja": "だから私はこの業界のことは何も知らなかったの。"
+  },
+  {
+   "tSec": 51,
+   "en": "Came from a small town, Spokane, Washington, has nothing to do with this world.",
+   "ja": "ワシントン州スポケーンっていう小さな町出身で、この世界とは何の関係もなかったの。"
+  },
+  {
+   "tSec": 57,
+   "en": "Came from a small town, Spokane, Washington, has nothing to do with this world.",
+   "ja": "ワシントン州スポケーンっていう小さな町出身で、この世界とは何の関係もなかったの。"
+  },
+  {
+   "tSec": 69,
+   "en": "And my parents had nothing to do with this world either.",
+   "ja": "両親もこの世界とは何の関係もなかったの。"
+  },
+  {
+   "tSec": 73,
+   "en": "And my parents had nothing to do with this world either.",
+   "ja": "両親もこの世界とは何の関係もなかったの。"
+  },
+  {
+   "tSec": 81,
+   "en": "And they thought that acting was like wanting to be a princess. It was unattainable.",
+   "ja": "両親は、演技をすることはお姫様になりたいって思うようなものだと思ってて、手の届かないものだったの。"
+  },
+  {
+   "tSec": 87,
+   "en": "And they thought that acting was like wanting to be a princess. It was unattainable.",
+   "ja": "両親は、演技をすることはお姫様になりたいって思うようなものだと思ってて、手の届かないものだったの。"
+  },
+  {
+   "tSec": 99,
+   "en": "It was just a far stretched dream.",
+   "ja": "ただの遠い夢だったの。"
+  },
+  {
+   "tSec": 102,
+   "en": "She'll come out of it one day.",
+   "ja": "いつかそこから抜け出すわよ。"
+  },
+  {
+   "tSec": 105,
+   "en": "It was just a far stretched dream. She'll come out of it one day.",
+   "ja": "ただの遠い夢だったの。いつかそこから抜け出すわよ。"
+  },
+  {
+   "tSec": 117,
+   "en": "And when I was young, I was 10 years old, this really small indie came to town.",
+   "ja": "若い頃、10歳のときに、すごく小さなインディー映画が町にやってきたの。"
+  },
+  {
+   "tSec": 126,
+   "en": "And when I was young, I was like 10 years old, this really small indie came to town.",
+   "ja": "若い頃、10歳くらいのときに、すごく小さなインディー映画が町にやってきたの。"
+  },
+  {
+   "tSec": 143,
+   "en": "And I found out about it, and I wanted to audition really bad.",
+   "ja": "それを知って、どうしてもオーディションを受けたかったの。"
+  }
+ ],
+ "2026-11-18-QG5jR-lKKCU-1478": [
+  {
+   "tSec": 1475,
+   "en": "main topic of today, which is Ocarina of Time. So let's get into it.",
+   "ja": "今日のメイントピックは『時のオカリナ』だ。さあ、入っていこう。"
+  },
+  {
+   "tSec": 1484,
+   "en": "For many, 1998 would go down as one of the greatest years in the history of gaming with so many titles released that are still remembered to this day. Like just off the top of my head, stuff like Half-Life was there, of course. You had",
+   "ja": "多くの人にとって、1998年はゲーム史上最高の年のひとつとして記憶されるだろう。あの年は今でも記憶に残るタイトルがたくさんリリースされた。ぱっと思いつくのは、もちろん『ハーフライフ』があった。あの年には"
+  },
+  {
+   "tSec": 1500,
+   "en": "um Metal Gear Solid that year, and of course you had The Legend of Zelda Ocarina of Time.",
+   "ja": "『メタルギアソリッド』もあったし、もちろん『ゼルダの伝説 時のオカリナ』もあった。"
+  },
+  {
+   "tSec": 1507,
+   "en": "But the lead up to Zelda and ultimately the impact it had on the industry, I think is quite an interesting story indeed, which is why I'd like to talk about it on this episode. I've already produced a",
+   "ja": "でも、ゼルダへの期待の高まりと、最終的に業界に与えた影響は、実に興味深い話だと思う。だからこのエピソードで話したいんだ。僕はすでに"
+  },
+  {
+   "tSec": 1519,
+   "en": "video looking over some of the game's history and looking at the new version that was announced and released on Nintendo Switch too.",
+   "ja": "ゲームの歴史を振り返る動画を作ったし、Nintendo Switchで発表・発売された新バージョンについても取り上げた。"
+  },
+  {
+   "tSec": 1526,
+   "en": "But I feel like Zelda as a series, this game in particular, there's a lot of personal connection that's quite different for each of us here that I think is very interesting.",
+   "ja": "でもゼルダというシリーズ、特にこのゲームには、僕ら一人ひとりがそれぞれ違う個人的なつながりを持ってると思うんだ。それがすごく面白いと思う。"
+  },
+  {
+   "tSec": 1538,
+   "en": "And so I'd like to begin the episode by working our way up from our initial experiences with The Legend of Zelda as a series as then we work our way into the hype cycle leading to the release of Ocarina",
+   "ja": "だから、エピソードを始めるにあたって、まず『ゼルダの伝説』シリーズとの最初の出会いからたどっていって、それから『時のオカリナ』の発売までのハイプの流れに入っていきたいと思う。"
+  },
+  {
+   "tSec": 1553,
+   "en": "of Time. I think uh for me, I would say I'm curious if anybody really got into Zelda earlier, but for me, I didn't actually really get into the series until the third game on Super NES.",
+   "ja": "僕としては、誰かがもっと早くゼルダにハマったのか気になるけど、僕自身は、スーパーファミコンの3作目までシリーズに本格的にハマらなかったんだ。"
+  },
+  {
+   "tSec": 1565,
+   "en": ">> Mhm.",
+   "ja": ">> うん。"
+  },
+  {
+   "tSec": 1566,
+   "en": ">> I'd only dabbled in the original two briefly using friends cartridges, but I didn't actually sit down to play them, so I didn't have nostalgia for it. But something about that third game",
+   "ja": ">> 友達のカセットで最初の2作をちょっとだけ触ったことはあるけど、実際に腰を据えてプレイしたわけじゃないから、懐かしさはなかったんだ。でも3作目の何かが"
+  },
+  {
+   "tSec": 1578,
+   "en": "it captivated me and I my buddy and I, we played through the entire thing and had an amazing time and I just have such strong memories of everything about it, the presentation, the music, the dungeon designs, figuring out little bit by bit",
+   "ja": "僕を魅了して、友達と僕は二人で最後までプレイして、すばらしい時間を過ごしたんだ。プレゼンテーション、音楽、ダンジョンのデザイン、少しずつ解き明かしていく感じ、すべてについてすごく強い思い出があるんだ"
+  },
+  {
+   "tSec": 1593,
+   "en": "over time.",
+   "ja": "時間をかけて。"
+  },
+  {
+   "tSec": 1595,
+   "en": "Uh, I thought that design was just instantly a huge hugely attractive experience. So",
+   "ja": "あの、デザインはすぐに、すごく魅力的な体験だと思ったんだ。だから"
+  }
+ ],
+ "2026-11-18-SgJAIbZ-JCY-2568": [
+  {
+   "tSec": 2565,
+   "en": "which was definitely an upset, I suppose. But Blue is playing amazing.",
+   "ja": "それは間違いなく番狂わせだったと思うけど。でもブルーは素晴らしいプレーをしてるよ。"
+  },
+  {
+   "tSec": 2569,
+   "en": "Then Crossover vs Samurai.",
+   "ja": "それからクロスオーヴァー対サムライ。"
+  },
+  {
+   "tSec": 2571,
+   "en": "Crossover was about to seal it for Red Rooster.",
+   "ja": "クロスオーヴァーはレッド・ルースターのために決めかけていた。"
+  },
+  {
+   "tSec": 2576,
+   "en": "Samurai is playing like a maniac.",
+   "ja": "サムライは狂ったようにプレーしてる。"
+  },
+  {
+   "tSec": 2579,
+   "en": "He's oh he's in burnout. He does a Riembu with Mai, negative on block but safe, and then immediately goes into his level two to call out a hard read that you're going to try to take your turn back. It connects.",
+   "ja": "彼は、ああ、バーンアウトしてる。マイでリェンブをやった、ガードされるとマイナスだけど安全で、それからすぐレベル2に入って、こっちがターンを取り返そうとするのをハードリードで読んで呼び出すんだ。それが当たった。"
+  },
+  {
+   "tSec": 2594,
+   "en": "The health bar for crossover is in the blue. It's not even in the yellow where you know it starts hitting the drive gauge. It's at level two, not enhanced or nothing, a raw level two for Mai, not even level three, and he starts standing",
+   "ja": "クロスオーヴァーの体力バーは青いところにある。ドライブゲージに当たり始める黄色のところにすら入ってないんだ。レベル2だよ、強化も何もなし、マイの生レベル2で、レベル3ですらないのに、彼は立ち上がって"
+  },
+  {
+   "tSec": 2608,
+   "en": "up and popping off.",
+   "ja": "はしゃぎ始めたんだ。"
+  },
+  {
+   "tSec": 2609,
+   "en": ">> Everyone in the back was telling Samurai like why did you get up? It was so obvious that was not going to kill. It was like what are you doing? He did that and everyone was just like is is he We were We were curious cuz the",
+   "ja": ">> 後ろにいたみんながサムライに言ってたんだ、なんで立ち上がったのって。あれじゃ倒せないのは明らかだったのに。何やってるのって感じで。彼はそれをやって、みんなただ、彼は……僕ら気になってたんだ、だって"
+  },
+  {
+   "tSec": 2624,
+   "en": "cameraman panned to Samurai and we were like he's not dead. We like I'm trying to see the rest of the game. So everyone was like talking to Samurai and like asking Mikey like what are you doing?",
+   "ja": "カメラマンがサムライにパンして、僕らは彼が死んでないって思ってたんだ。僕らは、ほら、試合の続きを見ようとしてたんだ。だからみんなサムライに話しかけて、マイキーに何やってるのって聞いてたんだ。"
+  },
+  {
+   "tSec": 2634,
+   "en": ">> Dude, Mikey leading up to that point, he knew that was his chance to earn the qualification to the playoffs. He's like come on, let's go. Like he's talking to himself. He's getting a little hype which he does he does occasionally. Like",
+   "ja": ">> なあ、マイキーはその時点まで、それがプレーオフ出場を決めるチャンスだって分かってたんだ。彼は「さあ、行こう」みたいに自分に言い聞かせてたんだ。ちょっとハイになってて、たまにそういうことがあるんだよ。ほら、マイキーがそういう時があるんだ。別に、彼はドーナツを食べない男で、瞑想するんだ、そうだろ？　それは昔のサムライの伝説なんだ。ストリートファイター・リーグにいた頃"
+  },
+  {
+   "tSec": 2643,
+   "en": "there's been moments where Mikey's like that. It's not he's both I'm the guy who doesn't eat donuts and I and I meditate, right? That's that's ancient Samurai lore. When I was on Street Fighter League",
+   "ja": "マイキーがそういう感じになる瞬間があったんだよ。別に、彼は両方なんだ。僕はドーナツを食べない男で、瞑想するんだ、そうだろ？　それが昔のサムライの伝説なんだ。ストリートファイター・リーグにいた頃"
+  },
+  {
+   "tSec": 2652,
+   "en": "you were there, right? I don't remember if you remember that. They brought donuts to us season one of Street Fighter League, the very first time. I'm there, Idom's there, Samurai's there.",
+   "ja": "君もいたよね？　覚えてるかどうか分からないけど。ストリートファイター・リーグのシーズン1、最初のシーズンに、彼らは僕らにドーナツを持ってきてくれたんだ。僕はそこにいて、アイドムもいて、サムライもいたんだ。"
+  },
+  {
+   "tSec": 2659,
+   "en": "They brought out donuts for us and we're all like oh man, donuts, yeah hell yeah, free donuts. And Samurai goes oh you guys are eating donuts before a match?",
+   "ja": "彼らは僕らのためにドーナツを出してくれて、みんな「おお、ドーナツだ、やったー、無料のドーナツだ」って感じだった。そしたらサムライが「おお、君ら試合の前にドーナツを食べてるの？」って言うんだ。"
+  },
+  {
+   "tSec": 2669,
+   "en": "And [laughter] I'm like was I not supposed to? He's like oh oh it's no big deal, but before a match?",
+   "ja": "それで、（笑い声）僕は「食べちゃダメだったの？」って感じだった。彼は「ああ、ああ、大したことじゃないけど、試合の前に？」って。"
+  },
+  {
+   "tSec": 2676,
+   "en": "Hm. You know [laughter] I'm like oh [ __ ] like what does that mean? You know like I'm going to lose the match cuz I ate donuts? You know he's he's like has that little bit of a discipline be like Ryu mindset and uh but also he has the",
+   "ja": "ふむ。ほら、（笑い声）僕は「ああ、クソ、どういう意味だ？　ドーナツを食べたから試合に負けるってこと？」って感じだった。ほら、彼にはちょっとした規律があるんだ、リュウみたいな考え方で。ああ、でも彼はそれも持ってて"
+  }
+ ],
+ "2026-11-18-TohhWD8EO_c-103": [
+  {
+   "tSec": 100,
+   "en": ">> Yeah.",
+   "ja": "うん。"
+  },
+  {
+   "tSec": 101,
+   "en": ">> So thanks for stopping by here to to talk. Let's let's dive into the history of you two as people and then eventually into the band. Take me back in time.",
+   "ja": "立ち寄って話してくれてありがとう。まず君たち二人の人間としての歴史に飛び込んで、最終的にはバンドの話に進もう。時間を遡ってみて。"
+  },
+  {
+   "tSec": 112,
+   "en": "How do the two of you both find extreme music independently?",
+   "ja": "君たち二人はそれぞれどうやってエクストリーム・ミュージックに出会ったの？"
+  },
+  {
+   "tSec": 117,
+   "en": ">> I found mine uh through punk getting hard heavier and harder like skate videos in particular. One skate video specifically had you know Smashing Pumpkins, Pink Floyd, Carlos Santana, DJ Shadow, Crazy Bone, but then it also had",
+   "ja": "僕はパンクを通して出会ったんだ。どんどん重くなっていく感じで、特にスケートビデオがきっかけだった。あるスケートビデオにはスマッシング・パンプキンズ、ピンク・フロイド、カルロス・サンタナ、DJシャドウ、クレイジー・ボーンなんかが入ってたんだけど、それだけじゃなくて"
+  },
+  {
+   "tSec": 132,
+   "en": "Slayer Raining Blood and Black Sabbath.",
+   "ja": "スレイヤーの「レイニング・ブラッド」とブラック・サバスも入ってたんだ。"
+  },
+  {
+   "tSec": 134,
+   "en": "They were filming on they were like skating outside of an outdoor amphitheater zooming in on a hiatus of a of a Black Sabbath playing War Pigs. And the tritone really [ __ ] me up. I was like I was like oh whoa this is really",
+   "ja": "屋外アンフィシアターの外でスケートしながら撮影してて、ブラック・サバスが「ウォー・ピッグス」を演奏してる休憩の様子をズームで撮ってたんだ。トライトーンがマジで僕をぶっ飛ばしたよ。「うわ、これはすごい」って"
+  },
+  {
+   "tSec": 145,
+   "en": "spooky or whatever. And then later getting some you know alternative and you know softer punk skate punk type CDs got into that side of the of the punk and gradually into the crust. And then",
+   "ja": "不気味っていうか。で、その後オルタナティブとか、もっとソフトなパンク、スケートパンク系のCDを手に入れて、そっち側のパンクにハマって、だんだんクラストの方へ進んでいったんだ。それから"
+  },
+  {
+   "tSec": 161,
+   "en": "honestly I got super lucky because if you remember in the '90s there was the BMG Music Supply catalog >> I own millions to this day.",
+   "ja": "正直すごくラッキーだったんだ。90年代にBMGミュージック・サプライのカタログがあったのを覚えてる？「今でも何百万枚も持ってるよ」"
+  },
+  {
+   "tSec": 169,
+   "en": ">> So you could you would call the 800 number and you would get free CDs. You just have to pay for shipping and then they sign you up for the subscription. I did this without telling my parents and giving their phone number and credit",
+   "ja": "800番に電話するとCDが無料でもらえたんだ。送料だけ払えばよくて、あとは定期購読に登録される仕組みだった。親に内緒で、親の電話番号とクレジット"
+  },
+  {
+   "tSec": 180,
+   "en": "card. So then I got um Death Symbolic, Iron Maiden Best of the Beast, and Motorhead The Millennium Collection.",
+   "ja": "カードを使ってやったんだ。で、デスの『シンボリック』、アイアン・メイデンの『ベスト・オブ・ザ・ビースト』、モーターヘッドの『ミレニアム・コレクション』を手に入れたよ。"
+  },
+  {
+   "tSec": 188,
+   "en": ">> Now is this is this an artwork based decision?",
+   "ja": "これはアートワークで選んだの？"
+  },
+  {
+   "tSec": 190,
+   "en": ">> Yeah, just looked like it looked heavy and just looked cool, you know. And so those those arrived and actually in another interview recently I was explaining that Symbolic was actually too professional for me because",
+   "ja": "うん、ただ重そうに見えて、カッコよく見えただけだよ。それでCDが届いて、実は最近の別のインタビューでも話したんだけど、『シンボリック』は僕にはプロすぎたんだ。だって"
+  },
+  {
+   "tSec": 202,
+   "en": "by the time I get this you know I'm like 14 13 I'm like that's not I want to go skateboarding to like yeah. Well actually at the time I was living in Twin Falls, Idaho.",
+   "ja": "手に入れた頃は13歳か14歳くらいで、「これは違うな、スケボーしながら聴きたいのはこういうのじゃない」って感じだったんだ。まあ、その頃はアイダホ州ツインフォールズに住んでたんだけどね。"
+  },
+  {
+   "tSec": 213,
+   "en": "I was so I was born in Salem, Oregon. I lived in Twin Falls from 1991 to 2002.",
+   "ja": "オレゴン州セイラムで生まれたんだ。1991年から2002年までツインフォールズに住んでたよ。"
+  },
+  {
+   "tSec": 217,
+   "en": ">> Okay. And how crusty is is >> Neither.",
+   "ja": "オッケー。で、どれくらいクラストなの？――どっちでもないよ。"
+  },
+  {
+   "tSec": 220,
+   "en": ">> Okay.",
+   "ja": "オッケー。"
+  },
+  {
+   "tSec": 221,
+   "en": ">> Nothing nothing like that at all. Um >> Crustless.",
+   "ja": "全然そんな感じじゃないよ。――クラストなしだね。"
+  }
+ ]
+}
