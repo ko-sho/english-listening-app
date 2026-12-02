@@ -135,10 +135,11 @@ async function vmChecks() {
 
   /* --- キュー描画 --- */
   const today = ELA.Core.todayStr();
-  const latestSeg = data.segments.filter(s => s.date === '2026-12-01')[0];
+  const latestDate = data.segments.map(s => s.date).sort().slice(-1)[0];
+  const escT = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   ok(viewHtml().includes('今日のキュー'), '起動後に今日のキューが描画される');
-  // タイトル中の " はHTMLエスケープされるため、エスケープされない断片で照合する
-  ok(viewHtml().includes('The Most Absurd Fighting Game Combos'), `キューに最新配信分（${latestSeg.date}）の区間が出る`);
+  // 最新配信日の区間のどれかがキューに出る（タイトルはHTMLエスケープして断片照合）
+  ok(data.segments.filter(s => s.date === latestDate).some(s => viewHtml().includes(escT(s.title).slice(0, 25))), `キューに最新配信分（${latestDate}）の区間が出る`);
   ok(viewHtml().includes('訂正カウント'), 'キューの見出しに訂正カウント（時間ではない）が出る');
 
   /* --- タブバー: アイコン＋短ラベル（4タブ） --- */
