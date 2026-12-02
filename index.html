@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://www.google.com">
 <title>英語リスニング学習</title>
 <style>
   :root{
@@ -47,6 +50,10 @@
   .iconbtn svg{ width:26px; height:26px; display:block; }
   .playerwrap{ position:relative; width:100%; aspect-ratio:16/9; background:#000; border-radius:var(--radius); overflow:hidden; }
   .playerwrap iframe, .playerwrap > div{ position:absolute; inset:0; width:100%; height:100%; }
+  .playerloading{ display:flex; align-items:center; justify-content:center; color:#e8e8e8; font-size:14px; letter-spacing:.05em; pointer-events:none; z-index:2; }
+  .playerloading[hidden]{ display:none; }
+  .playerloading .spin{ width:18px; height:18px; margin-right:10px; border-radius:50%; border:2px solid rgba(255,255,255,.25); border-top-color:#fff; animation:ploadspin .9s linear infinite; }
+  @keyframes ploadspin{ to{ transform:rotate(360deg); } }
   /* カード専用ビュー: 動画を上に固定し、字幕カード領域を画面いっぱいに広げる */
   #study-root.cardview{ display:flex; flex-direction:column; height:100dvh; }
   #study-root.cardview .cardview-hide{ display:none; }
@@ -106,7 +113,7 @@
 /*APP-SCRIPT-START*/
 'use strict';
 /* アプリの版スタンプ。version.json と必ず一致させる（コミット時に両方を同じ新しい値へ更新する。AGENTS.md §5）。 */
-const APP_VERSION = '20261202-0900';
+const APP_VERSION = '20261202-0919';
 /* ============================================================
    英語リスニング学習（静的版）
    - 学習コンテンツ: data.json（tools/build-data.mjs で生成）
@@ -491,12 +498,12 @@ function studyChunks(seg) {
 }
 async function openSeg(id) {
   const seg = App.segById(id); if (!seg) return;
-  App.study = { seg, step: 1, loop: true, speed: 1, revealed: new Set(), recallOpen: false, missed: new Set(), playerError: false, cardMode: false, cardJa: false, cardIdx: -1, cardLoop: false };
+  App.study = { seg, step: 1, loop: true, speed: 1, revealed: new Set(), recallOpen: false, missed: new Set(), playerError: false, playerStarted: false, cardMode: false, cardJa: false, cardIdx: -1, cardLoop: false };
   // プレイヤーは固定スケルトンに1回だけ作り、以降は本文(#study-body)だけを描き替える
   view().innerHTML = `<div id="study-root"><button class="btn" data-action="study-close">← キューに戻る</button>
   <h2 class="cardview-hide" style="margin:10px 0 2px;font-size:17px">${esc(seg.title)}</h2>
   <div class="small cardview-hide">${esc(seg.slotLabel)}${seg.channel ? ' — ' + esc(seg.channel) : ''} ／ ${fmtRange(seg)}${seg.hasTranscript ? '' : ' ／ 対訳なし'}</div>
-  <div class="playerwrap" style="margin-top:10px"><div id="yt-main"></div></div>
+  <div class="playerwrap" style="margin-top:10px"><div id="yt-main"></div><div id="yt-loading" class="playerloading"><span class="spin"></span>読み込み中…</div></div>
   <div id="study-error"></div>
   <div id="study-body"></div></div>`;
   renderStudyBody();
@@ -511,6 +518,15 @@ async function openSeg(id) {
     try {
       const t = mainPlayer.getCurrentTime();
       const stw = App.study;
+      // 再生開始の検出: 始まったら「読み込み中」表示を消す
+      if (!stw.playerStarted) {
+        const ps = mainPlayer.getPlayerState ? mainPlayer.getPlayerState() : -1;
+        if (ps === 1 || t > stw.seg.startSec + 0.1) {
+          stw.playerStarted = true;
+          const el = document.getElementById('yt-loading');
+          if (el) el.hidden = true;
+        }
+      }
       // カード表示・1文ループ: 現在の文の終わりで文頭へ戻す（区間ループより優先）
       let cardLooped = false;
       if (stw.cardMode && stw.step === 2 && stw.cardLoop && stw.cardIdx >= 0) {
@@ -595,6 +611,9 @@ function renderStudyBody() {
   const errEl = document.getElementById('study-error');
   if (errEl) errEl.innerHTML = st.playerError
     ? `<div class="err" style="margin-top:8px">埋め込みプレイヤーを読み込めませんでした（埋め込み不可の動画、または通信環境）。<br><a href="${watchUrl(seg.videoId, seg.startSec)}" target="_blank" rel="noopener">YouTubeで開く（区間の開始位置つき）</a> で聞いて、手順だけここで進めてください。</div>` : '';
+  // 読み込み中表示: 再生が実際に始まるまで出し、エラー時は案内と競合させない
+  const loadEl = document.getElementById('yt-loading');
+  if (loadEl) loadEl.hidden = !!(st.playerError || st.playerStarted);
   // カード専用ビュー（ステップ2・全文区間）: 動画固定＋カード領域を広げたレイアウトで描く
   const rootEl = document.getElementById('study-root');
   const inCard = !!(st.cardMode && st.step === 2 && seg.fullSubtitles && seg.hasTranscript && seg.sentences && seg.sentences.length);

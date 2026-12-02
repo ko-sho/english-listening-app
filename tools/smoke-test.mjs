@@ -124,6 +124,7 @@ async function vmChecks() {
   ok(html.includes('function drillExHtml'), 'ドリル: 答えを開いた後も例文が残り、訳が付く');
   ok(html.includes('function wordSpans') && html.includes('translate.google.com'), '単語長押し: Google翻訳を新しいタブで開くルックアップがある');
   ok(html.includes('<meta name="referrer" content="strict-origin-when-cross-origin">') && html.includes('origin: typeof location'), '埋め込みの本人確認: Referrer-Policy を明示し、プレイヤーに origin を渡す（Error 153 対策）');
+  ok(html.includes('rel="preconnect"') && html.includes('playerStarted'), 'プレイヤー待ち対策: YouTube系ホストへの preconnect と再生開始検出（読み込み中表示の消去）がある');
   const data = JSON.parse(dataJsonText);
   const { sandbox, listeners, els } = buildSandbox(dataJsonText);
   vm.createContext(sandbox);
@@ -182,6 +183,7 @@ async function vmChecks() {
   await sleep(120);
   const body = () => els.get('study-body').innerHTML;
   ok(body().includes('字幕なしで聞いてください') && !body().includes(jaSent.ja), 'ステップ1: 訳が一切出ていない（先見できない）');
+  ok(viewHtml().includes('id="yt-loading"') && viewHtml().includes('読み込み中'), '学習画面: 再生が始まるまで「読み込み中」表示が出る');
   await fireClick(listeners, 'step-next');
   // 英文中の ' はHTMLエスケープされるため、最初の ' より前の断片で照合する
   ok(body().includes('タップで訳・語注を開く') && body().includes(seg.sentences[0].en.split("'")[0]), 'ステップ2: 英語のみ表示で訳はタップ開示');
