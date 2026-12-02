@@ -55,8 +55,11 @@
   .playerloading[hidden]{ display:none; }
   .playerloading .spin{ width:18px; height:18px; margin-right:10px; border-radius:50%; border:2px solid rgba(255,255,255,.25); border-top-color:#fff; animation:ploadspin .9s linear infinite; }
   @keyframes ploadspin{ to{ transform:rotate(360deg); } }
+  /* 学習画面は常設レイヤー: プレイヤーを作り直さず使い回すため、#view の中ではなく固定レイヤーに置く */
+  #study-layer{ position:fixed; top:0; bottom:0; left:50%; transform:translateX(-50%); width:100%; max-width:640px; overflow-y:auto; background:var(--bg); z-index:20; padding:12px 14px 92px; }
+  #study-layer.cardmode{ overflow:hidden; padding:0 14px; }
   /* カード専用ビュー: 動画を上に固定し、字幕カード領域を画面いっぱいに広げる */
-  #study-root.cardview{ display:flex; flex-direction:column; height:100dvh; }
+  #study-root.cardview{ display:flex; flex-direction:column; height:100%; }
   #study-root.cardview .cardview-hide{ display:none; }
   #study-root.cardview .playerwrap{ flex:none; aspect-ratio:auto; height:178px; margin-top:6px !important; }
   #study-root.cardview #study-body{ flex:1; overflow-y:auto; padding-bottom:14px; }
@@ -99,6 +102,16 @@
   <div id="boot" class="card">読み込み中…</div>
   <main id="view" hidden></main>
 </div>
+<div id="study-layer" hidden>
+  <div id="study-root">
+    <button class="btn" data-action="study-close">← キューに戻る</button>
+    <h2 id="study-title" class="cardview-hide" style="margin:10px 0 2px;font-size:17px"></h2>
+    <div id="study-meta" class="small cardview-hide"></div>
+    <div class="playerwrap" style="margin-top:10px"><div id="yt-main"></div><div id="yt-loading" class="playerloading"><span class="spin"></span>読み込み中…</div></div>
+    <div id="study-error"></div>
+    <div id="study-body"></div>
+  </div>
+</div>
 <div id="drill-dock" hidden style="position:fixed;left:0;right:0;bottom:calc(62px + env(safe-area-inset-bottom));z-index:40;background:var(--surface);border-top:1px solid var(--border);padding:8px 12px;">
   <div class="playerwrap" style="max-width:640px;margin:0 auto"><div id="yt-drill"></div></div>
   <div style="max-width:640px;margin:6px auto 0;text-align:right"><button class="btn" data-action="drill-stop">プレイヤーを閉じる</button></div>
@@ -114,7 +127,7 @@
 /*APP-SCRIPT-START*/
 'use strict';
 /* アプリの版スタンプ。version.json と必ず一致させる（コミット時に両方を同じ新しい値へ更新する。AGENTS.md §5）。 */
-const APP_VERSION = '20261202-0925';
+const APP_VERSION = '20261202-1020';
 /* ============================================================
    英語リスニング学習（静的版）
    - 学習コンテンツ: data.json（tools/build-data.mjs で生成）
@@ -500,18 +513,20 @@ function studyChunks(seg) {
 }
 async function openSeg(id) {
   const seg = App.segById(id); if (!seg) return;
-  App.study = { seg, step: 1, loop: true, speed: 1, revealed: new Set(), recallOpen: false, missed: new Set(), playerError: false, playerStarted: false, cardMode: false, cardJa: false, cardIdx: -1, cardLoop: false };
-  // プレイヤーは固定スケルトンに1回だけ作り、以降は本文(#study-body)だけを描き替える
-  view().innerHTML = `<div id="study-root"><button class="btn" data-action="study-close">← キューに戻る</button>
-  <h2 class="cardview-hide" style="margin:10px 0 2px;font-size:17px">${esc(seg.title)}</h2>
-  <div class="small cardview-hide">${esc(seg.slotLabel)}${seg.channel ? ' — ' + esc(seg.channel) : ''} ／ ${fmtRange(seg)}${seg.hasTranscript ? '' : ' ／ 対訳なし'}</div>
-  <div class="playerwrap" style="margin-top:10px"><div id="yt-main"></div><div id="yt-loading" class="playerloading"><span class="spin"></span>読み込み中…</div></div>
-  <div id="study-error"></div>
-  <div id="study-body"></div></div>`;
+  App.study = { seg, step: 1, loop: true, speed: 1, revealed: new Set(), recallOpen: false, missed: new Set(), playerError: false, playerStarted: false, loadStalled: false, openedAt: Date.now(), cardMode: false, cardJa: false, cardIdx: -1, cardLoop: false };
+  // 学習画面は常設レイヤー（#study-layer）に置き、プレイヤーは初回だけ作って以降は使い回す。
+  // 区間を開くたびに iframe を作り直すと埋め込みの起動一式が毎回かかり、細い回線では分単位の待ちになるため。
+  document.getElementById('study-title').textContent = seg.title;
+  document.getElementById('study-meta').textContent = `${seg.slotLabel}${seg.channel ? ' — ' + seg.channel : ''} ／ ${fmtRange(seg)}${seg.hasTranscript ? '' : ' ／ 対訳なし'}`;
+  const layer = document.getElementById('study-layer');
+  layer.hidden = false; layer.scrollTop = 0;
   renderStudyBody();
-  mainPlayer = await makePlayer('yt-main', () => { if (App.study) { App.study.playerError = true; App.render(); } });
+  if (!mainPlayer) {
+    mainPlayer = await makePlayer('yt-main', () => { if (App.study) { App.study.playerError = true; App.render(); } });
+  }
   mainPlayerSegId = id;
   if (mainPlayer && mainPlayer.loadVideoById) {
+    if (mainPlayer.setPlaybackRate) { try { mainPlayer.setPlaybackRate(1); } catch (e) {} }
     mainPlayer.loadVideoById({ videoId: seg.videoId, startSeconds: seg.startSec, endSeconds: seg.endSec });
   } else if (App.study) { App.study.playerError = true; App.render(); }
   clearInterval(endWatchTimer);
@@ -527,7 +542,13 @@ async function openSeg(id) {
           stw.playerStarted = true;
           const el = document.getElementById('yt-loading');
           if (el) el.hidden = true;
+          if (stw.loadStalled) { stw.loadStalled = false; renderStudyBody(); }
         }
+      }
+      // 読み込みが長引いたら、固まったままにせず再読み込みの導線を出す
+      if (!stw.playerStarted && !stw.playerError && !stw.loadStalled && Date.now() - stw.openedAt > 25000) {
+        stw.loadStalled = true;
+        renderStudyBody();
       }
       // カード表示・1文ループ: 現在の文の終わりで文頭へ戻す（区間ループより優先）
       let cardLooped = false;
@@ -612,7 +633,10 @@ function renderStudyBody() {
   const body = document.getElementById('study-body'); if (!body) return;
   const errEl = document.getElementById('study-error');
   if (errEl) errEl.innerHTML = st.playerError
-    ? `<div class="err" style="margin-top:8px">埋め込みプレイヤーを読み込めませんでした（埋め込み不可の動画、または通信環境）。<br><a href="${watchUrl(seg.videoId, seg.startSec)}" target="_blank" rel="noopener">YouTubeで開く（区間の開始位置つき）</a> で聞いて、手順だけここで進めてください。</div>` : '';
+    ? `<div class="err" style="margin-top:8px">埋め込みプレイヤーを読み込めませんでした（埋め込み不可の動画、または通信環境）。<br><a href="${watchUrl(seg.videoId, seg.startSec)}" target="_blank" rel="noopener">YouTubeで開く（区間の開始位置つき）</a> で聞いて、手順だけここで進めてください。</div>`
+    : (st.loadStalled && !st.playerStarted
+      ? `<div class="card" style="margin-top:8px">読み込みに時間がかかっています。回線が細いと、動画の開始まで1分ほどかかることがあります。<br><button class="btn" data-action="player-retry" style="margin-top:8px">再読み込みする</button></div>`
+      : '');
   // 読み込み中表示: 再生が実際に始まるまで出し、エラー時は案内と競合させない
   const loadEl = document.getElementById('yt-loading');
   if (loadEl) loadEl.hidden = !!(st.playerError || st.playerStarted);
@@ -620,6 +644,8 @@ function renderStudyBody() {
   const rootEl = document.getElementById('study-root');
   const inCard = !!(st.cardMode && st.step === 2 && seg.fullSubtitles && seg.hasTranscript && seg.sentences && seg.sentences.length);
   if (rootEl) rootEl.classList.toggle('cardview', inCard);
+  const layerEl = document.getElementById('study-layer');
+  if (layerEl) layerEl.classList.toggle('cardmode', inCard);
   if (inCard) {
     body.innerHTML = `<div class="row" style="position:sticky;top:0;z-index:3;background:var(--bg);padding:6px 0;margin-bottom:6px">
       <button class="btn" data-action="card-ja">訳: ${st.cardJa ? '表示中（タップで隠す）' : '非表示（タップで表示）'}</button>
@@ -692,10 +718,13 @@ function renderStudyBody() {
   }
   body.innerHTML = h;
 }
-function destroyMainPlayer() {
+/* 学習を閉じる: プレイヤーは破棄せず一時停止だけにして、次に開くときは使い回す */
+function closeStudy() {
   clearInterval(endWatchTimer);
-  if (mainPlayer && mainPlayer.destroy) { try { mainPlayer.destroy(); } catch (e) {} }
-  mainPlayer = null; mainPlayerSegId = null;
+  if (mainPlayer && mainPlayer.pauseVideo) { try { mainPlayer.pauseVideo(); } catch (e) {} }
+  const layer = document.getElementById('study-layer');
+  if (layer) layer.hidden = true;
+  App.study = null;
 }
 async function finishRating(rating) {
   const st = App.study, seg = st.seg, today = App.today();
@@ -714,8 +743,7 @@ async function finishRating(rating) {
     missed, prevMissed: prev ? (prev.missed || []) : [], updatedAt: Date.now(),
   };
   await App.save();
-  App.study = null;
-  destroyMainPlayer();
+  closeStudy();
   setTab('queue');
 }
 
@@ -950,7 +978,8 @@ document.addEventListener('click', async e => {
   if (el) {
     const a = el.dataset.action, id = el.dataset.id;
     if (a === 'open-seg') openSeg(id);
-    else if (a === 'study-close') { App.study = null; destroyMainPlayer(); setTab('queue'); }
+    else if (a === 'study-close') { closeStudy(); setTab('queue'); }
+    else if (a === 'player-retry') { const st = App.study; if (st && mainPlayer && mainPlayer.loadVideoById) { st.loadStalled = false; st.openedAt = Date.now(); const el = document.getElementById('yt-loading'); if (el) el.hidden = false; mainPlayer.loadVideoById({ videoId: st.seg.videoId, startSeconds: st.seg.startSec, endSeconds: st.seg.endSec }); App.render(); } }
     else if (a === 'step-next') { App.study.step++; if (App.study.step === 3 && mainPlayer && mainPlayer.seekTo) { mainPlayer.seekTo(App.study.seg.startSec, true); mainPlayer.playVideo(); } App.render(); }
     else if (a === 'loop-toggle') { App.study.loop = !App.study.loop; App.render(); }
     else if (a === 'speed') { App.study.speed = parseFloat(id); if (mainPlayer && mainPlayer.setPlaybackRate) mainPlayer.setPlaybackRate(App.study.speed); App.render(); }
@@ -1014,7 +1043,7 @@ document.addEventListener('click', async e => {
   }
   const tabBtn = e.target.closest('#tabs button');
   if (tabBtn) {
-    App.study = null; App.pastOpen = false; destroyMainPlayer();
+    closeStudy(); App.pastOpen = false;
     const dock = document.getElementById('drill-dock'); if (dock) dock.hidden = true;
     if (drillPlayer && drillPlayer.pauseVideo) drillPlayer.pauseVideo();
     if (tabBtn.dataset.tab === 'drill') App.drill = null;

@@ -64,8 +64,9 @@ function buildSandbox(dataJsonText) {
     },
   };
   // 偽 YouTube API
+  let playerCount = 0;
   class FakePlayer {
-    constructor(id, cfg) { this.cfg = cfg; this.loaded = null; queueMicrotask(() => cfg.events.onReady && cfg.events.onReady()); }
+    constructor(id, cfg) { playerCount++; this.cfg = cfg; this.loaded = null; queueMicrotask(() => cfg.events.onReady && cfg.events.onReady()); }
     loadVideoById(o) { this.loaded = o; }
     getCurrentTime() { return 0; }
     seekTo() {} playVideo() {} pauseVideo() {} destroy() {} setPlaybackRate() {}
@@ -73,7 +74,7 @@ function buildSandbox(dataJsonText) {
   // 偽 DOM
   const listeners = {};
   const els = new Map();
-  const makeEl = id => ({ id, innerHTML: '', hidden: false, dataset: {}, style: {}, value: '', checked: false, classList: { toggle() {} }, querySelectorAll: () => [], closest: () => null });
+  const makeEl = id => ({ id, innerHTML: '', hidden: false, dataset: {}, style: {}, value: '', checked: false, classList: { toggle() {}, add() {}, remove() {} }, querySelectorAll: () => [], closest: () => null });
   const documentStub = {
     addEventListener(t, fn) { (listeners[t] = listeners[t] || []).push(fn); },
     getElementById(id) { if (!els.has(id)) els.set(id, makeEl(id)); return els.get(id); },
@@ -93,7 +94,7 @@ function buildSandbox(dataJsonText) {
   };
   sandbox.window = sandbox;
   sandbox.globalThis = sandbox;
-  return { sandbox, listeners, els };
+  return { sandbox, listeners, els, playerCount: () => playerCount };
 }
 const fireClick = async (listeners, action, id) => {
   const ev = { target: { closest: sel => sel === '[data-action]' ? { dataset: { action, id } } : null } };
@@ -126,8 +127,9 @@ async function vmChecks() {
   ok(html.includes('<meta name="referrer" content="strict-origin-when-cross-origin">') && html.includes('origin: typeof location'), '埋め込みの本人確認: Referrer-Policy を明示し、プレイヤーに origin を渡す（Error 153 対策）');
   ok(html.includes('rel="preconnect"') && html.includes('playerStarted'), 'プレイヤー待ち対策: YouTube系ホストへの preconnect と再生開始検出（読み込み中表示の消去）がある');
   ok(html.includes("host: 'https://www.youtube-nocookie.com'"), 'プレイヤーは youtube-nocookie ホストで作る（standalone 文脈での Cookie 絡みのストール回避を試す試験設定）');
+  ok(html.includes('id="study-layer"') && html.includes('function closeStudy'), '学習画面は常設レイヤーにあり、閉じるときはプレイヤーを破棄せず一時停止する');
   const data = JSON.parse(dataJsonText);
-  const { sandbox, listeners, els } = buildSandbox(dataJsonText);
+  const { sandbox, listeners, els, playerCount } = buildSandbox(dataJsonText);
   vm.createContext(sandbox);
   vm.runInContext(m[1], sandbox, { filename: 'app-script.js' });
   await sleep(150); // boot() の完了待ち
@@ -184,7 +186,7 @@ async function vmChecks() {
   await sleep(120);
   const body = () => els.get('study-body').innerHTML;
   ok(body().includes('字幕なしで聞いてください') && !body().includes(jaSent.ja), 'ステップ1: 訳が一切出ていない（先見できない）');
-  ok(viewHtml().includes('id="yt-loading"') && viewHtml().includes('読み込み中'), '学習画面: 再生が始まるまで「読み込み中」表示が出る');
+  ok(els.get('study-title').textContent === seg.title && els.has('yt-loading'), '学習画面: 常設レイヤーにタイトルと「読み込み中」表示が入る');
   await fireClick(listeners, 'step-next');
   // 英文中の ' はHTMLエスケープされるため、最初の ' より前の断片で照合する
   ok(body().includes('タップで訳・語注を開く') && body().includes(seg.sentences[0].en.split("'")[0]), 'ステップ2: 英語のみ表示で訳はタップ開示');
@@ -229,6 +231,7 @@ async function vmChecks() {
   await fireClick(listeners, 'open-seg', firstPast.id);
   await sleep(120);
   ok(body().includes('字幕なしで聞いてください'), '過去ビュー: 区間を選ぶと通常の学習フロー（ステップ1）に入る');
+  ok(playerCount() === 1, 'プレイヤーは最初の1回だけ生成され、区間を開き直しても使い回される');
   await fireClick(listeners, 'study-close');
   ok(viewHtml().includes('過去の配信'), '過去ビュー: 学習を閉じると過去ビューに戻る');
   await fireClick(listeners, 'past-close');
