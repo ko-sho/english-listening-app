@@ -125,6 +125,7 @@ async function vmChecks() {
   ok(html.includes('function wordSpans') && html.includes('translate.google.com'), '単語長押し: Google翻訳を新しいタブで開くルックアップがある');
   ok(html.includes('<meta name="referrer" content="strict-origin-when-cross-origin">') && html.includes('origin: typeof location'), '埋め込みの本人確認: Referrer-Policy を明示し、プレイヤーに origin を渡す（Error 153 対策）');
   ok(html.includes('rel="preconnect"') && html.includes('playerStarted'), 'プレイヤー待ち対策: YouTube系ホストへの preconnect と再生開始検出（読み込み中表示の消去）がある');
+  ok(html.includes("host: 'https://www.youtube-nocookie.com'"), 'プレイヤーは youtube-nocookie ホストで作る（standalone 文脈での Cookie 絡みのストール回避を試す試験設定）');
   const data = JSON.parse(dataJsonText);
   const { sandbox, listeners, els } = buildSandbox(dataJsonText);
   vm.createContext(sandbox);
