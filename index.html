@@ -127,7 +127,7 @@
 /*APP-SCRIPT-START*/
 'use strict';
 /* アプリの版スタンプ。version.json と必ず一致させる（コミット時に両方を同じ新しい値へ更新する。AGENTS.md §5）。 */
-const APP_VERSION = '20261203-0737';
+const APP_VERSION = '20261203-0838';
 /* ============================================================
    英語リスニング学習（静的版）
    - 学習コンテンツ: data.json（tools/build-data.mjs で生成）
@@ -513,7 +513,7 @@ function studyChunks(seg) {
 }
 async function openSeg(id) {
   const seg = App.segById(id); if (!seg) return;
-  App.study = { seg, step: 1, loop: true, speed: 1, revealed: new Set(), recallOpen: false, missed: new Set(), playerError: false, playerStarted: false, loadStalled: false, openedAt: Date.now(), cardMode: false, cardJa: false, cardIdx: -1, cardLoop: false };
+  App.study = { seg, step: 1, loop: true, speed: 1, revealed: new Set(), recallOpen: false, missed: new Set(), playerError: false, playerStarted: false, loadStalled: false, loadNote: false, openedAt: Date.now(), cardMode: false, cardJa: false, cardIdx: -1, cardLoop: false };
   // 学習画面は常設レイヤー（#study-layer）に置き、プレイヤーは初回だけ作って以降は使い回す。
   // 区間を開くたびに iframe を作り直すと埋め込みの起動一式が毎回かかり、細い回線では分単位の待ちになるため。
   document.getElementById('study-title').textContent = seg.title;
@@ -544,6 +544,12 @@ async function openSeg(id) {
           if (el) el.hidden = true;
           if (stw.loadStalled) { stw.loadStalled = false; renderStudyBody(); }
         }
+      }
+      // 読み込みが数秒続いたら、広告再生中の可能性を伝える（iOS ではプリロール広告が本体の外＝ネイティブ層で再生され、プレイヤー領域が黒いまま・API の状態/時刻も本編基準で広告を検知できないことがある）
+      if (!stw.playerStarted && !stw.playerError && !stw.loadNote && Date.now() - stw.openedAt > 6000) {
+        stw.loadNote = true;
+        const el = document.getElementById('yt-loading');
+        if (el) el.innerHTML = '<span class="spin"></span>読み込み中…（広告が再生されることがあります。音が出ていたらそのままお待ちください）';
       }
       // 読み込みが長引いたら、固まったままにせず再読み込みの導線を出す
       if (!stw.playerStarted && !stw.playerError && !stw.loadStalled && Date.now() - stw.openedAt > 25000) {
@@ -635,7 +641,7 @@ function renderStudyBody() {
   if (errEl) errEl.innerHTML = st.playerError
     ? `<div class="err" style="margin-top:8px">埋め込みプレイヤーを読み込めませんでした（埋め込み不可の動画、または通信環境）。<br><a href="${watchUrl(seg.videoId, seg.startSec)}" target="_blank" rel="noopener">YouTubeで開く（区間の開始位置つき）</a> で聞いて、手順だけここで進めてください。</div>`
     : (st.loadStalled && !st.playerStarted
-      ? `<div class="card" style="margin-top:8px">読み込みに時間がかかっています。回線が細いと、動画の開始まで1分ほどかかることがあります。<br><button class="btn" data-action="player-retry" style="margin-top:8px">再読み込みする</button></div>`
+      ? `<div class="card" style="margin-top:8px">読み込みに時間がかかっています。音が出ている場合は広告の再生中かもしれません。そのまま待つと本編が始まります（再読み込みすると広告が最初からになることがあります）。音も出ていない場合は再読み込みしてください。<br><button class="btn" data-action="player-retry" style="margin-top:8px">再読み込みする</button></div>`
       : '');
   // 読み込み中表示: 再生が実際に始まるまで出し、エラー時は案内と競合させない
   const loadEl = document.getElementById('yt-loading');
