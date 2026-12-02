@@ -123,6 +123,7 @@ async function vmChecks() {
   ok(html.includes('cardLoop') && html.includes('data-action="card-loop"'), 'カード表示: 1文ループモード（自動で進まず、手動の前後移動でループ対象が移る）がある');
   ok(html.includes('function drillExHtml'), 'ドリル: 答えを開いた後も例文が残り、訳が付く');
   ok(html.includes('function wordSpans') && html.includes('translate.google.com'), '単語長押し: Google翻訳を新しいタブで開くルックアップがある');
+  ok(html.includes('<meta name="referrer" content="strict-origin-when-cross-origin">') && html.includes('origin: typeof location'), '埋め込みの本人確認: Referrer-Policy を明示し、プレイヤーに origin を渡す（Error 153 対策）');
   const data = JSON.parse(dataJsonText);
   const { sandbox, listeners, els } = buildSandbox(dataJsonText);
   vm.createContext(sandbox);
