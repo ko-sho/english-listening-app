@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T23:34:37.120Z",
+ "generatedAt": "2026-12-02T22:37:47.616Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -15767,6 +15767,954 @@
    "source": "bilingual",
    "captionTrack": "asr",
    "fullSubtitles": true
+  },
+  {
+   "id": "2026-12-03-JAnHn5Zxogo-0",
+   "date": "2026-12-03",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": "Broski",
+   "title": "Breaking the rules of Street Fighter 6",
+   "videoId": "JAnHn5Zxogo",
+   "startSec": 0,
+   "endSec": 120,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 4,
+     "en": "Everything you know about Street Fighter 6 is wrong. Let me explain. Street Fighter 6 has a bunch of universal rules that are designed to be easy to explain to newcomers and kind of keep all characters contained within the same",
+     "ja": "ストリートファイター6について知っていることは、全部間違いだよ。説明しよう。",
+     "notes": []
+    },
+    {
+     "tSec": 9,
+     "en": "Street Fighter 6 has a bunch of universal rules that are designed to be easy to explain to newcomers and kind of keep all characters contained within the same framework.",
+     "ja": "スト6には、初心者にも説明しやすいように作られた、たくさんの共通ルールがあって、どのキャラも同じ枠組みの中に収まるようになっているんだ。",
+     "notes": [
+      {
+       "text": "universal rules",
+       "meaning": "共通ルール",
+       "dailyVocab": false
+      },
+      {
+       "text": "framework",
+       "meaning": "枠組み",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 20,
+     "en": "framework. For example, drive impact starts up in 26 frames. It doesn't matter which character you play, it's just always true. Now, what if I told you that a lot of the rules similar to",
+     "ja": "たとえば、ドライブインパクトの発生は26フレーム。どのキャラを使っても同じで、いつもそうなんだ。",
+     "notes": [
+      {
+       "text": "drive impact",
+       "meaning": "ドライブインパクト",
+       "dailyVocab": false
+      },
+      {
+       "text": "start up",
+       "meaning": "（技が）発生する",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 33,
+     "en": "that that you might think are unchanging and universal actually have a ton of really weird and unique exceptions? In today's video, I'm going to go through a few of those weird exceptions and maybe if I surprise you with some obscure",
+     "ja": "でも、そういう変わらない・共通だと思っているルールの多くに、実はすごく変で独特な例外がたくさんあるとしたら、どう思う？",
+     "notes": [
+      {
+       "text": "unchanging",
+       "meaning": "変わらない",
+       "dailyVocab": false
+      },
+      {
+       "text": "unique exceptions",
+       "meaning": "独特な例外",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 47,
+     "en": "knowledge, you consider subscribing. We got a deal? Okay, let's get into it. If you don't surprise me, I unsub. Oh god, they're threatening to leave. The way that I'm going to do this, we're going to do a bit of a Q&A with chat for this",
+     "ja": "今日の動画では、そうした変な例外をいくつか紹介していくよ。もしマニアックな知識で君を驚かせられたら、チャンネル登録を考えてくれると嬉しいな。いいかい？ じゃあ、始めよう。",
+     "notes": [
+      {
+       "text": "go through 〜",
+       "meaning": "〜を紹介していく・見ていく",
+       "dailyVocab": false
+      },
+      {
+       "text": "obscure",
+       "meaning": "マニアックな・知られていない",
+       "dailyVocab": false
+      },
+      {
+       "text": "We got a deal?",
+       "meaning": "いいかい？（取引成立？）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 51,
+     "en": "If you don't surprise me, I unsub. Oh god, they're threatening to leave.",
+     "ja": "「驚かせられなかったら登録解除するよ」だって。ああ、みんな僕を脅してくるよ。",
+     "notes": [
+      {
+       "text": "unsub",
+       "meaning": "登録解除する（unsubscribe の略）",
+       "dailyVocab": false
+      },
+      {
+       "text": "threaten",
+       "meaning": "脅す",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 59,
+     "en": "to see if you guys are on the ball. So, question number one, are there any level two supers that do more than one bar of drive gauge damage on hit? As I'm sure you guys know, level two supers on hit",
+     "ja": "やり方はこうだ。チャットのみんなとちょっとQ&Aをやって、みんながちゃんとついてきてるか確かめるよ。",
+     "notes": [
+      {
+       "text": "Q&A",
+       "meaning": "質疑応答",
+       "dailyVocab": false
+      },
+      {
+       "text": "on the ball",
+       "meaning": "気が利いている・油断していない",
+       "dailyVocab": true
+      }
+     ]
+    },
+    {
+     "tSec": 61,
+     "en": "So, question number one, are there any level two supers that do more than one bar of drive gauge damage on hit?",
+     "ja": "じゃあ、質問その1。ヒット時にドライブゲージを1本以上削るレベル2スーパーはあるかな？",
+     "notes": [
+      {
+       "text": "level two super",
+       "meaning": "レベル2スーパー",
+       "dailyVocab": false
+      },
+      {
+       "text": "drive gauge damage",
+       "meaning": "ドライブゲージへのダメージ",
+       "dailyVocab": false
+      },
+      {
+       "text": "on hit",
+       "meaning": "ヒット時に",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 74,
+     "en": "do one bar of drive gauge damage. Some do less. For example, like uh",
+     "ja": "みんなも知ってると思うけど、レベル2スーパーはヒットするとドライブゲージを1本削る。一部はそれより少ない。たとえば、ブランカのこれなんかは1本よりかなり少ない。",
+     "notes": [
+      {
+       "text": "significantly",
+       "meaning": "かなり・大幅に",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 84,
+     "en": "like stuff like this with Blanka does significantly less than a bar of drive gauge damage. So, there are some that do less, but the question is are there any that do more than one bar? Install my Nope, that's one bar. JP Nope, that's",
+     "ja": "少ないものはある。でも問題は、1本より多く削るものはあるか、ということだ。",
+     "notes": []
+    },
+    {
+     "tSec": 91,
+     "en": "Install my Nope, that's one bar. JP Nope, that's one bar.",
+     "ja": "「Install my」…だめだ、それは1本だ。JP。だめだ、それは1本だ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "チャットの回答を読み上げている箇所と思われる",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 96,
+     "en": "one bar. Rule Breaker number one, I've got two for you here actually. Ingrid's level two super actually does more than one bar of drive gauge damage. However, you have to use the fully enhanced version.",
+     "ja": "ルールブレイカーその1。実は2つあるんだ。イングリッドのレベル2スーパーは、ドライブゲージを1本以上削る。ただし、フル強化版を使わないといけない。",
+     "notes": [
+      {
+       "text": "Rule Breaker",
+       "meaning": "ルールを破るもの・例外",
+       "dailyVocab": false
+      },
+      {
+       "text": "fully enhanced version",
+       "meaning": "フル強化版",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 114,
+     "en": "As you can see there, this actually does about 1.2 bars of drive gauge damage.",
+     "ja": "見ての通り、これはドライブゲージを約1.2本削るんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 120,
+     "en": "But that one's I think that one's moderately well-known. If you play Ingrid, there's a good chance you know about that. But there are even more obscure situations where level two supers can do more than one bar of drive...",
+     "ja": "でもこれは、まあまあ知られている方だと思う。イングリッドを使っているなら、知っている可能性は高い。でも、レベル2スーパーがドライブゲージを1本以上削る、もっとマニアックな状況が他にもあるんだ……（2:00で区間終了）",
+     "notes": [
+      {
+       "text": "moderately well-known",
+       "meaning": "まあまあ知られている",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "on the ball",
+     "meaning": "気が利いている・油断していない"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true
+  },
+  {
+   "id": "2026-12-03-oBHik6VyKvE-0",
+   "date": "2026-12-03",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": "Sydney Serena",
+   "title": "a weekend in my life living in new york",
+   "videoId": "oBHik6VyKvE",
+   "startSec": 0,
+   "endSec": 120,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 0,
+     "en": "Hi guys. [gasps] It's Syd.",
+     "ja": "みなさん、こんにちは。[息をのむ] シドだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 8,
+     "en": "I can't even tell you how happy I am that it is the weekend and it's also sunny out. Basically, I have a fun weekend ahead and I thought why not vlog it like I do literally everything. I'm kind of starting out solo this morning. I really",
+     "ja": "週末だし、しかも晴れてるなんて、どれだけ嬉しいか言い表せないよ。基本的に、楽しい週末が待ってるんだ。だから、いつもしてるみたいに、vlogに撮ろうと思って。",
+     "notes": [
+      {
+       "text": "literally",
+       "meaning": "文字通り・ほんとに",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 22,
+     "en": "want to go try [music] this new bagel shop that I've been meaning to try for so long. I want to go to the farmers market. I have a concert tonight. Also, I got the coolest dress for it. I think it's going to be super fun. Um so we're",
+     "ja": "今朝はちょっと一人でスタートする感じ。ずっと前から行ってみたかった新しいベーグル屋さんに行ってみたいの。ファーマーズマーケットにも行きたい。今夜はコンサートがあるの。あと、すごくかっこいいドレスを買ったの。すごく楽しくなりそう。",
+     "notes": [
+      {
+       "text": "solo",
+       "meaning": "一人で",
+       "dailyVocab": false
+      },
+      {
+       "text": "bagel shop",
+       "meaning": "ベーグル屋さん",
+       "dailyVocab": false
+      },
+      {
+       "text": "farmers market",
+       "meaning": "ファーマーズマーケット・朝市",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 34,
+     "en": "going very comfy and warm today. I have my jacket on. Let's go. I'm so excited.",
+     "ja": "うーん、今日はすごく楽で暖かい格好で行くよ。ジャケットを着てる。行こう。すごくワクワクしてる。",
+     "notes": [
+      {
+       "text": "comfy",
+       "meaning": "楽な・快適な",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 43,
+     "en": ">> Are you Sydney?",
+     "ja": "「シドニーさんですか？」「はい、こんにちは」「あなたのコンテンツ大好きです」「待って、ありがとう。もう今ほんとに興奮してる」",
+     "notes": [
+      {
+       "text": "freaking out",
+       "meaning": "大興奮する・パニックになる",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 45,
+     "en": ">> Yes. Hi.",
+     "ja": "「はい、こんにちは」",
+     "notes": []
+    },
+    {
+     "tSec": 46,
+     "en": ">> I love your content.",
+     "ja": "「あなたのコンテンツ大好きです」",
+     "notes": []
+    },
+    {
+     "tSec": 47,
+     "en": ">> Wait. Thanks. I'm like literally freaking out right now.",
+     "ja": "「待って、ありがとう。もう今ほんとに興奮してる」",
+     "notes": []
+    },
+    {
+     "tSec": 50,
+     "en": ">> That was so sweet. I love when you guys say hi and like I think I freak out so much every time. It's just so sweet and cool to me like it never gets old ever.",
+     "ja": "すごく優しかった。みんなが声をかけてくれるの、大好きなんだ。毎回すごく興奮しちゃうと思う。ほんとに優しくて素敵で、何度でも新鮮なんだよ。",
+     "notes": [
+      {
+       "text": "it never gets old",
+       "meaning": "何度でも新鮮・飽きない",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 61,
+     "en": "Anyways, there's this bagel spot that I've been really wanting to try. So I thought I'd go try it this morning and I'm getting super awkward from I'm like right now. It's like really hits like when it's people around my age, guy or",
+     "ja": "とにかく、すごく行ってみたかったベーグル屋さんがあるの。だから今朝行ってみようと思って。で、今すごく気まずくなってきてるの。だいたい同い年くらいの人、男の子でも女の子でも、正直に言うと、もっと若い子とか10代の子とかだと、本当にきついんだ。ちっとも楽にならない。本当にね。",
+     "notes": [
+      {
+       "text": "awkward",
+       "meaning": "気まずい",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "「I'm getting super awkward from I'm like right now」は聞き取りが崩れている箇所",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 74,
+     "en": "girl, to be honest, like or younger or like the like teens. It never gets easier. It never does.",
+     "ja": "女の子でも、正直に言うと、もっと若い子とか10代の子とかだと。本当にきついんだ。ちっとも楽にならない。本当にね。",
+     "notes": []
+    },
+    {
+     "tSec": 88,
+     "en": ">> [music]",
+     "ja": "[音楽]",
+     "notes": []
+    },
+    {
+     "tSec": 93,
+     "en": "[music] >> I'm really hitting the exposure therapy today filming on the sidewalks of New York. For people who don't watch me regularly, I'm really bad at filming in public. It probably seems actually like",
+     "ja": "今日はニューヨークの歩道で撮影して、ほんとに曝露療法をがんばってるよ。いつも見てない人のために言うと、私は人前で撮影するのがすごく苦手なの。実際は得意そうに見えるかもしれないけど、ただすごく緊張するんだ。でも、恐怖を克服してるの。今朝は最高だったよ、素晴らしいラテを飲んだから。このお店すごくいいの。なんで来なくなったのか忘れちゃった。バリスタが実際に私のことを覚えてて、「どこに行ってたの？」って言ってきて。それで私は競合店に行ってたって言ったんだ……（2:00で区間終了）",
+     "notes": [
+      {
+       "text": "exposure therapy",
+       "meaning": "曝露療法・慣れるための訓練",
+       "dailyVocab": false
+      },
+      {
+       "text": "conquer my fears",
+       "meaning": "恐怖を克服する",
+       "dailyVocab": false
+      },
+      {
+       "text": "barista",
+       "meaning": "バリスタ",
+       "dailyVocab": false
+      },
+      {
+       "text": "competitor",
+       "meaning": "競合店",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 104,
+     "en": "I'm good at it, but I just I get really nervous and you know, I'm conquering my fears. Best morning ever because I got an amazing latte. This place is so good.",
+     "ja": "得意そうに見えるかもしれないけど、ただすごく緊張するんだ。でも、恐怖を克服してるの。今朝は最高だったよ、素晴らしいラテを飲んだから。このお店すごくいいの。",
+     "notes": []
+    },
+    {
+     "tSec": 114,
+     "en": "I forget why I stopped coming here. The barista actually remembered me. He was like, \"Where have you been?\" And I I told him I was at his competitor down the street, which is like kind of messed",
+     "ja": "なんで来なくなったのか忘れちゃった。バリスタが実際に私のことを覚えてて、「どこに行ってたの？」って言ってきて。それで私は通りを挟んだ競合店に行ってたって言ったんだ、なんていうかちょっと気まずい感じで……（2:00で区間終了）",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true
+  },
+  {
+   "id": "2026-12-03-gM_Ck6-SN5o-375",
+   "date": "2026-12-03",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠C",
+   "channel": "Norbauer & Co. / Taeha Types",
+   "title": "Behind the Curtain of The World's First Keyboard Luxury Brand",
+   "videoId": "gM_Ck6-SN5o",
+   "startSec": 375,
+   "endSec": 495,
+   "chapter": "Buying a keyboard you've never typed on",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 372,
+     "en": "really wants to use that Seneca all day long.",
+     "ja": "一日中あのセネカを使いたくてたまらないんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 375,
+     "en": "You mentioned just in passing a very interesting little nuance to these products is that people buy them and are very happy with them without ever having tried them. Yes. And in almost all other products, like you would never buy a car without",
+     "ja": "さっき何気なく触れたけど、この製品のすごく面白いちょっとした特徴は、人は試したこともないのに買って、すごく満足しているということなんだ。",
+     "notes": [
+      {
+       "text": "in passing",
+       "meaning": "何気なく",
+       "dailyVocab": false
+      },
+      {
+       "text": "nuance",
+       "meaning": "ちょっとした特徴・ニュアンス",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 389,
+     "en": "having used it, which is also a little bit weird, because you're never going to get any sense of how a car actually is by just driving it in for five minutes. So why is that? We oftentimes have that experience where people kind of don't get it until",
+     "ja": "そうなんだよ。ほかのほとんどの製品では、使ったこともない車を買うなんてことはしないよね。それもちょっと変な話なんだけど、だって5分運転しただけで車が実際どんなものか分かるわけがないんだから。",
+     "notes": []
+    },
+    {
+     "tSec": 405,
+     "en": "they actually have a hands-on experience with it. And then they're like, Oh, I see why this is $4,000. Right. And I think we probably should in the long run, make those types of test drives available. But to answer your question,",
+     "ja": "じゃあ、なぜそうなるんだろう？ よくあるのは、実際に手に取って体験するまで分からない、という経験なんだ。それで「ああ、これが4,000ドルする理由が分かった」ってなる。",
+     "notes": [
+      {
+       "text": "hands-on experience",
+       "meaning": "実際に触ってみる経験",
+       "dailyVocab": true
+      }
+     ]
+    },
+    {
+     "tSec": 409,
+     "en": "Right. And I think we probably should in the long run, make those types of test drives available.",
+     "ja": "そうだね。長い目で見れば、そういう試打の機会を用意すべきだと思うよ。",
+     "notes": [
+      {
+       "text": "in the long run",
+       "meaning": "長い目で見れば",
+       "dailyVocab": false
+      },
+      {
+       "text": "test drive",
+       "meaning": "試乗・試用",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 419,
+     "en": "historically, there've been two solutions to this in the keyboard community among enthusiasts. One is channels like Taeha Types, where typing test content is a significant portion of what goes on the channel. And you were always really good about",
+     "ja": "でも質問に答えると、歴史的に、愛好家のキーボードコミュニティではこの問題に2つの解決策があったんだ。1つはTaeha Typesのようなチャンネルで、タイピングテストのコンテンツがチャンネルの大部分を占めている。",
+     "notes": [
+      {
+       "text": "enthusiast",
+       "meaning": "愛好家",
+       "dailyVocab": false
+      },
+      {
+       "text": "typing test",
+       "meaning": "タイピングテスト",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 425,
+     "en": "And you were always really good about kind of making that very aesthetic and getting the acoustics and the microphone set up so that people had a consistent sense of what different keyboards would be like across, you know, in a, in a setting where the audio setup didn't change much, only the keyboard changed.",
+     "ja": "君はそれをすごく美しく作るのがいつも上手くて、音響やマイクのセッティングを整えて、オーディオ環境をあまり変えずにキーボードだけを変えることで、違うキーボードがどんな感じか、一貫した感覚を人々に与えていたんだ。",
+     "notes": [
+      {
+       "text": "aesthetic",
+       "meaning": "美しく",
+       "dailyVocab": false
+      },
+      {
+       "text": "acoustics",
+       "meaning": "音響",
+       "dailyVocab": false
+      },
+      {
+       "text": "consistent",
+       "meaning": "一貫した",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 435,
+     "en": "kind of making that very aesthetic and getting the acoustics and the microphone set up so that people had a consistent sense of what different keyboards would be like across, you know, in a, in a setting where the audio setup didn't change much, only the keyboard changed.",
+     "ja": "それをすごく美しく作るのがいつも上手くて、音響やマイクのセッティングを整えて、オーディオ環境をあまり変えずにキーボードだけを変えることで、違うキーボードがどんな感じか、一貫した感覚を人々に与えていたんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 450,
+     "en": "So you kind of have a little bit of an apples to apples sense of what the sound was like.",
+     "ja": "だから、音がどんな感じか、同条件での比較ができるんだ。でももう1つはキーボードのミートアップだ。これこそがキーボードのミートアップが存在する本当の理由なんだ。最近になってやっとトークやパネルをやるようになったけど、すべてのミートアップがやるわけじゃない。",
+     "notes": [
+      {
+       "text": "apples to apples",
+       "meaning": "同条件での比較",
+       "dailyVocab": false
+      },
+      {
+       "text": "meetup",
+       "meaning": "交流会・オフ会",
+       "dailyVocab": false
+      },
+      {
+       "text": "panel",
+       "meaning": "パネルディスカッション",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 454,
+     "en": "But the other part of that is keyboard meetups.",
+     "ja": "でももう1つはキーボードのミートアップだ。",
+     "notes": []
+    },
+    {
+     "tSec": 457,
+     "en": "This is really why keyboard meetups exist as a thing. Only recently have they started having talks and panels and whatever, and not all meetups even do that. The core part of the experience of these events is people just put out a ton of",
+     "ja": "これこそがキーボードのミートアップが存在する本当の理由なんだ。最近になってやっとトークやパネルをやるようになったけど、すべてのミートアップがやるわけじゃない。こういうイベントの体験の中心は、みんながテーブルにキーボードをたくさん並べることなんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 471,
+     "en": "keyboards on a table and you walk around typing on other people's keyboards and find out what you like.",
+     "ja": "こういうイベントの体験の中心は、みんながテーブルにキーボードをたくさん並べて、歩き回って他人のキーボードを打ってみて、何が好きか見つけることなんだ。",
+     "notes": [
+      {
+       "text": "the core part of 〜",
+       "meaning": "〜の中心",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 476,
+     "en": "But do you think to some extent that the experience of buying and receiving your keyboard elevates by not having the opportunity to go and type it. So you have to research is better thoroughly. You actually the part",
+     "ja": "でも、試し打ちに行く機会がないことで、キーボードを買って受け取る体験が、ある程度高まるって思う？ だから、しっかり調べないといけないんだ。待つこと自体も期待を高めるんだよね。もちろん。僕もいつもそうだったよ。うん、僕は……（8:15で区間終了）",
+     "notes": [
+      {
+       "text": "to some extent",
+       "meaning": "ある程度",
+       "dailyVocab": false
+      },
+      {
+       "text": "elevate",
+       "meaning": "高める",
+       "dailyVocab": false
+      },
+      {
+       "text": "anticipation",
+       "meaning": "期待・ワクワク",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "「So you have to research is better thoroughly」など聞き取りが崩れている箇所",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 490,
+     "en": "of waiting is also building up anticipation.",
+     "ja": "待つこと自体も期待を高めるんだよね。",
+     "notes": []
+    },
+    {
+     "tSec": 493,
+     "en": "Of course. That was always true for me. Yeah. I",
+     "ja": "もちろん。僕もいつもそうだったよ。うん、僕は……（8:15で区間終了）",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "hands-on experience",
+     "meaning": "実際に触ってみる経験"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "manual",
+   "fullSubtitles": true
+  },
+  {
+   "id": "2026-12-03-oene0e2AoVc-1576",
+   "date": "2026-12-03",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": "HARDLORE",
+   "title": "HardLore's Top 10 Most Important Episodes",
+   "videoId": "oene0e2AoVc",
+   "startSec": 1576,
+   "endSec": 1696,
+   "chapter": "Number 7: Fast Food Tier List",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1573,
+     "en": "interview too. So I get it. But also shut the [ __ ] up, okay? Number seven.",
+     "ja": "インタビューもそうだよ。だから分かるんだ。でも、黙っててくれ、いいかい？ 第7位。",
+     "notes": [
+      {
+       "text": "[ __ ]",
+       "meaning": "伏せ字（放送禁止用語）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1577,
+     "en": ">> [snorts] [music] [bell] >> My next pick on the top 10 my number seven [clears throat] pick is again one that I still hear about today. This is an episode people bring up to me saying they show it to their",
+     "ja": "トップ10の次のピック、第7位は、今でもよく話題にされるものだ。ハードコアが好きじゃない友達に見せて、それで議論して、気に入って、番組に入ってきたという人がいるエピソードなんだ。このエピソードが人をハードコア音楽に引き込んだんだ。それが、僕らが初めてやったファストフードのティアリストだ。",
+     "notes": [
+      {
+       "text": "bring up",
+       "meaning": "話題に出す",
+       "dailyVocab": false
+      },
+      {
+       "text": "get someone into 〜",
+       "meaning": "〜にハマらせる",
+       "dailyVocab": false
+      },
+      {
+       "text": "tier list",
+       "meaning": "ティアリスト（ランク付け表）",
+       "dailyVocab": true
+      }
+     ]
+    },
+    {
+     "tSec": 1592,
+     "en": "friends who don't like hardcore music and they argue about it and they love it and it's gotten people into the show.",
+     "ja": "ハードコアが好きじゃない友達に見せて、それで議論して、気に入って、番組に入ってきたという人がいるんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1597,
+     "en": "This episode has gotten people into hardcore music and that is our very first fast food tier list.",
+     "ja": "このエピソードが人をハードコア音楽に引き込んだんだ。それが、僕らが初めてやったファストフードのティアリストだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1605,
+     "en": ">> Now Denny's for me is more of a utilitarian thing. It's open.",
+     "ja": "さて、デニーズは僕にとってはもっと実用的なものなんだ。開いてるから。開いてて、シーズンフライもいける。",
+     "notes": [
+      {
+       "text": "utilitarian",
+       "meaning": "実用的な",
+       "dailyVocab": false
+      },
+      {
+       "text": "season fries",
+       "meaning": "シーズン味のフライドポテト",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1610,
+     "en": "It's open and the season fries go.",
+     "ja": "開いてて、シーズンフライもいける。",
+     "notes": []
+    },
+    {
+     "tSec": 1612,
+     "en": ">> They do but it's like des- it's like I guess I'm here.",
+     "ja": "確かにいけるけど、なんていうか…「まあ来ちゃった」って感じだよ。僕がここにいるのは多数決で負けたからなんだ。",
+     "notes": [
+      {
+       "text": "outvoted",
+       "meaning": "多数決で負けた",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1616,
+     "en": ">> I'm here because I got outvoted.",
+     "ja": "僕がここにいるのは多数決で負けたからなんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1618,
+     "en": ">> I I'm Dude, I might do it over Carl's Jr.",
+     "ja": "おい、カールスジュニアより上にするかもしれないよ。いやいやいや。全部をベストケースで考えないといけないと思うんだ。だから、最悪のケースも全部。そうそう、でも言いたいのは、こんな感じなんだよ。「うわ、サービスが速い」「うわ、ちゃんと焼けてる」「ああ、なるほど」「うわ、みんな腹ペコで午前1時なのに、トラックストップのそばのデニーズを見つけたんだ」ってね。",
+     "notes": [
+      {
+       "text": "best-case scenario",
+       "meaning": "最良の場合",
+       "dailyVocab": false
+      },
+      {
+       "text": "worst-case scenario",
+       "meaning": "最悪の場合",
+       "dailyVocab": false
+      },
+      {
+       "text": "starving",
+       "meaning": "腹ペコの",
+       "dailyVocab": false
+      },
+      {
+       "text": "truck stop",
+       "meaning": "トラック運転手向けの休憩所",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1621,
+     "en": ">> No, no, no.",
+     "ja": "いやいやいや。",
+     "notes": []
+    },
+    {
+     "tSec": 1622,
+     "en": ">> I think you we have to look at this all is like the best-case scenario, too. So, like every >> worst-case scenario.",
+     "ja": "全部をベストケースで考えないといけないと思うんだ。だから、最悪のケースも全部。",
+     "notes": []
+    },
+    {
+     "tSec": 1628,
+     "en": ">> Right, right, right, but I'm saying it's like Oh my god, the service is quick.",
+     "ja": "そうそう、でも言いたいのは、こんな感じなんだよ。「うわ、サービスが速い」",
+     "notes": []
+    },
+    {
+     "tSec": 1633,
+     "en": ">> Yeah.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 1633,
+     "en": ">> Oh my god, they cooked it well.",
+     "ja": "「うわ、ちゃんと焼けてる」",
+     "notes": []
+    },
+    {
+     "tSec": 1634,
+     "en": ">> Ah, okay.",
+     "ja": "「ああ、なるほど」",
+     "notes": []
+    },
+    {
+     "tSec": 1635,
+     "en": ">> Oh my god, you know, we're all starving and it's 1:00 a.m., but we found a Denny's off a truck stop.",
+     "ja": "「うわ、みんな腹ペコで午前1時なのに、トラックストップのそばのデニーズを見つけたんだ」",
+     "notes": []
+    },
+    {
+     "tSec": 1640,
+     "en": ">> I would go to Checkers and Baja Fresh over Denny's.",
+     "ja": "デニーズよりチェッカーズとバハフレッシュに行くね。ありえない。100%チェッカーズをデニーズより上にしない。大嫌いだ。嫌いなんだ。",
+     "notes": [
+      {
+       "text": "No way",
+       "meaning": "ありえない",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1643,
+     "en": ">> No way.",
+     "ja": "ありえない。",
+     "notes": []
+    },
+    {
+     "tSec": 1644,
+     "en": ">> 100% >> not go to Checkers over Denny's.",
+     "ja": "100%、チェッカーズをデニーズより上にしない。",
+     "notes": []
+    },
+    {
+     "tSec": 1646,
+     "en": ">> hate it. I hate it.",
+     "ja": "大嫌いだ。嫌いなんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1649,
+     "en": "Well, do they Let me ask you this.",
+     "ja": "ねえさ、こう聞かせて。チェッカーズはさ…ねえ、聞かせてよ。これで決まるから。ベストケースの場合、ホビットメニューはあるの？ ベストケースなんだよね。ホビットメニューはあるの？ [笑い] ベストの中で一番下にあったのは何だっけ？ おい、それ大好きだよ。最高だね。Bのトップに置こう。[笑い]",
+     "notes": [
+      {
+       "text": "Let me ask you this",
+       "meaning": "こう聞かせて（質問の切り出し）",
+       "dailyVocab": false
+      },
+      {
+       "text": "lit",
+       "meaning": "最高・イケてる",
+       "dailyVocab": false
+      },
+      {
+       "text": "top of B",
+       "meaning": "Bランクの最上位",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1653,
+     "en": ">> Checkers is way >> Let me ask you this, bro. This will determine.",
+     "ja": "チェッカーズはさ……ねえ、聞かせてよ。これで決まるから。",
+     "notes": []
+    },
+    {
+     "tSec": 1657,
+     "en": "Do they have the Hobbit menu in this case scenario?",
+     "ja": "ベストケースの場合、ホビットメニューはあるの？",
+     "notes": []
+    },
+    {
+     "tSec": 1662,
+     "en": ">> It's best-case scenario.",
+     "ja": "ベストケースなんだよね。",
+     "notes": []
+    },
+    {
+     "tSec": 1664,
+     "en": ">> Do they have the Hobbit menu?",
+     "ja": "ホビットメニューはあるの？",
+     "notes": []
+    },
+    {
+     "tSec": 1666,
+     "en": ">> [laughter] >> What was in the bottom of the best?",
+     "ja": "[笑い] ベストの中で一番下にあったのは何だっけ？",
+     "notes": []
+    },
+    {
+     "tSec": 1670,
+     "en": "Dude, I love that.",
+     "ja": "おい、それ大好きだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 1672,
+     "en": ">> is lit. Let's put it top of B.",
+     "ja": "最高だね。Bのトップに置こう。",
+     "notes": []
+    },
+    {
+     "tSec": 1674,
+     "en": ">> [laughter] >> The great fast-food debate, I believe it was called. People are still furious about this thing, when in reality there's objective truth other than maybe where Cole versus placed, cuz it's too",
+     "ja": "「偉大なファストフード論争」だったと思う。みんな今でもこれに激怒しているけど、実際には客観的な真実があるんだ。コールなんとかが置かれた場所以外はね、高すぎるんだ、ボーが偏っていたから。まあそれはそれでいいんだけどさ。",
+     "notes": [
+      {
+       "text": "furious",
+       "meaning": "激怒している",
+       "dailyVocab": false
+      },
+      {
+       "text": "objective truth",
+       "meaning": "客観的な真実",
+       "dailyVocab": false
+      },
+      {
+       "text": "biased",
+       "meaning": "偏った",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "「where Cole versus placed」は聞き取りが崩れている箇所",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1684,
+     "en": "high, because Bo was biased. And that's okay, you know?",
+     "ja": "高すぎるんだ、ボーが偏っていたから。まあそれはそれでいいんだけどさ。",
+     "notes": []
+    },
+    {
+     "tSec": 1688,
+     "en": "It's a It's It's a team effort. Food is still like the thing that unites all people who tour. And I know there's a lot of like PB&J,",
+     "ja": "チームの努力なんだ。食べ物は、ツアーをするすべての人を結びつけるものなんだ。それで僕が知っているのは……（28:16で区間終了）",
+     "notes": [
+      {
+       "text": "team effort",
+       "meaning": "チームの努力",
+       "dailyVocab": false
+      },
+      {
+       "text": "unite",
+       "meaning": "結びつける",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "tier list",
+     "meaning": "ティアリスト（ランク付け表）"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true
   }
  ],
  "bonuses": [
@@ -17900,6 +18848,42 @@
    "sourceVideoId": "tVH7fm3Rkag",
    "sourceSec": 16,
    "sourceLabel": "tVH7fm3Rkag（Lavendaire、0:16〜「a year of letting go」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v174",
+   "date": "2026-12-03",
+   "text": "tier list",
+   "meaning": "ティアリスト（ランク付け表）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "oene0e2AoVc",
+   "sourceSec": 1601,
+   "sourceLabel": "oene0e2AoVc（HARDLORE、チャプター「Number 7: Fast Food Tier List」26:41〜「our very first fast food tier list」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v175",
+   "date": "2026-12-03",
+   "text": "on the ball",
+   "meaning": "気が利いている・油断していない",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "JAnHn5Zxogo",
+   "sourceSec": 56,
+   "sourceLabel": "JAnHn5Zxogo（Broski、0:56〜「to see if you guys are on the ball」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v176",
+   "date": "2026-12-03",
+   "text": "hands-on experience",
+   "meaning": "実際に触ってみる経験",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "gM_Ck6-SN5o",
+   "sourceSec": 401,
+   "sourceLabel": "gM_Ck6-SN5o（Norbauer & Co. / Taeha Types、6:41〜「until they actually have a hands-on experience with it」）",
    "encounterCount": 1
   }
  ]
