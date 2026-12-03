@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T22:37:47.616Z",
+ "generatedAt": "2026-12-03T22:43:25.475Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -16715,6 +16715,1106 @@
    "source": "bilingual",
    "captionTrack": "asr",
    "fullSubtitles": true
+  },
+  {
+   "id": "2026-12-04-pNWoYGwHgFY-39",
+   "date": "2026-12-04",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": "Breanna Quan",
+   "title": "uni vlog 👜 productive days in my life, 7am morning routine, what i eat & studying for midterms",
+   "videoId": "pNWoYGwHgFY",
+   "startSec": 39,
+   "endSec": 149,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 36,
+     "en": "[music] I hope it's not rotten.",
+     "ja": "腐ってないといいんだけど。",
+     "notes": [
+      {
+       "text": "rotten",
+       "meaning": "腐った",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 43,
+     "en": "It's okay. I will eat around this. Okay.",
+     "ja": "大丈夫。この部分を避けて食べるよ。オッケー。",
+     "notes": []
+    },
+    {
+     "tSec": 47,
+     "en": "I also make really loaded toast, guys.",
+     "ja": "あと、すごく具だくさんのトーストも作るよ、みんな。",
+     "notes": [
+      {
+       "text": "loaded",
+       "meaning": "具だくさんの（たっぷり載せた）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 50,
+     "en": "Like I'll basically make this like my brunch, but I'll put on a layer of cream cheese. Lactoseree, don't get it twisted.",
+     "ja": "これをブランチにするんだけど、クリームチーズを1層塗るの。乳糖なしのやつね、間違えないで。",
+     "notes": [
+      {
+       "text": "brunch",
+       "meaning": "ブランチ（朝食兼昼食）",
+       "dailyVocab": true
+      },
+      {
+       "text": "don't get it twisted",
+       "meaning": "間違えないで・誤解しないで",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 58,
+     "en": "And then I will go in with a little bit of this avocado. Honestly, not that picky.",
+     "ja": "それからアボカドを少し載せるの。正直、あんまりこだわりないんだよね。",
+     "notes": [
+      {
+       "text": "go in with 〜",
+       "meaning": "〜を入れる・使う",
+       "dailyVocab": false
+      },
+      {
+       "text": "picky",
+       "meaning": "好みがうるさい",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 66,
+     "en": "[music] Also, this is what happens when you buy like the perfectly imperfect fruit because it's cheaper. It's just going to be a [music] little imperfect. Not just shape. Like sometimes they're like super",
+     "ja": "あと、こういうのって、完璧に不完全な果物を買うとこうなるの。安いからね。",
+     "notes": [
+      {
+       "text": "perfectly imperfect",
+       "meaning": "完璧に不完全な",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 75,
+     "en": "It's just going to be a [music] little imperfect. Not just shape. Like sometimes they're like super overwrite, but it's okay.",
+     "ja": "ちょっと不完全なだけなんだ。形だけじゃなくて。時々すごく熟れすぎてることもあるけど、大丈夫。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "「overwrite」は overripe（熟れすぎ）の聞き取りと思われる",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 78,
+     "en": "overwrite, but it's okay. This is my little toast so far. Time for the smoked salmon. This is such a treat, guys. I don't often do this because it is expensive. [music] I'm really loading this toast up, but I",
+     "ja": "ここまでが私の小さなトースト。次はスモークサーモンだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 84,
+     "en": "This is such a treat, guys. I don't often do this because it is expensive.",
+     "ja": "これってすごいごちそうなんだ、みんな。高いからあんまりやらないの。",
+     "notes": [
+      {
+       "text": "treat",
+       "meaning": "ごちそう・特別なもの",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 91,
+     "en": "I'm really loading this toast up, but I swear it's so good.",
+     "ja": "このトーストに本当にたっぷり載せてるけど、誓って言うけどすごくおいしいの。",
+     "notes": [
+      {
+       "text": "load 〜 up",
+       "meaning": "〜にたっぷり載せる",
+       "dailyVocab": false
+      },
+      {
+       "text": "I swear",
+       "meaning": "誓って言うけど",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 93,
+     "en": "swear it's so good. And also, the bread is really thin, so you can put like a ton of toppings and it's okay.",
+     "ja": "それに、パンがすごく薄いから、トッピングを山ほど載せても大丈夫なの。",
+     "notes": [
+      {
+       "text": "a ton of 〜",
+       "meaning": "山ほどの〜",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 100,
+     "en": "Honestly, I feel like if you left it like this, it would be super [music] nutritious. But the avocado and the salmon is going to be really fatty, so I like to have it with something acidic, which is why I did some like pickled",
+     "ja": "正直、このままにしておいたら、すごく栄養がありそうだよね。",
+     "notes": [
+      {
+       "text": "nutritious",
+       "meaning": "栄養のある",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 102,
+     "en": "But the avocado and the salmon is going to be really fatty, so I like to have it with something acidic, which is why I did some like pickled green onions.",
+     "ja": "でもアボカドとサーモンはすごく脂っこくなるから、酸っぱいものと一緒に食べたいの。だからピクルスにした青ネギを少し用意したの。",
+     "notes": [
+      {
+       "text": "fatty",
+       "meaning": "脂っこい",
+       "dailyVocab": false
+      },
+      {
+       "text": "acidic",
+       "meaning": "酸っぱい",
+       "dailyVocab": false
+      },
+      {
+       "text": "pickled",
+       "meaning": "ピクルスにした",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 108,
+     "en": "green onions. I literally It's been sitting in this vinegar for 15 minutes.",
+     "ja": "文字通り、このお酢に15分漬けてたの。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "「I literally It's been sitting...」は言い淀み",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 111,
+     "en": "I also have capers, so I'm going to do that. And then that's breakfast. Like feel like I've been having like a lot more breakfast where there's like no cooking because I'm like kind of a little lazy. I don't know.",
+     "ja": "ケーパーもあるから、それも載せるよ。それで朝ごはんの完成。",
+     "notes": [
+      {
+       "text": "capers",
+       "meaning": "ケーパー（漬けたつぼみ）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 115,
+     "en": "Like feel like I've been having like a lot more breakfast where there's like no cooking because I'm like kind of a little lazy. I don't know.",
+     "ja": "なんか最近、料理しない朝ごはんが多くなってる気がする。ちょっと怠け者だからかな。分からないけど。",
+     "notes": [
+      {
+       "text": "kind of a little lazy",
+       "meaning": "ちょっと怠け者",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 125,
+     "en": "[music] I also got these capers. I usually do like three per toast, but I honestly don't have any use for these other than this toast. So, yeah. Okay.",
+     "ja": "あと、このケーパーも買ったの。トースト1枚に大体3つくらい使うんだけど、正直、このトースト以外に使い道がないの。まあ、そんな感じ。オッケー。",
+     "notes": []
+    },
+    {
+     "tSec": 135,
+     "en": "And here is my brunch. Cheers.",
+     "ja": "そしてこちらが私のブランチ。乾杯。",
+     "notes": []
+    },
+    {
+     "tSec": 142,
+     "en": "I'm making a mess, but it's really good.",
+     "ja": "散らかしちゃってるけど、すごくおいしいの。",
+     "notes": []
+    },
+    {
+     "tSec": 146,
+     "en": "Now, I'm just going to work at my counter while I finish this, and then I have to go to class later. [music]",
+     "ja": "今はこれを食べ終わるまでカウンターで作業して、それから後で授業に行かないといけないの。（2:29で区間終了）",
+     "notes": [
+      {
+       "text": "counter",
+       "meaning": "カウンター（台所の作業台）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "brunch",
+     "meaning": "ブランチ（朝食兼昼食）"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true
+  },
+  {
+   "id": "2026-12-04-TP6fq3Qa4i0-63",
+   "date": "2026-12-04",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": "Trash Talk w/ Brian_F",
+   "title": "How much money do pro players REALLY win? | Extra Trashy",
+   "videoId": "TP6fq3Qa4i0",
+   "startSec": 63,
+   "endSec": 183,
+   "chapter": "Ed and Lily Costume 4 vs GO1 earnings",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 65,
+     "en": "news in the world of fighting games.",
+     "ja": "格ゲー界のニュースだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 68,
+     "en": ">> Huge. Huge. Yeah, we got two DLC characters. We actually got costumes from Capcom. That's crazy.",
+     "ja": "でかいよ。でかい。そう、DLCキャラが2人来たんだ。実際、カプコンからコスチュームも出た。すごいよね。",
+     "notes": [
+      {
+       "text": "DLC characters",
+       "meaning": "DLCキャラ",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 74,
+     "en": ">> How did you know? I was talking about the costumes. How did you know that that would have to be the huge news?",
+     "ja": "どうして分かったの？ 僕はコスチュームの話をしてたんだけど。どうしてそれがでかいニュースになるって分かったの？",
+     "notes": []
+    },
+    {
+     "tSec": 79,
+     "en": ">> Because obviously nothing else happened.",
+     "ja": "だって他に何も起きてないのは明らかじゃん。",
+     "notes": []
+    },
+    {
+     "tSec": 81,
+     "en": "No, I'm kidding. Something very important happened. But we got costumes.",
+     "ja": "いや、冗談だよ。すごく大事なことが起きた。でもコスチュームが出たんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 86,
+     "en": "That's that's that triumphs everything.",
+     "ja": "それがすべてに勝つよ。",
+     "notes": [
+      {
+       "text": "triumph",
+       "meaning": "勝る・上回る",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "「That's that's that triumphs everything」は言い淀み",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 88,
+     "en": ">> Who do you think is making more money right now? Capcom by releasing a swimsuit costume for Ed and for uh what's her name? I don't even remember her name. Uh Bird Girl.",
+     "ja": "今、どっちがより儲けてると思う？ エドと、えーっと名前なんだっけ？ 名前すら覚えてないよ。えー、鳥の女の子のために水着コスチュームを出したカプコンと…",
+     "notes": [
+      {
+       "text": "swimsuit costume",
+       "meaning": "水着コスチューム",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 102,
+     "en": ">> Lily.",
+     "ja": "リリーだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 103,
+     "en": ">> Lily. Sorry. Little forgettable. Little forgettable, man.",
+     "ja": "リリー。ごめん。ちょっと忘れられがちだよね。ちょっと忘れられがちだよ、マジで。",
+     "notes": [
+      {
+       "text": "forgettable",
+       "meaning": "忘れられやすい",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 108,
+     "en": ">> Capcom or Goishi with 1.5 million in the bank after winning the City of the Wolves SNK World Championship title.",
+     "ja": "カプコンと、『City of the Wolves』のSNKワールドチャンピオンシップで優勝して150万ドルを手にしたGO1（ゴイチ）のどっちが？",
+     "notes": [
+      {
+       "text": "in the bank",
+       "meaning": "手元に・銀行口座に",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "「Goishi」は GO1（ゴイチ）の聞き取り",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 116,
+     "en": ">> Well, you got to actually do the math.",
+     "ja": "まあ、実際に計算してみないと。",
+     "notes": [
+      {
+       "text": "do the math",
+       "meaning": "計算する・計算してみる",
+       "dailyVocab": true
+      }
+     ]
+    },
+    {
+     "tSec": 119,
+     "en": "You got to think about it like this.",
+     "ja": "こう考えるんだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 120,
+     "en": "Well, the costumes are $6 and then you got to multiply the the sum which is X because we don't know how many costumes that thing is going to sell. But if you do X times six and then like I guess the marketing, we're not going to get into",
+     "ja": "コスチュームは6ドルで、それに売れる数を掛けるわけだけど、その数はX、つまり分からない。でもXかける6をやって、あとはまあマーケティングとか、その話は置いといて。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 133,
+     "en": "all this. It's obviously Goichi. You think it's Goichi? You don't think Capcom can make 1.5 mil off of uh I mean maybe if they if they didn't nerf Ed to smitherreens um before this and you know Lily is like the least popular",
+     "ja": "GO1だと思う？ カプコンがこれで150万ドル稼げないと思う？ まあ、もしエドをボロボロに弱体化してなかったら、って話だけど。リリーはこのゲームの新キャラの中で一番人気がないと思うんだよね。",
+     "notes": [
+      {
+       "text": "mil",
+       "meaning": "million の略（150万ドル）",
+       "dailyVocab": false
+      },
+      {
+       "text": "nerf",
+       "meaning": "弱体化する",
+       "dailyVocab": false
+      },
+      {
+       "text": "to smithereens",
+       "meaning": "粉々に・ボロボロに",
+       "dailyVocab": false
+      },
+      {
+       "text": "newcomer",
+       "meaning": "新キャラ・新人",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 148,
+     "en": ">> newcomer I think out of all all of them for for uh this game. Uh I don't know man it's a little surprising how out of nowhere after almost a year that's the only two they put out. Um cool that we got something I suppose but it feels too",
+     "ja": "うーん、分からないけど、ほぼ1年ぶりに突然出てきたのがこの2着だけっていうのはちょっと驚きだよ。まあ、何か出たのはいいけど、少なすぎて遅すぎる感じがする。",
+     "notes": [
+      {
+       "text": "out of nowhere",
+       "meaning": "突然・いきなり",
+       "dailyVocab": false
+      },
+      {
+       "text": "too little too late",
+       "meaning": "少なすぎて遅すぎる",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 162,
+     "en": "little too late. I think they just I just think they forgot. It's >> We're in the middle of winter, by the way. Why are we getting swimsuit costumes? It's like out of nowhere. What are we doing?",
+     "ja": "カプコンはただ忘れてただけだと思うんだよ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "言い淀み",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 167,
+     "en": "We're in the middle of winter, by the way. Why are we getting swimsuit costumes? It's like out of nowhere. What are we doing?",
+     "ja": "ちなみに今は冬の真っ最中だよ。なんで水着コスチュームなの？ 突然すぎるよ。何やってるの？",
+     "notes": [
+      {
+       "text": "in the middle of winter",
+       "meaning": "冬の真っ最中に",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 173,
+     "en": ">> I mean, maybe people are longing for the idea of the summer, the beach, you know, and also for the global audience. Let's not have any NA moments right here, right? You know, the southern hemisphere.",
+     "ja": "まあ、夏とかビーチのイメージに憧れる人もいるだろうし、あと世界中の観客のこともあるしね。ここで北米中心の発想はやめようよ、ね？ 南半球もあるんだから。",
+     "notes": [
+      {
+       "text": "longing for 〜",
+       "meaning": "〜を切望する・憧れる",
+       "dailyVocab": false
+      },
+      {
+       "text": "NA",
+       "meaning": "北米（North America）",
+       "dailyVocab": false
+      },
+      {
+       "text": "the southern hemisphere",
+       "meaning": "南半球",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "「the southern hemisphere」の後、「It is summer in the southern hemisphere.」と続くが3:03で区間終了",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "do the math",
+     "meaning": "計算する・計算してみる"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true
+  },
+  {
+   "id": "2026-12-04-T81loIaNMLQ-66",
+   "date": "2026-12-04",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": "HARDLORE",
+   "title": "DENZEL CURRY & KNOCKED LOOSE: Inside the Hive Mind of Hip-Hop & Hardcore",
+   "videoId": "T81loIaNMLQ",
+   "startSec": 66,
+   "endSec": 186,
+   "chapter": "Denzel Curry & Bryan Garris",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 67,
+     "en": "Hello, welcome. It's hardlor time. How you doing, Bo? Uh, we've got a beautiful, beautiful week here on the show. Very special occasion, very different thing that we're doing this week because we're breaking down a very",
+     "ja": "こんにちは、ようこそ。ハードロアの時間だよ。ボー、調子はどう？",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "「hardlor」は HardLore の聞き取り",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 69,
+     "en": "Uh, we've got a beautiful, beautiful week here on the show. Very special occasion, very different thing that we're doing this week because we're breaking down a very specific collaboration between two incredible artists that you all know and love.",
+     "ja": "あー、今週の番組は素晴らしい、素晴らしい週になるよ。すごく特別な回で、今週やることはいつもと全然違うんだ。みんなが知ってて大好きな2人の素晴らしいアーティストのコラボをじっくり掘り下げるからね。",
+     "notes": [
+      {
+       "text": "break down 〜",
+       "meaning": "〜を掘り下げる・分析する",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 81,
+     "en": "specific collaboration between two incredible artists that you all know and love. Please welcome on the heels of their massive collaborative track, the great Denzel Curry and threetime guest",
+     "ja": "大ヒットしたコラボ曲の直後に登場してもらおう。偉大なデンゼル・カリーと、3度目のゲストの",
+     "notes": [
+      {
+       "text": "on the heels of 〜",
+       "meaning": "〜の直後に",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 96,
+     "en": "Brian Garris of Knock Loose.",
+     "ja": "ノックド・ルースのブライアン・ギャリスだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "「Knock Loose」は Knocked Loose の聞き取り",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 98,
+     "en": ">> Three Pete.",
+     "ja": "3回目だね。",
+     "notes": []
+    },
+    {
+     "tSec": 100,
+     "en": ">> Third time's a charm.",
+     "ja": "3度目の正直だね。",
+     "notes": [
+      {
+       "text": "Third time's a charm",
+       "meaning": "3度目の正直",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 100,
+     "en": ">> Third time Mike just made a charm. First and second were charmed as well. Second I was robbed.",
+     "ja": "3回目でマイクがちょうどいい感じにしてくれたよ。1回目も2回目もよかったけどね。2回目は奪われたんだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "聞き取りが崩れている箇所",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 107,
+     "en": ">> What?",
+     "ja": "え？",
+     "notes": []
+    },
+    {
+     "tSec": 108,
+     "en": ">> Wow.",
+     "ja": "うわー。",
+     "notes": []
+    },
+    {
+     "tSec": 108,
+     "en": ">> I did hard lord Jeopardy and it was like me and the mayor of California talking about California. Ah, >> one Zuma completely upstaging everybody comedically.",
+     "ja": "僕はハードロア・ジェパディをやったんだけど、カリフォルニア市長とカリフォルニアについて話してるみたいだったよ。",
+     "notes": [
+      {
+       "text": "Jeopardy",
+       "meaning": "クイズ番組（の名前）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "「hard lord」は HardLore の聞き取り",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 115,
+     "en": ">> one Zuma completely upstaging everybody comedically.",
+     "ja": "ズーマが1人でコメディ的にみんなを食っちゃったんだ。",
+     "notes": [
+      {
+       "text": "upstage",
+       "meaning": "（注目を）奪う",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 119,
+     "en": ">> Zuma comedic relief.",
+     "ja": "ズーマはコメディ担当だね。",
+     "notes": [
+      {
+       "text": "comic relief",
+       "meaning": "笑いを取る役",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 121,
+     "en": ">> Yeah.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 122,
+     "en": ">> And then just Martin >> being an encyclopedia for California Hardcore.",
+     "ja": "それからマーティンがカリフォルニア・ハードコアの生き字引みたいだったんだ。",
+     "notes": [
+      {
+       "text": "encyclopedia",
+       "meaning": "生き字引・百科事典",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 127,
+     "en": ">> But he got destroyed by Todd this year.",
+     "ja": "でも今年はトッドにボロ負けしたんだ。",
+     "notes": [
+      {
+       "text": "get destroyed",
+       "meaning": "ボロ負けする",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 128,
+     "en": "So thank God.",
+     "ja": "だから神に感謝だよ。",
+     "notes": []
+    },
+    {
+     "tSec": 129,
+     "en": ">> Wait, I've seen that. I've seen y'all had that game. I would lose badly.",
+     "ja": "待って、それ見たよ。みんながあのゲームをやってたの見たよ。僕だったらボロ負けするね。",
+     "notes": [
+      {
+       "text": "y'all",
+       "meaning": "you all の略（みんな）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 133,
+     "en": ">> But you would have a good time.",
+     "ja": "でも楽しめると思うよ。",
+     "notes": []
+    },
+    {
+     "tSec": 134,
+     "en": ">> I would have a great time, but I would lose badly. Like badly. cuz you know just a disclaimer just not just now getting into hardcore but like really diving into it and finding bands I like is just like that's been the thing",
+     "ja": "すごく楽しめると思うけど、ボロ負けするだろうね。ひどくね。",
+     "notes": []
+    },
+    {
+     "tSec": 138,
+     "en": "cuz you know just a disclaimer just not just now getting into hardcore but like really diving into it and finding bands I like is just like that's been the thing",
+     "ja": "だって、言っておくと、ハードコアに入りたてなだけじゃなくて、本当に深く掘って好きなバンドを見つけるのが、ずっとそういうことだったんだ。",
+     "notes": [
+      {
+       "text": "disclaimer",
+       "meaning": "断り・前置き",
+       "dailyVocab": false
+      },
+      {
+       "text": "dive into 〜",
+       "meaning": "〜に深く入る",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "言い淀みの多い箇所",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 147,
+     "en": ">> that's what it's all about and that's why we're here today. I want to dive into this journey. Um so thank you guys for being here. What I'd like to do today is not only break down the song but the occasion and the relationship",
+     "ja": "それがすべてなんだ、それが今日ここにいる理由だよ。この旅を掘り下げたいんだ。",
+     "notes": [
+      {
+       "text": "that's what it's all about",
+       "meaning": "それがすべて・それこそが大事なこと",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 160,
+     "en": "between hardcore and hip-hop historically overall.",
+     "ja": "うーん、来てくれてありがとう。今日やりたいのは、曲だけじゃなくて、その背景と、ハードコアとヒップホップの歴史的な関係全体を掘り下げることなんだ。",
+     "notes": [
+      {
+       "text": "historically",
+       "meaning": "歴史的に",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 164,
+     "en": ">> I mean shoot you want to start us out Ryan? Yeah, the the song started as a joke, which I feel like most good knocked loose things do. It was just like imagine >> what if.",
+     "ja": "まあ、ライアン、始めてくれる？ そう、この曲は冗談から始まったんだ。ノックド・ルースのいい曲って大体そうだと思うんだけどね。",
+     "notes": [
+      {
+       "text": "shoot",
+       "meaning": "さあ・おっと（話の切り出しの合いの手）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 172,
+     "en": "It was just like imagine what if.",
+     "ja": "ただ「想像してみて、もし〜だったら」って感じだったんだ。",
+     "notes": [],
+     "mdOnly": true
+    },
+    {
+     "tSec": 176,
+     "en": ">> Yeah. Literally, dude, what if Isaac and I kind of like wrote a rough demo being like what would it have? What would it sound like? Like, >> how could we do it and still make it like knocked loose? But from the",
+     "ja": "そう。文字通りさ、もしアイザックと僕がラフなデモを書いて、「どんな感じになる？ どんな音になる？ どうやったらできる？」って考えたんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 184,
+     "en": "how could we do it and still make it",
+     "ja": "どうやったらできるんだろうってね。（3:06で区間終了）",
+     "notes": [],
+     "mdOnly": true
+    }
+   ],
+   "dailyVocab": [],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true
+  },
+  {
+   "id": "2026-12-04-QG5jR-lKKCU-1332",
+   "date": "2026-12-04",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠A",
+   "channel": "Digital Foundry",
+   "title": "DF Retro Super Show #027: The Legend of Zelda - Ocarina of Time - N64/3DS Revisited",
+   "videoId": "QG5jR-lKKCU",
+   "startSec": 1332,
+   "endSec": 1452,
+   "chapter": "News 5: After almost 30 years, a secret character was found in Tales of Destiny",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1329,
+     "en": "game was banned, you know.",
+     "ja": "そうそう、まさにその通り。だからそのゲームは禁止されたんだよ、ね。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "練習区間（22:12〜）の直前の話題の続きで、字幕の区切りでここに入っている",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1330,
+     "en": ">> [laughter] >> Which goes into our main topic that they actually >> Before we jump into Zelda, one more thing I wanted to mention just as a quick aside that I saw today that was interesting. You guys know Tales of",
+     "ja": "ゼルダに入る前に、今日見て面白かったことを、ちょっとした余談としてもう1つだけ言わせて。",
+     "notes": [
+      {
+       "text": "jump into 〜",
+       "meaning": "〜に入る",
+       "dailyVocab": false
+      },
+      {
+       "text": "as a quick aside",
+       "meaning": "ちょっとした余談として",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1333,
+     "en": "actually",
+     "ja": "実はね。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 1341,
+     "en": "Destiny, right?",
+     "ja": "みんな『テイルズ オブ デスティニー』は知ってるよね？",
+     "notes": []
+    },
+    {
+     "tSec": 1342,
+     "en": ">> Sure.",
+     "ja": "もちろん。",
+     "notes": []
+    },
+    {
+     "tSec": 1343,
+     "en": ">> Oh, I heard about that.",
+     "ja": "ああ、それ聞いたよ。",
+     "notes": []
+    },
+    {
+     "tSec": 1344,
+     "en": ">> character in it named Lilith that was >> unplayable in the original, but it turns out you can kind of hack it with GameShark. Turns out there's a series of actions that are stupidly complex that you can do to actually get her into your",
+     "ja": "その中にリリスっていうキャラがいて、オリジナル版では使えなかったんだけど、ゲームシャークでいじればなんとかなるって分かったんだ。",
+     "notes": [
+      {
+       "text": "unplayable",
+       "meaning": "操作できない",
+       "dailyVocab": false
+      },
+      {
+       "text": "GameShark",
+       "meaning": "ゲームシャーク（改造ツール）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文頭が欠けている（前の文の続き）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1357,
+     "en": "party for real. And nobody knew about this for like 30 years.",
+     "ja": "実は、彼女を本当に仲間にするための、バカみたいに複雑な一連の手順があることが分かったんだ。しかも30年くらい誰も知らなかったんだよ。",
+     "notes": [
+      {
+       "text": "stupidly complex",
+       "meaning": "バカみたいに複雑な",
+       "dailyVocab": false
+      },
+      {
+       "text": "for real",
+       "meaning": "本当に",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1361,
+     "en": ">> years.",
+     "ja": "30年だね。",
+     "notes": []
+    },
+    {
+     "tSec": 1362,
+     "en": "Yep.",
+     "ja": "そう。",
+     "notes": []
+    },
+    {
+     "tSec": 1363,
+     "en": ">> Yeah. And basically It it involves like stuff like don't take the Apple Gel in this spot. Don't go into this. Don't talk to this character more than once. Don't pick up this. Don't do that. It's like you have",
+     "ja": "うん。基本的に、こんな感じなんだ。「この場所でアップルグミを取るな。この場所に入るな。このキャラに2回以上話しかけるな。これを拾うな。あれをするな」みたいなね。",
+     "notes": [
+      {
+       "text": "Apple Gel",
+       "meaning": "アップルグミ（ゲーム内アイテム）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1375,
+     "en": "to be like ultra ultra good, but there's literally like almost like 30 steps.",
+     "ja": "ものすごく、ものすごく上手くないといけない感じなんだけど、文字通り30ステップくらいあるんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1379,
+     "en": ">> Yeah.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 1379,
+     "en": ">> And it's over the course of the game.",
+     "ja": "しかもゲーム全体を通してなんだ。",
+     "notes": [
+      {
+       "text": "over the course of 〜",
+       "meaning": "〜の全体を通して",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1381,
+     "en": "There's so many little things that you have to not do, but if you if you don't do all of them, it's like essentially setting a bunch of flags, I guess.",
+     "ja": "やっちゃいけない細かいことが山ほどあって、全部守らないとダメで、つまりはたくさんのフラグを立てることになるんだと思う。",
+     "notes": [
+      {
+       "text": "flag",
+       "meaning": "フラグ（ゲーム内の条件）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1390,
+     "en": "And that then at some point in the story allows you to actually use her officially in the game.",
+     "ja": "そうすると物語のどこかで、正式に彼女を使えるようになるんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1396,
+     "en": ">> So it it is this is an intended Easter egg, not not a glitch?",
+     "ja": "じゃあ、これは意図されたイースターエッグで、バグじゃないってこと？",
+     "notes": [
+      {
+       "text": "Easter egg",
+       "meaning": "イースターエッグ（隠し要素）",
+       "dailyVocab": true
+      },
+      {
+       "text": "glitch",
+       "meaning": "バグ・不具合",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1400,
+     "en": ">> From what one of the developers seemed to have indicated, there was there was at least there was some bugs in the game, and they weren't able to finish it properly. So even though they had all the the animation and all the",
+     "ja": "開発者の1人が示唆したところによると、ゲームには少なくともバグがあって、ちゃんと仕上げられなかったんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1412,
+     "en": "moves and everything for this character done, they had to essentially scrub her from the game so you couldn't play as her. It was like a quick thing that they had to do in order to like ship it essentially.",
+     "ja": "だから、このキャラのアニメーションも技も全部できていたのに、結局、彼女をゲームから削らないといけなかったんだ。遊べないようにね。",
+     "notes": [
+      {
+       "text": "scrub 〜 from ...",
+       "meaning": "〜を…から削る・取り除く",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1421,
+     "en": "It was like a quick thing that they had to do in order to like ship it essentially.",
+     "ja": "出荷するために急いでやらなきゃいけなかったことだったんだ、基本的には。",
+     "notes": [
+      {
+       "text": "ship it",
+       "meaning": "出荷する・発売する",
+       "dailyVocab": false
+      }
+     ],
+     "mdOnly": true
+    },
+    {
+     "tSec": 1423,
+     "en": "But it sounds like one of the developers basically like left that in there in a way where it's like, oh, if you do all these steps and it's really complicated, then you can unlock her. And nobody knew",
+     "ja": "でも、開発者の1人が基本的に、こんな感じで残しておいたみたいなんだ。「もし全部の手順をやって、それがすごく複雑だったら、彼女をアンロックできる」ってね。",
+     "notes": [
+      {
+       "text": "unlock",
+       "meaning": "アンロックする・解放する",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1433,
+     "en": "about this for 30 years.",
+     "ja": "誰も30年間知らなかったんだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 1434,
+     "en": ">> That [laughter] that kind of makes me think of I mean, this was like not really a totally secret thing, but it makes me think of the I think it's like a lance or something that you can get in Final Fantasy XII if",
+     "ja": "あはは、それってちょっと思い出すな。まあ、完全に秘密ってわけじゃないけど、ファイナルファンタジーXIIで手に入る槍みたいなものを思い出すよ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1444,
+     "en": "there are very specific treasure chests that you don't open over the course of the whole game, and there's no way to know what they are without having a Zodiac Spear in Final yeah,",
+     "ja": "ゲーム全体を通して開けない特定の宝箱があって、それが何かは分からないんだ。ゾディアック・スピアを持ってないとね。",
+     "notes": [
+      {
+       "text": "Zodiac Spear",
+       "meaning": "ゾディアック・スピア（FFXIIの最強槍）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "「without having a Zodiac Spear in Final yeah,」の後、24:12で区間終了",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "Easter egg",
+     "meaning": "イースターエッグ（隠し要素）"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true
   }
  ],
  "bonuses": [
@@ -18884,6 +19984,42 @@
    "sourceVideoId": "gM_Ck6-SN5o",
    "sourceSec": 401,
    "sourceLabel": "gM_Ck6-SN5o（Norbauer & Co. / Taeha Types、6:41〜「until they actually have a hands-on experience with it」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v177",
+   "date": "2026-12-04",
+   "text": "do the math",
+   "meaning": "計算する・計算してみる",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "TP6fq3Qa4i0",
+   "sourceSec": 116,
+   "sourceLabel": "TP6fq3Qa4i0（Trash Talk w/ Brian_F、1:56〜「you got to actually do the math」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v178",
+   "date": "2026-12-04",
+   "text": "Easter egg",
+   "meaning": "イースターエッグ（隠し要素・隠し仕掛け）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "QG5jR-lKKCU",
+   "sourceSec": 1396,
+   "sourceLabel": "QG5jR-lKKCU（Digital Foundry、23:16〜「is this an intended Easter egg」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v179",
+   "date": "2026-12-04",
+   "text": "brunch",
+   "meaning": "ブランチ（朝食兼昼食）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "pNWoYGwHgFY",
+   "sourceSec": 50,
+   "sourceLabel": "pNWoYGwHgFY（Breanna Quan、0:50〜「make this like my brunch」）",
    "encounterCount": 1
   }
  ]
