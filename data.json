@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T22:43:25.475Z",
+ "generatedAt": "2026-12-04T22:46:23.157Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -17815,6 +17815,248 @@
    "source": "bilingual",
    "captionTrack": "asr",
    "fullSubtitles": true
+  },
+  {
+   "id": "2026-12-05-TP6fq3Qa4i0-1232",
+   "date": "2026-12-05",
+   "slot": "main",
+   "slotLabel": "メイン",
+   "channel": "Trash Talk w/ Brian_F",
+   "title": "The Top 25 Highest Earning Fighting Game Players | Extra Trashy",
+   "videoId": "TP6fq3Qa4i0",
+   "startSec": 1232,
+   "endSec": 1352,
+   "chapter": "Top 25 begins",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1227,
+     "en": "games. But yeah, not that much from the more public esports era for Digo Omahara. Uh number 25 though, we're getting to some of the more current crop of players. We got Big Bird. Big Bird",
+     "ja": "今の世代の選手たちの話に入っていくよ。",
+     "notes": [
+      {
+       "text": "crop",
+       "meaning": "顔ぶれ・世代（a current crop of players＝今の世代の選手たち）",
+       "dailyVocab": true
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "チャプター開始（20:32）の直後で、文頭は前の話題の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1241,
+     "en": "has a total winnings reported publicly of $341,1 and his biggest win in terms of pricing was getting fourth place at Gamers 8",
+     "ja": "ビッグ・バードだよ。ビッグ・バードの通算獲得賞金は、公表されているところでは34万1千…で、賞金面での最大の勝利は、2023年のGamers 8でストリートファイター6の4位になったことだね。",
+     "notes": [
+      {
+       "text": "total winnings",
+       "meaning": "通算獲得賞金",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "金額の途中で字幕が切れている",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "「in terms of pricing」は字幕のまま載せる（文脈上「賞金面では」の意）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1253,
+     "en": "2023 in Street Fighter 6. So, uh yeah, number 25, Big Bird. Um, and the thing with that is, uh, Big Bird has been competing maybe roughly around nine years. Averages out to about 39,271",
+     "ja": "で、そう、25位はビッグ・バード。でね、ポイントは、ビッグ・バードはだいたい9年くらい競技を続けてて、年平均にすると約39,271ドル",
+     "notes": [
+      {
+       "text": "average out to 〜",
+       "meaning": "平均すると〜になる",
+       "dailyVocab": true
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1268,
+     "en": "per year, 40k per year for being the 25th best Ernie Fighting in player of all time.",
+     "ja": "年4万ドルくらいなんだ。歴代25位の稼ぐ格ゲープレイヤーとしてね。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "「25th best Ernie Fighting in player」は聞き取り（earning fighting game player の意と思われる）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1274,
+     "en": ">> That's I mean, that's not that's not horrible. That's actually not that bad, >> is it? I I think one thing one thing about that is like it it goes to show you it's like >> Yeah.",
+     "ja": "つまりさ、そんなに悪くないよね。実際、悪くないよね、そう思わない？ 僕が思うに、1つ言えるのは、それが示してるのは、ほら…うん。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "言い淀みが多く、文が途中で切れている",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1286,
+     "en": "Prizing alone is not a glamorous life.",
+     "ja": "賞金だけじゃ華やかな生活はできないよ。",
+     "notes": [
+      {
+       "text": "prizing",
+       "meaning": "賞金",
+       "dailyVocab": false
+      },
+      {
+       "text": "glamorous",
+       "meaning": "華やかな",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1289,
+     "en": ">> Yeah, it's not. It's not.",
+     "ja": "うん、そうじゃない。そうじゃないよ。",
+     "notes": []
+    },
+    {
+     "tSec": 1291,
+     "en": ">> It really isn't. Right. Uh and Big's one of the most successful fighting game players in, you know, the modern era, the the Street Fighter 5 and beyond. He was kind of like a Street Fighter 4, of course, but he he was a teenager, not",
+     "ja": "本当にそうじゃないよ。そう。で、ビッグは、まあ、現代の、ストリートファイター5以降で最も成功した格ゲープレイヤーの1人なんだよ。もちろんストリートファイター4の頃からいたんだけど、でもあの頃は10代で、あんまり遠征して競技してたわけじゃなくて、",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1302,
+     "en": "really traveling, competing, >> and it's uh at that mark of 40k a year.",
+     "ja": "で、年4万ドルっていう水準なんだよね。",
+     "notes": [
+      {
+       "text": "at that mark of 〜",
+       "meaning": "〜の水準で",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1307,
+     "en": ">> I think I think that's more respectable than the Daigo. But you said 12K a year for a Daigo. like 12k a year is kind of kind of but the the 40k that's not that's not horrible.",
+     "ja": "僕はそれってダイゴより立派だと思うんだよ。でも君はダイゴは年1万2千ドルだって言ったよね。ダイゴの年1万2千ドルっていうのはまあまあだけど、でも年4万ドルは、悪くないよ。",
+     "notes": [
+      {
+       "text": "respectable",
+       "meaning": "立派な・まともな",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "言い淀み",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1318,
+     "en": ">> Yeah, it's not bad. I guess overall I mean it depends on your standard of living but of course once again Daigo I would have to assume has made more money lifetime by far than big bird. No offense but from the career fighting",
+     "ja": "うん、悪くないよ。結局、生活水準によるけどね。もちろん、改めて言うけど、ダイゴは生涯でビッグ・バードよりはるかに多く稼いでるはずだよ。悪気はないけど、格ゲー選手としてのキャリアでね、",
+     "notes": [
+      {
+       "text": "standard of living",
+       "meaning": "生活水準",
+       "dailyVocab": false
+      },
+      {
+       "text": "No offense",
+       "meaning": "悪気はないけど",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1328,
+     "en": "games right he has the book he has many other deals going on. He's making a lot of bread. Don't worry about Daigo. Uh where big bird I feel like is more like an uh a working man's pro player. You know what I mean? like he's working for",
+     "ja": "彼は本も出してるし、他にもたくさんの契約がある。すごく稼いでるよ。ダイゴの心配はいらないよ。で、ビッグ・バードはもっと言うと、地道に働くタイプのプロ選手って感じなんだよ。分かるでしょ？ 彼は自分の稼ぎのために働いてるんだ。",
+     "notes": [
+      {
+       "text": "make a lot of bread",
+       "meaning": "（スラング）大金を稼ぐ（bread＝お金）",
+       "dailyVocab": false
+      },
+      {
+       "text": "working man's pro player",
+       "meaning": "地道に働くタイプのプロ選手",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1342,
+     "en": "his bread. He's getting his sponsorships going, of course. Um but, you know, he's he needs to keep being active in his career right now to secure the bag. Um yeah, it's not bad. 40k a year is not",
+     "ja": "（稼ぎのために）スポンサー契約も進めてるけど、でも、ほら、彼は今、稼ぎを確保するために現役で居続ける必要があるんだよね。",
+     "notes": [
+      {
+       "text": "secure the bag",
+       "meaning": "（スラング）稼ぎを確保する・金を手にする",
+       "dailyVocab": true
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。（22:32で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "crop",
+     "meaning": "顔ぶれ・世代（a current crop of players＝今の世代の選手たち）"
+    },
+    {
+     "text": "average out to 〜",
+     "meaning": "平均すると〜になる"
+    },
+    {
+     "text": "secure the bag",
+     "meaning": "（スラング）稼ぎを確保する・金を手にする"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true
   }
  ],
  "bonuses": [
@@ -20020,6 +20262,42 @@
    "sourceVideoId": "pNWoYGwHgFY",
    "sourceSec": 50,
    "sourceLabel": "pNWoYGwHgFY（Breanna Quan、0:50〜「make this like my brunch」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v180",
+   "date": "2026-12-05",
+   "text": "crop",
+   "meaning": "顔ぶれ・世代（a current crop of players＝今の世代の選手たち）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "TP6fq3Qa4i0",
+   "sourceSec": 1234,
+   "sourceLabel": "TP6fq3Qa4i0（Trash Talk w/ Brian_F、20:34〜「the more current crop of players」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v181",
+   "date": "2026-12-05",
+   "text": "average out to 〜",
+   "meaning": "平均すると〜になる",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "TP6fq3Qa4i0",
+   "sourceSec": 1264,
+   "sourceLabel": "TP6fq3Qa4i0（Trash Talk w/ Brian_F、21:04〜「Averages out to about 39,271 per year」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v182",
+   "date": "2026-12-05",
+   "text": "secure the bag",
+   "meaning": "（スラング）稼ぎを確保する・金を手にする",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "TP6fq3Qa4i0",
+   "sourceSec": 1349,
+   "sourceLabel": "TP6fq3Qa4i0（Trash Talk w/ Brian_F、22:29〜「to secure the bag」）",
    "encounterCount": 1
   }
  ]
