@@ -108,6 +108,7 @@
     <h2 id="study-title" class="cardview-hide" style="margin:10px 0 2px;font-size:17px"></h2>
     <div id="study-meta" class="small cardview-hide"></div>
     <div class="playerwrap" style="margin-top:10px"><div id="yt-main"></div><div id="yt-loading" class="playerloading"><span class="spin"></span>読み込み中…</div></div>
+    <div id="yt-remain" class="small" style="text-align:right;margin-top:4px"></div>
     <div id="study-error"></div>
     <div id="study-body"></div>
   </div>
@@ -127,7 +128,7 @@
 /*APP-SCRIPT-START*/
 'use strict';
 /* アプリの版スタンプ。version.json と必ず一致させる（コミット時に両方を同じ新しい値へ更新する。AGENTS.md §5）。 */
-const APP_VERSION = '20261206-0737';
+const APP_VERSION = '20261206-0848';
 /* ============================================================
    英語リスニング学習（静的版）
    - 学習コンテンツ: data.json（tools/build-data.mjs で生成）
@@ -518,6 +519,7 @@ async function openSeg(id) {
   // 区間を開くたびに iframe を作り直すと埋め込みの起動一式が毎回かかり、細い回線では分単位の待ちになるため。
   document.getElementById('study-title').textContent = seg.title;
   document.getElementById('study-meta').textContent = `${seg.slotLabel}${seg.channel ? ' — ' + seg.channel : ''} ／ ${fmtRange(seg)}${seg.hasTranscript ? '' : ' ／ 対訳なし'}`;
+  document.getElementById('yt-remain').textContent = 'あと ' + fmtT(seg.endSec - seg.startSec);
   const layer = document.getElementById('study-layer');
   layer.hidden = false; layer.scrollTop = 0;
   renderStudyBody();
@@ -544,6 +546,14 @@ async function openSeg(id) {
           if (el) el.hidden = true;
           if (stw.loadStalled) { stw.loadStalled = false; renderStudyBody(); }
         }
+      }
+      // 区間の残り時間表示（本編基準: 広告中は t が進まないので表示も止まったままになる。本編の位置が取れるまでは区間の全長を表示）
+      const remEl = document.getElementById('yt-remain');
+      if (remEl) {
+        const cur = (typeof t === 'number' && isFinite(t)) ? t : null;
+        const remain = (cur !== null && (stw.playerStarted || cur >= stw.seg.startSec - 2)) ? Math.max(0, stw.seg.endSec - cur) : (stw.seg.endSec - stw.seg.startSec);
+        const rtxt = 'あと ' + fmtT(Math.ceil(remain));
+        if (remEl.textContent !== rtxt) remEl.textContent = rtxt;
       }
       // 読み込みが数秒続いたら、広告再生中の可能性を伝える（iOS ではプリロール広告が本体の外＝ネイティブ層で再生され、プレイヤー領域が黒いまま・API の状態/時刻も本編基準で広告を検知できないことがある）
       if (!stw.playerStarted && !stw.playerError && !stw.loadNote && Date.now() - stw.openedAt > 6000) {
