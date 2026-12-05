@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T22:37:05.247Z",
+ "generatedAt": "2026-12-05T23:54:23.892Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -5237,7 +5237,9 @@
    "dailyVocab": [],
    "source": "delivered",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "Omri Cohen: モジュラーシンセ、VCV Rack、そして菌類｜Harmonic Horizons 第4回",
+   "about": "モジュラーシンセ奏者 Omri Cohen へのインタビュー。VCV Rackでの制作と学び方について聞くポッドキャスト。"
   },
   {
    "id": "2026-11-16-gHWep2QyQeg-2960",
@@ -6337,7 +6339,9 @@
    "dailyVocab": [],
    "source": "delivered",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "DF Retro Super Show #027: ゼルダの伝説 時のオカリナ ― N64/3DS版を再検証",
+   "about": "Digital Foundryのレトロ番組。本編は時のオカリナの技術検証で、合間にレトロゲームのニュースや小ネタを挟む。"
   },
   {
    "id": "2026-11-18-SgJAIbZ-JCY-2568",
@@ -8056,7 +8060,9 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "HARDLORE × THE DOWNBEAT: クロスオーバーQ&Aスペシャル",
+   "about": "ハードコア専門ポッドキャスト HardLore と The Downbeat のコラボ回。Q&Aや音楽談義をする特別編。"
   },
   {
    "id": "2026-11-20-j35YsO-5ct4-993",
@@ -10447,7 +10453,9 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "Omri Cohen: モジュラーシンセ、VCV Rack、そして菌類｜Harmonic Horizons 第4回",
+   "about": "モジュラーシンセ奏者 Omri Cohen へのインタビュー。VCV Rackでの制作と学び方について聞くポッドキャスト。"
   },
   {
    "id": "2026-11-24-SgJAIbZ-JCY-3505",
@@ -10726,7 +10734,9 @@
    "dailyVocab": [],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "HARDLORE × THE DOWNBEAT: クロスオーバーQ&Aスペシャル",
+   "about": "ハードコア専門ポッドキャスト HardLore と The Downbeat のコラボ回。Q&Aや音楽談義をする特別編。"
   },
   {
    "id": "2026-11-25-4i4TqW9LR2Q-0",
@@ -11248,7 +11258,9 @@
    "dailyVocab": [],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "HARDLORE × THE DOWNBEAT: クロスオーバーQ&Aスペシャル",
+   "about": "ハードコア専門ポッドキャスト HardLore と The Downbeat のコラボ回。Q&Aや音楽談義をする特別編。"
   },
   {
    "id": "2026-11-26-jTiwMsFznuk-0",
@@ -11682,7 +11694,9 @@
    "dailyVocab": [],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "DF Retro Super Show #027: ゼルダの伝説 時のオカリナ ― N64/3DS版を再検証",
+   "about": "Digital Foundryのレトロ番組。本編は時のオカリナの技術検証で、合間にレトロゲームのニュースや小ネタを挟む。"
   },
   {
    "id": "2026-11-26-ilz9He2bgSE-5506",
@@ -11879,7 +11893,9 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "HARDLORE × THE DOWNBEAT: クロスオーバーQ&Aスペシャル",
+   "about": "ハードコア専門ポッドキャスト HardLore と The Downbeat のコラボ回。Q&Aや音楽談義をする特別編。"
   },
   {
    "id": "2026-11-27-VSkzYhpll8A-0",
@@ -12396,7 +12412,9 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "Omri Cohen: モジュラーシンセ、VCV Rack、そして菌類｜Harmonic Horizons 第4回",
+   "about": "モジュラーシンセ奏者 Omri Cohen へのインタビュー。VCV Rackでの制作と学び方について聞くポッドキャスト。"
   },
   {
    "id": "2026-11-27-GzEtAm20Z9E-7171",
@@ -14006,7 +14024,10 @@
    "dailyVocab": [],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "今年いちばん無茶な格ゲーコンボ集｜「Will it Kill?（決め手になるか？）」",
+   "about": "Sajamの人気企画。コンボの途中で映像を止め、視聴者が「相手は倒れるか」をチャンネルポイントで賭けて予想する参加型ショー。",
+   "topic": "企画ルールの説明。クリップを食らった瞬間で止め、生死を予想してチャンネルポイントを賭ける遊び方を紹介する導入。"
   },
   {
    "id": "2026-12-01-eGZfnqI6cGw-0",
@@ -14150,7 +14171,10 @@
    "dailyVocab": [],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "ニューヨークのインドア派｜30代新婚夫婦のリアルな日常ルーティン、ほっとする手料理と用事いろいろ",
+   "about": "Michelle Choiの日常Vlog。ニューヨークで暮らす30代新婚夫婦の、家でのんびり過ごす日常を追う。",
+   "topic": "朝の導入。顔のむくみを笑いつつ、夫のために初めて作るサンドイッチの朝食づくりを始めるところ。"
   },
   {
    "id": "2026-12-01-75oLgeje_GA-900",
@@ -14404,7 +14428,10 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "DF Retro Super Show #028: GTA 3／バイスシティ／サンアンドレアス／GTA 4 の技術を元開発者 Obbe Vermeij と語る",
+   "about": "Digital Foundryのレトロ技術番組。GTAシリーズの元技術ディレクターを迎え、当時のエンジン開発を振り返る対談。",
+   "topic": "GTA 3のエンジンは前作の流用ではなく完全新規だったことと、RenderWare採用・続編ごとの拡張について。"
   },
   {
    "id": "2026-12-01-ilz9He2bgSE-2811",
@@ -14647,7 +14674,10 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "HARDLORE × THE DOWNBEAT: クロスオーバーQ&Aスペシャル",
+   "about": "ハードコア専門ポッドキャスト HardLore と The Downbeat のコラボ回。Q&Aや音楽談義をする特別編。",
+   "topic": "「今年リリースされたお気に入りの1曲」を語るくだり。サントラ曲『Silhouette』をMassive Attack風トリップホップとして絶賛する。"
   },
   {
    "id": "2026-12-02-pAWCT3YsFbs-0",
@@ -14915,7 +14945,10 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "ギルティギアのスラムをやるのに遅すぎることはない",
+   "about": "Sajamの配信告知回。視聴者参加型イベント「Slam」の新タイトルとしてギルティギア ストライヴを取り上げる発表。",
+   "topic": "12月7日から1週間半の「Guilty Gear Strive Slam」開催告知。6年前のタイトルでも希望が多かった理由を話す。"
   },
   {
    "id": "2026-12-02-tVH7fm3Rkag-0",
@@ -15212,7 +15245,10 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "選び直してもいい｜Diary of Becoming（なっていく私の日記）",
+   "about": "Lavendaireの内省Vlogシリーズ。1年を振り返る日記形式で、変化と手放すことを静かに語る。",
+   "topic": "2026年を振り返る手紙形式の語り。以前の自分や執着を手放した1年と、静かに過ごした誕生日の話。"
   },
   {
    "id": "2026-12-02-zNceebht9TM-723",
@@ -15465,7 +15501,10 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "Omri Cohen: モジュラーシンセ、VCV Rack、そして菌類｜Harmonic Horizons 第4回",
+   "about": "モジュラーシンセ奏者 Omri Cohen へのインタビュー。VCV Rackでの制作と学び方について聞くポッドキャスト。",
+   "topic": "即興でパッチを組みながら学ぶ動画シリーズを始めた経緯と、「教えることが一番の学び」という話。"
   },
   {
    "id": "2026-12-02-oene0e2AoVc-1017",
@@ -15766,7 +15805,10 @@
    "dailyVocab": [],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "HardLore 最も重要なエピソード トップ10",
+   "about": "HardLoreの総集編ランキング。番組史に残る重要エピソードをカウントダウン形式で振り返る。",
+   "topic": "第10位はツアー怪談シリーズ「HauntLore」のセーラム編。伝説的エンジニア Kurt Ballou のスタジオからの回。"
   },
   {
    "id": "2026-12-03-JAnHn5Zxogo-0",
@@ -15995,7 +16037,10 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "ストリートファイター6の「ルール」を壊す",
+   "about": "BroskiのSF6解説動画。鉄則と思われている共通ルールに潜む例外を検証していく。",
+   "topic": "導入。「ドライブインパクトは全キャラ26フレーム」など普遍とされるルールにも奇妙な例外が大量にある、という問題提起。"
   },
   {
    "id": "2026-12-03-oBHik6VyKvE-0",
@@ -16176,7 +16221,10 @@
    "dailyVocab": [],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "ニューヨーク暮らしの週末Vlog",
+   "about": "Sydney Serenaの日常Vlog。晴れた週末のニューヨークでの過ごし方を追う。",
+   "topic": "週末の始まり。新しいベーグル店とファーマーズマーケット、夜のコンサートの計画を語り、街で視聴者に声をかけられる場面も。"
   },
   {
    "id": "2026-12-03-gM_Ck6-SN5o-375",
@@ -16390,7 +16438,10 @@
    ],
    "source": "bilingual",
    "captionTrack": "manual",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "世界初のキーボード・ラグジュアリーブランドの舞台裏",
+   "about": "高級キーボードブランド Norbauer のインタビュー。数千ドルのキーボードが売れる理由とブランドの裏側を聞く。",
+   "topic": "「打鍵したことがないキーボードを買う」購買行動の不思議と、実際に触ると価格に納得する体験価値について。"
   },
   {
    "id": "2026-12-03-oene0e2AoVc-1576",
@@ -16714,7 +16765,10 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "HardLore 最も重要なエピソード トップ10",
+   "about": "HardLoreの総集編ランキング。番組史に残る重要エピソードをカウントダウン形式で振り返る。",
+   "topic": "第7位は初のファストフード・ティアリスト回。Denny'sやCarl's Jr.の順位づけで議論が白熱するくだり。"
   },
   {
    "id": "2026-12-04-pNWoYGwHgFY-39",
@@ -16978,7 +17032,10 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "大学生Vlog 👜 充実した数日、朝7時のモーニングルーティン、食事と中間試験勉強",
+   "about": "Breanna Quanの大学生活Vlog。朝のルーティンや食事、試験勉強のある日常を追う。",
+   "topic": "ブランチの盛りだくさんトースト作り。クリームチーズとアボカド、スモークサーモンを載せる贅沢トーストの実況。"
   },
   {
    "id": "2026-12-04-TP6fq3Qa4i0-63",
@@ -17234,7 +17291,10 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "プロ選手は実際いくら稼ぐのか？｜Extra Trashy",
+   "about": "Brian_F司会の格ゲー談義番組 Trash Talk の番外編。プロ選手の賞金事情をランキング形式で掘り下げる。",
+   "topic": "導入の雑談。EdとLilyの水着コスチュームDLCの話題と、「カプコンの衣装売上 vs プロ選手の賞金、どっちが多い？」という本題への振り。"
   },
   {
    "id": "2026-12-04-T81loIaNMLQ-66",
@@ -17530,7 +17590,10 @@
    "dailyVocab": [],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "DENZEL CURRY & KNOCKED LOOSE: ヒップホップとハードコアの「ハイブマインド」の内側",
+   "about": "HardLoreの対談回。ラッパー Denzel Curry と Knocked Loose の Bryan Garris を迎え、ジャンルを越えたコラボを語る。",
+   "topic": "導入。Denzel CurryとKnocked Looseのコラボ曲を特集する特別回の紹介と、3度目の出演となる Bryan Garris の歓迎。"
   },
   {
    "id": "2026-12-04-QG5jR-lKKCU-1332",
@@ -17814,7 +17877,10 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "DF Retro Super Show #027: ゼルダの伝説 時のオカリナ ― N64/3DS版を再検証",
+   "about": "Digital Foundryのレトロ番組。本編は時のオカリナの技術検証で、合間にレトロゲームのニュースや小ネタを挟む。",
+   "topic": "本題前の小ネタ。『テイルズ オブ デスティニー』で約30年越しに発見された隠しキャラクター・リリスの正規加入方法について。"
   },
   {
    "id": "2026-12-05-TP6fq3Qa4i0-1232",
@@ -18056,7 +18122,10 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "プロ選手は実際いくら稼ぐのか？｜Extra Trashy",
+   "about": "Brian_F司会の格ゲー談義番組 Trash Talk の番外編。プロ選手の賞金事情をランキング形式で掘り下げる。",
+   "topic": "歴代賞金ランキング第25位 Big Bird の発表。賞金総額約34万ドル・年平均約4万ドルという現実と、「賞金だけでは華やかでない」という話。"
   },
   {
    "id": "2026-12-06--G96w7SjmRM-0",
@@ -18319,7 +18388,10 @@
    ],
    "source": "bilingual",
    "captionTrack": "asr",
-   "fullSubtitles": true
+   "fullSubtitles": true,
+   "titleJa": "ギルティギア ストライヴは、もうすぐ6年経ってもやっぱり最高だ",
+   "about": "Sajamの雑談・解説配信。発売から約6年経ってもギルティギア ストライヴが人気を保つ理由を語る。",
+   "topic": "導入。SF6や鉄拳8より古いタイトルがなぜ根強く人気なのか、発売当時のオンライン事情から理由を挙げていく。"
   }
  ],
  "bonuses": [

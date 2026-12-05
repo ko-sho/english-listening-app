@@ -412,6 +412,23 @@ segments = segments.concat(del.segments);
 segments.sort((a, b) => a.date.localeCompare(b.date) || a.startSec - b.startSec);
 for (const s of segments) mergeCaptionsInto(s);
 applyJaExtra(segments);
+
+// 動画・区間のメタ情報（タイトル日本語訳・動画の一言解説・区間の話題）: tools/meta-extra.json の
+// { videos: {videoId: {titleJa, about}}, segments: {segmentId: {topic}} } を最終区間に適用する。
+// 生成は配信時（およびバックフィル時）に人が読み手として書き、ここは供給元としてマージするだけ。
+// build-data の再実行で消えない。メタのない区間はフィールド自体を持たず、アプリ側は表示を省略する。
+const META_EXTRA_PATH = join(HERE, 'meta-extra.json');
+let metaExtra = { videos: {}, segments: {} };
+try { const m = JSON.parse(readFileSync(META_EXTRA_PATH, 'utf8')); metaExtra = { videos: m.videos || {}, segments: m.segments || {} }; } catch (e) { if (e.code !== 'ENOENT') console.warn('meta-extra.json の読み込みに失敗（メタ情報なしで続行）:', e.message); }
+function applyMetaExtra(segments) {
+  for (const s of segments) {
+    const v = metaExtra.videos[s.videoId];
+    if (v) { if (v.titleJa) s.titleJa = v.titleJa; if (v.about) s.about = v.about; }
+    const t = metaExtra.segments[s.id];
+    if (t && t.topic) s.topic = t.topic;
+  }
+}
+applyMetaExtra(segments);
 const vocab = parseVocab();
 
 const out = {

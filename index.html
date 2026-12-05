@@ -34,6 +34,9 @@
   .seg .slot{ font-size:12px; color:var(--accent); font-weight:600; }
   .seg .ttl{ font-weight:600; margin:2px 0; }
   .seg .meta{ font-size:13px; color:var(--muted); }
+  .seg .ttlja{ font-size:13.5px; color:var(--text); opacity:.85; margin:1px 0; }
+  .seg .topic{ font-size:13px; color:var(--text); margin-top:4px; }
+  .seg .about{ font-size:12.5px; color:var(--muted); margin-top:2px; }
   .badge{ display:inline-block; font-size:11px; padding:1px 7px; border-radius:99px; background:var(--surface2); color:var(--muted); margin-left:6px; vertical-align:1px; }
   .badge.done{ color:var(--good); } .badge.review{ color:var(--mid); }
   button.btn{ appearance:none; border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:10px; padding:11px 14px; font-size:15px; cursor:pointer; }
@@ -128,7 +131,7 @@
 /*APP-SCRIPT-START*/
 'use strict';
 /* アプリの版スタンプ。version.json と必ず一致させる（コミット時に両方を同じ新しい値へ更新する。AGENTS.md §5）。 */
-const APP_VERSION = '20261206-0848';
+const APP_VERSION = '20261206-0854';
 /* ============================================================
    英語リスニング学習（静的版）
    - 学習コンテンツ: data.json（tools/build-data.mjs で生成）
@@ -456,6 +459,9 @@ function segRow(s, kind) {
   return `<button class="seg" data-action="open-seg" data-id="${esc(s.id)}">
     <div class="slot">${esc(s.slotLabel)}${s.channel ? ' — ' + esc(s.channel) : ''}${badge}</div>
     <div class="ttl">${esc(s.title)}</div>
+    ${s.titleJa ? `<div class="ttlja">${esc(s.titleJa)}</div>` : ''}
+    ${s.topic ? `<div class="topic">この区間: ${esc(s.topic)}</div>` : ''}
+    ${s.about ? `<div class="about">${esc(s.about)}</div>` : ''}
     <div class="meta">${esc(s.date)} ／ ${fmtRange(s)}${s.chapter ? ' ／ ' + esc(s.chapter) : ''}</div>
   </button>`;
 }

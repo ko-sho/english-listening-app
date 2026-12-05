@@ -109,6 +109,8 @@ tools/          build-data.mjs / check-data.mjs / smoke-test.mjs
 
 注意: build-data.mjs は対訳mdのある日を正とし、配信履歴側の同日分は使わない。対訳mdのない古い日（〜2026-11-18）は配信履歴から文なし区間として補完される（字幕が取れれば文は付く）。
 
+メタ情報（タイトル日本語訳・動画の一言解説・区間の話題）: `tools/meta-extra.json`（{videos: {videoId: {titleJa, about}}, segments: {segmentId: {topic}}}）があれば build-data が data.json にマージし、アプリのリストに表示される（メタのない区間は表示を省略）。内容はタイトルと字幕に基づいて書くこと（創作禁止）。日次取り込みでの自動生成は、配信cron本文への手順追記が別途必要（2026-12-06 時点で未実施・本人承認待ち）。
+
 ## 6. 同期プロトコル（progress.json）
 
 - ローカルの正は IndexedDB。同期はそのスナップショットの push/pull であり、リアルタイム同期ではない。
@@ -209,6 +211,7 @@ node tools/smoke-test.mjs   # ローカルサーブ確認 + VM上でアプリを
 - smoke-test.mjs: python3 の http.server でサブパス配信を再現し、index.html のインラインスクリプトを Node VM（偽DOM・偽IndexedDB・偽YouTube API）で実行して、
   起動→キュー描画→学習フロー（ステップ1で訳が出ないこと、タップ開示、思い出し、評価、再会と訂正カウント）→ドリル1問→ラダー計算サンプル→同期マージ/base64 を検証する。
 - **検証できないもの**: YouTube の実際の再生（この環境からは確認不能）。デプロイ後に実機（iPhone Safari）で1区間再生して初めて確認できる。MANIFEST.md の未検証事項を参照。
+- **TZ注意（2026-12-05確認）**: このVMはUTCのため、朝7:30 JSTの実行時はUTCで前日になる。smoke-testの「キューに最新配信分が出る」は todayStr()（ローカル日付）で判定するため、`TZ=Asia/Tokyo node tools/smoke-test.mjs` で実行すること（付けないと前日扱いになり失敗する）。check-data / build-data は日付に依存しない。対訳mdの文ブロックは build-data の字幕文区切り（16秒／200文字／句読点）に合わせて分割すること。区切りと合わないと訳なし文が出て check-data が FAIL する（2026-12-05に2文で発生し、md側を分割して解消）。
 
 ## 10. STATUS（2026-12-02 時点）
 

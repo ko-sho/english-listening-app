@@ -17,6 +17,7 @@
 | `tools/smoke-test.mjs` | ローカルサーブ＋スモークチェック |
 | `tools/fetch-subtitles.py` | YouTube 英語字幕の取得（フル字幕化用）。キャッシュは `.cache/subtitles/`（**ローカルのみ・リポジトリ対象外**） |
 | `tools/ja-extra.json` | 配信履歴のみ由来の区間などの追加訳（{segmentId: [{tSec, en, ja}]}）。`build-data.mjs` が字幕マージ後に適用する。対訳md由来の区間の訳は対訳md側に持つ |
+| `tools/meta-extra.json` | 動画・区間のメタ情報（タイトル日本語訳・動画の一言解説・区間の話題）。`build-data.mjs` が最終区間に適用し、アプリのリスト表示に出る |
 
 ## UI変更（2026-12-01 追加作業）
 
