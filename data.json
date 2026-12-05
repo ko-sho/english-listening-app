@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T22:46:23.157Z",
+ "generatedAt": "2026-12-05T22:37:05.247Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -18057,6 +18057,269 @@
    "source": "bilingual",
    "captionTrack": "asr",
    "fullSubtitles": true
+  },
+  {
+   "id": "2026-12-06--G96w7SjmRM-0",
+   "date": "2026-12-06",
+   "slot": "main",
+   "slotLabel": "メイン",
+   "channel": "Sajam",
+   "title": "Guilty Gear Strive is Still Rad Almost 6 Years Later",
+   "videoId": "-G96w7SjmRM",
+   "startSec": 0,
+   "endSec": 120,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 0,
+     "en": "So we're running Guilty Gear Strive.",
+     "ja": "ギルティギア ストライヴの大会（Sajam Slam）をやってるんだ。",
+     "notes": [
+      {
+       "text": "run 〜",
+       "meaning": "〜を開催する・運営する",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2,
+     "en": "It's a game that's consistently been popular for five years. June of 2021, coming up on six years, which is pretty astounding. Street Fighter 6 and Tekken 8 and Mortal Kombat are all much newer.",
+     "ja": "5年間ずっと人気が続いているゲームだよ。2021年6月発売で、もうすぐ6年になる。かなり驚くべきことだよね。ストリートファイター6も鉄拳8もモータルコンバットも、みんなずっと新しいんだ。",
+     "notes": [
+      {
+       "text": "astounding",
+       "meaning": "驚くべき",
+       "dailyVocab": true
+      },
+      {
+       "text": "consistently",
+       "meaning": "ずっと・一貫して",
+       "dailyVocab": false
+      },
+      {
+       "text": "coming up on 〜",
+       "meaning": "もうすぐ〜になる",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 15,
+     "en": "And a lot of people asked me they're like, oh, you're running a slam for Guilty Gear? Did it just come out? They were like, hey, is this Guilty Gear game new? And I was like, no, it's the same Guilty Gear game that's been out for",
+     "ja": "で、たくさんの人に聞かれたんだ。「え、ギルティギアの大会をやるの？ 新作が出たの？」って。「ねえ、このギルティギアって新作？」って。で、僕は「いや、同じギルティギアで、発売されてからずっとあるやつだよ」って答えたんだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      },
+      {
+       "text": "they're like / I was like",
+       "meaning": "〜って言うんだ／〜って答える（セリフの引用）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 25,
+     "en": "five and a half years. The reasons to me why I think this game is eternal so far and why it was so popular when it came out and why I think it will remain popular is a number of really amazing things about the games and some like",
+     "ja": "5年半もね。僕がこのゲームは今のところ不滅だと思う理由、そして発売当時にすごく人気だった理由、そしてこれからも人気が続くと思う理由は、このゲームの本当にすごいところがたくさんあることと、あと状況的にちょっと驚くようなことがあるからなんだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。文が途中で切れている",
+       "dailyVocab": false
+      },
+      {
+       "text": "eternal",
+       "meaning": "不滅の・永遠の",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 38,
+     "en": "situationally just surprising stuff. For starters, when this game came out, this was still when a lot of people didn't really have easy access to playing fighting games online. It's crazy to say, but at this time in 2021, which is",
+     "ja": "状況的にちょっと驚くようなこと。まず、このゲームが出た当時は、まだたくさんの人が格ゲーをオンラインで気軽に遊べる環境じゃなかったんだ。信じられない話だけど、2021年のこの時点ではね、つまり",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。文が途中で切れている",
+       "dailyVocab": false
+      },
+      {
+       "text": "For starters",
+       "meaning": "まず第一に",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 51,
+     "en": "the modern era of video games, you could like boot up a fighting game and play people in the same region as you and not have a good connection. And you're like, how is that possible, right? Like this is just astoundingly inept. Fighting",
+     "ja": "ビデオゲームの現代なのに、格ゲーを起動して同じ地域の人と対戦しても、まともな接続が得られなかったんだよ。「どうしてそんなことが可能なの？」って思うよね。もう、信じられないくらいひどい話だよ。格ゲーは",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。文が途中で切れている",
+       "dailyVocab": false
+      },
+      {
+       "text": "boot up",
+       "meaning": "起動する",
+       "dailyVocab": false
+      },
+      {
+       "text": "astoundingly inept",
+       "meaning": "信じられないくらいひどい（inept＝下手な・無能な）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 62,
+     "en": "games had a lot of problems with that kind of stuff. So when Guilty Gear came out, yeah, it took 10 minutes to load into the goddamn game back then. You boot up and it had a really good online play. It had rollback. It really set a",
+     "ja": "そういう問題をたくさん抱えてたんだ。だからギルティギアが出た時、そう、当時はゲームを起動するのに10分もかかったんだよ。でも起動すれば、オンライン対戦がすごく良かった。ロールバックがあった。本当にすぐに",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。文が途中で切れている",
+       "dailyVocab": false
+      },
+      {
+       "text": "rollback",
+       "meaning": "ロールバック（オンライン対戦の遅延対策技術）",
+       "dailyVocab": true
+      },
+      {
+       "text": "set a standard",
+       "meaning": "基準を作った（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 72,
+     "en": "standard I think very quickly. And the popularity it had lingered because there wasn't a lot of other options like this.",
+     "ja": "基準を打ち立てたと思うんだ、すごく早くね。で、その人気は長く続いたよ。こういう選択肢が他にあまりなかったからね。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      },
+      {
+       "text": "linger",
+       "meaning": "長く続く・残る",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 78,
+     "en": "At the time, Street Fighter 5 was still like the big blunder where a lot of people were interested in trying other games. And so for I think many years it was just this beautiful, amazing fighting game that was fast and flashy",
+     "ja": "当時、ストリートファイター5はまだ大きな失敗作みたいな感じで、たくさんの人が他のゲームを試してみたいと思ってたんだ。だから何年もの間、これはただただ美しくて素晴らしい格ゲーだったんだ。速くて派手で",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている",
+       "dailyVocab": false
+      },
+      {
+       "text": "blunder",
+       "meaning": "大失敗・失態",
+       "dailyVocab": true
+      },
+      {
+       "text": "flashy",
+       "meaning": "派手な",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 90,
+     "en": "and has good online play, which is really important to remember because I think a lot of people maybe you didn't play fighting games back then don't know that in 2021 fighting games like still didn't have great online play. And it",
+     "ja": "オンライン対戦も良くて、それを覚えておくのは本当に大事だと思うんだ。だって、当時格ゲーをやってなかった人は、2021年になっても格ゲーのオンライン対戦がまだ全然良くなかったって知らないかもしれないからね。で、このゲームは",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 100,
+     "en": "was an IP that like a lot of people always wanted to give a chance, but they sort of opened the door to people who had not played it before by like unifying things like weights or wake up timings, things that were very obtuse",
+     "ja": "たくさんの人がずっとチャンスを与えたいと思ってたIPだったんだよ。でもこのゲームは、やったことない人にも門戸を開いたんだ。体重とか起き上がりのタイミングみたいなものを統一することでね。昔はそれがすごく分かりにくいものだったんだけど",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている",
+       "dailyVocab": false
+      },
+      {
+       "text": "IP",
+       "meaning": "知的財産・作品シリーズ（ここではギルティギアという作品）",
+       "dailyVocab": false
+      },
+      {
+       "text": "obtuse",
+       "meaning": "分かりにくい・取っつきにくい",
+       "dailyVocab": false
+      },
+      {
+       "text": "wake up timings",
+       "meaning": "起き上がりのタイミング",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 110,
+     "en": "about trying to learn this game before or less obtuse and just more thoughtfully designed than like your character gets up, the reframe is slower than this character and this character is light, but they're really really",
+     "ja": "このゲームを学ぼうとする時に分かりにくかったことを、もっと分かりやすく、もっと丁寧に設計したんだ。たとえば、君のキャラが起き上がると、リフレームがこのキャラより遅いとか、このキャラは軽いけど、本当はすごく",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。文が途中で切れている",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 119,
+     "en": "light and this character is like heavy, they're not as heavy as this other",
+     "ja": "軽いとか、このキャラは重い感じだけど、他のキャラほど重くないとかね。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。（2:00で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "astounding",
+     "meaning": "驚くべき"
+    },
+    {
+     "text": "rollback",
+     "meaning": "ロールバック（オンライン対戦の遅延対策技術）"
+    },
+    {
+     "text": "blunder",
+     "meaning": "大失敗・失態"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true
   }
  ],
  "bonuses": [
@@ -18112,6 +18375,12 @@
    "date": "2026-11-28",
    "videoId": "FMrc7EmhD3o",
    "title": "How Daigo Became the Final Boss of Fighting Games",
+   "label": "おまけ・長尺枠"
+  },
+  {
+   "date": "2026-12-06",
+   "videoId": "MZriPX_4NNQ",
+   "title": "DF Retro Super Show #028: The Technology Of GTA 3, Vice City, San Andreas, GTA 4 Ft. Obbe Vermeij",
    "label": "おまけ・長尺枠"
   }
  ],
@@ -20298,6 +20567,42 @@
    "sourceVideoId": "TP6fq3Qa4i0",
    "sourceSec": 1349,
    "sourceLabel": "TP6fq3Qa4i0（Trash Talk w/ Brian_F、22:29〜「to secure the bag」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v183",
+   "date": "2026-12-06",
+   "text": "rollback",
+   "meaning": "ロールバック（オンライン対戦の遅延対策技術）（再会2回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "-G96w7SjmRM",
+   "sourceSec": 71,
+   "sourceLabel": "-G96w7SjmRM（Sajam、1:11〜「It had rollback」）",
+   "encounterCount": 2
+  },
+  {
+   "id": "v184",
+   "date": "2026-12-06",
+   "text": "astounding",
+   "meaning": "驚くべき",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "-G96w7SjmRM",
+   "sourceSec": 11,
+   "sourceLabel": "-G96w7SjmRM（Sajam、0:11〜「which is pretty astounding」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v185",
+   "date": "2026-12-06",
+   "text": "blunder",
+   "meaning": "大失敗・失態",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "-G96w7SjmRM",
+   "sourceSec": 80,
+   "sourceLabel": "-G96w7SjmRM（Sajam、1:20〜「the big blunder」）",
    "encounterCount": 1
   }
  ]
