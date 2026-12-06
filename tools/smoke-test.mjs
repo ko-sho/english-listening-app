@@ -128,7 +128,7 @@ async function vmChecks() {
   ok(html.includes('rel="preconnect"') && html.includes('playerStarted'), 'プレイヤー待ち対策: YouTube系ホストへの preconnect と再生開始検出（読み込み中表示の消去）がある');
   ok(html.includes("host: 'https://www.youtube-nocookie.com'"), 'プレイヤーは youtube-nocookie ホストで作る（standalone 文脈での Cookie 絡みのストール回避を試す試験設定）');
   ok(html.includes('id="study-layer"') && html.includes('function closeStudy'), '学習画面は常設レイヤーにあり、閉じるときはプレイヤーを破棄せず一時停止する');
-  ok(html.includes('id="yt-remain"') && html.includes("'あと ' + fmtT"), '区間の残り時間表示（あと m:ss）がプレイヤー直下に出る');
+  ok(html.includes('id="yt-remain"') && html.includes('remainbadge') && html.includes("'あと ' + fmtT"), '区間の残り時間表示（あと m:ss）が動画右下にオーバーレイ表示される');
   ok(html.includes('s.titleJa') && html.includes('この区間:') && html.includes('s.about'), 'リストにタイトル訳・区間の話題・動画の一言解説が出る（メタがある区間のみ）');
   const data = JSON.parse(dataJsonText);
   const { sandbox, listeners, els, playerCount } = buildSandbox(dataJsonText);
