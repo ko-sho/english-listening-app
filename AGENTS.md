@@ -109,7 +109,7 @@ tools/          build-data.mjs / check-data.mjs / smoke-test.mjs
 
 注意: build-data.mjs は対訳mdのある日を正とし、配信履歴側の同日分は使わない。対訳mdのない古い日（〜2026-11-18）は配信履歴から文なし区間として補完される（字幕が取れれば文は付く）。
 
-メタ情報（タイトル日本語訳・動画の一言解説・区間の話題）: `tools/meta-extra.json`（{videos: {videoId: {titleJa, about}}, segments: {segmentId: {topic}}}）があれば build-data が data.json にマージし、アプリのリストに表示される（メタのない区間は表示を省略）。内容はタイトルと字幕に基づいて書くこと（創作禁止）。日次取り込みでの自動生成は、配信cron本文への手順追記が別途必要（2026-12-06 時点で未実施・本人承認待ち）。
+メタ情報（タイトル日本語訳・動画の一言解説・区間の話題）: `tools/meta-extra.json`（{videos: {videoId: {titleJa, about}}, segments: {segmentId: {topic}}}）があれば build-data が data.json にマージし、アプリのリストに表示される（メタのない区間は表示を省略）。内容はタイトルと字幕に基づいて書くこと（創作禁止）。日次取り込みでの自動生成は配信cron（`english-listening-daily-video`）の取り込み手順に組み込み済み（2026-12-06）。過去分の一括バックフィルはしない（2026-12-06 本人決定）ため、メタの収録範囲は 2026-12-01 以降が基本（同じ動画の再配信区間には動画メタが効く）。
 
 ## 6. 同期プロトコル（progress.json）
 
