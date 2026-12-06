@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T23:54:23.892Z",
+ "generatedAt": "2026-12-06T22:37:58.241Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -18392,6 +18392,1181 @@
    "titleJa": "ギルティギア ストライヴは、もうすぐ6年経ってもやっぱり最高だ",
    "about": "Sajamの雑談・解説配信。発売から約6年経ってもギルティギア ストライヴが人気を保つ理由を語る。",
    "topic": "導入。SF6や鉄拳8より古いタイトルがなぜ根強く人気なのか、発売当時のオンライン事情から理由を挙げていく。"
+  },
+  {
+   "id": "2026-12-07-BfZUA_y4ais-0",
+   "date": "2026-12-07",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": "Broski",
+   "title": "To A.K.I or to Arjun? - An In-depth Review",
+   "videoId": "BfZUA_y4ais",
+   "startSec": 0,
+   "endSec": 120,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 0,
+     "en": "Aki or Arjunkie or whatever you want to call it, it is no secret that the combination of playing both Aki and Arjun has been my focus lately. As it turns out, I'm not the only person who had this idea because Hikaru, one of the",
+     "ja": "A.K.IでもArjunkieでも、なんて呼んでもいいけど、A.K.IとArjunの両方を使う組み合わせが最近の僕の中心テーマなのは秘密じゃないんだ。実はこのアイデアを持っていたのは僕だけじゃなかった。なぜなら今一番強い日本人選手の一人、Hikaruも、",
+     "notes": [
+      {
+       "text": "Arjunkie",
+       "meaning": "A.K.IとArjunの両方を使うことの俗称（ここでの呼び方）",
+       "dailyVocab": false
+      },
+      {
+       "text": "focus",
+       "meaning": "ここでは中心テーマ・注力していること",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 13,
+     "en": "strongest Japanese players right now, is also using both Aki and Arjun together.",
+     "ja": "今一番強い日本人選手の一人であるHikaruも、A.K.IとArjunの両方を一緒に使っているんだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 18,
+     "en": "He actually brought out both characters during his recent run in the Final Japan World Warrior, and today I'm going to be studying the tapes, seeing if I can steal anything from Hikaru, and generally talking about different",
+     "ja": "彼は最近のFinal Japan World Warriorの勝ち上がりで、実際に両キャラを出してきたんだ。今日はその試合映像を研究して、Hikaruから何か盗めるものがないか見てみて、この2キャラを一緒に使ういろんなアプローチについて、ざっくり話していくよ。",
+     "notes": [
+      {
+       "text": "studying the tapes",
+       "meaning": "試合映像を研究する",
+       "dailyVocab": false
+      },
+      {
+       "text": "steal anything from 〜",
+       "meaning": "〜から（技や考えを）盗む・学び取る",
+       "dailyVocab": false
+      },
+      {
+       "text": "bring out",
+       "meaning": "（キャラを）出す・起用する",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 29,
+     "en": "approaches to using these two characters together. Uh if you enjoy this stuff, please consider subscribing, and let's get into it.",
+     "ja": "この2キャラを一緒に使うアプローチについてね。こういう内容が好きなら、チャンネル登録も検討してみて。さっそく見ていこう。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 37,
+     "en": "And his first match in top eight winners was against Momochi's Jami. He brought out the Arjun. I need more time with this matchup. I don't know which matchup I prefer for Jami between Aki and Arjun. It's also",
+     "ja": "トップ8のウィナーズ側での彼の初戦は、MomochiのJamieが相手だった。彼はArjunを出したんだ。このマッチアップはもっと時間が必要だね。Jamie相手にA.K.IとArjunのどっちがいいのか、まだ分からない。あと、",
+     "notes": [
+      {
+       "text": "top eight winners",
+       "meaning": "トーナメントのトップ8・ウィナーズ側",
+       "dailyVocab": false
+      },
+      {
+       "text": "matchup",
+       "meaning": "（キャラ同士の）相性・マッチアップ",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 50,
+     "en": "possible that like Hikaru is just picking Arjun because he suspects that like Momochi hasn't labbed the matchup that much. I don't know if this is like a character counter pick or like an unfamiliarity counter pick, you know?",
+     "ja": "HikaruがArjunを選んだのは、Momochiがこのマッチアップをあまり練習していないと踏んでいるから、という可能性もあるよね。これがキャラ相性のカウンターピックなのか、それとも相手の不慣れを突くカウンターピックなのかは、分からないけどさ。",
+     "notes": [
+      {
+       "text": "counter pick",
+       "meaning": "カウンターピック（相手や相性を突いてキャラを選ぶこと）",
+       "dailyVocab": true
+      },
+      {
+       "text": "lab the matchup",
+       "meaning": "そのマッチアップを練習・検証する（格ゲー用語の lab＝検証する）",
+       "dailyVocab": false
+      },
+      {
+       "text": "you know?",
+       "meaning": "〜だよね、わかる？（相づちを求める言い方）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 63,
+     "en": "I don't think Aki does too badly against Jami.",
+     "ja": "A.K.IはJamie相手に、そこまで悪くないと思うんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 72,
+     "en": "Yeah, nice.",
+     "ja": "うん、いいね。",
+     "notes": []
+    },
+    {
+     "tSec": 74,
+     "en": "This is, this is like a thing about light Arm of Justice, which is kind of interesting, which is that like, if you space the light palm like roughly here, it's kind of a mind game. Because if you want to stop your opponent doing the",
+     "ja": "これはね、弱版のArm of Justice（アーム・オブ・ジャスティス）についての話で、ちょっと面白いんだけど、弱パームをだいたいこの辺りの間合いで出すと、ちょっとした読み合いになるんだ。相手がArm of Justiceの後半を出すのを止めたいなら、",
+     "notes": [
+      {
+       "text": "Arm of Justice",
+       "meaning": "Arjunの技名",
+       "dailyVocab": false
+      },
+      {
+       "text": "space 〜",
+       "meaning": "〜を間合いを取って出す",
+       "dailyVocab": false
+      },
+      {
+       "text": "mind game",
+       "meaning": "読み合い・心理戦",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 88,
+     "en": "second half of the Arm of Justice, you have to press a four-frame light. But at this distance, I think a lot of four-frame lights will actually whiff.",
+     "ja": "Arm of Justiceの後半を止めるには、4フレームの弱攻撃を押さなきゃいけない。でもこの距離だと、4フレームの弱攻撃はけっこう空振りすると思うんだ。",
+     "notes": [
+      {
+       "text": "four-frame light",
+       "meaning": "4フレームで出る弱攻撃",
+       "dailyVocab": false
+      },
+      {
+       "text": "whiff",
+       "meaning": "空振りする",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 97,
+     "en": "Because the jab would have whiffed, Momochi felt like he had to press a medium instead. Because he pressed crouch medium kick, you become vulnerable to the down-down heavy kick the counter.",
+     "ja": "ジャブが空振りしそうだったから、Momochiは代わりに中攻撃を押さなきゃと感じたんだ。しゃがみ中キックを押したせいで、下下強キックのカウンターに当たってしまう状態になったんだ。",
+     "notes": [
+      {
+       "text": "jab",
+       "meaning": "ジャブ（弱パンチ）",
+       "dailyVocab": false
+      },
+      {
+       "text": "crouch medium kick",
+       "meaning": "しゃがみ中キック",
+       "dailyVocab": false
+      },
+      {
+       "text": "vulnerable",
+       "meaning": "無防備な・隙のある",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "ASRの聞き取りのまま",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 116,
+     "en": "Feeling up that gray life? Yeah.",
+     "ja": "グレイライフを削りにいってる？ うん。",
+     "notes": [
+      {
+       "text": "grey life",
+       "meaning": "グレイライフ（削られた体力のうち回復可能な部分）",
+       "dailyVocab": true
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "（2:00で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "counter pick",
+     "meaning": "カウンターピック（相手や相性を突いてキャラを選ぶこと）"
+    },
+    {
+     "text": "grey life",
+     "meaning": "グレイライフ（削られた体力のうち回復可能な部分）"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "A.K.IとArjun、どっちを選ぶ？——2キャラ使いの徹底レビュー",
+   "about": "BroskiのSF6解説動画。A.K.IとArjunの2キャラ使いについて、日本のトップ選手HikaruのFinal Japan World Warriorでの起用を分析する。",
+   "topic": "A.K.IとArjunの2キャラ使い——HikaruのFinal Japan World Warriorでの起用を分析する導入"
+  },
+  {
+   "id": "2026-12-07-IgZASa6c1Bg-26",
+   "date": "2026-12-07",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": "Sydney Serena",
+   "title": "welcoming december: my last month before motherhood, vulnerable chats, cozy holiday decorating",
+   "videoId": "IgZASa6c1Bg",
+   "startSec": 26,
+   "endSec": 146,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 26,
+     "en": "Hi guys, welcome back to another video for Small Commute Knowledge. The bowling ball elephant that is in the room with us right now. This girl is giving me a run for my money as of lately. Like the movements she does inside of me",
+     "ja": "みんな、こんにちは。また動画に戻ってきてくれてありがとう。「Small Commute Knowledge」の新しい動画だよ。今ここにいる、ボウリングのボールみたいな大きな存在の子。この子は最近、私にすごく手こずらせてるの。私の中でする動きがね、",
+     "notes": [
+      {
+       "text": "giving me a run for my money",
+       "meaning": "手こずらせる・苦労させる（慣用表現）",
+       "dailyVocab": false
+      },
+      {
+       "text": "the elephant in the room",
+       "meaning": "誰もが気づいているのに話題にしないこと（ここではお腹の大きさを冗談で指す）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "チャンネル名の聞き取り。文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 40,
+     "en": "are crazy. I joked to Ped the other day.",
+     "ja": "すごいの。先日、Pedに冗談で言ったの。",
+     "notes": [
+      {
+       "text": "Ped",
+       "meaning": "パートナーの愛称（字幕のまま）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 41,
+     "en": "I was like, I think they got my due date wrong. Like I think she wants a December birthday real bad. [sighs and gasps] But anyways, I just wanted to say thank you for tuning in to another video. You guys",
+     "ja": "私、「出産予定日を間違えたんじゃない？」って言ったの。「この子、12月生まれになりたがってるよ」ってね。（ため息と息をのむ音）でもとにかく、また動画を見てくれてありがとうって言いたかったの。みんな、",
+     "notes": [
+      {
+       "text": "due date",
+       "meaning": "出産予定日",
+       "dailyVocab": false
+      },
+      {
+       "text": "I was like",
+       "meaning": "〜って言った（セリフの引用）",
+       "dailyVocab": false
+      },
+      {
+       "text": "tuning in",
+       "meaning": "（動画・番組を）見る・視聴する",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 49,
+     "en": "are going to love this one. It's a very cozy kind of holiday centered video. We spend the couple of days after Thanksgiving leading into December together. We pick out a Christmas tree.",
+     "ja": "この動画はきっと気に入ってもらえると思う。すごく居心地のいい、ホリデー中心の動画だよ。感謝祭の後の数日から12月にかけての数日を一緒に過ごすの。クリスマスツリーを選びに行くよ。",
+     "notes": [
+      {
+       "text": "cozy",
+       "meaning": "居心地のいい・ほっとする",
+       "dailyVocab": false
+      },
+      {
+       "text": "Thanksgiving",
+       "meaning": "感謝祭（米国の祝日）",
+       "dailyVocab": false
+      },
+      {
+       "text": "pick out",
+       "meaning": "選ぶ",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 59,
+     "en": "We decorate the house for Christmas.",
+     "ja": "家をクリスマス用に飾り付けるよ。",
+     "notes": []
+    },
+    {
+     "tSec": 61,
+     "en": "There's an OBGYN appointment in there. I have an open and honest chat with Ped about becoming parents and some of the things that I'm nervous about. And then a little sentimental chat towards the end about how the holidays were once a",
+     "ja": "産婦人科の予約も入ってるの。Pedと、親になることや、私が不安に思ってることについて、率直に話すよ。で、終わりの方では、ホリデーが昔は",
+     "notes": [
+      {
+       "text": "OBGYN",
+       "meaning": "産婦人科（obstetrician-gynecologist の略）",
+       "dailyVocab": false
+      },
+      {
+       "text": "open and honest chat",
+       "meaning": "率直で正直な話し合い",
+       "dailyVocab": false
+      },
+      {
+       "text": "nervous about 〜",
+       "meaning": "〜に不安を感じる",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 71,
+     "en": "very tough and bittersweet time for me and how it's taken me some time to come back around to them. But anyways, I hope you guys enjoy this video and as always, let me know what you want to see in upcoming vlogs.",
+     "ja": "すごく辛くて、ほろ苦い時期だったことや、そこから立ち直るのに時間がかかったことについて、ちょっと感傷的に話すよ。でもとにかく、この動画を楽しんでもらえたら嬉しいな。いつも通り、今後のVlogで見たいものがあったら教えてね。",
+     "notes": [
+      {
+       "text": "bittersweet",
+       "meaning": "ほろ苦い・嬉しさと切なさが混ざった",
+       "dailyVocab": false
+      },
+      {
+       "text": "come back around to 〜",
+       "meaning": "〜に立ち直る・〜を好きになり直す",
+       "dailyVocab": false
+      },
+      {
+       "text": "sentimental",
+       "meaning": "感傷的な",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 81,
+     "en": "It's the Friday after Thanksgiving and we've done absolutely nothing today.",
+     "ja": "感謝祭の次の金曜日で、今日は本当に何もしてないの。",
+     "notes": []
+    },
+    {
+     "tSec": 86,
+     "en": "Like literally nothing except eat Thanksgiving leftovers at 11:30 a.m. and sit on the couch and watch football. But we're going to turn that day around right now by going to get a Christmas tree. A real",
+     "ja": "文字通り何もしてない。午前11時半に感謝祭の残り物を食べて、ソファに座ってフットボールを見ただけ。でも今からその日を立て直すよ。クリスマスツリーを買いに行くの。本物の",
+     "notes": [
+      {
+       "text": "leftovers",
+       "meaning": "残り物",
+       "dailyVocab": false
+      },
+      {
+       "text": "turn that day around",
+       "meaning": "その日を立て直す・いい方向に変える",
+       "dailyVocab": false
+      },
+      {
+       "text": "literally",
+       "meaning": "文字通り・本当に",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 97,
+     "en": "Christmas tree.",
+     "ja": "クリスマスツリー。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 98,
+     "en": ">> I'm excited.",
+     "ja": "わくわくする。",
+     "notes": []
+    },
+    {
+     "tSec": 99,
+     "en": ">> Roo.",
+     "ja": "ルー。",
+     "notes": []
+    },
+    {
+     "tSec": 100,
+     "en": "What the heck, girl?",
+     "ja": "何してるの、この子？",
+     "notes": [
+      {
+       "text": "What the heck",
+       "meaning": "なんてこと・何だって（驚きのくだけた言い方）",
+       "dailyVocab": false
+      },
+      {
+       "text": "Roo",
+       "meaning": "犬の名前（字幕のまま）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 103,
+     "en": "You jacked my seat.",
+     "ja": "私の席を取っちゃったね。",
+     "notes": [
+      {
+       "text": "jacked my seat",
+       "meaning": "私の席を奪った（jacked＝盗んだ・奪った、くだけた言い方）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 108,
+     "en": ">> All right.",
+     "ja": "はいはい。",
+     "notes": []
+    },
+    {
+     "tSec": 109,
+     "en": "They're freaking out.",
+     "ja": "みんな興奮してる。",
+     "notes": [
+      {
+       "text": "freaking out",
+       "meaning": "興奮する・はしゃぐ",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 112,
+     "en": ">> We bring them every year.",
+     "ja": "毎年連れてくるのよ。",
+     "notes": []
+    },
+    {
+     "tSec": 114,
+     "en": "Wow.",
+     "ja": "わあ。",
+     "notes": []
+    },
+    {
+     "tSec": 116,
+     "en": "This smells so good. Okay, we found our winner.",
+     "ja": "すごくいい匂い。よし、これに決めた。",
+     "notes": [
+      {
+       "text": "we found our winner",
+       "meaning": "これが当たりだ・これに決めた",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 121,
+     "en": "Head is covered in tree sap.",
+     "ja": "頭が樹液だらけ。",
+     "notes": [
+      {
+       "text": "tree sap",
+       "meaning": "樹液",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 132,
+     "en": "[laughter] >> Merry Christmas, Roo.",
+     "ja": "（笑い）メリークリスマス、ルー。",
+     "notes": []
+    },
+    {
+     "tSec": 134,
+     "en": ">> Merry Christmas, Husky.",
+     "ja": "メリークリスマス、ハスキー。",
+     "notes": []
+    },
+    {
+     "tSec": 136,
+     "en": ">> Listen, is Let me ask you, is Chick-fil-A in all 50 states now?",
+     "ja": "ねえ、聞いて。チックフィレイは今、全50州にあるのかな？",
+     "notes": [
+      {
+       "text": "Chick-fil-A",
+       "meaning": "米国のファストフードチェーン（チキンサンド）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "言い直しのまま",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 139,
+     "en": ">> I don't know.",
+     "ja": "分からない。",
+     "notes": []
+    },
+    {
+     "tSec": 140,
+     "en": ">> There was a time where it wasn't. And if you're out there watching [laughter] this and you don't have Chick-fil-A, >> I'm so sorry.",
+     "ja": "なかった時代もあったのよ。で、もしこれを見てる人で、チックフィレイがない地域の人がいたら、（笑い）本当にごめんなさい。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 145,
+     "en": ">> I'm sorry.",
+     "ja": "ごめんなさい。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き（2:26で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "12月を迎える：母になる前の最後の月、素直な話と心温まるホリデーの飾り付け",
+   "about": "Sydney Serenaの日常Vlog。感謝祭の後の数日から12月にかけて、クリスマスツリー選びや家の飾り付け、親になることへの率直な話を追う。",
+   "topic": "感謝祭の翌金曜日——クリスマスツリーを選びに行く前の動画の導入"
+  },
+  {
+   "id": "2026-12-07-T81loIaNMLQ-580",
+   "date": "2026-12-07",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": "HARDLORE",
+   "title": "DENZEL CURRY & KNOCKED LOOSE: Inside the Hive Mind of Hip-Hop & Hardcore",
+   "videoId": "T81loIaNMLQ",
+   "startSec": 580,
+   "endSec": 700,
+   "chapter": "Denzel Finding Heavy Music & Early Career",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 578,
+     "en": "a [ __ ] MP3.",
+     "ja": "（聞き取れず）MP3の〜。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "[ __ ] は字幕の聞き取り不能箇所。前のチャプターの会話の末尾",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 579,
+     "en": ">> Yeah, it's true.",
+     "ja": "うん、本当だよ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前のチャプターの会話の末尾",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 579,
+     "en": ">> Come on. Ridiculous.",
+     "ja": "ちょっと。ばかげてるよ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前のチャプターの会話の末尾",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 581,
+     "en": ">> Let's go back in time here.",
+     "ja": "ちょっと時間を巻き戻そう。",
+     "notes": []
+    },
+    {
+     "tSec": 582,
+     "en": ">> Okay.",
+     "ja": "オーケー。",
+     "notes": []
+    },
+    {
+     "tSec": 583,
+     "en": ">> Cuz in order for this to happen, many dominoes along the way must fall.",
+     "ja": "だって、こうなるためには、途中でたくさんのドミノが倒れなきゃいけないからね。",
+     "notes": [
+      {
+       "text": "dominoes must fall",
+       "meaning": "ドミノが倒れる＝いろんな出来事が連鎖して起きる（比喩）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 588,
+     "en": ">> So, tell me about growing up in South Florida and your earliest exposure to hardcore punk or metal.",
+     "ja": "それで、南フロリダで育ったことと、ハードコアパンクやメタルとの最初の出会いについて教えてよ。",
+     "notes": [
+      {
+       "text": "earliest exposure to 〜",
+       "meaning": "〜との最初の出会い・触れ合い",
+       "dailyVocab": false
+      },
+      {
+       "text": "growing up",
+       "meaning": "育つ・成長する",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 596,
+     "en": ">> Okay. So, my earliest exposure, like most people, usually it comes from like television and stuff like that. And a lot of my early exposure came from either Dragon Ball Z cuz they would play like a lot of rock stuff or Wow.",
+     "ja": "オーケー。僕の最初の出会いは、ほとんどの人と同じで、だいたいテレビとかそういうものからだったんだ。初期の出会いの多くはドラゴンボールZからだった。ロックっぽい曲をたくさん流してたからね。あと、ワオ。",
+     "notes": [
+      {
+       "text": "Dragon Ball Z",
+       "meaning": "ドラゴンボールZ",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 611,
+     "en": ">> And funny enough, Spongebob, >> the Panta episode.",
+     "ja": "で、面白いことに、スポンジボブの、パンテラのエピソードね。",
+     "notes": [
+      {
+       "text": "Panta",
+       "meaning": "Pantera（バンド名）の字幕表記",
+       "dailyVocab": false
+      },
+      {
+       "text": "Spongebob",
+       "meaning": "スポンジボブ（アニメ）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 615,
+     "en": ">> Yep.",
+     "ja": "そう。",
+     "notes": []
+    },
+    {
+     "tSec": 615,
+     "en": ">> Great episode.",
+     "ja": "最高のエピソードだよね。",
+     "notes": []
+    },
+    {
+     "tSec": 616,
+     "en": ">> Yeah, that's the one prehiberation week.",
+     "ja": "うん、あれはプレ・ハイバネーション・ウィークの回だね。",
+     "notes": [
+      {
+       "text": "Pre-Hibernation Week",
+       "meaning": "スポンジボブのエピソード名（字幕では prehiberation week）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 618,
+     "en": "So, uh that was the that was one of the ones that I was like I just knew the D. So, growing up in South Florida, everybody knows who DJ Khaled is, of course.",
+     "ja": "で、えーと、あれは、僕が「これだ」って思ったものの一つだったんだ。南フロリダで育つと、DJ Khaledが誰かはみんな知ってるよね、もちろん。",
+     "notes": [
+      {
+       "text": "DJ Khaled",
+       "meaning": "DJキャレド（米国のDJ・プロデューサー）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "聞き取りのまま",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 630,
+     "en": ">> So, before DJ Khaled was DJ Khaled.",
+     "ja": "DJ KhaledがDJ Khaledになる前はね。",
+     "notes": []
+    },
+    {
+     "tSec": 634,
+     "en": ">> DJ Khaled.",
+     "ja": "DJキャレド。",
+     "notes": []
+    },
+    {
+     "tSec": 635,
+     "en": ">> Yeah. He was um a DJ for 99 Jams and they would play the same thing every week. So, me and my brother would be on Punishment a lot. So, when we was on Punishment, like we got into rapping, making comic books, like making up our",
+     "ja": "うん。彼は99 Jamsっていうラジオ局のDJで、毎週同じ曲を流してたんだ。だから僕と兄はよく「罰」を受けててね。罰を受けてる間は、ラップしたり、コミックを作ったり、自分たちでゲームを考えたりしてたんだ。",
+     "notes": [
+      {
+       "text": "99 Jams",
+       "meaning": "南フロリダのラジオ局",
+       "dailyVocab": false
+      },
+      {
+       "text": "on Punishment",
+       "meaning": "罰を受けている（外出禁止などのお仕置き）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 650,
+     "en": "own games, figuring that stuff out. And then I just remember my brother, we was got tired of the same rotation that was playing on 99 jams. So we'll switch to Hot 105, but Hot 105, they had a Quiet Storm that's like jazz and stuff that my",
+     "ja": "自分たちのゲームを考えたりしてた。で、兄がね、99 Jamsで流れてる同じローテーションに飽きちゃったのを覚えてるんだ。だからHot 105に変えるんだけど、Hot 105にはQuiet Stormっていうジャズみたいな番組があって、それは父さんが聴くやつで。",
+     "notes": [
+      {
+       "text": "rotation",
+       "meaning": "（ラジオの）曲のローテーション・繰り返し流れる曲順",
+       "dailyVocab": false
+      },
+      {
+       "text": "Quiet Storm",
+       "meaning": "深夜のスローなR&B・ジャズ番組の形式",
+       "dailyVocab": false
+      },
+      {
+       "text": "Hot 105",
+       "meaning": "南フロリダのラジオ局",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 662,
+     "en": "dad would listen to. And then my brother was like, \"Man, we going to go to sleep to this.\" And it was like a rock station. And we was just like, \"Fuck it.\" You know, like that was like one of the earliest things. And I just remember",
+     "ja": "父さんが聴いてるやつね。で、兄が「こんなの聴いてたら寝ちゃうよ」って言って。で、ロックの局があったんだ。で、僕らは「もういいや」って感じでね。あれが一番最初のことの一つだったんだ。で、覚えてるのは",
+     "notes": [
+      {
+       "text": "Fuck it",
+       "meaning": "もういいや・どうでもいい（強い口調のくだけた言い方）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 674,
+     "en": "watching Dragon Ball Z, Broly, the legendary Super Saiyan. when he went Super Saiyan for the first time is the song called Panta's um tins that played and I wanted to know what that song was cuz when I would work out",
+     "ja": "ドラゴンボールZを見てて、ブロリー、伝説のスーパーサイヤ人。彼が初めてスーパーサイヤ人になった時に流れた曲が、パンテラの「10's」っていう曲で、その曲が何なのか知りたかったんだ。僕が筋トレする時に",
+     "notes": [
+      {
+       "text": "work out",
+       "meaning": "筋トレする",
+       "dailyVocab": true
+      },
+      {
+       "text": "Panta's um tins",
+       "meaning": "字幕のまま（Panteraの曲「10's」の聞き取り）",
+       "dailyVocab": false
+      },
+      {
+       "text": "Broly",
+       "meaning": "ブロリー（ドラゴンボールのキャラクター）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 686,
+     "en": ">> weirdest song on the record too and I would run to that song when I got older >> and Tan was my favorite pant terra song and then my favorite Panta record was great southern trinkill that was the record that influenced me to make a lot",
+     "ja": "あと、そのアルバムで一番変な曲でもあって、大きくなってからはその曲を聴きながら走ってたんだ。で、「10's」が僕の一番好きなパンテラの曲で、一番好きなパンテラのアルバムは『グレート・サザン・トレンドキル』で、あれが僕にたくさん作るきっかけをくれたアルバムだったんだ。",
+     "notes": [
+      {
+       "text": "great southern trinkill",
+       "meaning": "字幕のまま（Panteraのアルバム『The Great Southern Trendkill』の聞き取り）",
+       "dailyVocab": false
+      },
+      {
+       "text": "Tan",
+       "meaning": "字幕のまま（Panteraの曲「10's」の聞き取り）",
+       "dailyVocab": false
+      },
+      {
+       "text": "run to that song",
+       "meaning": "その曲を聴きながら走る",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（11:40で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "work out",
+     "meaning": "筋トレする"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "DENZEL CURRY & KNOCKED LOOSE: ヒップホップとハードコアの「ハイブマインド」の内側",
+   "about": "HardLoreの対談回。ラッパー Denzel Curry と Knocked Loose の Bryan Garris を迎え、ジャンルを越えたコラボを語る。",
+   "topic": "Denzel Curryが南フロリダで育ち、テレビやドラゴンボールZ、Panteraからヘヴィな音楽に出会った話"
+  },
+  {
+   "id": "2026-12-07-zNceebht9TM-1200",
+   "date": "2026-12-07",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠B",
+   "channel": "Harmonic Horizons Podcast",
+   "title": "Omri Cohen: Modular Synthesis, VCV Rack and Fungi | Harmonic Horizons 04",
+   "videoId": "zNceebht9TM",
+   "startSec": 1200,
+   "endSec": 1320,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1195,
+     "en": "see and so I always try to have an idea and also a great tip I think for everyone especially someone who is starting out is always um separating the processes or or two processes one process is practicing",
+     "ja": "そうだね、だから僕はいつもアイデアを持つようにしてるし、あと、みんなへの、特に始めたばかりの人へのいいアドバイスは、いつもプロセスを分けることなんだ。2つのプロセスがあって、1つは練習とか",
+     "notes": [
+      {
+       "text": "starting out",
+       "meaning": "始めたばかりの人",
+       "dailyVocab": false
+      },
+      {
+       "text": "separating the processes",
+       "meaning": "プロセス（工程）を分ける",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1209,
+     "en": "or sound design or learning and the other process is composing and making music yeah um so this is also something I always try to do I try to make time for experimenting without the pressure",
+     "ja": "音作りとか学ぶこと。もう1つは作曲して音楽を作ることなんだ。うん、これも僕がいつもやろうとしてることだよ。プレッシャーなしで実験する時間を取るようにしてるんだ。",
+     "notes": [
+      {
+       "text": "sound design",
+       "meaning": "音作り・サウンドデザイン",
+       "dailyVocab": false
+      },
+      {
+       "text": "experimenting",
+       "meaning": "実験する・試してみる",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1222,
+     "en": "of ending with the with music and I give myself time to work on music a composition and then usually I will try also to have an idea sometimes recently in the last year or two years um I come with ideas from the",
+     "ja": "音楽で終わらせなきゃいけない、っていうね。で、音楽、つまり作曲に取り組む時間も自分に与えるんだ。で、だいたいアイデアも持つようにしてる。最近、ここ1〜2年は、ピアノからアイデアを持ってくることが多いかな。",
+     "notes": [
+      {
+       "text": "give myself time to 〜",
+       "meaning": "〜する時間を自分に与える",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1237,
+     "en": "piano I see the piano I have a Melody I try to figure out different voices voicing harmonies and then I go and I translate it to the to the modular basically that's great that's such a wonderful answer cuz I was always",
+     "ja": "ピアノを見て、メロディが浮かんで、いろんな声部やハーモニーの付け方を考えて、それからモジュラーに翻訳していくんだ。基本的にね。「それは素晴らしい答えだね。だって僕はずっと」",
+     "notes": [
+      {
+       "text": "translate it to the modular",
+       "meaning": "（アイデアを）モジュラーに置き換える・翻訳する",
+       "dailyVocab": false
+      },
+      {
+       "text": "figure out",
+       "meaning": "考えて分かる・見つけ出す",
+       "dailyVocab": false
+      },
+      {
+       "text": "voicing",
+       "meaning": "声部の配置・ボイシング",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1250,
+     "en": "wondering where the tutorial uh patches come from they they start with it sounds like they start with a sort of a general concept and you maybe do a dry run through first and then you film it on camera the second time the tutorial is",
+     "ja": "チュートリアルのパッチがどこから来るのか、ずっと不思議だったんだ。だいたいのコンセプトから始まるみたいだね。まず一回、通しで試しにやってみて、それから2回目にカメラで撮影するんだ。チュートリアルは",
+     "notes": [
+      {
+       "text": "dry run",
+       "meaning": "予行演習・試しに通してやってみること",
+       "dailyVocab": false
+      },
+      {
+       "text": "general concept",
+       "meaning": "ざっくりしたコンセプト・大まかな考え",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1263,
+     "en": "is something different yeah something a bit different from music because the tutorial are usually concentrating on something specific if it's a module if it's an idea if it's a sound design idea MH and yes so I just try to explore it",
+     "ja": "音楽とはちょっと違うものなんだよね。音楽とは少し違う。だってチュートリアルはだいたい、何か特定のものに集中してるから。モジュールだったり、アイデアだったり、音作りのアイデアだったりね。うん、そう。だから僕はただ、それをできるだけ探求してみるんだ。",
+     "notes": [
+      {
+       "text": "explore",
+       "meaning": "探求する・試して調べる",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1277,
+     "en": "as much as I can and then I work on patches you know in in software it's so much easier because you can save patches and then come back to them later on in Hardware it's different you cannot save anything which is great I love it",
+     "ja": "できる限りね。それからパッチに取り組むんだ。ソフトウェアだとずっと楽なんだよ。パッチを保存して、後で戻ってくることができるから。ハードウェアは違うんだ。何も保存できない。それが素晴らしいんだ、僕は大好きだよ。",
+     "notes": [
+      {
+       "text": "patch",
+       "meaning": "パッチ（モジュラーシンセの配線・設定）",
+       "dailyVocab": false
+      },
+      {
+       "text": "in software / in Hardware",
+       "meaning": "ソフトウェアでは／ハードウェアでは",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1289,
+     "en": "but if you are doing a video with five different segments then you have to make one segment record it unpatch everything patch everything you know with with VC or with software anyway and it's much easier like this so",
+     "ja": "でも5つの違うセグメントがある動画を作る時は、1つのセグメントを作って、録音して、全部パッチを外して、また全部パッチして、っていうのを繰り返さなきゃいけないんだ。VCVでもソフトウェアでもね。とにかく、こっちの方がずっと楽なんだ。だから",
+     "notes": [
+      {
+       "text": "unpatch",
+       "meaning": "パッチ（配線）を外す",
+       "dailyVocab": false
+      },
+      {
+       "text": "segment",
+       "meaning": "（動画の）パート・区切り",
+       "dailyVocab": false
+      },
+      {
+       "text": "VC",
+       "meaning": "VCV Rack（モジュラーシンセのソフト）の略（字幕のまま）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1302,
+     "en": "I can I can give myself a lot of time to experiment to explore and uh if it's a module if it's an idea patch IDE or something like this um that is so if you're doing hardware and and software sometimes together right there's going",
+     "ja": "僕は実験したり探求したりする時間をたくさん自分に与えられるんだ。モジュールだったり、アイデアのパッチだったり、そういうものならね。で、ハードウェアとソフトウェアを一緒に使うこともあるよね。そうなると",
+     "notes": [
+      {
+       "text": "patch IDE",
+       "meaning": "字幕のまま（patch idea の聞き取りの可能性）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1315,
+     "en": "to be differences of those two and aside from actually patching in the stuff is there a difference in sound do you feel that's in Hardware versus something that",
+     "ja": "その2つの違いが出てくるよね。で、実際にパッチすること以外に、音に違いはあると感じる？ ハードウェアと、そういうものの違いって。",
+     "notes": [
+      {
+       "text": "aside from 〜",
+       "meaning": "〜は別として・〜以外に",
+       "dailyVocab": false
+      },
+      {
+       "text": "versus",
+       "meaning": "対・〜と比べて",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。文が途中で切れている（22:00で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Omri Cohen: モジュラーシンセ、VCV Rack、そして菌類｜Harmonic Horizons 第4回",
+   "about": "モジュラーシンセ奏者 Omri Cohen へのインタビュー。VCV Rackでの制作と学び方について聞くポッドキャスト。",
+   "topic": "モジュラー初心者への助言——練習・音作りと作曲を分ける、プレッシャーなしで実験する"
   }
  ],
  "bonuses": [
@@ -20675,6 +21850,42 @@
    "sourceVideoId": "-G96w7SjmRM",
    "sourceSec": 80,
    "sourceLabel": "-G96w7SjmRM（Sajam、1:20〜「the big blunder」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v186",
+   "date": "2026-12-07",
+   "text": "grey life",
+   "meaning": "グレイライフ（削られた体力のうち回復可能な部分）（再会2回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "BfZUA_y4ais",
+   "sourceSec": 116,
+   "sourceLabel": "BfZUA_y4ais（Broski、1:56〜「Feeling up that gray life?」）",
+   "encounterCount": 2
+  },
+  {
+   "id": "v187",
+   "date": "2026-12-07",
+   "text": "work out",
+   "meaning": "筋トレする（再会2回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "T81loIaNMLQ",
+   "sourceSec": 684,
+   "sourceLabel": "T81loIaNMLQ（HARDLORE、11:24〜「when I would work out」）",
+   "encounterCount": 2
+  },
+  {
+   "id": "v188",
+   "date": "2026-12-07",
+   "text": "counter pick",
+   "meaning": "カウンターピック（相手や相性を突いてキャラを選ぶこと）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "BfZUA_y4ais",
+   "sourceSec": 57,
+   "sourceLabel": "BfZUA_y4ais（Broski、0:57〜「a character counter pick」）",
    "encounterCount": 1
   }
  ]
