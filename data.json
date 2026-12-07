@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T22:37:58.241Z",
+ "generatedAt": "2026-12-07T22:49:12.332Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -19567,6 +19567,1232 @@
    "titleJa": "Omri Cohen: モジュラーシンセ、VCV Rack、そして菌類｜Harmonic Horizons 第4回",
    "about": "モジュラーシンセ奏者 Omri Cohen へのインタビュー。VCV Rackでの制作と学び方について聞くポッドキャスト。",
    "topic": "モジュラー初心者への助言——練習・音作りと作曲を分ける、プレッシャーなしで実験する"
+  },
+  {
+   "id": "2026-12-08-cHzQlQAPycA-94",
+   "date": "2026-12-08",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": "Lavendaire",
+   "title": "2027 Goals: New Year Planning & Goal Setting 🌟",
+   "videoId": "cHzQlQAPycA",
+   "startSec": 94,
+   "endSec": 214,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 89,
+     "en": "shop. If you buy the physical though, you get the digital one for free, so up to you. All right, let's begin with our 2026 reflection. 2026 was the year that I fill in the blank.",
+     "ja": "（ワークブックの）ショップね。紙版を買えば、デジタル版は無料で付いてくるよ。だから君次第だね。さあ、2026年の振り返りを始めよう。2026年は、私にとって（空欄に当てはまる）年だった。",
+     "notes": [
+      {
+       "text": "up to you",
+       "meaning": "君次第だよ",
+       "dailyVocab": false
+      },
+      {
+       "text": "reflection",
+       "meaning": "振り返り",
+       "dailyVocab": false
+      },
+      {
+       "text": "fill in the blank",
+       "meaning": "空欄を埋める",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の話題の末尾",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 100,
+     "en": "So what were the highlights from 2026?",
+     "ja": "2026年のハイライトは何だった？",
+     "notes": [
+      {
+       "text": "highlights",
+       "meaning": "ハイライト・見どころ",
+       "dailyVocab": true
+      }
+     ]
+    },
+    {
+     "tSec": 103,
+     "en": "What are the things that you want to remember? What are the accomplishments that you're proud of? [music] And if you did the prompt, comment down below with what is one thing that you are proud of from 2026? For me, the one thing that",
+     "ja": "覚えておきたいことは何？誇りに思う成果は何？もしこの質問に答えたなら、コメント欄に2026年で誇りに思うことを一つ書いてみて。私にとって、今年一番誇りに思うことは",
+     "notes": [
+      {
+       "text": "accomplishments",
+       "meaning": "成果・達成したこと",
+       "dailyVocab": false
+      },
+      {
+       "text": "comment down below",
+       "meaning": "コメント欄に書く",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 114,
+     "en": "I'm most proud of this year is launching my app Resonance because we worked so hard on it. It was just so to finally see all the hard work come to life and be out there in the real world and have people start using it and talking about",
+     "ja": "アプリのResonanceを立ち上げたことなんだ。すごく一生懸命取り組んだからね。すべての努力が形になって、現実の世界に出て、みんなが使い始めて、話題にしてくれるのをようやく見ることができて、本当に",
+     "notes": [
+      {
+       "text": "come to life",
+       "meaning": "形になる・実現する",
+       "dailyVocab": false
+      },
+      {
+       "text": "launch",
+       "meaning": "立ち上げる・始める",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 128,
+     "en": "it. So that was really fun. Next prompt, what worked in 2026 and what didn't work in 2026? So this is where you can reflect on what's in your life or in your systems has been working and what hasn't been working. What is something",
+     "ja": "すごく楽しかったんだ。次の質問は、2026年でうまくいったことと、うまくいかなかったことは何？ここでは、自分の生活や仕組みの中で、うまくいっていることと、うまくいっていないことを振り返ることができるよ。試してみて、うまくいったことは何？",
+     "notes": [
+      {
+       "text": "prompt",
+       "meaning": "（ここでは）質問・お題",
+       "dailyVocab": false
+      },
+      {
+       "text": "reflect on 〜",
+       "meaning": "〜を振り返る",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 141,
+     "en": "that you tried that succeeded and went well and what is something that you tried where you're like, maybe I would do it differently next time. Next prompt, what did I learn in 2026? So here's your opportunity to gather the",
+     "ja": "試してみて成功して、うまくいったことは何？そして、試してみて「次は違うやり方をするかも」と思ったことは何？次の質問は、2026年で何を学んだ？ここは、今年が教えてくれた一番大きな教訓を集めるチャンスだよ。",
+     "notes": [
+      {
+       "text": "do it differently",
+       "meaning": "違うやり方をする",
+       "dailyVocab": false
+      },
+      {
+       "text": "gather",
+       "meaning": "集める",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 153,
+     "en": "biggest lessons that this year has taught you. Next one, how did my life evolve in 2026? So how did you change and grow and evolve this year? How are you a different version of yourself now than who you were one year ago? And then",
+     "ja": "今年が教えてくれた一番大きな教訓をね。次は、2026年に私の人生はどう変わった？今年、どう変わって、どう成長して、どう進化した？今の自分は、1年前の自分と比べてどう違うバージョンなの？そして",
+     "notes": [
+      {
+       "text": "evolve",
+       "meaning": "進化する・変わっていく",
+       "dailyVocab": false
+      },
+      {
+       "text": "version of yourself",
+       "meaning": "自分のバージョン・あり方",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 167,
+     "en": "final prompt in the reflection, what will I leave in 2026? What will I not take with me to the new year? All right, amazing. Let's move on to 2027 planning.",
+     "ja": "振り返りの最後の質問は、2026年に何を置いていく？新年に何を持っていかない？よし、素晴らしいね。2027年の計画に進もう。",
+     "notes": [
+      {
+       "text": "leave in 2026",
+       "meaning": "2026年に置いていく（手放す）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 179,
+     "en": "First prompt, what is my theme for 2027?",
+     "ja": "最初の質問は、2027年の私のテーマは何？",
+     "notes": [
+      {
+       "text": "theme",
+       "meaning": "テーマ",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 182,
+     "en": "I love beginning the year planning with just like the overarching theme that I want this year to be about. What is something that you want to give yourself? A theme is like your intention for the year. What is the energy that",
+     "ja": "年の計画を始めるときに、今年をどんな年にしたいかという大きなテーマから始めるのが大好きなんだ。自分に何を与えたい？テーマっていうのは、その年の自分の意図みたいなものなんだ。その年をどんなエネルギーで過ごしたい？",
+     "notes": [
+      {
+       "text": "overarching theme",
+       "meaning": "大きなテーマ・全体を貫くテーマ",
+       "dailyVocab": false
+      },
+      {
+       "text": "intention",
+       "meaning": "意図・狙い",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 195,
+     "en": "you want that year to be about? It could be [music] anything. It could be really broad or it could be really specific. It really is up to you. If you've decided, comment down below with your theme for",
+     "ja": "その年をどんなものにしたい？何でもいいんだよ。すごく広くてもいいし、すごく具体的でもいいんだ。本当に君次第だよ。決めたなら、コメント欄に2027年のテーマを書いてみて。",
+     "notes": [
+      {
+       "text": "broad",
+       "meaning": "広い・漠然とした",
+       "dailyVocab": false
+      },
+      {
+       "text": "specific",
+       "meaning": "具体的な",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 205,
+     "en": "2027. [music] I'd love to read it because I haven't yet decided on my theme yet.",
+     "ja": "ぜひ読ませてほしいな。だって私自身、まだテーマを決めてないんだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 210,
+     "en": "I think my [music] theme might be related to creativity but in a disciplined way.",
+     "ja": "私のテーマは、クリエイティビティに関係するものになるかもしれないけど、規律のある形でね。",
+     "notes": [
+      {
+       "text": "in a disciplined way",
+       "meaning": "規律のある形で・自制を伴って",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "（3:34で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "highlights",
+     "meaning": "ハイライト・見どころ"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "2027年の目標：新年の計画と目標設定",
+   "about": "2026年を振り返り、2027年のテーマを選び、目標を月・週・小さな一歩に分解する計画動画。",
+   "topic": "2026年の振り返りと、2027年のテーマ選び"
+  },
+  {
+   "id": "2026-12-08-4YZZD8uNPV4-189",
+   "date": "2026-12-08",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠C",
+   "channel": "Mode Keyboards",
+   "title": "Making of Prologue - Our First 98% Layout Keyboard",
+   "videoId": "4YZZD8uNPV4",
+   "startSec": 189,
+   "endSec": 309,
+   "chapter": "Decision 1: A work-first layout",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 186,
+     "en": "one shot to get this right and we decided that should be a larger keyboard. From there, the layout options narrowed. The numpad and the F-row mattered, but the full nav cluster was less essential. Some layouts preserved",
+     "ja": "これを正しく作るチャンスは一度きりで、僕らはもっと大きなキーボードにすべきだと決めたんだ。そこから、レイアウトの選択肢は絞られていった。テンキーとFキー列は大事だったけど、フルサイズのナビクラスタはそこまで重要じゃなかった。いくつかのレイアウトはすべてを残していたけど",
+     "notes": [
+      {
+       "text": "one shot",
+       "meaning": "一度きりのチャンス",
+       "dailyVocab": false
+      },
+      {
+       "text": "narrowed",
+       "meaning": "（選択肢が）絞られた",
+       "dailyVocab": false
+      },
+      {
+       "text": "nav cluster",
+       "meaning": "ナビゲーションキー群（矢印キーやHome/End等のまとまり）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 197,
+     "en": "everything but felt too large for the kind of object we wanted on a desk.",
+     "ja": "でも、机の上に置きたいようなモノとしては大きすぎる感じがしたんだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 201,
+     "en": "Others saved space but became too compressed and visually clunky.",
+     "ja": "他のレイアウトは省スペースだったけど、詰め込みすぎで見た目もゴツくなってしまったんだ。",
+     "notes": [
+      {
+       "text": "clunky",
+       "meaning": "ゴツい・野暮ったい",
+       "dailyVocab": false
+      },
+      {
+       "text": "compressed",
+       "meaning": "詰め込まれた・圧縮された",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 204,
+     "en": ">> After working through all of those trade-offs, [music] it left us with our version of a 98% layout. It kept the numpad and F-row and reduced the footprint compared to a full-size keyboard. This gave us the shape that",
+     "ja": "そうしたトレードオフをすべて検討した結果、僕らなりの98%レイアウトにたどり着いたんだ。テンキーとFキー列を残しつつ、フルサイズキーボードと比べて占有面積を小さくしたんだ。これで、机の上でも",
+     "notes": [
+      {
+       "text": "trade-offs",
+       "meaning": "トレードオフ（あちらを立てればこちらが立たない関係）",
+       "dailyVocab": true
+      },
+      {
+       "text": "footprint",
+       "meaning": "（ここでは）占有面積・フットプリント",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 218,
+     "en": "still had the potential to look good on a desk.",
+     "ja": "見栄えがよくなる可能性を残した形になったんだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 221,
+     "en": ">> The simple way to say it is you get 98% of the keys and 85% of the standard footprint. That felt like the right balance. The utility people expected without accepting the full-size footprint by default.",
+     "ja": "簡単に言えば、キーの98%があって、標準の占有面積の85%に収まるんだ。それがちょうどいいバランスに感じられたんだ。みんなが期待する実用性を、フルサイズの占有面積をそのまま受け入れることなく得られるんだ。",
+     "notes": [
+      {
+       "text": "the right balance",
+       "meaning": "ちょうどいいバランス",
+       "dailyVocab": false
+      },
+      {
+       "text": "by default",
+       "meaning": "当然のこととして・デフォルトで",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 232,
+     "en": ">> With the layout decided, the next challenge was the visual [music] design of the object itself. Pro Log naturally takes up more space on the desk, so I had to earn it. How do we make something this functional [music] feel well",
+     "ja": "レイアウトが決まって、次なる課題はそのモノ自体の見た目のデザインだった。Prologueは当然、机の上でもっと場所を取るから、その分の価値を見せなきゃいけなかったんだ。こんなに機能的なものを、よく考え抜かれたものだと感じさせるには、どうすればいいんだろう",
+     "notes": [
+      {
+       "text": "earn it",
+       "meaning": "（場所を取る分の）価値を見せる・正当化する",
+       "dailyVocab": false
+      },
+      {
+       "text": "Pro Log",
+       "meaning": "字幕のまま（Prologue の聞き取り）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 245,
+     "en": "considered and at home in your space rather than just another piece [music] of tech?",
+     "ja": "自分の空間に馴染むものとして、ただのテクノロジー製品ではなくてね。",
+     "notes": [
+      {
+       "text": "at home in your space",
+       "meaning": "自分の空間に馴染む",
+       "dailyVocab": false
+      },
+      {
+       "text": "well considered",
+       "meaning": "よく考え抜かれた",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 250,
+     "en": ">> That's where our warm tech design language became important to us. It means designing objects with tactility, personality, and a softer presence.",
+     "ja": "そこで、僕らの warm tech（暖かみのあるテクノロジー）というデザイン言語が大事になってきたんだ。それは、手触りや個性、そして柔らかな存在感を持ったモノをデザインするということなんだ。",
+     "notes": [
+      {
+       "text": "warm tech",
+       "meaning": "暖かみのあるテクノロジー（Modeのデザイン言語）",
+       "dailyVocab": false
+      },
+      {
+       "text": "tactility",
+       "meaning": "手触り・触感",
+       "dailyVocab": false
+      },
+      {
+       "text": "presence",
+       "meaning": "存在感",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 258,
+     "en": "[music] Not something over optimized in every practical dimension, but something that creates joy, character, and connection in the room.",
+     "ja": "あらゆる実用的な面で最適化されすぎたものじゃなくて、部屋に喜びや個性やつながりを生み出すものなんだ。",
+     "notes": [
+      {
+       "text": "over optimized",
+       "meaning": "最適化されすぎた",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 265,
+     "en": ">> From there, we started pulling references from categories that already felt right in this warm [music] tech world. We looked at hi-fi audio, things with interesting materials, material breaks, and that feeling of that analog",
+     "ja": "そこから、僕らはこの warm tech の世界にすでにしっくりくるカテゴリーから参考になるものを集め始めたんだ。ハイファイオーディオを見て、面白い素材や素材の切り替え、そうしたアナログな手触りの",
+     "notes": [
+      {
+       "text": "pulling references",
+       "meaning": "参考になるものを集める",
+       "dailyVocab": false
+      },
+      {
+       "text": "material breaks",
+       "meaning": "素材の切り替え（異なる素材の境目）",
+       "dailyVocab": false
+      },
+      {
+       "text": "hi-fi audio",
+       "meaning": "ハイファイオーディオ（高音質オーディオ機器）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 278,
+     "en": "tactility making technical objects feel a little bit more warm and at home.",
+     "ja": "感覚が、技術的なモノをもう少し暖かく、自分の空間に馴染む感じにしてくれる、というところを見たんだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 284,
+     "en": "[music] We also looked at automotive design which had interesting surfaces, [music] concave and convex surfaces, interesting color ways, and details that feel precise and worth looking at closely. So all of those references",
+     "ja": "自動車のデザインも見たんだ。面白い表面があって、凹面と凸面があって、面白いカラーバリエーションがあって、精密で、じっくり見る価値のあるディテールがあったんだ。そうした参考例はすべて",
+     "notes": [
+      {
+       "text": "concave and convex surfaces",
+       "meaning": "凹面と凸面",
+       "dailyVocab": false
+      },
+      {
+       "text": "color ways",
+       "meaning": "カラーバリエーション・配色",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 298,
+     "en": "ended up showing up here [music] in the prologue. We have a boxy silhouette. We have all of these [music] interesting seams and material breaks, our USB port, and where electronics [music] are. We ended up calling the cassette because it",
+     "ja": "ここ、Prologueに反映されることになったんだ。箱型のシルエットがあって、面白い継ぎ目や素材の切り替えがたくさんあって、USBポートや、電子部品のある場所があるんだ。僕らはそれをカセットと呼ぶことにしたんだ。なぜなら",
+     "notes": [
+      {
+       "text": "boxy silhouette",
+       "meaning": "箱型のシルエット",
+       "dailyVocab": false
+      },
+      {
+       "text": "seams",
+       "meaning": "継ぎ目・つなぎ目",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（5:09で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "trade-offs",
+     "meaning": "トレードオフ（あちらを立てればこちらが立たない関係）"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "プロローグができるまで——初の98%レイアウトキーボード",
+   "about": "Mode Keyboardsの初の98%キーボード「Prologue」のメイキング。60%企画から98%へ至る過程と、設計を決めた3つの判断を語る。",
+   "topic": "98%レイアウトを選んだ設計判断と、warm techなデザイン言語の話"
+  },
+  {
+   "id": "2026-12-08-TP6fq3Qa4i0-328",
+   "date": "2026-12-08",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": "Trash Talk w/ Brian_F",
+   "title": "The Top 25 Richest Fighting Game Players | Extra Trashy",
+   "videoId": "TP6fq3Qa4i0",
+   "startSec": 328,
+   "endSec": 448,
+   "chapter": "SWC Champions",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 324,
+     "en": "of the the podcast today and talk a little bit about the economics of being a pro fighting game player. We'll do a quick shout out though to the winners though. I think that's cool to celebrate the winners of these tournaments. Art of",
+     "ja": "今日のポッドキャストでは、プロ格ゲープレイヤーであることの経済的な話を少ししようと思う。でもまず優勝者へのお祝いから。トーナメントの優勝者を祝うのはいいことだと思うよ。『Art of』の",
+     "notes": [
+      {
+       "text": "shout out",
+       "meaning": "（〜への）お祝い・声援の言葉",
+       "dailyVocab": false
+      },
+      {
+       "text": "the economics of 〜",
+       "meaning": "〜の経済的な側面",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 334,
+     "en": "Fighting 3. This game is ancient history. Shout outs to So from Japan for winning $50,000 and uh ancient Kusog game.",
+     "ja": "Fighting 3。このゲームはもうはるか昔のものだね。日本のSo選手、優勝賞金5万ドルおめでとう。そしてえーと、古代のKusogゲーム（字幕のまま）。",
+     "notes": [
+      {
+       "text": "ancient history",
+       "meaning": "はるか昔のこと（比喩）",
+       "dailyVocab": false
+      },
+      {
+       "text": "Kusog",
+       "meaning": "字幕のまま（聞き取りのまま）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 344,
+     "en": ">> That's not bad. You Who knows with SNK World Championship, you might be blessed for your esoteric skills.",
+     "ja": "悪くないね。SNK World Championshipなら、君のマニアックな技術が報われるかもしれないよ。",
+     "notes": [
+      {
+       "text": "esoteric skills",
+       "meaning": "マニアックな・玄人好みの技術",
+       "dailyVocab": false
+      },
+      {
+       "text": "blessed",
+       "meaning": "恵まれる・報われる",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "言い直しのまま",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 350,
+     "en": ">> I I don't remember that game. I I don't remember that game entirely, but I think there's a character that gets buffed on their birthday or there's a character that can't fight on Monday or something.",
+     "ja": "あのゲームは覚えてないな。完全には覚えてないけど、確か誕生日に強化されるキャラがいたり、月曜日には戦えないキャラがいたりするんだよね。",
+     "notes": [
+      {
+       "text": "get buffed",
+       "meaning": "（ゲームで）強化される",
+       "dailyVocab": false
+      },
+      {
+       "text": "entirely",
+       "meaning": "完全に・すっかり",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 362,
+     "en": "There's like weird rules in that game.",
+     "ja": "あのゲームには変なルールがいろいろあるんだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 364,
+     "en": "But that game is so funny. Every time I hear >> Yeah. Every time I hear stuff like that for that game, there's like so many weird like stuff in that game and it's just like why? But it it is it's hilarious.",
+     "ja": "でもあのゲームは本当に面白いんだよ。そういう話を聞くたびにね。うん。あのゲームのそういう話を聞くたびに、変な要素が山ほどあって、なんで？って思うんだけど、でも本当に笑えるんだよね。",
+     "notes": [
+      {
+       "text": "hilarious",
+       "meaning": "めちゃくちゃ面白い",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "言い直しや話者の重なりのまま",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 375,
+     "en": ">> Like in the arcades when this came out, you couldn't there's a day where a character was not unlockable. It came out 1996.",
+     "ja": "ゲーセンでこのゲームが出た頃はね、ある日はキャラがアンロックできない日があったんだ。1996年に出たんだよ。",
+     "notes": [
+      {
+       "text": "unlockable",
+       "meaning": "アンロックできる・使用可能になる",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "言い直しのまま",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 381,
+     "en": ">> Unplayable on I think there's a character that's unplayable on a certain day. I know characters get buffed on their birthday. Like they do more damage on their birthdays. How do they they're tracking the date in these games in the",
+     "ja": "ある日は使えない、だったかな。確か、特定の日に使えないキャラがいるんだよ。誕生日に強化されるキャラがいるのは知ってる。誕生日にはダメージが増えるんだ。当時のゲーセンのゲームで、どうやって日付を把握してたんだろう。",
+     "notes": [
+      {
+       "text": "unplayable",
+       "meaning": "プレイできない・使えない",
+       "dailyVocab": false
+      },
+      {
+       "text": "track the date",
+       "meaning": "日付を把握する・追う",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 391,
+     "en": "arcades back then? I guess so. We need comments and double check. That's that sounds crazy for an arcade game back in the day. Um, but who knows? I mean, it it wasn't a game that was designed to be played for $50,000, right? I will say",
+     "ja": "当時のゲーセンでね？そうだと思うけど。コメントで確認が必要だね。当時のアーケードゲームにしては信じられない話だよ。でも、誰にも分からないよね。つまり、5万ドルをかけて遊ぶために作られたゲームじゃなかったってことだよね。そこだけは言っておくよ。",
+     "notes": [
+      {
+       "text": "double check",
+       "meaning": "確認する・再確認する",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 404,
+     "en": "that much. But, uh, cool to see that players are getting rewarded for that.",
+     "ja": "でも、プレイヤーがそれで報われているのを見るのはいいことだね。",
+     "notes": [
+      {
+       "text": "get rewarded",
+       "meaning": "報われる・報酬を得る",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 407,
+     "en": "KF98, I mean, this game is so huge still um, in so many communities around the world in China, in Latin America, of course, uh, and Korea still. like this is like the KOF for so many people. And uh Deca,",
+     "ja": "KOF98、つまりこのゲームは今でもすごく大きくて、世界中のたくさんのコミュニティで、中国でも、ラテンアメリカでも、もちろん韓国でもね。たくさんの人にとって、これがKOFなんだよ。で、Decaだけど、",
+     "notes": [
+      {
+       "text": "KF98",
+       "meaning": "KOF98（『ザ・キング・オブ・ファイターズ '98』の略、字幕のまま）",
+       "dailyVocab": false
+      },
+      {
+       "text": "community",
+       "meaning": "（ここでは）プレイヤーの集まり・界隈",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 423,
+     "en": "that guy's been playing for forever. I remember him back in the the Street Fighter 4 days especially. Um always kind of uh training with Shia as well, doing major work in uh Street Fighter events and of course and KOF as well. He",
+     "ja": "あの人はもうずっとプレイしてるんだよ。特にストリートファイター4の時代から覚えてるよ。いつもShiaと一緒に練習してて、ストリートファイターの大会でも、もちろんKOFでも大きな活躍をしてきたんだ。彼は",
+     "notes": [
+      {
+       "text": "playing for forever",
+       "meaning": "ずっとプレイし続けている",
+       "dailyVocab": false
+      },
+      {
+       "text": "doing major work",
+       "meaning": "大きな活躍をする",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 437,
+     "en": "takes that one 50k for a game released in 1998. 98. Not bad. And I feel like that that one like has the most street cred.",
+     "ja": "1998年に発売されたゲームで5万ドルを取ったんだ。98年だよ。悪くないね。あれが一番ストリートでの信頼があると思うんだ。",
+     "notes": [
+      {
+       "text": "street cred",
+       "meaning": "ストリートでの信頼・実績による評価",
+       "dailyVocab": true
+      },
+      {
+       "text": "50k",
+       "meaning": "5万ドル（50,000の略）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 445,
+     "en": ">> Mhm. That was pretty good because like I said, people actually still really enjoyed KOF98 in America. I mean, yeah,",
+     "ja": "うん。あれは本当によかったよ。さっきも言ったけど、アメリカでは今でも本当にたくさんの人がKOF98を楽しんでるんだ。つまり、うん、",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "（7:28で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "street cred",
+     "meaning": "ストリートでの信頼・実績による評価"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "プロ選手は実際いくら稼ぐのか？｜Extra Trashy",
+   "about": "Brian_F司会の格ゲー談義番組 Trash Talk の番外編。プロ選手の賞金事情をランキング形式で掘り下げる。",
+   "topic": "SNK World Championshipの各タイトル優勝者への賞金と、古い格ゲーの奇妙なルールの話"
+  },
+  {
+   "id": "2026-12-08-T81loIaNMLQ-2202",
+   "date": "2026-12-08",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": "HardLore",
+   "title": "DENZEL CURRY & KNOCKED LOOSE: Inside the Hive Mind of Hip-Hop & Hardcore",
+   "videoId": "T81loIaNMLQ",
+   "startSec": 2202,
+   "endSec": 2322,
+   "chapter": "Denzel's First Hardcore Show",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 2200,
+     "en": ">> Yeah.",
+     "ja": "うん。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前のチャプターの会話の末尾",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2200,
+     "en": ">> It's like, how do you make this you?",
+     "ja": "なんていうか、どうやってこれを自分のものにするの？",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前のチャプターの会話の末尾",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2202,
+     "en": ">> Could you tell me your first proper straight up hardcore show that you went to?",
+     "ja": "初めて行った、ちゃんとした生粋のハードコアのライブについて教えてくれる？",
+     "notes": [
+      {
+       "text": "straight up",
+       "meaning": "まさに・正真正銘（の）",
+       "dailyVocab": false
+      },
+      {
+       "text": "proper",
+       "meaning": "ちゃんとした・本物の",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2207,
+     "en": ">> Oh yeah, I could tell you straight up.",
+     "ja": "ああ、もちろん、はっきり教えられるよ。",
+     "notes": [
+      {
+       "text": "straight up",
+       "meaning": "率直に・はっきりと",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2209,
+     "en": "Cosmic Joke, Angel Dust, [ __ ] Big Boy, and uh Holy Blade.",
+     "ja": "Cosmic Joke、Angel Dust、（聞き取れず）Big Boy、それからHoly Blade。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "[ __ ] は字幕の聞き取り不能箇所",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2214,
+     "en": ">> That's first one.",
+     "ja": "それが最初の一回だね。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "冠詞なしの言い方",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2215,
+     "en": ">> Yeah, that was my first one. That was my first one. That's awesome.",
+     "ja": "うん、あれが僕の最初の一回だったんだ。あれが最初だったんだよ。最高だね。",
+     "notes": [
+      {
+       "text": "awesome",
+       "meaning": "最高・すごい",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2218,
+     "en": ">> And it was funny because it was like right after my Shrine show and I had that same day I had a session with Juicy J.",
+     "ja": "で、面白いのは、それが僕のShrineのライブの直後で、その同じ日にJuicy Jとのセッションがあったんだ。",
+     "notes": [
+      {
+       "text": "session",
+       "meaning": "（ここでは）レコーディングなどの共同作業",
+       "dailyVocab": false
+      },
+      {
+       "text": "Shrine",
+       "meaning": "ライブ会場・イベント名（字幕のまま）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "言い直しのまま",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2224,
+     "en": ">> I remember. Yeah.",
+     "ja": "覚えてるよ。うん。",
+     "notes": []
+    },
+    {
+     "tSec": 2225,
+     "en": ">> Yeah. And then like man, I went there because Mac Miller, shout out to my boy Mac Miller. That's my guy. Cosmic Joke.",
+     "ja": "うん。でね、僕が行ったのはMac Millerがいたからなんだ。Mac Miller、僕の相棒に shout out（声援）を。あいつは僕の仲間なんだ。Cosmic Jokeね。",
+     "notes": [
+      {
+       "text": "shout out to 〜",
+       "meaning": "〜への声援・お祝いの言葉",
+       "dailyVocab": false
+      },
+      {
+       "text": "my boy",
+       "meaning": "僕の仲間・相棒（くだけた言い方）",
+       "dailyVocab": false
+      },
+      {
+       "text": "That's my guy",
+       "meaning": "あいつは僕の仲間だ",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2233,
+     "en": "Check that [ __ ] out. If you don't, you're a [ __ ] Um >> like, so Mac Miller, I remember being on like he was on tour with us for the Kotms tour.",
+     "ja": "あれをチェックしてみて。もしチェックしなかったら、君は（聞き取れず）だよ。えーと、それでね、Mac Millerは、僕らと一緒にKotmsツアーで回ってたんだ。",
+     "notes": [
+      {
+       "text": "check 〜 out",
+       "meaning": "〜をチェックする・見てみる",
+       "dailyVocab": false
+      },
+      {
+       "text": "on tour with 〜",
+       "meaning": "〜と一緒にツアーを回る",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "[ __ ] は字幕の聞き取り不能箇所。文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2243,
+     "en": ">> He's uh your sometimes merch guy.",
+     "ja": "彼は、時々君のグッズ担当だよね。",
+     "notes": [
+      {
+       "text": "merch guy",
+       "meaning": "グッズ担当の人",
+       "dailyVocab": false
+      },
+      {
+       "text": "merch",
+       "meaning": "グッズ（merchandise の略）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2244,
+     "en": ">> Merch guy. Yeah. If it's not him, it's Jesse. If it's not Jesse, it's Jake. If it's not Jake, it's Stevie. So, like that was >> Shout out Stevie.",
+     "ja": "グッズ担当だよ。うん。彼じゃなければJesse。JesseじゃなければJake。JakeじゃなければStevie。だから、そんな感じで。Stevieに shout out（声援）を。",
+     "notes": [
+      {
+       "text": "If it's not him, it's 〜",
+       "meaning": "彼じゃなければ〜（交代で担当する人の列挙）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2251,
+     "en": ">> Shout out to Stevie. So, yeah, we was on tour and him, my DJ Posh, um, and my cameraman Ramon, they was they was in Idaho and they was at a show. They was going to a show that Terra was playing.",
+     "ja": "Stevieに shout out（声援）を。で、そう、僕らはツアー中で、彼と、僕のDJのPoshと、カメラマンのRamonが、アイダホにいて、ライブに行ってたんだ。Terraが出てるライブに行くところだったんだ。",
+     "notes": [
+      {
+       "text": "we was / they was",
+       "meaning": "字幕のまま（we were / they were のくだけた言い方）",
+       "dailyVocab": false
+      },
+      {
+       "text": "cameraman",
+       "meaning": "カメラマン",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2264,
+     "en": "Yeah. Cuz sometimes Mac will leave out on tour to go play with Cosmic Joe, go play um, at different festivals and different places. and he was like, \"Hey, we're going to be in Idaho the same time as Tara. Do y'all want to go to the",
+     "ja": "うん。だってMacは時々ツアーを抜けて、Cosmic Joeと一緒にプレイしに行くんだ。いろんなフェスやいろんな場所でね。で、彼が「ねえ、僕らがアイダホにいるのと同じタイミングでTaraもいるよ。ライブに行かない？",
+     "notes": [
+      {
+       "text": "leave out on tour",
+       "meaning": "ツアーを抜ける・離れる",
+       "dailyVocab": false
+      },
+      {
+       "text": "Do y'all want to 〜?",
+       "meaning": "みんな〜したい？（y'all＝you all の南部なまり）",
+       "dailyVocab": false
+      },
+      {
+       "text": "Cosmic Joe",
+       "meaning": "字幕のまま（Cosmic Joke の聞き取り）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2276,
+     "en": "show?\" And I wanted to go, but I didn't go because I was on the phone and stuff and I had to be on a treadmill. All types of [ __ ] And I just was like, \"Ah, man. I'll be jumping around on stage.",
+     "ja": "って言ってきたんだ。僕は行きたかったけど、行かなかったんだ。電話してたりしてて、トレッドミルにいなきゃいけなかったから。いろいろあってね。で、僕は「ああ、もう。ステージで飛び回ることになるし」って感じで。",
+     "notes": [
+      {
+       "text": "on a treadmill",
+       "meaning": "トレッドミル（ランニングマシン）の上で",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2286,
+     "en": "I'm just going to relax.\" So, my DJ and my cameraman went, we get to Seattle.",
+     "ja": "ゆっくりすることにしたんだ。」で、僕のDJとカメラマンが行って、僕らはシアトルに着いたんだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2292,
+     "en": "They come back with all this crazy ass merch, all this dope ass terror merch.",
+     "ja": "彼らはすごいグッズをたくさん持って帰ってきたんだ。めちゃくちゃかっこいいTerrorのグッズをね。",
+     "notes": [
+      {
+       "text": "dope",
+       "meaning": "かっこいい・最高（スラング）",
+       "dailyVocab": false
+      },
+      {
+       "text": "merch",
+       "meaning": "グッズ",
+       "dailyVocab": false
+      },
+      {
+       "text": "terror",
+       "meaning": "バンド Terror（字幕では小文字）",
+       "dailyVocab": false
+      },
+      {
+       "text": "crazy ass 〜",
+       "meaning": "すごい〜（強調のスラング）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2298,
+     "en": "And I'm like, \"What the [ __ ] is that?\"",
+     "ja": "で、僕は「それ、何なの？」って言ったんだ。",
+     "notes": [
+      {
+       "text": "What the [ __ ] is that?",
+       "meaning": "それは何なんだ？（[ __ ] は字幕の聞き取り不能箇所）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2299,
+     "en": "Yeah.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 2300,
+     "en": ">> And then he was like, \"Bitch, you should have came to the show.\" And we was just like, \"You know what? You're right. I should have came to the show. I don't know why I didn't, but I should have came.\" So once that happened, I told",
+     "ja": "で、彼が「ライブに来るべきだったよ」って言ってきたんだ。で、僕らは「そうだね。君の言う通りだよ。ライブに行くべきだった。なんで行かなかったのか分からないけど、行くべきだったよ」って感じでね。で、それがあってから、僕はMacに言ったんだ。",
+     "notes": [
+      {
+       "text": "should have came",
+       "meaning": "字幕のまま（should have come のくだけた言い方）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2312,
+     "en": "Mac, I called him right when we got off tour. I was like, \"Yo, whatever hardcore show, whatever show you're doing, let me know. I want to go.\" He was like, \"I will tell you. Here's the next one.\" I",
+     "ja": "ツアーが終わった直後にMacに電話して、「ねえ、どんなハードコアのライブでも、君がやるライブなら何でも教えてよ。行きたいんだ」って言ったんだ。彼が「教えるよ。これが次のやつだ」って言って。僕は",
+     "notes": [
+      {
+       "text": "get off tour",
+       "meaning": "ツアーが終わる・ツアーから戻る",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き。（38:42で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "DENZEL CURRY & KNOCKED LOOSE: ヒップホップとハードコアの「ハイブマインド」の内側",
+   "about": "HardLoreの対談回。ラッパー Denzel Curry と Knocked Loose の Bryan Garris を迎え、ジャンルを越えたコラボを語る。",
+   "topic": "Denzel Curryが初めて行ったハードコアのライブと、Mac Millerとのツアー中のエピソード"
   }
  ],
  "bonuses": [
@@ -21886,6 +23112,42 @@
    "sourceVideoId": "BfZUA_y4ais",
    "sourceSec": 57,
    "sourceLabel": "BfZUA_y4ais（Broski、0:57〜「a character counter pick」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v189",
+   "date": "2026-12-08",
+   "text": "street cred",
+   "meaning": "ストリートでの信頼・実績による評価",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "TP6fq3Qa4i0",
+   "sourceSec": 437,
+   "sourceLabel": "TP6fq3Qa4i0（Trash Talk w/ Brian_F、チャプター「SWC Champions」7:17〜「has the most street cred」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v190",
+   "date": "2026-12-08",
+   "text": "trade-offs",
+   "meaning": "トレードオフ（あちらを立てればこちらが立たない関係）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "4YZZD8uNPV4",
+   "sourceSec": 204,
+   "sourceLabel": "4YZZD8uNPV4（Mode Keyboards、チャプター「Decision 1: A work-first layout」3:24〜「all of those trade-offs」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v191",
+   "date": "2026-12-08",
+   "text": "highlights",
+   "meaning": "ハイライト・見どころ",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "cHzQlQAPycA",
+   "sourceSec": 100,
+   "sourceLabel": "cHzQlQAPycA（Lavendaire、1:40〜「what were the highlights from 2026?」）",
    "encounterCount": 1
   }
  ]
