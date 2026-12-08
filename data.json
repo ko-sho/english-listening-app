@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T22:49:12.332Z",
+ "generatedAt": "2026-12-08T22:32:28.964Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -20793,6 +20793,1119 @@
    "titleJa": "DENZEL CURRY & KNOCKED LOOSE: ヒップホップとハードコアの「ハイブマインド」の内側",
    "about": "HardLoreの対談回。ラッパー Denzel Curry と Knocked Loose の Bryan Garris を迎え、ジャンルを越えたコラボを語る。",
    "topic": "Denzel Curryが初めて行ったハードコアのライブと、Mac Millerとのツアー中のエピソード"
+  },
+  {
+   "id": "2026-12-09-HEnCoFZeIkA-0",
+   "date": "2026-12-09",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": "Sajam",
+   "title": "There Will Be Fighting Game Announcement(s) at The Geoff Awards",
+   "videoId": "HEnCoFZeIkA",
+   "startSec": 0,
+   "endSec": 120,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 0,
+     "en": "Let's talk about the Game Awards. I don't know if you guys all know, it's very soon. There's a pretty good chance that we get fighting game news, and I would like to go over what's most likely going to be there. So, Tifa trailer.",
+     "ja": "ゲームアワードについて話そう。みんな知ってるか分からないけど、もうすぐなんだ。格ゲーのニュースが出る可能性はかなり高いと思うから、何が一番出そうか見ていこう。まず、ティファのトレイラー。",
+     "notes": [
+      {
+       "text": "There's a pretty good chance that 〜",
+       "meaning": "〜する可能性が高い",
+       "dailyVocab": false
+      },
+      {
+       "text": "go over 〜",
+       "meaning": "〜を見ていく・検討する",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 13,
+     "en": "I think that one's pretty good. The odds of a Tifa trailer are never 100%, but they're never zero. The big thing about Tifa is that she's so far away, right?",
+     "ja": "あれはかなりありそうだと思うよ。ティファのトレイラーの確率は100%にはならないけど、ゼロにもならないんだ。ティファの大きな問題は、まだまだ先だってことだよね？",
+     "notes": [
+      {
+       "text": "The odds of 〜 are never zero",
+       "meaning": "〜の確率はゼロではない（＝可能性はある）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 21,
+     "en": "She's probably like at least a month and a half, two months away. GGST guest character trailer. Are you ready for the next daredevil? The next level guest character joining Guilty Gear Strive will be unveiled at the Game",
+     "ja": "たぶん最低でも1か月半、2か月は先だね。GGSTのゲストキャラクタートレイラー。次のデアデビル（向こう見ずなキャラ）の準備はいい？ギルティギア ストライヴに加わる次のレベルのゲストキャラクターが、ゲームアワードで発表されるんだ。",
+     "notes": [
+      {
+       "text": "guest character",
+       "meaning": "ゲストキャラクター",
+       "dailyVocab": true
+      },
+      {
+       "text": "be unveiled",
+       "meaning": "発表される・お披露目される",
+       "dailyVocab": false
+      },
+      {
+       "text": "daredevil",
+       "meaning": "向こう見ずな人・命知らず",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 34,
+     "en": "Awards on December 10th. And hopefully there'll be extra eyes on the game because they have added modern control to the game. Instead of the orange M, there's a blue N. If you've been around when Modern got announced, people were",
+     "ja": "12月10日のアワードでね。ゲームにモダン操作が追加されたから、うまくいけばもっと多くの人の目に留まるはずなんだ。オレンジのMの代わりに、青いNがあるんだ。モダンが発表された時にいた人なら分かるだろうけど、みんなは",
+     "notes": [
+      {
+       "text": "extra eyes on 〜",
+       "meaning": "〜に多くの人の目が集まること",
+       "dailyVocab": false
+      },
+      {
+       "text": "modern control",
+       "meaning": "モダン操作（簡単操作）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 46,
+     "en": "like, oh, that's like stylish from Guilty Gear Exert. There's also like a stylish control scheme in Marvel games as well. Like quite a few older games have dabbled with sort of beginner friendly input types, but let's take a",
+     "ja": "「ああ、あれはギルティギア イグザードのスタイリッシュみたいなものだ」って感じだったんだ。マーベルのゲームにもスタイリッシュな操作体系があるしね。昔のゲームにも、初心者向けの入力方式に手を出したものは結構あるんだ。でも、見てみよう。",
+     "notes": [
+      {
+       "text": "dabbled with 〜",
+       "meaning": "〜に手を出してみた",
+       "dailyVocab": false
+      },
+      {
+       "text": "beginner friendly",
+       "meaning": "初心者向けの",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 58,
+     "en": "look. Very similar to how Modern works in Street Fighter, they have light, medium, heavy, a special move, and then dust move. It seems like they did a pretty good job of allowing both to work by kind of doing the same thing that",
+     "ja": "ストリートファイターのモダンと同じような仕組みで、弱・中・強、必殺技、それからダストがあるんだ。モダンと同じようなことをすることで、両方を共存させるのをかなりうまくやったみたいだね。",
+     "notes": [
+      {
+       "text": "dust move",
+       "meaning": "ダスト技（ギルティギアの打ち上げ技）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 69,
+     "en": "Modern has where you can hit directions to get different normals. No charge.",
+     "ja": "モダンでは方向キーを押すことで違う通常技が出せるんだ。溜めは不要だよ。",
+     "notes": [
+      {
+       "text": "normals",
+       "meaning": "通常技",
+       "dailyVocab": false
+      },
+      {
+       "text": "No charge",
+       "meaning": "溜め（チャージ）不要",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 74,
+     "en": "Standing completely still. Dolphin.",
+     "ja": "完全に静止したまま。ドルフィン（突進技）。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "実況中の短いかけ声",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 77,
+     "en": ">> There [clears throat] are also special moves >> Is Fafnir back?",
+     "ja": "（咳払い）必殺技もあるよ。「ファフニールは戻ってきたの？」",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "話者の重なり",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 81,
+     "en": "Oh. There's different combos.",
+     "ja": "おお。コンボが違うね。",
+     "notes": []
+    },
+    {
+     "tSec": 85,
+     "en": ">> Some invincible special moves that can interrupt an opponent's offense consume burst gauge when used with Nexus.",
+     "ja": "相手の攻めを止められる無敵の必殺技の中には、Nexus（ネクサス）と一緒に使うとバーストゲージを消費するものがあるんだ。",
+     "notes": [
+      {
+       "text": "invincible",
+       "meaning": "無敵の",
+       "dailyVocab": false
+      },
+      {
+       "text": "interrupt an opponent's offense",
+       "meaning": "相手の攻めを止める・割り込む",
+       "dailyVocab": false
+      },
+      {
+       "text": "burst gauge",
+       "meaning": "バーストゲージ",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 92,
+     "en": ">> That's pretty smart.",
+     "ja": "それは賢いね。",
+     "notes": []
+    },
+    {
+     "tSec": 93,
+     "en": ">> After using one of these invincible moves, tension gauge gain and burst gauge recovery are temporarily reduced.",
+     "ja": "こうした無敵技の1つを使った後は、テンションゲージの上昇とバーストゲージの回復が一時的に下がるんだ。",
+     "notes": [
+      {
+       "text": "tension gauge",
+       "meaning": "テンションゲージ",
+       "dailyVocab": false
+      },
+      {
+       "text": "temporarily",
+       "meaning": "一時的に",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 101,
+     "en": ">> You get meter penalty for it, too. Woah.",
+     "ja": "ゲージのペナルティもあるんだよ。おお。",
+     "notes": [
+      {
+       "text": "meter penalty",
+       "meaning": "ゲージペナルティ（ゲージ関連の不利益）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 104,
+     "en": ">> button repeated.",
+     "ja": "ボタン連打（字幕のまま）。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "短いかけ声",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 105,
+     "en": ">> But he has a different tumble.",
+     "ja": "でも彼の受け身（タンブル）は違うんだ。",
+     "notes": [
+      {
+       "text": "tumble",
+       "meaning": "受け身・転がり",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 107,
+     "en": "He has a different tumble on on Far Slash. Soul Badguy changed again. That's funny.",
+     "ja": "遠S（ファースラッシュ）の受け身が違うんだ。ソル＝バッドガイがまた変わったね。面白いね。",
+     "notes": [
+      {
+       "text": "Far Slash",
+       "meaning": "遠距離立ち斬撃（遠S）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "言い直しのまま",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 112,
+     "en": ">> The combo will automatically >> Has I mean, that's a buff. That's that's good for him.",
+     "ja": "コンボは自動で…。いや、つまり、これは強化だよ。彼にとってはいいことだね。",
+     "notes": [
+      {
+       "text": "buff",
+       "meaning": "（ゲームで）強化",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "話者の重なり・言い直し",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 115,
+     "en": ">> whether your attacks are hitting the opponent or being blocked.",
+     "ja": "君の攻撃が相手に当たっているか、ガードされているかに関わらず、ね。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 119,
+     "en": "To >> Oh, it auto hit confirms like Modern.",
+     "ja": "おお、モダンみたいに自動でヒット確認するんだ。",
+     "notes": [
+      {
+       "text": "auto hit confirm",
+       "meaning": "自動ヒット確認（当たったら自動でコンボに繋がる）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "（2:00で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "guest character",
+     "meaning": "ゲストキャラクター"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ゲームアワードで格ゲー発表があるはず",
+   "about": "Sajamがゲームアワード（12月10日）で予想される格ゲー関連の発表を予想する動画。ティファのトレイラー、GGSTのゲストキャラ、モダン操作の話題。",
+   "topic": "ゲームアワードで出そうな格ゲー発表の予想。ティファのトレイラーやGGSTゲストキャラの話題から入る導入。"
+  },
+  {
+   "id": "2026-12-09-UbgPRXA3mhg-38",
+   "date": "2026-12-09",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": "Sydney Serena",
+   "title": "christmas in new york",
+   "videoId": "UbgPRXA3mhg",
+   "startSec": 38,
+   "endSec": 158,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 37,
+     "en": "[music] I don't even want to admit how long I just waited in line. I came so far to get here that once I was here, I felt like I had no choice but to just commit to the line, which was like, you know,",
+     "ja": "（音楽）行列にどれだけ並んだか、認めたくもないよ。ここまでわざわざ来たんだから、着いたからには並ぶしかないって感じだったんだ。つまり、ほら、",
+     "notes": [
+      {
+       "text": "wait in line",
+       "meaning": "行列に並ぶ",
+       "dailyVocab": false
+      },
+      {
+       "text": "commit to the line",
+       "meaning": "行列に並ぶことを決心する",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 51,
+     "en": "I'm not going to lie, it was like an hour long. Was it worth it? No. I don't think any coffee is worth this line, but I'm going to stop being so negative. It was great. The vibes in there are so great. The Christmas decor, like I had",
+     "ja": "正直に言うと、1時間くらい並んだんだよ。価値があった？ないね。どんなコーヒーもこの行列に並ぶ価値はないと思うよ。でもネガティブになるのはやめよう。最高だったよ。中の雰囲気がすごくいいんだ。クリスマスの飾り付けがあって、行かなきゃって感じだったんだ。",
+     "notes": [
+      {
+       "text": "I'm not going to lie",
+       "meaning": "正直に言うと",
+       "dailyVocab": false
+      },
+      {
+       "text": "vibes",
+       "meaning": "雰囲気",
+       "dailyVocab": false
+      },
+      {
+       "text": "decor",
+       "meaning": "飾り付け",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 65,
+     "en": "to go. I would say if I could do it again, I would go super early to avoid the line. So, just a wreck if anyone was considering. I decided to stray away from my usual vanilla latte. I felt [music] like I had to be festive, so I",
+     "ja": "もう一度やるなら、行列を避けるためにすごく早めに行くね。だから、考えてる人がいたら参考までに。いつものバニララテから離れてみることにしたんだ。クリスマス気分を出さなきゃって感じがしてね。",
+     "notes": [
+      {
+       "text": "avoid the line",
+       "meaning": "行列を避ける",
+       "dailyVocab": false
+      },
+      {
+       "text": "stray away from 〜",
+       "meaning": "〜から離れる",
+       "dailyVocab": false
+      },
+      {
+       "text": "festive",
+       "meaning": "祝祭気分の・クリスマスらしい",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 78,
+     "en": "got the gingerbread latte, which was so good. And yeah, I decided to come to Central Park just to people watch, hang out. This is the best time of year. Like really, it truly is. And I am one of those people that I will start getting",
+     "ja": "ジンジャーブレッドラテを頼んだんだ。すごく美味しかったよ。で、セントラルパークに来て、人を眺めたり、ぶらぶらしたりすることにしたんだ。今が一年で一番いい時期だよ。本当にそうなんだ。私は10月からクリスマスの準備を始めるタイプの人なんだ。",
+     "notes": [
+      {
+       "text": "gingerbread latte",
+       "meaning": "ジンジャーブレッドラテ",
+       "dailyVocab": false
+      },
+      {
+       "text": "people watch",
+       "meaning": "人を眺める（人間観察）",
+       "dailyVocab": false
+      },
+      {
+       "text": "hang out",
+       "meaning": "ぶらぶらする・のんびり過ごす",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 93,
+     "en": "ready for Christmas honestly in October.",
+     "ja": "10月にはもうクリスマスの準備を始めるんだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 95,
+     "en": "[music] Like I decorated uh in October, I think before Halloween.",
+     "ja": "（音楽）10月に飾り付けをしたんだ。ハロウィンの前だったと思う。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 100,
+     "en": "So, I'm like ready. I'm like ready to soak it all in, do all of the activities. I know I want to go ice skating. I think I want to go to Union Square Market because I want to do a little Christmas shopping. Do you guys",
+     "ja": "だから、もう準備はできてるんだ。全部を存分に味わって、アクティビティを全部やる準備ができてるんだ。アイススケートに行きたいな。ユニオンスクエアマーケットにも行きたいな。クリスマスショッピングを少ししたいからね。みんなはどう？",
+     "notes": [
+      {
+       "text": "soak it all in",
+       "meaning": "（雰囲気などを）存分に味わう・満喫する",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 113,
+     "en": "like my red sweater? I'm feeling very festive today, and this was intentional.",
+     "ja": "私の赤いセーター、どう？今日はすごくクリスマス気分なんだ。わざとなんだよ。",
+     "notes": [
+      {
+       "text": "intentional",
+       "meaning": "わざとの・意図的な",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 118,
+     "en": "I'm going to do my Christmas shopping early this year, at try and not wait till the last minute. Mom, stop watching this right now, please.",
+     "ja": "今年はクリスマスショッピングを早めに済ませるつもりなんだ。ギリギリまで待たないようにね。お母さん、今すぐ見るのをやめて、お願い。",
+     "notes": [
+      {
+       "text": "wait till the last minute",
+       "meaning": "ギリギリまで待つ",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "言い直しのまま",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 127,
+     "en": "She's not going to listen, but [music]",
+     "ja": "お母さんは聞かないだろうけどね。（音楽）",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "音楽の間奏",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 147,
+     "en": "[music] I just got a few things. I'm going to show you a haul in a little bit. I could spend hours here. There is so many cool things, but I should probably go before",
+     "ja": "（音楽）いくつか買ったよ。あとで購入品を紹介するね。何時間でもいられそうだよ。素敵なものがたくさんあるんだけど、買う前に帰ったほうがいいかな。",
+     "notes": [
+      {
+       "text": "haul",
+       "meaning": "（買い物の）購入品紹介",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "（2:38で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ニューヨークのクリスマス",
+   "about": "Sydney SerenaのニューヨークのクリスマスVlog。ラルフズのホリデーコーヒーから始まり、セントラルパークやクリスマスショッピングへ。",
+   "topic": "人気カフェの行列に1時間並んだ話から、セントラルパークでのんびり過ごすクリスマスの過ごし方へ。"
+  },
+  {
+   "id": "2026-12-09-T81loIaNMLQ-945",
+   "date": "2026-12-09",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": "HardLore",
+   "title": "DENZEL CURRY & KNOCKED LOOSE: Inside the Hive Mind of Hip-Hop & Hardcore",
+   "videoId": "T81loIaNMLQ",
+   "startSec": 945,
+   "endSec": 1065,
+   "chapter": "Similarities in Hardcore & Hip-Hop",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 941,
+     "en": "overlap because we're really cool with Lee Spilman and Garrett and um Spencer.",
+     "ja": "「〜と仲がいいから重なるんだよ、Lee SpilmanとGarrettと、えーとSpencerとね」",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前のチャプターの会話の末尾",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 946,
+     "en": ">> These are two communities that are just like deeply rooted in underground. They have their own respective undergrounds.",
+     "ja": "この2つのコミュニティは、どちらもアンダーグラウンドに深く根ざしてるんだ。それぞれに自分たちのアンダーグラウンドがあるんだよ。",
+     "notes": [
+      {
+       "text": "deeply rooted in 〜",
+       "meaning": "〜に深く根ざした",
+       "dailyVocab": false
+      },
+      {
+       "text": "respective",
+       "meaning": "それぞれの",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 953,
+     "en": "What do you guys think they have more in common culturally than people would realize?",
+     "ja": "君たちは、この2つは人々が思っている以上に文化的に共通点が多いと思う？",
+     "notes": [
+      {
+       "text": "have 〜 in common",
+       "meaning": "〜を共通して持つ",
+       "dailyVocab": false
+      },
+      {
+       "text": "than people would realize",
+       "meaning": "人々が気づいている以上に",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 959,
+     "en": ">> Man, we talked about it the last time.",
+     "ja": "いや、前回も話したんだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 962,
+     "en": "Like how say for instance we're all on the same bill and we would stay at each other's house like that kind of thing.",
+     "ja": "たとえばさ、僕らがみんな同じライブに出てて、お互いの家に泊まったりする、みたいなことだよ。",
+     "notes": [
+      {
+       "text": "on the same bill",
+       "meaning": "同じライブ・同じ出演者として",
+       "dailyVocab": true
+      },
+      {
+       "text": "stay at each other's house",
+       "meaning": "お互いの家に泊まる",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 970,
+     "en": "Like you know say there's a hardcore band in Detroit that you guys may know y'all crashing with them because y'all probably on the same bill.",
+     "ja": "たとえばさ、デトロイトにハードコアバンドがいて、君らが知ってるかもしれないけど、君らは彼らの家に泊まるんだよ。だってたぶん同じライブに出てるからね。",
+     "notes": [
+      {
+       "text": "crashing with 〜",
+       "meaning": "〜の家に泊めてもらう",
+       "dailyVocab": false
+      },
+      {
+       "text": "y'all",
+       "meaning": "you all の南部なまり（君ら）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 976,
+     "en": ">> It was the same with us when we was in the underground. So if it was like all right Xavier Wolf and Chris Travis and all them they would crash at either Bones them crib or they was in LA or vice versa. If it was like Young Sammy",
+     "ja": "僕らもアンダーグラウンドにいた頃は同じだったんだ。たとえばXavier WolfやChris Travisたちが、Bonesたちの家（クリブ）に泊まったり、LAにいたり、その逆もあったり。Young Sammyみたいな感じで",
+     "notes": [
+      {
+       "text": "crib",
+       "meaning": "家・住まい（スラング）",
+       "dailyVocab": false
+      },
+      {
+       "text": "vice versa",
+       "meaning": "その逆も",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 989,
+     "en": "and them but they from the neighborhood so we'll see each other and boom. But if we're out the country say for instance if I went to North Carolina I'm hitting up JK the Reaper and I would crash at his um his spot and vice versa he'll",
+     "ja": "彼らは近所の出身だから、会えばすぐにって感じで。でも国外にいる時は、たとえば僕がノースカロライナに行ったらJK the Reaperに連絡して、彼の家に泊まるんだ。その逆もあって、彼が",
+     "notes": [
+      {
+       "text": "hitting up 〜",
+       "meaning": "〜に連絡する",
+       "dailyVocab": false
+      },
+      {
+       "text": "crash at his spot",
+       "meaning": "彼の家に泊まる",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1001,
+     "en": "come to Miami and crash at my spot.",
+     "ja": "マイアミに来て僕の家に泊まるんだよ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1003,
+     "en": ">> It's definitely the same >> Yeah.",
+     "ja": "「間違いなく同じだよ」「うん」",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "話者の重なり",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1004,
+     "en": ">> as us. Yeah.",
+     "ja": "「僕らと同じだよ」「うん」",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1005,
+     "en": ">> Yeah. But we'll be on the same bill like the same kind of flyer and stuff like that. We at South by Southwest, we linking up, we hanging at each other's um whoever was the mutual homie, we'll go to their house and hang. Or if we had",
+     "ja": "「うん。でも僕らは同じライブに出るんだよ。同じようなフライヤーに載る感じでね。サウス・バイ・サウスウエストでは、僕らは合流して、共通の友達の家に行って遊んだりするんだ。もし僕らに場所があって、彼らが泊まる場所を必要としてたら、泊めてあげられたんだ」",
+     "notes": [
+      {
+       "text": "flyer",
+       "meaning": "（ライブの）フライヤー・チラシ",
+       "dailyVocab": false
+      },
+      {
+       "text": "linking up",
+       "meaning": "合流する・会う",
+       "dailyVocab": false
+      },
+      {
+       "text": "mutual homie",
+       "meaning": "共通の友達（homie＝仲間）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1020,
+     "en": "a spot and they needed a spot to crash at, they could crash with us.",
+     "ja": "泊まる場所を必要としてたら、僕らのところに泊まることができたんだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1023,
+     "en": ">> That's how it was all operating. And then just from word of mouth, we will just like send each other music and then when we get to a certain place, especially Cali, we'll like collab with each other, but we'll find other people",
+     "ja": "そういうふうに全部回ってたんだ。で、口コミだけで、お互いに音楽を送り合って、ある場所に着いたら、特にカリフォルニアでは、お互いにコラボしたり、他の人を見つけてコラボしたりするんだ。でも他の人を見つけて",
+     "notes": [
+      {
+       "text": "word of mouth",
+       "meaning": "口コミ",
+       "dailyVocab": false
+      },
+      {
+       "text": "collab with 〜",
+       "meaning": "〜とコラボする",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1034,
+     "en": "to collab with and that's where all of our future homies will come through and figure that out. You know what I'm saying? And >> at the shows are similar, which people don't expect. People always ask like we",
+     "ja": "コラボして、そこで将来の仲間たちがみんな出てきて、それを理解するんだ。分かる？それで、ライブの雰囲気も似てるんだよ。みんなが思ってないことだけど。みんなよく聞いてくるんだ、僕らが",
+     "notes": [
+      {
+       "text": "come through",
+       "meaning": "（ここでは）現れる・出てくる",
+       "dailyVocab": false
+      },
+      {
+       "text": "You know what I'm saying?",
+       "meaning": "分かる？（相づちを求める言い方）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1047,
+     "en": "did we opened up for Suicide Boys in 2023 or 2022 and everybody was like, \"Oh my god, how was that?\" I was like, \"It was great.\" It was just like a bunch of energetic kids. It's just like you look",
+     "ja": "2023年か2022年にSuicide Boysの前座をやったんだ。みんな「おお、どうだった？」って感じで、僕は「最高だったよ」って答えたんだ。まるでエネルギッシュな子供たちの集まりみたいだったよ。ちょうど、見てみると",
+     "notes": [
+      {
+       "text": "opened up for 〜",
+       "meaning": "〜の前座を務めた",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1063,
+     "en": "at like the tour that we just did, >> his sets and our sets, it's like people",
+     "ja": "僕らがちょうどやったツアーを見てみると、彼のセットも僕らのセットも、まるで人々が",
+     "notes": [
+      {
+       "text": "set",
+       "meaning": "（ライブの）セット・演奏",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "（17:45で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "on the same bill",
+     "meaning": "同じライブ・同じ出演者として"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "DENZEL CURRY & KNOCKED LOOSE: ヒップホップとハードコアの「ハイブマインド」の内側",
+   "about": "HardLoreの対談回。ラッパー Denzel Curry と Knocked Loose の Bryan Garris を迎え、ジャンルを越えたコラボを語る。",
+   "topic": "ハードコアとヒップホップ、2つのコミュニティの共通点。同じライブに出てお互いの家に泊まる文化の話。"
+  },
+  {
+   "id": "2026-12-09-MZriPX_4NNQ-2389",
+   "date": "2026-12-09",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠A",
+   "channel": "Digital Foundry",
+   "title": "DF Retro Super Show #028: The Technology Of GTA 3, Vice City, San Andreas, GTA 4 Ft. Obbe Vermeij",
+   "videoId": "MZriPX_4NNQ",
+   "startSec": 2389,
+   "endSec": 2509,
+   "chapter": "Grand Theft Auto: Vice City",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 2385,
+     "en": "yeah you have no sorry. And I tried to tweak it and everything but it was just like was never perfect but it was good enough.",
+     "ja": "「うん、ごめんね」って感じで。僕も調整してみたんだけど、完璧にはならなかったんだ。でも十分だったよ。",
+     "notes": [
+      {
+       "text": "tweak",
+       "meaning": "微調整する",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "前のチャプターの会話の末尾",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2392,
+     "en": ">> Oh man we could keep going on GTA 3 forever but we should probably start to move on cuz I think some of the things probably apply going forward and you guys had obviously time to work on it and make things better. So",
+     "ja": "「GTA 3の話は永遠に続けられそうだけど、そろそろ先に進んだほうがいいね。これからの話にも当てはまることがあると思うし、君らは明らかに時間をかけて改善したわけだし。で」",
+     "notes": [
+      {
+       "text": "move on",
+       "meaning": "先に進む",
+       "dailyVocab": false
+      },
+      {
+       "text": "apply going forward",
+       "meaning": "これから先にも当てはまる",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2404,
+     "en": "it feel was it a year later that you guys shipped GTA Vice City?",
+     "ja": "1年後にGTA バイスシティを出したんだっけ？",
+     "notes": [
+      {
+       "text": "ship",
+       "meaning": "（ゲームを）発売する",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "言い直しのまま",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2410,
+     "en": ">> Yeah, so the plan was we were always going to do Vice City was always going to be in the 80s but it was initially going to be like an add-on to uh GTA 3 >> Oh like like London right for GTA 1 the London pack.",
+     "ja": "「そう、計画ではバイスシティは最初から80年代が舞台だったんだけど、当初はGTA 3の追加コンテンツみたいなものになる予定だったんだ」「ああ、GTA 1のロンドンパックみたいな感じだね」",
+     "notes": [
+      {
+       "text": "add-on",
+       "meaning": "追加コンテンツ",
+       "dailyVocab": true
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "話者の重なり",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2423,
+     "en": ">> So I think the idea was although I'm a bit sort of hazy on on on it is that you you had to own GTA 3 and then you could buy Vice City for like $20 or something but you still had to own the original",
+     "ja": "「たぶん、うろ覚えなんだけど、GTA 3を持ってないといけなくて、それからバイスシティを20ドルくらいで買えたんだ。でも元のディスクは持ってないといけなかったんだ」",
+     "notes": [
+      {
+       "text": "hazy on 〜",
+       "meaning": "〜についてうろ覚えだ",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "言い直しのまま。文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2434,
+     "en": "disc cuz you you didn't have DLC of course which you know would on store your hard drive that didn't exist but it was meant to be like an add-on like that and then it was So so that's why we scheduled it for one",
+     "ja": "「だって当時はDLCはなかったからね。ハードドライブに保存するなんてできなかったし。でもそういう追加コンテンツみたいなものになるはずだったんだ。それで1年の予定を組んだんだ」",
+     "notes": [
+      {
+       "text": "DLC",
+       "meaning": "ダウンロードコンテンツ",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "言い直しのまま。文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2443,
+     "en": "year that seemed reasonable. But then so halfway during development um you know it looked like the game was just going to be good enough to stand on its own two legs.",
+     "ja": "1年なら妥当だと思えたんだ。でも開発の途中で、ゲームが単体でも十分に成り立つくらい良くなりそうだって分かってきたんだ。",
+     "notes": [
+      {
+       "text": "stand on its own two legs",
+       "meaning": "単体で成り立つ・独り立ちする",
+       "dailyVocab": false
+      },
+      {
+       "text": "halfway during development",
+       "meaning": "開発の途中で",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2451,
+     "en": "And so then it so we promoted it to like a full new game. And that's actually really interesting because really Vice City is a reskin of GTA III, but it changed so quickly in the feel of it.",
+     "ja": "それで僕らはそれを完全な新作ゲームに格上げしたんだ。面白いのは、バイスシティは実はGTA IIIの見た目を変えただけのものなんだけど、雰囲気がすごく早く変わったんだ。",
+     "notes": [
+      {
+       "text": "promote 〜 to 〜",
+       "meaning": "〜を〜に格上げする",
+       "dailyVocab": false
+      },
+      {
+       "text": "reskin",
+       "meaning": "見た目だけ変えたもの（中身は同じ）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2462,
+     "en": "Like the artists would just put neon everywhere. I made the weather sunny uh all the time. That was my code. And then we added like the whole '80s vibe and the music and the map. And it just felt like a",
+     "ja": "アーティストたちはネオンをあちこちに置いたんだ。僕は天気をいつも晴れにしたんだ。それは僕のコードだったんだ。で、80年代の雰囲気全体と音楽とマップを追加したんだ。そうしたらまるで",
+     "notes": [
+      {
+       "text": "'80s vibe",
+       "meaning": "80年代の雰囲気",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2472,
+     "en": "completely different game even though, you know, it it really is just 90% the same code. So for GTA III we developed all the code and then for uh Vice City basically used this obviously used the same codebase and",
+     "ja": "まったく違うゲームみたいに感じられたんだ。でも実際はコードの90%は同じなんだよ。GTA IIIではすべてのコードを開発して、バイスシティでは基本的に同じコードベースを使って",
+     "notes": [
+      {
+       "text": "codebase",
+       "meaning": "コードベース（プログラムの土台）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2484,
+     "en": "just did specific stuff for missions.",
+     "ja": "ミッション用に特別なことだけを追加したんだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の文の続き",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2487,
+     "en": "Um but uh yeah and that so the programmers still had to do In that one year we also had to do the PC version of GTA III, so that took us maybe six months.",
+     "ja": "えーと、でもプログラマーたちはまだやることがあって、その1年の間にGTA IIIのPC版も作らなきゃいけなかったんだ。それにたぶん6か月くらいかかったんだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "言い直しのまま",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2495,
+     "en": "So that that was the one time that I felt maybe we were a little too busy.",
+     "ja": "だから、あれは僕らがちょっと忙しすぎたなと感じた唯一の時だったんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 2500,
+     "en": "Um but uh yeah I mean it was definitely exciting because obviously during that year it became clear that GTA III was a big success that, you know, that it ended up being. So it was it was super",
+     "ja": "えーと、でも確かにワクワクしたんだよ。その年の間にGTA IIIが大成功になることが明らかになってきたからね。だからすごく",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（41:49で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "add-on",
+     "meaning": "追加コンテンツ"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "DF Retro #028: GTA 3・バイスシティ・サンアンドレアス・GTA 4の技術",
+   "about": "Digital FoundryのDF Retro Super Show。元ロックスター技術監督Obbe Vermeijを迎え、GTA 3からGTA 4までの開発技術を語る。",
+   "topic": "バイスシティは当初GTA 3の追加コンテンツになる予定だった話。1年で作り、単体の新作に格上げされた経緯。"
   }
  ],
  "bonuses": [
@@ -23148,6 +24261,42 @@
    "sourceVideoId": "cHzQlQAPycA",
    "sourceSec": 100,
    "sourceLabel": "cHzQlQAPycA（Lavendaire、1:40〜「what were the highlights from 2026?」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v192",
+   "date": "2026-12-09",
+   "text": "guest character",
+   "meaning": "ゲストキャラクター（他作品からの参戦キャラ）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "HEnCoFZeIkA",
+   "sourceSec": 26,
+   "sourceLabel": "HEnCoFZeIkA（Sajam、0:26〜「the next level guest character joining Guilty Gear Strive」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v193",
+   "date": "2026-12-09",
+   "text": "on the same bill",
+   "meaning": "同じライブ・同じ出演者として",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "T81loIaNMLQ",
+   "sourceSec": 962,
+   "sourceLabel": "T81loIaNMLQ（HARDLORE、チャプター「Similarities in Hardcore & Hip-Hop」16:02〜「we're all on the same bill」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v194",
+   "date": "2026-12-09",
+   "text": "add-on",
+   "meaning": "追加コンテンツ",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "MZriPX_4NNQ",
+   "sourceSec": 2410,
+   "sourceLabel": "MZriPX_4NNQ（Digital Foundry、チャプター「Grand Theft Auto: Vice City」40:10〜「going to be like an add-on to GTA 3」）",
    "encounterCount": 1
   }
  ]
