@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T22:32:28.964Z",
+ "generatedAt": "2026-12-09T23:03:08.323Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -21906,6 +21906,1059 @@
    "titleJa": "DF Retro #028: GTA 3・バイスシティ・サンアンドレアス・GTA 4の技術",
    "about": "Digital FoundryのDF Retro Super Show。元ロックスター技術監督Obbe Vermeijを迎え、GTA 3からGTA 4までの開発技術を語る。",
    "topic": "バイスシティは当初GTA 3の追加コンテンツになる予定だった話。1年で作り、単体の新作に格上げされた経緯。"
+  },
+  {
+   "id": "2026-12-10-A4vsXUOGKqo-0",
+   "date": "2026-12-10",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": "Sajam",
+   "title": "A Short Description of (Most of) the Guilty Gear Strive Roster",
+   "videoId": "A4vsXUOGKqo",
+   "startSec": 0,
+   "endSec": 120,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 0,
+     "en": "Wait, has Daddy picked a character yet?",
+     "ja": "ねえ、Daddyはもうキャラを決めたの？",
+     "notes": [
+      {
+       "text": "pick a character",
+       "meaning": "キャラを選ぶ",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2,
+     "en": "Does this chat like know who he's thinking about? Actually, I'm guessing it's going to be like Soul or Kai. No offense to him, but I just think he likes to play a man, the archetype. For those of you who don't know about the",
+     "ja": "チャットの皆は彼が何を考えてるか分かる？実はソルかカイになると思うんだ。彼に悪気はないけど、彼は男らしいキャラ、つまり典型的なタイプを好むと思うんだ。ギルティギアのキャラを知らない人のために言うと",
+     "notes": [
+      {
+       "text": "No offense to 〜",
+       "meaning": "〜に悪気はないけど",
+       "dailyVocab": false
+      },
+      {
+       "text": "archetype",
+       "meaning": "典型・型",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 12,
+     "en": "guild characters, they're all extremely unique. If you're looking for the character who's like the lash, it's probably Slayer. He has death slam, but it's horizontal. And he has Pile Bunker, Slayer's like that, but there's a lot of",
+     "ja": "みんなすごく個性的だよ。鞭っぽいキャラを探してるなら、たぶんスレイヤーだね。デススラムがあるけど、横向きなんだ。パイルバンカーもあるよ。スレイヤーはそんな感じだけど、彼が気に入りそうなキャラは他にもたくさんいて",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "guild characters は「Guilty Gear characters」の聞き取り違いと思われる（字幕のまま載せる）",
+       "dailyVocab": false
+      },
+      {
+       "text": "the lash",
+       "meaning": "鞭（むち）",
+       "dailyVocab": false
+      },
+      {
+       "text": "Pile Bunker",
+       "meaning": "パイルバンカー（技名）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 22,
+     "en": "characters I could see him liking. I could see him liking Johnny, maybe, although he might think that he's too much of like a zoner, even though he's not. He's like a longrange sword character. He could play bed. For those",
+     "ja": "彼が気に入りそうなキャラがいるんだ。ジョニーが気に入るかもしれないね。でもジョニーはゾナーっぽすぎると思うかもね、実際はそうじゃないんだけど。長射程の剣キャラみたいな感じだよ。ベッドマンも使えるよ。ベッドマンが何か知らない人のために言うと",
+     "notes": [
+      {
+       "text": "zoner",
+       "meaning": "遠距離から牽制するタイプのキャラ",
+       "dailyVocab": false
+      },
+      {
+       "text": "long-range",
+       "meaning": "長射程の",
+       "dailyVocab": false
+      },
+      {
+       "text": "bed",
+       "meaning": "ベッドマン（キャラ名、字幕の略称のまま）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 31,
+     "en": "of you who don't know what bedman is, bedman's a bed, the real character in this game. I mean, there's a character who fights with a yo-yo, a character who fights with a scythe, character who fights with like a gun and a sword and",
+     "ja": "ベッドマンはベッドなんだよ、このゲームの本物のキャラでね。つまり、ヨーヨーで戦うキャラがいて、鎌で戦うキャラがいて、銃と剣とかいろんな武器で戦うキャラがいて",
+     "notes": [
+      {
+       "text": "scythe",
+       "meaning": "大鎌",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 40,
+     "en": "like a bunch of weapons. This character fights with a flag. This guy's got a gun. This character summons turrets, little minions that you can kick around and throw around and they do attacks and stuff. This guy swings a coffin and he",
+     "ja": "このキャラは旗で戦うよ。この男は銃を持ってる。このキャラはタレットを召喚するんだ、ちっちゃい手下をね。蹴ったり投げたりできて、攻撃してくれるんだ。この男は棺桶を振り回すよ。で",
+     "notes": [
+      {
+       "text": "summon",
+       "meaning": "召喚する",
+       "dailyVocab": false
+      },
+      {
+       "text": "turret",
+       "meaning": "タレット（固定砲台）",
+       "dailyVocab": false
+      },
+      {
+       "text": "minion",
+       "meaning": "手下・雑魚キャラ",
+       "dailyVocab": false
+      },
+      {
+       "text": "swing",
+       "meaning": "振り回す",
+       "dailyVocab": false
+      },
+      {
+       "text": "coffin",
+       "meaning": "棺桶",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 50,
+     "en": "has eight different versions of swinging the coffin that he can do in the air or on the ground. There's two vampires in the game. This character is a blind assassin who has a summon. This character swings gigantic swords that",
+     "ja": "棺桶の振り方が8種類あって、空中でも地上でもできるんだ。このゲームにはヴァンパイアが2人いるよ。このキャラは盲目の暗殺者で、召喚獣がいるんだ。このキャラは巨大な剣を振り回して",
+     "notes": [
+      {
+       "text": "assassin",
+       "meaning": "暗殺者",
+       "dailyVocab": false
+      },
+      {
+       "text": "gigantic",
+       "meaning": "巨大な",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 60,
+     "en": "she could throw. This character fights with her hair. This character throws random items. This is big grappler man.",
+     "ja": "投げることもできるよ。このキャラは髪の毛で戦うんだ。このキャラはランダムなアイテムを投げるよ。こっちはデカいグラップラーだよ。",
+     "notes": [
+      {
+       "text": "grappler",
+       "meaning": "投げキャラ（グラップラー）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 65,
+     "en": "He's a ninja who can summon a rope and run upside down. This character is a zoner, so death is going to hate him.",
+     "ja": "彼はロープを召喚して逆さまに走れる忍者だよ。このキャラはゾナーだから、デスは嫌がるだろうね。",
+     "notes": [
+      {
+       "text": "upside down",
+       "meaning": "逆さまに",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 70,
+     "en": "This character swings a giant anchor and summons a dolphin. These two are like men, you know, people who like want to play generic man. And they're fun.",
+     "ja": "このキャラは巨大な錨を振り回してイルカを召喚するよ。この2人は男らしいキャラだよ、つまり普通の男キャラを使いたい人向けでね。楽しいよ。",
+     "notes": [
+      {
+       "text": "anchor",
+       "meaning": "錨（いかり）",
+       "dailyVocab": false
+      },
+      {
+       "text": "generic",
+       "meaning": "普通の・ありきたりな",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 77,
+     "en": "Lightning man and fireman. This character is a singer. She's a heavy metal singer. This character is a card game character. He has mana and he plays cards out of his hand. And he has three different decks of cards that he can",
+     "ja": "雷男と火男だね。このキャラは歌手だよ。ヘヴィメタルの歌手なんだ。このキャラはカードゲームのキャラだよ。マナがあって、手札からカードを出すんだ。3種類のデッキがあって、切り替えながら使えるんだ。",
+     "notes": [
+      {
+       "text": "mana",
+       "meaning": "マナ（魔法力）",
+       "dailyVocab": false
+      },
+      {
+       "text": "deck",
+       "meaning": "デッキ（カードの山）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 89,
+     "en": "cycle through that have like 20 some odd cards each deck. And there's cards that like swap cards. There's cards that shoot projectiles, mix up cards, there's cards that let him teleport. There's cards that let him regenerate mana or",
+     "ja": "各デッキに20枚ちょっとのカードがあるよ。カードを入れ替えるカードもあるよ。飛び道具を撃つカード、かく乱するカード、テレポートできるカードもある。マナを回復したり",
+     "notes": [
+      {
+       "text": "cycle through 〜",
+       "meaning": "〜を切り替えながら使う",
+       "dailyVocab": false
+      },
+      {
+       "text": "20 some odd",
+       "meaning": "20枚ちょっと",
+       "dailyVocab": false
+      },
+      {
+       "text": "swap",
+       "meaning": "入れ替える",
+       "dailyVocab": false
+      },
+      {
+       "text": "projectile",
+       "meaning": "飛び道具",
+       "dailyVocab": false
+      },
+      {
+       "text": "teleport",
+       "meaning": "テレポートする・瞬間移動する",
+       "dailyVocab": false
+      },
+      {
+       "text": "regenerate",
+       "meaning": "回復する",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 99,
+     "en": "refresh his hand. He has a super where he pauses the screen and then he can cycle through his deck and like gain stuff. He is one of the most complicated fighting game characters ever built. And his cape is a galaxy. This character has",
+     "ja": "手札を入れ替えたりできるカードもあるよ。必殺技では画面を止めて、デッキを切り替えながらいろいろ得ることができるんだ。彼はこれまで作られた格ゲーキャラの中でも最も複雑なキャラの一人だよ。マントは銀河なんだ。このキャラは",
+     "notes": [
+      {
+       "text": "refresh one's hand",
+       "meaning": "手札を入れ替える",
+       "dailyVocab": false
+      },
+      {
+       "text": "super",
+       "meaning": "必殺技（スーパー）",
+       "dailyVocab": false
+      },
+      {
+       "text": "complicated",
+       "meaning": "複雑な",
+       "dailyVocab": false
+      },
+      {
+       "text": "cape",
+       "meaning": "マント",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 110,
+     "en": "a stance character. She fights with a giant key who's her beloved and then uh she goes into a more powerful mode where she becomes god and it's like a resource she has to manage. This is Lucy from",
+     "ja": "スタンスキャラだよ。巨大な鍵で戦うんだ、その鍵は彼女の最愛の人なんだ。で、もっと強力なモードに入ると神になって、それは管理しなきゃいけないリソースなんだ。こっちはルーシーで",
+     "notes": [
+      {
+       "text": "stance character",
+       "meaning": "スタンス（構えを切り替える）キャラ",
+       "dailyVocab": false
+      },
+      {
+       "text": "beloved",
+       "meaning": "最愛の人",
+       "dailyVocab": false
+      },
+      {
+       "text": "resource",
+       "meaning": "リソース（管理対象の資源）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "（2:00で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "GGSTロースターを一言ずつ紹介",
+   "about": "Sajamがギルティギア ストライヴのキャラクターを、新しいSlam参加者向けに一言ずつ紹介する動画。",
+   "topic": "Slam参加者向けにGGSTのキャラを一言ずつ紹介。誰がどのキャラを選びそうかの予想から入る導入。"
+  },
+  {
+   "id": "2026-12-10-zNceebht9TM-0",
+   "date": "2026-12-10",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠B",
+   "channel": "Harmonic Horizons",
+   "title": "Omri Cohen: Modular Synthesis, VCV Rack and Fungi | Harmonic Horizons 04",
+   "videoId": "zNceebht9TM",
+   "startSec": 0,
+   "endSec": 120,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 2,
+     "en": "[Music] so so Army I mean the one question I have for you is tell us tell us where this journey began for you because you know the it's it's hard to tell uh where someone comes from just by their public",
+     "ja": "（音楽）えーと、オムリ、君に聞きたいのは、この旅がどこから始まったのか教えてほしいんだ。だって、表向きのイメージだけじゃ、どこから来た人なのか分かりにくいからね。",
+     "notes": [
+      {
+       "text": "journey",
+       "meaning": "旅・歩み",
+       "dailyVocab": true
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "Army は話者名 Omri の聞き取り違いと思われる（字幕のまま載せる）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 15,
+     "en": "front- facing image but where did the musical journey start for you like did you you know were you always a musician or you just led into this path where did the musical journey start and how did you arrive at the place you are today",
+     "ja": "音楽の旅はどこから始まったの？ずっとミュージシャンだったの？それともこの道に導かれたの？音楽の旅はどこから始まって、どうやって今の場所にたどり着いたの？",
+     "notes": [
+      {
+       "text": "front-facing image",
+       "meaning": "表向きのイメージ",
+       "dailyVocab": false
+      },
+      {
+       "text": "lead into 〜",
+       "meaning": "〜に導かれる",
+       "dailyVocab": false
+      },
+      {
+       "text": "arrive at 〜",
+       "meaning": "〜にたどり着く",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 26,
+     "en": "all right so it started in high school the the story I have to tell I I told it already a thousand times maybe um but it's uh sort of uh important for this uh so in high school two friends of mine",
+     "ja": "分かったよ。始まりは高校時代だね。話さなきゃいけない話があって、もう千回くらい話したかもしれないけど、まあ、大事な話なんだ。高校時代に、2人の友達が",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "言い直しのまま。文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 42,
+     "en": "wanted me to join their bands one was a bass player the other one was a guitar player and they told me they want me to join their band I was not playing anything at the time mhm so I told them",
+     "ja": "バンドに入ってほしいって言ってきたんだ。一人はベーシストで、もう一人はギタリストでね。バンドに入ってほしいって言われたんだけど、その時は楽器を何もやってなかったんだ。で、僕は",
+     "notes": [
+      {
+       "text": "bass player",
+       "meaning": "ベーシスト",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 56,
+     "en": "um I will be your crazy synthesizer guy at the time I didn't know anything about all what I knew is from pictures and videos and stuff like this and this is in Germany correct this is in Germany no no no no no this is not in Germany no um",
+     "ja": "「君たちのクレイジーなシンセサイザー担当になるよ」って言ったんだ。その時はシンセについて何も知らなかったんだ。知ってたのは写真や動画で見たものだけだったよ。「ここはドイツだよね？」「ドイツ？いやいや、違うよ。」",
+     "notes": [
+      {
+       "text": "synthesizer guy",
+       "meaning": "シンセサイザー担当",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "話者の重なり・言い直し。文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 71,
+     "en": "I moved to Germany just in 2012 but um oh wow okay cool yeah yeah um but then they said no you will be our drummer so I said yeah sure I don't care so I started learning the drums and actually it was great because I fell in love with",
+     "ja": "ドイツに引っ越したのは2012年のことだよ。「おお、なるほど」って感じでね。でも彼らは「いや、君はドラマーになって」って言ったんだ。僕は「うん、いいよ、構わないよ」って言って、ドラムを習い始めたんだ。実際それはすごく良かったよ、ドラムに夢中になったからね。",
+     "notes": [
+      {
+       "text": "fell in love with 〜",
+       "meaning": "〜に夢中になる・恋に落ちる",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 86,
+     "en": "the drums in my opinion I'm still a drummer at Soul uh and yeah it's I fell in love with it yeah for sure I uh learned or studied the drums a few years with a private teacher and we had a band",
+     "ja": "僕の考えでは、今でも心の中ではドラマーなんだ。うん、本当に夢中になったんだよ。ドラムを個人の先生について数年習って、バンドを組んだんだ。",
+     "notes": [
+      {
+       "text": "private teacher",
+       "meaning": "個人の先生",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "at Soul は at heart の聞き取り違いと思われる（字幕のまま載せる）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 99,
+     "en": "it was called a pank a it was a punk band punk rock band nice we got look that in high school and I started out as a drummer but it's interesting because back I'm not so sure I mean it was a",
+     "ja": "名前はパンク、パンクバンド、パンクロックバンドだったよ。高校時代の話だね。ドラマーとして始めたんだけど、面白いのは、昔のことだからよく覚えてないんだ。15歳か",
+     "notes": [
+      {
+       "text": "punk rock band",
+       "meaning": "パンクロックバンド",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 112,
+     "en": "long time ago I was 15 I was 16 maybe M and I'm not so sure why I said it like I want to be your crazy synthesizer guy but it's funny how things came to what",
+     "ja": "16歳だったかな。なんで「君たちのクレイジーなシンセサイザー担当になるよ」って言ったのか、自分でもよく分からないんだ。でも物事がこうなったのは面白いよね。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "（2:00で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "journey",
+     "meaning": "旅・歩み"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Omri Cohen: モジュラーシンセ、VCV Rack、そして菌類｜Harmonic Horizons 第4回",
+   "about": "モジュラーシンセ奏者 Omri Cohen へのインタビュー。VCV Rackでの制作と学び方について聞くポッドキャスト。",
+   "topic": "Omri Cohenの音楽の旅の始まり。高校時代のバンドとドラムとの出会い。"
+  },
+  {
+   "id": "2026-12-10-DE8oRKMsCn4-238",
+   "date": "2026-12-10",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": "Michelle Choi",
+   "title": "Homebody in New York | End of the year is for staying cozy at home and cooking and eating all day!",
+   "videoId": "DE8oRKMsCn4",
+   "startSec": 238,
+   "endSec": 358,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 236,
+     "en": "Fruit.",
+     "ja": "フルーツ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の場面の末尾",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 238,
+     "en": "I'm craving some Hainanese chicken, so I'm going to run to the grocery really quickly to pick up some ingredients.",
+     "ja": "海南チキンライスが無性に食べたいから、スーパーにさっと行って材料を買ってくるね。",
+     "notes": [
+      {
+       "text": "craving",
+       "meaning": "（食べ物などを）無性に欲しがる・食べたい",
+       "dailyVocab": true
+      },
+      {
+       "text": "Hainanese chicken",
+       "meaning": "海南チキンライス（シンガポール料理）",
+       "dailyVocab": false
+      },
+      {
+       "text": "run to the grocery",
+       "meaning": "スーパーにさっと行く",
+       "dailyVocab": false
+      },
+      {
+       "text": "pick up some ingredients",
+       "meaning": "材料を買いに行く",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 253,
+     "en": "So for lunch today, I'm going to attempt to make Hainanese chicken. I love anything chicken and rice, and I think I've probably had Hainanese chicken maybe like two or three times in my life, and it's been a while. So I'm",
+     "ja": "今日のランチは、海南チキンライスを作ってみるよ。チキンとご飯の組み合わせは何でも好きなんだ。海南チキンライスは人生で2、3回くらいしか食べたことがないと思うし、久しぶりなんだ。だから",
+     "notes": [
+      {
+       "text": "attempt to make 〜",
+       "meaning": "〜を作ってみる",
+       "dailyVocab": false
+      },
+      {
+       "text": "it's been a while",
+       "meaning": "久しぶりだ",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 265,
+     "en": "going to attempt to make it.",
+     "ja": "作ってみるよ。",
+     "notes": []
+    },
+    {
+     "tSec": 268,
+     "en": "I want to save some of the skin.",
+     "ja": "皮は少し取っておきたいな。",
+     "notes": [
+      {
+       "text": "save some of the skin",
+       "meaning": "皮を少し取っておく",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 271,
+     "en": "In the pot, I'm going to place my chicken.",
+     "ja": "鍋にチキンを入れるよ。",
+     "notes": []
+    },
+    {
+     "tSec": 274,
+     "en": "Key ingredients here. Got some ginger, garlic, I have some green onions. And I'm going to fill up the pot with water.",
+     "ja": "ここが大事な材料だよ。生姜があって、ニンニク、青ネギがあるよ。で、鍋に水をいっぱい入れるよ。",
+     "notes": [
+      {
+       "text": "fill up 〜 with water",
+       "meaning": "〜に水をいっぱい入れる",
+       "dailyVocab": false
+      },
+      {
+       "text": "green onions",
+       "meaning": "青ネギ",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 283,
+     "en": "I'm going to put in some chicken bouillon, and then I'm going to cook this for 30 minutes.",
+     "ja": "チキンブイヨンを入れて、30分煮るよ。",
+     "notes": [
+      {
+       "text": "bouillon",
+       "meaning": "ブイヨン（だしの素）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 289,
+     "en": "And now I'm going to mince up my ginger.",
+     "ja": "で、今度は生姜をみじん切りにするよ。",
+     "notes": [
+      {
+       "text": "mince up 〜",
+       "meaning": "〜をみじん切りにする",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 291,
+     "en": "[music] And now for the garlic. I'm going to use the excess skin to render the fat.",
+     "ja": "（音楽）次はニンニクだね。余った皮を使って脂を出すよ。",
+     "notes": [
+      {
+       "text": "render the fat",
+       "meaning": "脂を出す・溶かし出す",
+       "dailyVocab": false
+      },
+      {
+       "text": "excess",
+       "meaning": "余った",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 301,
+     "en": "And with my ginger and garlic.",
+     "ja": "生姜とニンニクと一緒にね。",
+     "notes": []
+    },
+    {
+     "tSec": 305,
+     "en": "This is what our chicken looks like. I'm going to use my rice cooker.",
+     "ja": "チキンはこんな感じだよ。炊飯器を使うよ。",
+     "notes": [
+      {
+       "text": "rice cooker",
+       "meaning": "炊飯器",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 311,
+     "en": "I'm going to use some of that broth.",
+     "ja": "さっきのスープを少し使うよ。",
+     "notes": [
+      {
+       "text": "broth",
+       "meaning": "スープ・だし汁",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 316,
+     "en": "I'm going to do a little [music] pinch of turmeric.",
+     "ja": "ターメリックをひとつまみ入れるよ。",
+     "notes": [
+      {
+       "text": "a pinch of 〜",
+       "meaning": "〜をひとつまみ",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 325,
+     "en": "A little bit of salt [music] and some oil.",
+     "ja": "塩を少しと、油を少しね。",
+     "notes": []
+    },
+    {
+     "tSec": 333,
+     "en": "This is going to be our sauce.",
+     "ja": "これがソースになるよ。",
+     "notes": []
+    },
+    {
+     "tSec": 340,
+     "en": "In a bowl, I'm going to add some scallions, some crispy chicken,",
+     "ja": "ボウルにネギと、カリカリのチキンと、",
+     "notes": [
+      {
+       "text": "scallions",
+       "meaning": "ネギ（青ネギ）",
+       "dailyVocab": false
+      },
+      {
+       "text": "crispy",
+       "meaning": "カリカリの",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 350,
+     "en": "rice,",
+     "ja": "ご飯と、",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 355,
+     "en": "cucumbers. Smells incredible.",
+     "ja": "キュウリを入れるよ。いい匂いだね。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "（5:58で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "craving",
+     "meaning": "（食べ物などを）無性に欲しがる・食べたい"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ニューヨークで年末をのんびり過ごす",
+   "about": "Michelle Choiのニューヨークでの日常Vlog。年末の家での過ごし方、料理や外出の様子を語る。",
+   "topic": "海南チキンライスが食べたくなって材料を買い、作り始める場面。"
+  },
+  {
+   "id": "2026-12-10-T81loIaNMLQ-1722",
+   "date": "2026-12-10",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": "HardLore",
+   "title": "DENZEL CURRY & KNOCKED LOOSE: Inside the Hive Mind of Hip-Hop & Hardcore",
+   "videoId": "T81loIaNMLQ",
+   "startSec": 1722,
+   "endSec": 1842,
+   "chapter": "Influences & Finding Your Voice",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1719,
+     "en": "out of my hands, it's no longer mine.",
+     "ja": "僕の手を離れて、もう僕のものじゃないんだ。",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前のチャプターの会話の末尾",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1720,
+     "en": "It's the world's now.",
+     "ja": "もう自分のものじゃない、世界のものなんだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 1722,
+     "en": ">> I love that. When a hardcore band is starting, everything's about influences, you know? I would say even up till up till maybe like LP2. It's kind of like let's do a mashuga part into a into a hate",
+     "ja": "いいね。ハードコアバンドが始まったばかりの頃は、全部が影響の話なんだよ。たぶん2枚目のアルバムくらいまではね。たとえばメシュガーみたいなパートをやって、ヘイトブリードの",
+     "notes": [
+      {
+       "text": "LP2",
+       "meaning": "2枚目のアルバム（LP＝long play、アルバム）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "mashuga はバンド名 Meshuggah の聞き取り違いと思われる（字幕のまま載せる）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1735,
+     "en": ">> always have that >> a mishuga part into a hate breed pit you know that's kind of that's really what we're doing.",
+     "ja": "いつもそういうのがあるんだよ。メシュガーみたいなパートからヘイトブリードのピットに繋げるっていうか、そういうことをやってるんだよ。",
+     "notes": [
+      {
+       "text": "pit",
+       "meaning": "ピット（ライブで観客が暴れる場所）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "mishuga はバンド名 Meshuggah の聞き取り違いと思われる（字幕のまま載せる）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1740,
+     "en": ">> Is it the same in hip-hop or where you're doing those first mixtapz you're thinking about influences?",
+     "ja": "ヒップホップでも同じなの？最初のミックステープを作ってる時、影響のことを考えてる？",
+     "notes": [
+      {
+       "text": "mixtape",
+       "meaning": "ミックステープ（自主制作の音源集）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1744,
+     "en": ">> Yeah. No the influences are prevalent on your mixtapz because you don't have a style yet. So you think you just want to oh I'mma rap like this and try to figure it out. zero style. And then you're going to be the most like the person",
+     "ja": "うん。ミックステープには影響がはっきり出るんだよ、まだ自分のスタイルがないからね。だから「こんなふうにラップしたい」って思って、試行錯誤するんだ。スタイルはゼロだよ。で、結局一番影響を受けた人に一番",
+     "notes": [
+      {
+       "text": "prevalent",
+       "meaning": "はっきり現れている・広まっている",
+       "dailyVocab": false
+      },
+      {
+       "text": "figure it out",
+       "meaning": "試行錯誤して分かる・掴む",
+       "dailyVocab": false
+      },
+      {
+       "text": "I'mma",
+       "meaning": "I'm going to の口語",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1757,
+     "en": "you're influenced by. So when I first started, the first person I looked up to lyrically was Lupe Fiasco. That was the one that was the guy that was the first album I bought him. I wanted to rap like him and Nas and Kanye West and have",
+     "ja": "似てくるんだ。だから最初に始めた時、歌詞の面で一番尊敬してたのはルーペ・フィアスコだったんだ。彼が初めてアルバムを買ったアーティストだったよ。彼やナズやカニエ・ウェストみたいにラップしたかったし、カニエみたいな",
+     "notes": [
+      {
+       "text": "look up to 〜",
+       "meaning": "〜を尊敬する・手本にする",
+       "dailyVocab": true
+      },
+      {
+       "text": "lyrically",
+       "meaning": "歌詞の面で",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1772,
+     "en": "Kanye West kind of production for real and all that. He's I mean s talking about sampling and Kanye >> and then like Big L and Children of the Corn like that was like Outcast for sure. Andre for [ __ ] show. Yeah.",
+     "ja": "プロダクションも欲しかったんだ、本当にね。彼は、つまり、サンプリングとカニエの話をしてて、で、ビッグLとかチルドレン・オブ・ザ・コーンとか、あれは間違いなくアウトキャストみたいな感じでね。アンドレは…ショーでね。うん。",
+     "notes": [
+      {
+       "text": "production",
+       "meaning": "プロダクション（楽曲制作・音作り）",
+       "dailyVocab": false
+      },
+      {
+       "text": "sampling",
+       "meaning": "サンプリング（既存の音を切り取って使う手法）",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "聞き取りにくい箇所・省略あり",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1785,
+     "en": ">> Like so so like that was my influences and then like next thing you know like when it got older >> and like none of that was working and then there was people in my neighborhood that was dropping music like um 758",
+     "ja": "だから、そういうのが僕の影響だったんだよ。で、気づいたら年を取ってて、そういうのは全然うまくいかなくなって、そしたら近所に音楽を出してる人たちがいたんだ。758",
+     "notes": [
+      {
+       "text": "dropping music",
+       "meaning": "音楽を発表する・出す",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1800,
+     "en": "Stickup Kid and all those guys and um my cousin he works for Sexy Red now. He works with Sexy Red and L Shimmy now.",
+     "ja": "Stickup Kidとか、そういう人たちでね。いとこは今Sexy Redのところで働いてるんだ。今はSexy RedやL Shimmyと仕事してるよ。",
+     "notes": []
+    },
+    {
+     "tSec": 1807,
+     "en": "his name Ike, but he used to go by Lil Gretzky and I used to listen to his music before we found out we was cousins. We was friends for 10 years.",
+     "ja": "名前はアイクなんだけど、昔はリル・グレツキーって名乗ってて、いとこだって分かる前から彼の音楽を聴いてたんだ。10年来の友達だったんだ。",
+     "notes": [
+      {
+       "text": "go by 〜",
+       "meaning": "〜と名乗る",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1815,
+     "en": "Didn't know didn't know we was related.",
+     "ja": "親戚だって知らなかったんだ。",
+     "notes": [
+      {
+       "text": "related",
+       "meaning": "親戚関係にある",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1818,
+     "en": "And um like when that happened um we was listening to them first because those and we was all collectively listening to like ball greasy iceberg and all that stuff and that's like you know dead county [ __ ] you know and when Perp came",
+     "ja": "で、そうなった時、僕らはまず彼らの音楽を聴いてたんだ。みんなで一緒にボール・グリーシー・アイスバーグとかを聴いてて、それはデッド・カウンティって感じのやつでね。で、パープが出てきた時に",
+     "notes": [
+      {
+       "text": "collectively",
+       "meaning": "みんなで一緒に",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "固有名詞の聞き取りが不確かな箇所あり。文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 1832,
+     "en": "along and all that stuff that's when we was like okay we could do something different and that's when all the influences started to make sense cuz when you listen to Blackland Radio if you haven't listened to it listen to",
+     "ja": "パープが出てきてからは、「よし、何か違うことができるぞ」って思ったんだ。その時にやっと影響の意味が分かってきたんだ。ブラックランド・ラジオを聴いたことがなければ、聴いてみて",
+     "notes": [
+      {
+       "text": "came along",
+       "meaning": "（新しく）現れる・登場する",
+       "dailyVocab": false
+      },
+      {
+       "text": "make sense",
+       "meaning": "意味が分かる・腑に落ちる",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "（30:42で区間終了）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "look up to 〜",
+     "meaning": "〜を尊敬する・手本にする"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "DENZEL CURRY & KNOCKED LOOSE: ヒップホップとハードコアの「ハイブマインド」の内側",
+   "about": "HardLoreの対談回。ラッパー Denzel Curry と Knocked Loose の Bryan Garris を迎え、ジャンルを越えたコラボを語る。",
+   "topic": "ハードコアとヒップホップ、始めた頃の影響の話。Lupe FiascoやNas、Kanye Westへの憧れ。"
   }
  ],
  "bonuses": [
@@ -24297,6 +25350,42 @@
    "sourceVideoId": "MZriPX_4NNQ",
    "sourceSec": 2410,
    "sourceLabel": "MZriPX_4NNQ（Digital Foundry、チャプター「Grand Theft Auto: Vice City」40:10〜「going to be like an add-on to GTA 3」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v195",
+   "date": "2026-12-10",
+   "text": "craving",
+   "meaning": "（食べ物などを）無性に欲しがる・食べたい（再会2回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "DE8oRKMsCn4",
+   "sourceSec": 238,
+   "sourceLabel": "DE8oRKMsCn4（Michelle Choi、3:58〜「I'm craving some Hainanese chicken」）",
+   "encounterCount": 2
+  },
+  {
+   "id": "v196",
+   "date": "2026-12-10",
+   "text": "journey",
+   "meaning": "道のり・旅路（比喩で歩み・遍歴）（再会2回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "zNceebht9TM",
+   "sourceSec": 3,
+   "sourceLabel": "zNceebht9TM（Harmonic Horizons Podcast、0:03〜「tell us where this journey began」）",
+   "encounterCount": 2
+  },
+  {
+   "id": "v197",
+   "date": "2026-12-10",
+   "text": "look up to 〜",
+   "meaning": "〜を尊敬する・手本にする",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "T81loIaNMLQ",
+   "sourceSec": 1759,
+   "sourceLabel": "T81loIaNMLQ（HARDLORE、チャプター「Influences & Finding Your Voice」29:19〜「the first person I looked up to lyrically was Lupe Fiasco」）",
    "encounterCount": 1
   }
  ]
