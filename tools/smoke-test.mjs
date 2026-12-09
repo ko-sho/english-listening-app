@@ -203,16 +203,26 @@ async function vmChecks() {
   await fireClick(listeners, 'step-next');
   ok(body().includes('置いていかれた') && body().includes('拾えた'), '評価: 3択が出る');
   await fireClick(listeners, 'rate', 'lost');
+  ok(body().includes('意味がわからなかった語') && body().includes('unknown-chip'), '【2】評価の直後に「わからなかった語」のチップ選択ステップが出る');
+  const chipText = [...(seg.dailyVocab || []).map(v => v.text), ...seg.sentences.flatMap(s => s.notes.map(n => n.text))].find(t => t && !/[&<>"']/.test(t));
+  await fireClick(listeners, 'unknown-chip', chipText);
+  await fireClick(listeners, 'unknown-done');
   let st = ELA.App.state;
   ok(st.sessions.length === 1 && st.sessions[0].rating === 'lost', '評価が実施記録として保存される');
+  ok(st.sessions[0].unknownWords && st.sessions[0].unknownWords.includes(chipText), '【2】選んだ「わからなかった語」がセッション記録に保存される');
   ok(st.seg[seg.id] && st.seg[seg.id].rung === 0 && st.seg[seg.id].nextDue === C.addDays(today, 1), '新規+置いていかれた → 1日後に再会予定が立つ');
+  ok(st.seg[seg.id].unknownWords && st.seg[seg.id].unknownWords.includes(chipText), '【2】区間記録にも最新の「わからなかった語」が残る（次回の事前表示用）');
 
   /* --- 再会フロー: 改善したら訂正カウントに乗る --- */
-  st.seg[seg.id] = { rung: 1, nextDue: today, lastRating: 'lost', lastDate: '2026-11-28', missed: ['__chunk__'], prevMissed: [], updatedAt: 1 };
+  st.seg[seg.id] = { rung: 1, nextDue: today, lastRating: 'lost', lastDate: '2026-11-28', missed: ['__chunk__'], unknownWords: ['__word__'], prevMissed: [], updatedAt: 1 };
   ok(viewHtml().includes('再会'), '期限到来の区間がキューの再会分に出る');
   await fireClick(listeners, 'open-seg', seg.id); await sleep(120);
+  ok(body().includes('前回落とした塊') && body().includes('__chunk__') && body().includes('前回わからなかった語') && body().includes('__word__'), '【1】再開時、落とした塊とわからなかった語が分かれて事前表示される');
+  await fireClick(listeners, 'pre-play');
+  ok(body().includes('字幕なしで聞いてください'), '【1】再生ボタンでステップ1（字幕なしで聞く）へ進む');
   for (let i = 0; i < 4; i++) await fireClick(listeners, 'step-next');
   await fireClick(listeners, 'rate', 'got');
+  await fireClick(listeners, 'unknown-done');
   st = ELA.App.state;
   const last = st.sessions[st.sessions.length - 1];
   ok(last.improved === true && last.correctedChunks === 1, '再会で改善+落とした塊を拾えた → 訂正として記録される');
