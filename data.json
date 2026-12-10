@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T23:03:08.323Z",
+ "generatedAt": "2026-12-10T22:27:11.180Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -22959,6 +22959,878 @@
    "titleJa": "DENZEL CURRY & KNOCKED LOOSE: ヒップホップとハードコアの「ハイブマインド」の内側",
    "about": "HardLoreの対談回。ラッパー Denzel Curry と Knocked Loose の Bryan Garris を迎え、ジャンルを越えたコラボを語る。",
    "topic": "ハードコアとヒップホップ、始めた頃の影響の話。Lupe FiascoやNas、Kanye Westへの憧れ。"
+  },
+  {
+   "id": "2026-12-11-IgZASa6c1Bg-600",
+   "date": "2026-12-11",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": "Sydney Serena",
+   "title": "welcoming december: my last month before motherhood, vulnerable chats, cozy holiday decorating",
+   "videoId": "IgZASa6c1Bg",
+   "startSec": 600,
+   "endSec": 720,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 595,
+     "en": "out [music] the house. Okay, let's see how that looks from far away. Um I mean like I think it looks fine. Does it look fine? I'm going to put these ones here for now temporarily until my nice big",
+     "ja": "家の外。よし、遠くからどう見えるか見てみよう。えーと、いい感じだと思う。いい感じかな？素敵な大きいのが来るまで、とりあえずこれらをここに置くね",
+     "notes": [
+      {
+       "text": "temporarily",
+       "meaning": "一時的に・とりあえず",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 608,
+     "en": "Etsy ones to in. How cute. PB Roo and Riley. So all I have for the tree are lights for now and I need to order a bunch of burgundy ornaments and then I ordered a giant burgundy bow to put at",
+     "ja": "Etsyのやつが届くまで。かわいい。PB、Roo、Riley。今ツリーにあるのはライトだけで、バーガンディのオーナメントをたくさん注文しなきゃ。それからてっぺんに付ける巨大なバーガンディのリボンを注文して",
+     "notes": [
+      {
+       "text": "ornament",
+       "meaning": "飾り・オーナメント",
+       "dailyVocab": false
+      },
+      {
+       "text": "bow",
+       "meaning": "リボン",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 623,
+     "en": "the top from Amazon, except I don't think it gets here till Friday.",
+     "ja": "Amazonで。でも金曜まで届かないと思う",
+     "notes": []
+    },
+    {
+     "tSec": 626,
+     "en": "So we're just going to do lights tonight, but it'll still be very cozy.",
+     "ja": "だから今夜はライトだけにするけど、それでもすごく居心地いいはず",
+     "notes": [
+      {
+       "text": "cozy",
+       "meaning": "居心地のいい・ほっとする",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 630,
+     "en": "I spent like the last 20 minutes untangling these from last year. I don't know what I was doing when I was taking them off the tree last year, but I've got to find a better system for this year. Are you guys real Christmas tree",
+     "ja": "この20分、去年のこれらをほどくのに費やした。去年ツリーから外すとき何をしてたんだろう。今年はもっといい方法を見つけなきゃ。みんなは本物のクリスマスツリー派",
+     "notes": [
+      {
+       "text": "untangle",
+       "meaning": "ほどく・絡まりを解く",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 640,
+     "en": "people or fake Christmas tree people?",
+     "ja": "それとも偽物のクリスマスツリー派？",
+     "notes": []
+    },
+    {
+     "tSec": 642,
+     "en": "Because my entire life I was a fake Christmas tree person. I had the same one my entire childhood that we would build every year and it wasn't until I met Ped that we started getting real Christmas trees and now it's just",
+     "ja": "だって私はずっと偽物派だった。子供時代ずっと同じのを持ってて毎年組み立ててた。Pedと出会ってから本物を買うようになって、今ではただ",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 655,
+     "en": "become such a fun tradition to go get one the day after Thanksgiving when it's all cold outside and they just smell so good. It's definitely a little bit more of a hassle going to get it and putting it in its",
+     "ja": "感謝祭の翌日、外が寒いときに買いに行く楽しい伝統になって、すごくいい匂いがする。買いに行ってスタンドに入れるのは確かに少し手間だけど",
+     "notes": [
+      {
+       "text": "tradition",
+       "meaning": "伝統・恒例",
+       "dailyVocab": false
+      },
+      {
+       "text": "hassle",
+       "meaning": "手間・面倒",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 668,
+     "en": "stand and making sure it has water, but I've grown to love it. You know, the being up on this ladder reminds me of those videos that are like me when I'm pregnant and my husband is home and I act like I'm",
+     "ja": "水があるか確認したり。でも好きになってきた。このはしごの上にいるの、あの動画を思い出す。妊娠してて夫が家にいるときは、私は",
+     "notes": [
+      {
+       "text": "ladder",
+       "meaning": "はしご",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 682,
+     "en": "so disabled and need his help and then when he's away at work, I'm like up on elevated surfaces, carrying, having things, I have superpowers. How's it looking? Does it look like we need one more layer? That is going to have to",
+     "ja": "すごく不自由なふりをして助けが必要なのに、夫が仕事でいないときは高い所に登って物を運んで、超能力があるみたいな。どう見える？もう一層必要かな？それは",
+     "notes": [
+      {
+       "text": "elevated",
+       "meaning": "高い・持ち上げられた",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 694,
+     "en": "do for now. Here is what it's looking like so far. I definitely kept it on more of the basic side because I didn't want to get overstimulated by my decorations cuz I feel like that happened to me with my Halloween",
+     "ja": "とりあえずこれで。今のところこんな感じ。飾りで刺激されすぎたくなかったから、かなりシンプルめにした。ハロウィンのときそうなった気がして",
+     "notes": [
+      {
+       "text": "overstimulated",
+       "meaning": "刺激されすぎた",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 705,
+     "en": "decorations like two and a half weeks in. I was like, okay, this is kind of a lot of black and orange, but this is what we came up with so far. Let me show you everything. I put these cute little trees right here next to my Christmas",
+     "ja": "飾り付けから2週間半くらいで、黒とオレンジが多すぎるって思った。でも今のところこれが完成形。全部見せるね。このかわいい小さいツリーをクリスマスの",
+     "notes": [
+      {
+       "text": "come up with 〜",
+       "meaning": "〜を思いつく・作り上げる",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 718,
+     "en": "tree scented candle that my friend got me. We have some garland over the",
+     "ja": "友達がくれたツリーの香りのキャンドルの隣に置いた。ガーランドがあって",
+     "notes": [
+      {
+       "text": "scented",
+       "meaning": "香りのついた",
+       "dailyVocab": false
+      },
+      {
+       "text": "garland",
+       "meaning": "ガーランド・花綱",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "12月を迎える：母になる前の最後の月、素直な話と心温まるホリデーの飾り付け",
+   "about": "Sydney Serenaの日常Vlog。感謝祭の後の数日から12月にかけて、クリスマスツリー選びや家の飾り付け、親になることへの率直な話を追う。",
+   "topic": "クリスマスツリーの飾り付け。本物のツリー派になった経緯と、シンプルめの飾りの紹介。"
+  },
+  {
+   "id": "2026-12-11-gM_Ck6-SN5o-728",
+   "date": "2026-12-11",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠C",
+   "channel": "Norbauer & Co. / Taeha Types",
+   "title": "Behind the Curtain of The World's First Keyboard Luxury Brand",
+   "videoId": "gM_Ck6-SN5o",
+   "startSec": 728,
+   "endSec": 848,
+   "chapter": "Taking on an investor, then buying them out",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 724,
+     "en": "have ever seemed likely or plausible. This sort of brings us to another underlying theme of what's been going on with the company lately, which is that for a time we had an investor a couple of years ago. I've mentioned it many times. I wrote",
+     "ja": "ありそうだと思えたことはなかった。これが最近会社で起きていることのもう一つの根底にあるテーマにつながるんだけど、数年前、一時期投資家がいたんだ。何度も話したけど、僕は書いた",
+     "notes": [
+      {
+       "text": "plausible",
+       "meaning": "ありそうな・もっともらしい",
+       "dailyVocab": false
+      },
+      {
+       "text": "underlying",
+       "meaning": "根底にある",
+       "dailyVocab": false
+      },
+      {
+       "text": "investor",
+       "meaning": "投資家",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 739,
+     "en": "a really long article about my decision to do [the orginal deal] it, which perhaps was a bit of an exercise in cognitive dissonance resolution, but nevertheless, the company is tiny run by my very good old friend, Andrew Wilkinson, whom I",
+     "ja": "その決断についてすごく長い記事を書いた。それは少し認知的不協和の解消みたいなものだったけど、それでも、その会社はTinyで、古い友人のAndrew Wilkinsonが経営していて、僕は彼のことを",
+     "notes": [
+      {
+       "text": "cognitive dissonance",
+       "meaning": "認知的不協和",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 753,
+     "en": "still very much like and admire. But it actually ended up not being particularly fruitful. So we, or I should say I bought them out recently.",
+     "ja": "今でもすごく好きで尊敬してる。でも実際はあまり実りあるものにはならなかった。だから僕たちは、いや僕が最近彼らを買い戻したんだ",
+     "notes": [
+      {
+       "text": "fruitful",
+       "meaning": "実りある",
+       "dailyVocab": false
+      },
+      {
+       "text": "buyout",
+       "meaning": "買収",
+       "dailyVocab": true
+      },
+      {
+       "text": "buy someone out",
+       "meaning": "相手の持ち分を買い取る",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 764,
+     "en": "The reason why I did it initially was to help us realize some more of our potential because I don't really like business very much. I don't like the sort of accounting and strategy",
+     "ja": "最初にそうした理由は、僕たちの可能性をもっと実現する助けになるからで、僕はビジネスがあまり好きじゃない。会計とか戦略みたいな",
+     "notes": [
+      {
+       "text": "realize one's potential",
+       "meaning": "可能性を実現する",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 781,
+     "en": "stuff that is about other anything other than making the products really good. I like the creative side. I like the brand side. I like, doing new projects. I like making people really happy who get our stuff, connecting with",
+     "ja": "製品を本当に良くすること以外のことに関するものが好きじゃない。クリエイティブな面が好き。ブランドの面が好き。新しいプロジェクトをするのが好き。僕たちの製品を手にした人をすごく幸せにするのが好きで、つながるのが",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 794,
+     "en": "people at that emotional levels, having these types of conversations, really exciting and wonderful for me. Bookkeeping I despise profit and I despise, and because I despise them, I'm not particularly good at them.",
+     "ja": "感情的なレベルで人とつながったり、こういう会話をしたりするのが、本当にワクワクして素晴らしい。簿記は大嫌い、利益も大嫌いで、大嫌いだから得意でもない",
+     "notes": [
+      {
+       "text": "bookkeeping",
+       "meaning": "簿記・経理",
+       "dailyVocab": false
+      },
+      {
+       "text": "despise",
+       "meaning": "大嫌いだ・軽蔑する",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 806,
+     "en": "And so the idea was let's find some very sympathetic business people who could help us out.",
+     "ja": "だから、助けてくれる理解のあるビジネスの人たちを見つけよう、という考えだった",
+     "notes": [
+      {
+       "text": "sympathetic",
+       "meaning": "理解のある・共感的な",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 814,
+     "en": "And the, I found this very favorable deal with this firm Tiny and they have, they have had and have a lot of brands that I think are similar to what we are doing or aspire to do.",
+     "ja": "それで、Tinyという会社とすごく好条件の取引を見つけて、彼らは僕たちがやっていることや目指していることに似たブランドをたくさん持っている",
+     "notes": [
+      {
+       "text": "favorable",
+       "meaning": "好条件の・有利な",
+       "dailyVocab": false
+      },
+      {
+       "text": "aspire to 〜",
+       "meaning": "〜を目指す",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 826,
+     "en": "They are companies that are very enthusiast centric and a little bit niche and somewhat creative oriented. So like Letterboxd, this very popular film community social network.",
+     "ja": "それらは愛好家中心で、少しニッチで、ある程度クリエイティブ志向の会社だ。例えばLetterboxd、あのすごく人気の映画コミュニティSNSとか",
+     "notes": [
+      {
+       "text": "enthusiast",
+       "meaning": "愛好家・マニア",
+       "dailyVocab": false
+      },
+      {
+       "text": "niche",
+       "meaning": "ニッチな・隙間の",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 839,
+     "en": "They have AeroPress, which is like ours as a physical product built around a very passionate community of people who are deeply into coffee.",
+     "ja": "AeroPressもあって、僕たちのように、コーヒーに深くハマった情熱的なコミュニティを中心に作られた物理製品だ",
+     "notes": [
+      {
+       "text": "passionate",
+       "meaning": "情熱的な",
+       "dailyVocab": false
+      },
+      {
+       "text": "be into 〜",
+       "meaning": "〜にハマっている",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 847,
+     "en": "They, have Dribbble, which is this design",
+     "ja": "Dribbbleもあって、それはデザインの",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "buyout",
+     "meaning": "買収"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "manual",
+   "fullSubtitles": true,
+   "titleJa": "世界初のキーボード・ラグジュアリーブランドの舞台裏",
+   "about": "高級キーボードブランド Norbauer のインタビュー。数千ドルのキーボードが売れる理由とブランドの裏側を聞く。",
+   "topic": "投資家Tinyの持ち分を買い戻した経緯。ビジネスが苦手で、製品づくりに集中したいという本音。"
+  },
+  {
+   "id": "2026-12-11-TP6fq3Qa4i0-836",
+   "date": "2026-12-11",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": "Trash Talk w/ Brian_F",
+   "title": "The Top 25 Highest Earning Fighting Game Players | Extra Trashy",
+   "videoId": "TP6fq3Qa4i0",
+   "startSec": 836,
+   "endSec": 956,
+   "chapter": "The highest earnings from tournaments",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 833,
+     "en": "um City of the Wolves, for playing fighting games, for esports in general.\"",
+     "ja": "えーと、City of the Wolvesで、格ゲーをプレイして、eスポーツ全般でね」",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前のチャプターの会話の末尾",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 836,
+     "en": "Let's talk about the highest earners of all time for fighting games and talk about a bit about the economics of being a pro player because I think that's always an interesting topic for people.",
+     "ja": "格ゲー史上最高の稼ぎ手たちの話をしよう。あとプロ選手であることの経済事情も少し。みんなにとって常に興味深い話題だと思うからね",
+     "notes": [
+      {
+       "text": "of all time",
+       "meaning": "史上〜、これまでで",
+       "dailyVocab": true
+      },
+      {
+       "text": "economics",
+       "meaning": "経済事情・お金の仕組み",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 847,
+     "en": ">> Now, keep in mind what we're going to use here is the publicly available data that we can gather for this. Shout outs to Inkross from Liipedia. If you've ever looked at any fighting game page on Likipedia, odds are Incross is the the",
+     "ja": "さて、ここで使うのは集められる公開データだということを頭に入れておいて。LiquipediaのInkrossに感謝を。Liquipediaで格ゲーのページを見たことがあれば、たぶんその",
+     "notes": [
+      {
+       "text": "keep in mind",
+       "meaning": "頭に入れておく・覚えておく",
+       "dailyVocab": false
+      },
+      {
+       "text": "odds are 〜",
+       "meaning": "たぶん〜だろう",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 860,
+     "en": "person behind that page, and putting the the data, formatting the pages. He helped uh gather this for me um with a custom page and everything. I did some additional research as well, and we've compiled the data here. Idom has not",
+     "ja": "ページの裏にいる人で、データを入れてページを整えてる。彼が専用ページとか用意して集めるのを手伝ってくれた。僕も追加で調べて、ここにデータをまとめた。iDomはまだ",
+     "notes": [
+      {
+       "text": "compile",
+       "meaning": "まとめる・編集する",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 873,
+     "en": "seen this data yet. So, we're going to go through this. I'm going to bring up the next number and uh get Idom's reaction. I'm going to talk about it.",
+     "ja": "このデータを見てない。だからこれを見ていくよ。次の数字を出して、iDomの反応をもらって、話していく",
+     "notes": []
+    },
+    {
+     "tSec": 880,
+     "en": "But um reminder again, I think the economics for this, most players are not getting their total prize winnings from or their total income from tournaments.",
+     "ja": "でも改めて注意すると、この経済事情として、ほとんどの選手は賞金総額や収入総額を大会から得ているわけじゃない",
+     "notes": [
+      {
+       "text": "prize winnings",
+       "meaning": "賞金",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 890,
+     "en": "I would argue that it's for most people, it's probably a small portion of it.",
+     "ja": "ほとんどの人にとって、それはたぶん小さな割合だと言いたい",
+     "notes": [
+      {
+       "text": "portion",
+       "meaning": "割合・部分",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 895,
+     "en": "Most of the time, I think you're trying to get like your income from sponsorships and trying to scam them out of money before they realize there's no money in fighting games.",
+     "ja": "たいていはスポンサー契約から収入を得ようとして、格ゲーにはお金がないと気づかれる前に、彼らからお金をだまし取ろうとしてるんだと思う",
+     "notes": [
+      {
+       "text": "sponsorship",
+       "meaning": "スポンサー契約",
+       "dailyVocab": false
+      },
+      {
+       "text": "scam",
+       "meaning": "だます・詐欺を働く",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 902,
+     "en": ">> Hey, hey, hey, don't don't say scam.",
+     "ja": "おいおいおい、詐欺って言うなよ",
+     "notes": []
+    },
+    {
+     "tSec": 904,
+     "en": "Scam's another word. We're not trying to scam people. That's that's disgusting word right there.",
+     "ja": "詐欺は別の言葉だ。俺たちは人をだまそうとしてない。それはひどい言葉だよ",
+     "notes": [
+      {
+       "text": "disgusting",
+       "meaning": "ひどい・不快な",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 909,
+     "en": ">> I mean, be for real, man. Though, like I maybe if it's in the era of the East World Cup when they're trying to get the Saudi money, it's all speculative investment in the players. I'm being facitious when I say scam, but you know,",
+     "ja": "いや、本当の話だよ。でも、サウジのお金を狙うEスポーツワールドカップの時代なら、選手への投機的な投資ってことだね。詐欺って言うのは冗談だけど、ほら",
+     "notes": [
+      {
+       "text": "be for real",
+       "meaning": "本当の話をしよう・真面目に",
+       "dailyVocab": false
+      },
+      {
+       "text": "speculative",
+       "meaning": "投機的な",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "facitious は facetious（冗談めかした）の聞き取り違いと思われる",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 922,
+     "en": "it's a like when you're in that position, it's a bit of a you're grabbing the bag while you can because you know the money won't last because there's not going to be a return on investment. I feel like for most of the",
+     "ja": "そういう立場にいると、できるうちに稼げるだけ稼ぐって感じだよね。お金は続かないし、投資のリターンもないと分かってるから。格ゲーの歴史のほとんどで",
+     "notes": [
+      {
+       "text": "grab the bag",
+       "meaning": "稼げるうちに稼ぐ",
+       "dailyVocab": false
+      },
+      {
+       "text": "return on investment",
+       "meaning": "投資のリターン",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 930,
+     "en": "history of fighting games, it's been the case except for a few exceptions. When I was on exit, I was giving all of my all of my heart and soul and I was making return for them as well. How? What do you mean how? I",
+     "ja": "いくつかの例外を除いてそうだった。僕がExitにいた時は、全身全霊を注いで、彼らにもリターンを生んでたよ。どうやって？どうやってってどういう意味？僕は",
+     "notes": [
+      {
+       "text": "heart and soul",
+       "meaning": "全身全霊",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 944,
+     "en": ">> How did you make a return for them?",
+     "ja": "どうやって彼らにリターンを生んだの？",
+     "notes": []
+    },
+    {
+     "tSec": 946,
+     "en": ">> There were tournaments that I that there were tournaments in that era where I was getting enough money for the return even though I was getting a salary there too.",
+     "ja": "その時代には、給料ももらってたけど、リターンに見合うだけのお金を得ていた大会があったんだ",
+     "notes": [
+      {
+       "text": "salary",
+       "meaning": "給料",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 955,
+     "en": "Capcom Cup, Street Fighter League, there were tournaments like that.",
+     "ja": "カプコンカップとかストリートファイターリーグとか、そういう大会があった",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "of all time",
+     "meaning": "史上〜、これまでで"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "プロ選手は実際いくら稼ぐのか？｜Extra Trashy",
+   "about": "Brian_F司会の格ゲー談義番組 Trash Talk の番外編。プロ選手の賞金事情をランキング形式で掘り下げる。",
+   "topic": "格ゲー史上最高の稼ぎ手と、プロ選手の収入の内訳。賞金は収入の一部にすぎないという話。"
+  },
+  {
+   "id": "2026-12-11-T81loIaNMLQ-2928",
+   "date": "2026-12-11",
+   "slot": "music",
+   "slotLabel": "バンド・音楽系",
+   "channel": "HARDLORE",
+   "title": "DENZEL CURRY & KNOCKED LOOSE: Inside the Hive Mind of Hip-Hop & Hardcore",
+   "videoId": "T81loIaNMLQ",
+   "startSec": 2928,
+   "endSec": 3048,
+   "chapter": "Bryan & Hip-Hop",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 2923,
+     "en": "doing all right. So, get stage flight.",
+     "ja": "うまくやってるよ。だからStage Flightをどうぞ",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "前の広告パートの末尾",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2926,
+     "en": "That's code hardlor for 25% off sitewide.",
+     "ja": "コード「hardlor」でサイト全体25%オフだよ",
+     "notes": [
+      {
+       "text": "sitewide",
+       "meaning": "サイト全体で",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2929,
+     "en": ">> What is your earliest exposure to hip-hop?",
+     "ja": "ヒップホップに最初に触れたのはいつ？",
+     "notes": []
+    },
+    {
+     "tSec": 2931,
+     "en": ">> Like when I was first learning how to talk, I was obsessed with the melody of Gangsters Paradise.",
+     "ja": "話し始めた頃かな、Gangsta's Paradiseのメロディーに夢中だった",
+     "notes": [
+      {
+       "text": "obsessed with 〜",
+       "meaning": "〜に夢中になっている",
+       "dailyVocab": true
+      }
+     ]
+    },
+    {
+     "tSec": 2937,
+     "en": ">> How can you not be?",
+     "ja": "そりゃそうなるよね",
+     "notes": []
+    },
+    {
+     "tSec": 2938,
+     "en": ">> Like literally my whole life. It's been a it it's been the only It's been the most constant musical influence I've had my whole life.",
+     "ja": "本当に人生ずっと。それが唯一で、人生で最も一貫した音楽の影響だった",
+     "notes": [
+      {
+       "text": "constant",
+       "meaning": "一貫した・絶え間ない",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2945,
+     "en": ">> Gangster Paradise.",
+     "ja": "Gangsta's Paradiseが？",
+     "notes": []
+    },
+    {
+     "tSec": 2947,
+     "en": ">> No, just hip-hop. But but but like I'm just saying like from as early as I can remember like my mom always has this story um of me like singing Gangsters Paradise before I could even really fully like say the words or understand",
+     "ja": "いや、ヒップホップ全般。でも言いたいのは、物心ついた頃から、母がいつも話すんだけど、僕が言葉をちゃんと言えたり理解したりする前からGangsta's Paradiseを歌ってたって",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2962,
+     "en": "the words, you know? And like I would come home, I I have a memory of like coming home from school and my dad's at the kitchen table and he's got a boom box and he's listening to Rocky and he's writing down the words so that he can",
+     "ja": "言葉をね。それで家に帰ると、学校から帰った記憶があるんだけど、父がキッチンのテーブルにいて、ラジカセでRockyを聴きながら、歌詞を書き取ってて、それで",
+     "notes": [
+      {
+       "text": "boom box",
+       "meaning": "ラジカセ",
+       "dailyVocab": false
+      },
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 2975,
+     "en": "like rap along to it. It's like my parents are like younger in the like compared to most of my friends. So like they were like very much a part of they loved >> hip-hop in the '9s, >> mostly East Coast.",
+     "ja": "一緒にラップできるように。僕の両親は友達の親と比べて若くて、だから彼らは90年代のヒップホップが大好きで、主にイーストコーストの",
+     "notes": []
+    },
+    {
+     "tSec": 2991,
+     "en": "Uh, and then the huge wave of like southern rap in the early 2000s, my parents loved being from Kentucky, you know. So, like that was around the age where I started to kind of like like it on my own and like buy my own CDs.",
+     "ja": "それから2000年代初頭のサザンラップの大波、ケンタッキー出身の両親は大好きだった。だからその頃から自分でも好きになって、自分のCDを買うようになった",
+     "notes": []
+    },
+    {
+     "tSec": 3007,
+     "en": ">> Yeah.",
+     "ja": "うん",
+     "notes": []
+    },
+    {
+     "tSec": 3008,
+     "en": ">> The first CD I ever bought was like Mob Deep Greatest Hits.",
+     "ja": "初めて買ったCDはMobb Deepのベスト盤だった",
+     "notes": []
+    },
+    {
+     "tSec": 3012,
+     "en": ">> And then like I remember like buying like Ludicrous's first album and having like the yellow Walkman.",
+     "ja": "それからLudacrisの1stアルバムを買って、黄色いウォークマンを持ってたのを覚えてる",
+     "notes": []
+    },
+    {
+     "tSec": 3019,
+     "en": "And it was that until I was shown metal music like it was >> like only rap and then dove into metal music and I thought that I had to pick a side you know so it was like metal for couple years but >> which you understand in a way.",
+     "ja": "メタルを教えてもらうまではそれで、ラップだけだったけど、メタルに飛び込んで、どちらか選ばなきゃと思って、数年はメタルだった。でも、ある意味分かるよね",
+     "notes": [
+      {
+       "text": "dive into 〜",
+       "meaning": "〜に飛び込む・のめり込む",
+       "dailyVocab": false
+      },
+      {
+       "text": "pick a side",
+       "meaning": "どちらか一方を選ぶ",
+       "dailyVocab": false
+      }
+     ]
+    },
+    {
+     "tSec": 3035,
+     "en": ">> Yeah.",
+     "ja": "うん",
+     "notes": []
+    },
+    {
+     "tSec": 3035,
+     "en": ">> But then the older I got I was like I can love both. And then now even to this day like I listen I probably listen to rap more than I listen to hardcore. Like if I'm just getting in the car, I'm throwing on rap music and hardcore is",
+     "ja": "でも年を取るにつれて、両方好きでいいんだって思って。今でもラップをハードコアより聴いてると思う。車に乗ったらラップをかけるし、ハードコアは",
+     "notes": [
+      {
+       "text": "字幕のまま",
+       "meaning": "文が途中で切れている（次のブロックへ続く）",
+       "dailyVocab": false
+      }
+     ]
+    }
+   ],
+   "dailyVocab": [
+    {
+     "text": "obsessed with 〜",
+     "meaning": "〜に夢中になっている"
+    }
+   ],
+   "source": "bilingual",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "DENZEL CURRY & KNOCKED LOOSE: ヒップホップとハードコアの「ハイブマインド」の内側",
+   "about": "HardLoreの対談回。ラッパー Denzel Curry と Knocked Loose の Bryan Garris を迎え、ジャンルを越えたコラボを語る。",
+   "topic": "Bryanがヒップホップに触れた原体験。Gangsta's Paradiseに夢中だった幼少期と、メタルとの出会い。"
   }
  ],
  "bonuses": [
@@ -25386,6 +26258,42 @@
    "sourceVideoId": "T81loIaNMLQ",
    "sourceSec": 1759,
    "sourceLabel": "T81loIaNMLQ（HARDLORE、チャプター「Influences & Finding Your Voice」29:19〜「the first person I looked up to lyrically was Lupe Fiasco」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v198",
+   "date": "2026-12-11",
+   "text": "of all time",
+   "meaning": "史上〜、これまでで（再会4回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "TP6fq3Qa4i0",
+   "sourceSec": 836,
+   "sourceLabel": "TP6fq3Qa4i0（Trash Talk w/ Brian_F、チャプター「The highest earnings from tournaments」13:56〜「the highest earners of all time for fighting games」）",
+   "encounterCount": 4
+  },
+  {
+   "id": "v199",
+   "date": "2026-12-11",
+   "text": "buyout",
+   "meaning": "買収（再会2回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "gM_Ck6-SN5o",
+   "sourceSec": 728,
+   "sourceLabel": "gM_Ck6-SN5o（Norbauer & Co. / Taeha Types、チャプター「Taking on an investor, then buying them out」12:08〜、12:41「I bought them out recently」）",
+   "encounterCount": 2
+  },
+  {
+   "id": "v200",
+   "date": "2026-12-11",
+   "text": "obsessed with 〜",
+   "meaning": "〜に夢中になっている・取り憑かれている",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "T81loIaNMLQ",
+   "sourceSec": 2933,
+   "sourceLabel": "T81loIaNMLQ（HARDLORE、チャプター「Bryan & Hip-Hop」48:53〜「I was obsessed with the melody of Gangsters Paradise」）",
    "encounterCount": 1
   }
  ]
