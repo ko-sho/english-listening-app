@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T22:27:11.180Z",
+ "generatedAt": "2026-12-11T22:31:07.331Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -23831,6 +23831,190 @@
    "titleJa": "DENZEL CURRY & KNOCKED LOOSE: ヒップホップとハードコアの「ハイブマインド」の内側",
    "about": "HardLoreの対談回。ラッパー Denzel Curry と Knocked Loose の Bryan Garris を迎え、ジャンルを越えたコラボを語る。",
    "topic": "Bryanがヒップホップに触れた原体験。Gangsta's Paradiseに夢中だった幼少期と、メタルとの出会い。"
+  },
+  {
+   "id": "2026-12-12-pk9qx_qE8Po-0",
+   "date": "2026-12-12",
+   "slot": "main",
+   "slotLabel": "メイン",
+   "channel": null,
+   "title": "A Second Sol Has Hit The Guilty Gear Strive",
+   "videoId": "pk9qx_qE8Po",
+   "startSec": 0,
+   "endSec": 120,
+   "chapter": "2:00",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 0,
+     "en": "All right, friends. Get ready to get TKO'ed from the OG powerhouse Capcom.",
+     "ja": "よし、みんな。元祖の強豪カプコンにTKOされる準備をして。",
+     "notes": []
+    },
+    {
+     "tSec": 6,
+     "en": "Here's your first look at the gameplay of Tifa from Final Fantasy and Street Fighter.",
+     "ja": "ファイナルファンタジーとストリートファイターのティファのゲームプレイを初公開だ。",
+     "notes": []
+    },
+    {
+     "tSec": 12,
+     "en": ">> Yes. First. Okay, let's [ __ ] go. Oh, the text.",
+     "ja": "よし、最初だ。さあ、行こう。あ、テキストだ。",
+     "notes": []
+    },
+    {
+     "tSec": 17,
+     "en": ">> Got a [music] gig for me?",
+     "ja": "私に仕事があるの？",
+     "notes": []
+    },
+    {
+     "tSec": 19,
+     "en": ">> Let's hear it.",
+     "ja": "聞かせて。",
+     "notes": []
+    },
+    {
+     "tSec": 20,
+     "en": ">> Oh my god.",
+     "ja": "うわあ。",
+     "notes": []
+    },
+    {
+     "tSec": 25,
+     "en": "I mean, she looks Oh, a command dash, Parker combo, knockdown, dive kick, overhead, an orb, tatu, perfect parry, ex punch launcher, lightning, ice fire. She's got all the elements.",
+     "ja": "彼女、すごく…あ、コマンドダッシュ、パーカーコンボ、ノックダウン、ダイブキック、中段、オーブ、タトゥ、パーフェクトパリィ、EXパンチ、ランチャー、雷、氷、炎。全属性を持ってる。",
+     "notes": []
+    },
+    {
+     "tSec": 40,
+     "en": ">> Let's see.",
+     "ja": "見てみよう。",
+     "notes": []
+    },
+    {
+     "tSec": 41,
+     "en": ">> Wa! What outfit is this? This from like the party.",
+     "ja": "わあ！この衣装なに？パーティーのやつみたい。",
+     "notes": []
+    },
+    {
+     "tSec": 44,
+     "en": "She's a running elbow, running attack.",
+     "ja": "ランニングエルボー、ランニングアタックを持ってる。",
+     "notes": []
+    },
+    {
+     "tSec": 50,
+     "en": "She's got so many elements.",
+     "ja": "属性がほんとに多い。",
+     "notes": []
+    },
+    {
+     "tSec": 54,
+     "en": "Maximum Tifa.",
+     "ja": "マキシマム・ティファ。",
+     "notes": []
+    },
+    {
+     "tSec": 56,
+     "en": ">> No more games.",
+     "ja": "もうゲームは終わりだ。",
+     "notes": []
+    },
+    {
+     "tSec": 57,
+     "en": ">> No more games.",
+     "ja": "もうゲームは終わりだ。",
+     "notes": []
+    },
+    {
+     "tSec": 60,
+     "en": ">> Let's do this.",
+     "ja": "さあ、やろう。",
+     "notes": []
+    },
+    {
+     "tSec": 63,
+     "en": ">> The dive kick >> shotgun techniques.",
+     "ja": "ダイブキック。ショットガンの技だ。",
+     "notes": []
+    },
+    {
+     "tSec": 67,
+     "en": ">> What is this?",
+     "ja": "これは何？",
+     "notes": []
+    },
+    {
+     "tSec": 68,
+     "en": ">> The dolphin uppercut.",
+     "ja": "ドルフィンアッパーカットだ。",
+     "notes": []
+    },
+    {
+     "tSec": 70,
+     "en": ">> Street Fighter 6.",
+     "ja": "ストリートファイター6。",
+     "notes": []
+    },
+    {
+     "tSec": 72,
+     "en": ">> She's got everything. She looks so good.",
+     "ja": "全部持ってる。すごくかっこいい。",
+     "notes": []
+    },
+    {
+     "tSec": 74,
+     "en": "Oh my god.",
+     "ja": "うわあ。",
+     "notes": []
+    },
+    {
+     "tSec": 76,
+     "en": "126 also. Yeah. Pretty early in Feb or January. Dude, you got to make a killing if YOU'RE LOCK [screaming] ROCK AND ROLL. Our system works. Blaze blue.",
+     "ja": "1月26日だって。2月か1月のかなり早い時期だね。ロックンロールなら大儲けできるよ。俺たちのシステムは機能してる。ブレイブルーだ。",
+     "notes": []
+    },
+    {
+     "tSec": 90,
+     "en": "[music] >> Where did this come from?",
+     "ja": "これはどこから来たの？",
+     "notes": []
+    },
+    {
+     "tSec": 94,
+     "en": ">> Trinity glass wire or glass, whatever.",
+     "ja": "トリニティグラス、ワイヤーかグラスか、まあ何でもいい。",
+     "notes": []
+    },
+    {
+     "tSec": 102,
+     "en": "What's happening, bro?",
+     "ja": "何が起きてるの、ブラザー？",
+     "notes": []
+    },
+    {
+     "tSec": 105,
+     "en": "[music] No way. They They just added soul too. Oh my god, it is Ragna.",
+     "ja": "うそだろ。ソルも追加したの？うわあ、ラグナだ。",
+     "notes": []
+    },
+    {
+     "tSec": 117,
+     "en": "[music] >> Oh, he looks so good though. I mean, I knew he'd look good, but like Oh my from",
+     "ja": "ああ、でもすごくかっこいい。かっこよくなるとは思ってたけど、うわあ、",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ギルティギア ストライヴに2人目のソルが来た",
+   "about": "The Game Awardsの格ゲー発表へのSajamの反応。スト6のティファとGGSTの新キャラ発表を見て盛り上がる動画。",
+   "topic": "スト6に参戦するティファのゲームプレイ映像への反応。技や属性の多さに驚く冒頭。"
   }
  ],
  "bonuses": [
@@ -23892,6 +24076,12 @@
    "date": "2026-12-06",
    "videoId": "MZriPX_4NNQ",
    "title": "DF Retro Super Show #028: The Technology Of GTA 3, Vice City, San Andreas, GTA 4 Ft. Obbe Vermeij",
+   "label": "おまけ・長尺枠"
+  },
+  {
+   "date": "2026-12-12",
+   "videoId": "voDPbo3ltoQ",
+   "title": "Fighting Games before and after Esports | Extra Trashy",
    "label": "おまけ・長尺枠"
   }
  ],
@@ -26294,6 +26484,42 @@
    "sourceVideoId": "T81loIaNMLQ",
    "sourceSec": 2933,
    "sourceLabel": "T81loIaNMLQ（HARDLORE、チャプター「Bryan & Hip-Hop」48:53〜「I was obsessed with the melody of Gangsters Paradise」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v201",
+   "date": "2026-12-12",
+   "text": "perfect parry",
+   "meaning": "パーフェクトパリィ（ジャストパリィ）（再会2回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "pk9qx_qE8Po",
+   "sourceSec": 32,
+   "sourceLabel": "pk9qx_qE8Po（Sajam、0:32〜「perfect parry」）",
+   "encounterCount": 2
+  },
+  {
+   "id": "v202",
+   "date": "2026-12-12",
+   "text": "powerhouse",
+   "meaning": "強豪・大手（力のある存在）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "pk9qx_qE8Po",
+   "sourceSec": 3,
+   "sourceLabel": "pk9qx_qE8Po（Sajam、0:03〜「the OG powerhouse Capcom」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v203",
+   "date": "2026-12-12",
+   "text": "knockdown",
+   "meaning": "ノックダウン（相手をダウンさせること）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "pk9qx_qE8Po",
+   "sourceSec": 27,
+   "sourceLabel": "pk9qx_qE8Po（Sajam、0:27〜「knockdown, dive kick」）",
    "encounterCount": 1
   }
  ]
