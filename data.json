@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T22:31:07.331Z",
+ "generatedAt": "2026-12-12T23:18:00.070Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -24015,6 +24015,148 @@
    "titleJa": "ギルティギア ストライヴに2人目のソルが来た",
    "about": "The Game Awardsの格ゲー発表へのSajamの反応。スト6のティファとGGSTの新キャラ発表を見て盛り上がる動画。",
    "topic": "スト6に参戦するティファのゲームプレイ映像への反応。技や属性の多さに驚く冒頭。"
+  },
+  {
+   "id": "2026-12-13-7_U3r6JSanw-0",
+   "date": "2026-12-13",
+   "slot": "main",
+   "slotLabel": "メイン",
+   "channel": null,
+   "title": "The Tifa Reveal",
+   "videoId": "7_U3r6JSanw",
+   "startSec": 0,
+   "endSec": 120,
+   "chapter": "2:00",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 0,
+     "en": "The Tifa trailer dropped last night, and I have not actually seen the trailer.",
+     "ja": "昨夜ティファのトレーラーが公開されたけど、実はまだトレーラーを見ていない。",
+     "notes": []
+    },
+    {
+     "tSec": 5,
+     "en": "[laughter] Jeff loves to host his Kinesin every year at like 2:00 a.m. for Europeans. So I was asleep when all this went down.",
+     "ja": "[笑い声] ジェフは毎年、ヨーロッパ勢にとって午前2時みたいな時間にイベントを開催するのが大好きなんだ。だから全部起きたとき、俺は寝ていた。",
+     "notes": []
+    },
+    {
+     "tSec": 14,
+     "en": "When I woke up this morning, the trailer was live, and I was like, oh, I'll just I'll just not watch it. I'll just wait a few hours until I'm live and then watch it with the stream. So you guys are way",
+     "ja": "今朝起きたらトレーラーが公開されていて、「ああ、見ないでおこう。配信が始まるまで数時間待って、配信で見よう」と思った。だからみんなは俺よりずっと",
+     "notes": []
+    },
+    {
+     "tSec": 23,
+     "en": "ahead of me. You guys have probably seen and discussed everything already. I I have not seen anything. I've managed to avoid spoilers other than just like the thumbnail of the video. I prioritize sleep over Tifa. I'm sorry. I'm a fake",
+     "ja": "先を行っている。みんなはたぶんもう全部見て議論し終えている。俺は何も見ていない。動画のサムネイル以外、ネタバレを避けきれた。ティファより睡眠を優先した。ごめん。俺は偽物の",
+     "notes": []
+    },
+    {
+     "tSec": 35,
+     "en": "fan. Tifa gameplay trailer, Street Fighter League Tifa gameplay trailer, Ragna trailer. Watch what happens when baby Capybara is petted. This is what curating your algorithm should look like. This is the perfect homepage. All",
+     "ja": "ファンだ。ティファのゲームプレイトレーラー、ストリートファイターリーグ、ティファのゲームプレイトレーラー、ラグナのトレーラー。「赤ちゃんカピバラを撫でるとどうなるか」。アルゴリズムのキュレーションはこうあるべきだ。これが完璧なホームページだ。よし、",
+     "notes": []
+    },
+    {
+     "tSec": 49,
+     "en": "right, let's do this. Tifa trailer, let's go. Show me some cool stuff. I guess last thing to say before we start, um a couple of people have asked me like what my predictions were for Tifa before the trailer dropped, and my guess was",
+     "ja": "やろう。ティファのトレーラー、行こう。かっこいいものを見せてくれ。始める前に最後に言うと、何人かに、トレーラーが出る前のティファの予想を聞かれたんだけど、俺の予想は",
+     "notes": []
+    },
+    {
+     "tSec": 60,
+     "en": "that she was going to be sort of like Cammy-ish, but with a bunch of like magical [ __ ] Wizard Cammy was my guess, like Cammy firing magic spells.",
+     "ja": "キャミィみたいな感じで、でも魔法的な何かがたくさんある感じ。魔法使いキャミィが俺の予想だった。魔法を撃つキャミィみたいな。",
+     "notes": []
+    },
+    {
+     "tSec": 70,
+     "en": "Here comes a new challenger.",
+     "ja": "新たな挑戦者が現れた。",
+     "notes": []
+    },
+    {
+     "tSec": 73,
+     "en": ">> Got a gig for me?",
+     "ja": "私に仕事があるの？",
+     "notes": []
+    },
+    {
+     "tSec": 75,
+     "en": "Let's hear it.",
+     "ja": "聞かせて。",
+     "notes": []
+    },
+    {
+     "tSec": 78,
+     "en": "Ready for this?",
+     "ja": "準備はいい？",
+     "notes": []
+    },
+    {
+     "tSec": 78,
+     "en": ">> It looks very Final Fantasy art style.",
+     "ja": "すごくファイナルファンタジーっぽいアートスタイルだ。",
+     "notes": []
+    },
+    {
+     "tSec": 92,
+     "en": ">> Got to pull out all the stops.",
+     "ja": "全力を出さなきゃ。",
+     "notes": []
+    },
+    {
+     "tSec": 97,
+     "en": ">> Okay, we've got some magic [ __ ] set play.",
+     "ja": "よし、魔法のセットプレイがある。",
+     "notes": []
+    },
+    {
+     "tSec": 99,
+     "en": ">> Got to.",
+     "ja": "やらなきゃ。",
+     "notes": []
+    },
+    {
+     "tSec": 103,
+     "en": ">> But there's so many like particle effects and sparks on everything. It's like Killer Instinct.",
+     "ja": "でも、全部にパーティクルエフェクトと火花がすごく多い。キラーインスティンクトみたいだ。",
+     "notes": []
+    },
+    {
+     "tSec": 107,
+     "en": "Oh no, I recognize that shoulder crumple.",
+     "ja": "ああ、あの肩の崩れ方、見覚えがある。",
+     "notes": []
+    },
+    {
+     "tSec": 109,
+     "en": ">> Got to.",
+     "ja": "やらなきゃ。",
+     "notes": []
+    },
+    {
+     "tSec": 112,
+     "en": ">> Double one.",
+     "ja": "ダブルワン。",
+     "notes": []
+    },
+    {
+     "tSec": 118,
+     "en": "Okay.",
+     "ja": "よし。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ティファのお披露目",
+   "about": "Broskiがスト6参戦ティファのトレーラーを初見で見る反応動画。寝ていて発表を見逃し、配信で初めて見る。",
+   "topic": "ティファのトレーラーをまだ見ていない理由と、見る前の予想（魔法を使うキャミィみたいな感じ）を話す冒頭。"
   }
  ],
  "bonuses": [
@@ -24082,6 +24224,12 @@
    "date": "2026-12-12",
    "videoId": "voDPbo3ltoQ",
    "title": "Fighting Games before and after Esports | Extra Trashy",
+   "label": "おまけ・長尺枠"
+  },
+  {
+   "date": "2026-12-13",
+   "videoId": "X5z5pHqGO7I",
+   "title": "Ranking every controller I've used for fighting games",
    "label": "おまけ・長尺枠"
   }
  ],
@@ -26520,6 +26668,42 @@
    "sourceVideoId": "pk9qx_qE8Po",
    "sourceSec": 27,
    "sourceLabel": "pk9qx_qE8Po（Sajam、0:27〜「knockdown, dive kick」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v204",
+   "date": "2026-12-13",
+   "text": "drop",
+   "meaning": "（トレーラーなどが）公開される・出る",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "7_U3r6JSanw",
+   "sourceSec": 0,
+   "sourceLabel": "7_U3r6JSanw（Broski、0:00〜「The Tifa trailer dropped last night」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v205",
+   "date": "2026-12-13",
+   "text": "avoid spoilers",
+   "meaning": "ネタバレを避ける",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "7_U3r6JSanw",
+   "sourceSec": 27,
+   "sourceLabel": "7_U3r6JSanw（Broski、0:27〜「I've managed to avoid spoilers」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v206",
+   "date": "2026-12-13",
+   "text": "pull out all the stops",
+   "meaning": "全力を出す・持てる手札を全部切る",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "7_U3r6JSanw",
+   "sourceSec": 92,
+   "sourceLabel": "7_U3r6JSanw（Broski、1:32〜「Got to pull out all the stops」）",
    "encounterCount": 1
   }
  ]
