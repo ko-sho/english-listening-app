@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T23:18:00.070Z",
+ "generatedAt": "2026-12-13T22:28:08.731Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -24157,6 +24157,646 @@
    "titleJa": "ティファのお披露目",
    "about": "Broskiがスト6参戦ティファのトレーラーを初見で見る反応動画。寝ていて発表を見逃し、配信で初めて見る。",
    "topic": "ティファのトレーラーをまだ見ていない理由と、見る前の予想（魔法を使うキャミィみたいな感じ）を話す冒頭。"
+  },
+  {
+   "id": "2026-12-14-1fcD-aVO6-A-113",
+   "date": "2026-12-14",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠A",
+   "channel": null,
+   "title": "DF Retro Super Show #029: The Big Xbox 25 Edition - Every Launch OG Xbox Game Tested",
+   "videoId": "1fcD-aVO6-A",
+   "startSec": 113,
+   "endSec": 233,
+   "chapter": "Personal experiences with the Xbox",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 119,
+     "en": "I hope you've all had a very mice day because that's what we're about to have here on the Digital Foundry Retro Super Show. Uh yes, today it's it is the Xbox episode, of course. And because of that, we're actually going to jump right into",
+     "ja": "皆さんがとても mice な一日を過ごせていたらいいな。Digital Foundry Retro Super Showでまさにそんな一日になるから。うん、今日はXboxの回だ。当然だね。そのため、すぐに",
+     "notes": []
+    },
+    {
+     "tSec": 134,
+     "en": "the topic cuz these console launch episodes always go pretty long. And to begin, I actually want to talk about your history with the Xbox. Yes, we're going to get into the the leadup to the Xbox, the launch, the launch titles.",
+     "ja": "話題に入ろう。こういうコンソール発売の回はいつもかなり長くなるから。まず、君のXboxとの歴史について話したい。うん、Xboxに至る経緯、発売、発売タイトルに入っていく。",
+     "notes": []
+    },
+    {
+     "tSec": 149,
+     "en": "We're going to look at every game for the original Xbox that launched alongside it in every region. But first, tell me about it, Audi.",
+     "ja": "全地域で初代Xboxと一緒に発売された全ゲームを見る。でもまず、Audi、教えてくれ。",
+     "notes": []
+    },
+    {
+     "tSec": 157,
+     "en": "you were into the Xbox back then, but you didn't get one right at launch, right?",
+     "ja": "当時Xboxに興味があったけど、発売直後には買わなかったんだよね？",
+     "notes": []
+    },
+    {
+     "tSec": 162,
+     "en": ">> So, uh, on the contrary, my friend, I was not into the Xbox back then because >> you know what? Uh, for the Xbox, it felt like probably the first and maybe the only time that um, it really wasn't",
+     "ja": "いや、逆だよ、友よ。当時Xboxに興味はなかった。というのも、Xboxはたぶん最初で唯一、俺を",
+     "notes": []
+    },
+    {
+     "tSec": 177,
+     "en": "targeting me. like I felt very much outside of the uh target for this the target audience for this console cuz uh all that I would see on it was um a racing game, a sports game,",
+     "ja": "ターゲットにしていないと感じた。俺はこのコンソールの対象層の外にいると感じた。目に入るのは、レーシングゲーム、スポーツゲーム、",
+     "notes": []
+    },
+    {
+     "tSec": 190,
+     "en": "snowboarding, uh more snowboards than I see in Norway on one console.",
+     "ja": "スノーボード。一つのコンソールでノルウェーで見るより多くのスノーボードだ。",
+     "notes": []
+    },
+    {
+     "tSec": 196,
+     "en": ">> So, it just felt like this isn't quite what I'm looking for. And >> um I I don't know if that's fair or not.",
+     "ja": "だから、これは俺が求めているものじゃないと感じた。それが公平かどうかは分からない。",
+     "notes": []
+    },
+    {
+     "tSec": 205,
+     "en": "We'll get through that in this episode.",
+     "ja": "この回で見ていこう。",
+     "notes": []
+    },
+    {
+     "tSec": 207,
+     "en": "But I did come to discover it later in life as you and I became friends because uh one of the first times I came to your place. It was just kind of like uh easy access for all these Xbox games that I never seen before. And um you have more",
+     "ja": "でも後になって、君と友達になったことで発見した。君の家に行った最初の頃の一つで、見たことのないXboxゲームに簡単にアクセスできた。君の方がXboxの歴史が長いから。",
+     "notes": []
+    },
+    {
+     "tSec": 223,
+     "en": "of a history of Xbox. So you could show me, you could hold my hand and be like, \"Here you go, son. The world is at your fingertips.\" And so, um, I came to discover the Xbox kind of 5 years ago,",
+     "ja": "だから君は俺に見せて、手を引いて「ほら、息子よ。世界は君の指先にある」と言えた。そんなわけで、5年ほど前にXboxを発見した。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "DF Retro Super Show #029：初代Xbox25周年特集、発売タイトル全検証",
+   "about": "Digital Foundryのレトロ座談会。初代Xbox25周年を記念し、全地域の発売タイトルを振り返る長尺回。",
+   "topic": "AudiのXboxとの出会い。当時は対象層外に感じ、後になって友人経由で発見した話。"
+  },
+  {
+   "id": "2026-12-14-T81loIaNMLQ-166",
+   "date": "2026-12-14",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": null,
+   "title": "DENZEL CURRY & KNOCKED LOOSE: Inside the Hive Mind of Hip-Hop & Hardcore",
+   "videoId": "T81loIaNMLQ",
+   "startSec": 166,
+   "endSec": 286,
+   "chapter": "Hive Mind",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 162,
+     "en": "historically overall.",
+     "ja": "歴史全体で見ても。",
+     "notes": []
+    },
+    {
+     "tSec": 164,
+     "en": ">> I mean shoot you want to start us out Ryan? Yeah, the the song started as a joke, which I feel like most good knocked loose things do. It was just like imagine >> what if.",
+     "ja": "ねえ、ライアン、始めてくれる？うん、この曲はジョークとして始まった。Knocked Looseの良いものは大抵そうだと思う。ただ想像してみて、もし、",
+     "notes": []
+    },
+    {
+     "tSec": 176,
+     "en": ">> Yeah. Literally, dude, what if Isaac and I kind of like wrote a rough demo being like what would it have? What would it sound like? Like, >> how could we do it and still make it like knocked loose? But from the",
+     "ja": "そう、本当に。もしIsaacと俺がざっくりしたデモを書いたら、どうなる？どんな音になる？どうやったらKnocked Looseらしくできる？でも最初から、",
+     "notes": []
+    },
+    {
+     "tSec": 189,
+     "en": "beginning, I was like, if it was anybody, it would have to be Denzel. We were already fans and we had played a show together.",
+     "ja": "誰かだとしたらDenzelしかいないと思っていた。すでにファンだったし、一緒にショーをやったこともあった。",
+     "notes": []
+    },
+    {
+     "tSec": 196,
+     "en": ">> What was that show?",
+     "ja": "そのショーは何だった？",
+     "notes": []
+    },
+    {
+     "tSec": 197,
+     "en": ">> Outbreak.",
+     "ja": "Outbreak。",
+     "notes": []
+    },
+    {
+     "tSec": 198,
+     "en": ">> No, this was a self-help in Detroit.",
+     "ja": "いや、デトロイトのSelf Helpだった。",
+     "notes": []
+    },
+    {
+     "tSec": 202,
+     "en": "It was like a a day to remember festival in 201 >> 18.",
+     "ja": "A Day to Rememberのフェスで、201、",
+     "notes": []
+    },
+    {
+     "tSec": 207,
+     "en": ">> 18, I think.",
+     "ja": "18年だと思う。",
+     "notes": []
+    },
+    {
+     "tSec": 208,
+     "en": ">> Oh my god, I do remember that.",
+     "ja": "ああ、思い出した。",
+     "notes": []
+    },
+    {
+     "tSec": 209,
+     "en": ">> Yeah. And I remember you played after us and you came out and as soon as your set started, you jumped in the crowd and did your whole set in the crowd.",
+     "ja": "うん。君たちが俺たちの後に出て、セットが始まるとすぐ観客に飛び込んで、セット全体を観客の中でやったのを覚えている。",
+     "notes": []
+    },
+    {
+     "tSec": 217,
+     "en": ">> Yeah. That was 2018.",
+     "ja": "うん、あれは2018年だった。",
+     "notes": []
+    },
+    {
+     "tSec": 219,
+     "en": ">> He he he gets it, you Horman at heart.",
+     "ja": "彼は分かってる。根っからのハードコアだね。",
+     "notes": []
+    },
+    {
+     "tSec": 222,
+     "en": ">> Yeah. So I was like, it would have to be him. So we wrote this demo and we sent it to Kenneth Bloom who used to go by Kenny Beats. And literally, I think I just said, \"Imagine if Denzel was on this, lol.\" And he",
+     "ja": "そう。だから彼しかいないと思った。それでデモを書いて、Kenny Beatsと名乗っていたKenneth Bloomに送った。本当に「Denzelがこれに参加したらどうなるか想像してみて、笑」とだけ言ったと思う。そして彼は",
+     "notes": []
+    },
+    {
+     "tSec": 236,
+     "en": "responded like not even 20 minutes later and was like, \"He's down.\" And then we had this moment of like, >> \"I guess we're doing this.\" And it was just like, \"Hit up Drew and be like, can you record us now?\"",
+     "ja": "20分もしないうちに返事して「彼は乗り気だ」と言った。それで俺たちは「やることになったな」という瞬間があった。「Drewに連絡して、今録音できるか聞こう」みたいな。",
+     "notes": []
+    },
+    {
+     "tSec": 249,
+     "en": ">> This is Drew Folk. Drew Drew Hulk. Yeah, >> he's the man.",
+     "ja": "これはDrew Folkだ。Drew Hulk。うん、彼は最高だ。",
+     "notes": []
+    },
+    {
+     "tSec": 253,
+     "en": ">> It all happened like really fast. And then my mind just started going crazy like >> we got to do a video. And then I like immediately knew what the video was. I was like I hadn't even met him yet. But",
+     "ja": "全部本当に速く起きた。それで頭がぐるぐるし始めて、ビデオを作らなきゃと思った。ビデオが何かもすぐに分かった。彼に会ったことすらなかったけど、",
+     "notes": []
+    },
+    {
+     "tSec": 265,
+     "en": "I was like he's down. He's going to kill it.",
+     "ja": "彼は乗り気だ。彼はやってのけるだろうと思った。",
+     "notes": []
+    },
+    {
+     "tSec": 270,
+     "en": "Hopefully we hit it off so that we can get this video because of a scheduling conflict. We didn't even get to hang.",
+     "ja": "スケジュールの都合でビデオを撮れるよう、すぐに意気投合できればいいなと思った。結局一緒に過ごすこともできなかった。",
+     "notes": []
+    },
+    {
+     "tSec": 276,
+     "en": "Really?",
+     "ja": "本当に？",
+     "notes": []
+    },
+    {
+     "tSec": 277,
+     "en": ">> We didn't. So what happened was the day I was flying back into LA was the day of the session and it was right after tour.",
+     "ja": "できなかった。起きたのは、LAに飛んで戻る日がセッションの日で、ツアーの直後だったことだ。",
+     "notes": []
+    },
+    {
+     "tSec": 285,
+     "en": "So it was a miscommunication with Kenny",
+     "ja": "Kennyとの連絡の行き違いだった。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "DENZEL CURRY & KNOCKED LOOSE: ヒップホップとハードコアの「ハイブマインド」の内側",
+   "about": "HardLoreの対談回。ラッパー Denzel Curry と Knocked Loose の Bryan Garris を迎え、ジャンルを越えたコラボを語る。",
+   "topic": "コラボ曲Hive Mindはジョークから始まった。Denzelへのオファーと、すぐ決まった経緯。"
+  },
+  {
+   "id": "2026-12-14-UbgPRXA3mhg-270",
+   "date": "2026-12-14",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": null,
+   "title": "christmas in new york",
+   "videoId": "UbgPRXA3mhg",
+   "startSec": 270,
+   "endSec": 390,
+   "chapter": "約2分",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 270,
+     "en": "[music] >> Hello.",
+     "ja": "[音楽] こんにちは。",
+     "notes": []
+    },
+    {
+     "tSec": 273,
+     "en": ">> This is huge news.",
+     "ja": "これは大ニュースだ。",
+     "notes": []
+    },
+    {
+     "tSec": 274,
+     "en": ">> So I'm with Jay.",
+     "ja": "Jayと一緒だよ。",
+     "notes": []
+    },
+    {
+     "tSec": 275,
+     "en": ">> Guys, [screaming] me and Sydney haven't seen each other forever. If you're an OG Serenator, what do you call them?",
+     "ja": "みんな、[叫び声] 俺とSydneyは永遠に会っていなかった。OGのSerenatorなら、何て呼ぶの？",
+     "notes": []
+    },
+    {
+     "tSec": 282,
+     "en": ">> Yeah.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 283,
+     "en": ">> There's no There's no name. If you're OG, like [music] you know like we used to hang out every single day, and then Sydney moved to New York because she's really cool. I've missed her every [singing and music] single day, and now",
+     "ja": "名前はない。OGなら、[音楽] 昔は毎日一緒に過ごしていたのに、Sydneyがクールだからニューヨークに引っ越した。毎日彼女がいなくて寂しかったけど、今は",
+     "notes": []
+    },
+    {
+     "tSec": 293,
+     "en": "we're reunited.",
+     "ja": "再会した。",
+     "notes": []
+    },
+    {
+     "tSec": 293,
+     "en": ">> Anyways, we're about to go ice skating in the [music] festive spirit. Wait, are you good at skating?",
+     "ja": "とにかく、[音楽] お祭り気分でアイススケートに行くところだ。ねえ、スケート上手いの？",
+     "notes": []
+    },
+    {
+     "tSec": 299,
+     "en": ">> Yes.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 299,
+     "en": ">> I just took figure skating lessons.",
+     "ja": "フィギュアスケートのレッスンを受けたばかり。",
+     "notes": []
+    },
+    {
+     "tSec": 300,
+     "en": ">> Oh, seriously?",
+     "ja": "本当に？",
+     "notes": []
+    },
+    {
+     "tSec": 301,
+     "en": ">> Like I'm in my figure skating era. Yeah.",
+     "ja": "フィギュアスケート時代に入ってる感じ。うん。",
+     "notes": []
+    },
+    {
+     "tSec": 303,
+     "en": "Woah. I think I like overhyped myself too.",
+     "ja": "うわ、自分を過大評価しすぎたと思う。",
+     "notes": []
+    },
+    {
+     "tSec": 306,
+     "en": ">> You're doing so good.",
+     "ja": "すごく上手だよ。",
+     "notes": []
+    },
+    {
+     "tSec": 308,
+     "en": "Thanks for coming out, guys.",
+     "ja": "来てくれてありがとう、みんな。",
+     "notes": []
+    },
+    {
+     "tSec": 310,
+     "en": "[laughter] Unfortunately, we got in trouble for filming. [music] They was like no filming, and we got it twice.",
+     "ja": "[笑い声] 残念ながら、撮影で怒られた。[音楽] 撮影禁止と言われて、2回やった。",
+     "notes": []
+    },
+    {
+     "tSec": 316,
+     "en": ">> Can't take anymore risks.",
+     "ja": "これ以上リスクは取れない。",
+     "notes": []
+    },
+    {
+     "tSec": 317,
+     "en": ">> So now I'm going to film Sid. She's going to do a lap for us.",
+     "ja": "だからSidを撮影する。彼女が1周してくれる。",
+     "notes": []
+    },
+    {
+     "tSec": 319,
+     "en": ">> From afar. All right, ready?",
+     "ja": "遠くから。よし、準備いい？",
+     "notes": []
+    },
+    {
+     "tSec": 320,
+     "en": ">> Sydney, [music] go.",
+     "ja": "Sydney、[音楽] 行け。",
+     "notes": []
+    },
+    {
+     "tSec": 322,
+     "en": "Yes, Sydney. You amazed me.",
+     "ja": "うん、Sydney。感動した。",
+     "notes": []
+    },
+    {
+     "tSec": 325,
+     "en": "Wow, chills. I got some big tricks on the horizon.",
+     "ja": "うわ、鳥肌。大技が控えている。",
+     "notes": []
+    },
+    {
+     "tSec": 329,
+     "en": ">> Oh, really? I love you.",
+     "ja": "本当に？大好きだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 332,
+     "en": "Wow. [screaming] [laughter] You did so good.",
+     "ja": "うわ。[叫び声] [笑い声] すごく上手だった。",
+     "notes": []
+    },
+    {
+     "tSec": 337,
+     "en": "Yes.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 338,
+     "en": ">> I have an idea.",
+     "ja": "アイデアがある。",
+     "notes": []
+    },
+    {
+     "tSec": 339,
+     "en": ">> What?",
+     "ja": "何？",
+     "notes": []
+    },
+    {
+     "tSec": 339,
+     "en": ">> Let's leave.",
+     "ja": "出よう。",
+     "notes": []
+    },
+    {
+     "tSec": 341,
+     "en": "[laughter] >> Like after like six laps, it's like all right, we're done.",
+     "ja": "[笑い声] 6周くらいしたら、もう終わりだね。",
+     "notes": []
+    },
+    {
+     "tSec": 343,
+     "en": ">> like, okay, show's over.",
+     "ja": "ショーは終わりだね。",
+     "notes": []
+    },
+    {
+     "tSec": 344,
+     "en": ">> over. It's Yeah, let's go to the food.",
+     "ja": "終わり。うん、食べ物に行こう。",
+     "notes": []
+    },
+    {
+     "tSec": 348,
+     "en": "[music]",
+     "ja": "[音楽]",
+     "notes": []
+    },
+    {
+     "tSec": 354,
+     "en": "[music] We're at Bryant Park Winter Market. Um obviously like we need to get something to eat.",
+     "ja": "[音楽] Bryant Park Winter Marketにいる。何か食べ物を買わなきゃ。",
+     "notes": []
+    },
+    {
+     "tSec": 362,
+     "en": ">> A little snack.",
+     "ja": "ちょっとしたスナック。",
+     "notes": []
+    },
+    {
+     "tSec": 362,
+     "en": ">> A little snack. Mighty meatballs? All right, no.",
+     "ja": "ちょっとしたスナック。Mighty Meatballs？よし、だめだ。",
+     "notes": []
+    },
+    {
+     "tSec": 365,
+     "en": ">> No. [music] >> No.",
+     "ja": "だめ。[音楽] だめ。",
+     "notes": []
+    },
+    {
+     "tSec": 367,
+     "en": "[laughter] No.",
+     "ja": "[笑い声] だめ。",
+     "notes": []
+    },
+    {
+     "tSec": 368,
+     "en": ">> It's kind of like old times, huh?",
+     "ja": "昔みたいだね、うん？",
+     "notes": []
+    },
+    {
+     "tSec": 369,
+     "en": ">> like old times. We're like, do people think we're dating? Probably.",
+     "ja": "昔みたい。みんな俺たちが付き合ってると思ってるかな？たぶん。",
+     "notes": []
+    },
+    {
+     "tSec": 372,
+     "en": ">> They used to. And let's talk about it.",
+     "ja": "昔はそう思われていた。話そう。",
+     "notes": []
+    },
+    {
+     "tSec": 374,
+     "en": ">> And let's like address the rumors.",
+     "ja": "噂に対処しよう。",
+     "notes": []
+    },
+    {
+     "tSec": 375,
+     "en": ">> are we ever? Oh, there you there's your title. Where are we dating?",
+     "ja": "俺たちは付き合っていたの？ああ、タイトルができた。付き合っていたの？",
+     "notes": []
+    },
+    {
+     "tSec": 378,
+     "en": ">> No.",
+     "ja": "いや。",
+     "notes": []
+    },
+    {
+     "tSec": 380,
+     "en": ">> Never happened. We did a little [music] Pinterest viral moment. Do you remember that?",
+     "ja": "一度もない。小さな[音楽] Pinterestでバズった瞬間があった。覚えてる？",
+     "notes": []
+    },
+    {
+     "tSec": 384,
+     "en": ">> Yes, we did.",
+     "ja": "うん、あった。",
+     "notes": []
+    },
+    {
+     "tSec": 384,
+     "en": ">> Like you'd type in couple goals and you would be It's like you on my back. [laughter] >> I think when you Google my name, it's like her ex-boyfriends. It's like just you. It's like Jay Clark. Like none of",
+     "ja": "couple goalsと入力すると、君が俺の背中に乗っているのが出てくる。[笑い声] 俺の名前をググると、彼女の元彼みたいに出てくる。君だけだ。Jay Clarkみたいな。どれも",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ニューヨークのクリスマス",
+   "about": "Sydney SerenaのニューヨークのクリスマスVlog。ラルフズのホリデーコーヒーから始まり、セントラルパークやクリスマスショッピングへ。",
+   "topic": "久しぶりに再会した友人Jayとアイススケート。撮影で怒られ、冬のマーケットへ移動する。"
+  },
+  {
+   "id": "2026-12-14-TP6fq3Qa4i0-1104",
+   "date": "2026-12-14",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": null,
+   "title": "The Top 25 Richest Fighting Game Players | Extra Trashy",
+   "videoId": "TP6fq3Qa4i0",
+   "startSec": 1104,
+   "endSec": 1224,
+   "chapter": "The most honorable mention",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1099,
+     "en": "Brianf for 15% off your next order.",
+     "ja": "BrianFで次回注文が15%オフ。",
+     "notes": []
+    },
+    {
+     "tSec": 1102,
+     "en": "Okay, that's all. Now, back to the show.",
+     "ja": "はい、以上。では番組に戻ろう。",
+     "notes": []
+    },
+    {
+     "tSec": 1104,
+     "en": "Well, I'm going to start with an honorable mention here. I wanted to do top 25 because I think that's enough to go through. I'm going to do an honorable mention at number 26 because at number 26 with the publicly available data, the",
+     "ja": "まず次点の紹介から始めよう。トップ25で十分だと思うからそうしたかった。26位を次点として紹介する。というのも、公開データでは26位で、",
+     "notes": []
+    },
+    {
+     "tSec": 1117,
+     "en": "um highest earner from tournaments in the world for fighting games is none other than Daigo Umehara only coming in at 26 with $337,254 for total winnings.",
+     "ja": "格ゲーの大会賞金で世界最高額の稼ぎ手は、他でもない梅原大吾で、賞金総額337,254ドルで26位にしか入っていない。",
+     "notes": []
+    },
+    {
+     "tSec": 1136,
+     "en": "That's nuts. Daigo is not even on the top 25. That's actually kind of crazy, >> right? Yeah. And his uh biggest payday was Capcom Cup 2015 when he got second place. He earned a lump sum of 60K,",
+     "ja": "すごいな。梅原がトップ25にすら入っていない。実際かなり驚きだよね。うん。彼の最大の賞金は2015年のカプコンカップで2位になった時で、一括で6万ドル稼いだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1150,
+     "en": "which I believe he gave away or something. There was a thing he donated to some charity. Um I might be mixing up that story, but um he's definitely done some charitable donations before in the past where he's won certain things to",
+     "ja": "それを寄付か何かしたと思う。チャリティに寄付した話があった。話を混同しているかもしれないけど、勝ったものを寄付したことは過去に確かにある。",
+     "notes": []
+    },
+    {
+     "tSec": 1161,
+     "en": "give it away, and I believe that applies to Capam Cup. But yeah, for uh the publicly reported era with large prize pools, only ranked 26 in the world. Keep in mind though, he's been playing uh his career has been like about 30 years",
+     "ja": "手放すためにね。カプコンカップにも当てはまると思う。でも、大きな賞金プールのある公開記録の時代では、世界で26位にしかランクされていない。ただ、彼のキャリアは約30年だということを頭に入れておいて。",
+     "notes": []
+    },
+    {
+     "tSec": 1174,
+     "en": "right now. Um with that uh yeah, years competing 27.",
+     "ja": "今の時点でね。競技歴は27年。",
+     "notes": []
+    },
+    {
+     "tSec": 1180,
+     "en": ">> Um rough estimate, right? If you go by that estimate, >> that's like 10k a year, right?",
+     "ja": "大まかな推定だよね。その推定だと、年1万ドルくらいだよね？",
+     "notes": []
+    },
+    {
+     "tSec": 1185,
+     "en": ">> He's earned $12,491 per year. Obviously, these numbers are going to be way off because it's not going to include that whole history of him scraping by pre- esports era, all those smaller tournaments adding up",
+     "ja": "彼は年12,491ドル稼いでいる。もちろんこの数字はかなりずれている。eスポーツ以前の時代に苦労していた全歴史や、小さな大会の積み重ねは含まれていないから。",
+     "notes": []
+    },
+    {
+     "tSec": 1198,
+     "en": "those earlier EVOs, >> um, and then all the sponsorship endorsements, right? Daigo is probably one of the wealthiest fighting game players purely from the career fighting games, >> but for winnings, not that much.",
+     "ja": "昔のEVOとか、あとスポンサーや推薦の収入もね。梅原は格ゲーのキャリアだけで見れば、たぶん最も裕福な格ゲープレイヤーの一人だ。でも賞金では、それほどでもない。",
+     "notes": []
+    },
+    {
+     "tSec": 1212,
+     "en": ">> That's very shocking. And the fact that Daigo's like right outside the Cosmo top 25 is kind of crazy as well.",
+     "ja": "すごく驚きだ。梅原がトップ25のすぐ外にいるというのも、かなり驚きだね。",
+     "notes": []
+    },
+    {
+     "tSec": 1219,
+     "en": ">> Right. Right. Uh so yeah, this data doesn't reflect that well for Lifetime because it goes so back uh so far back",
+     "ja": "そうそう。このデータは生涯という点ではうまく反映していない。ずっと昔まで遡るから。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "プロ選手は実際いくら稼ぐのか？｜Extra Trashy",
+   "about": "Brian_F司会の格ゲー談義番組 Trash Talk の番外編。プロ選手の賞金事情をランキング形式で掘り下げる。",
+   "topic": "次点26位は梅原大吾。大会賞金だけではトップ25に入らない理由と、スポンサー収入との違い。"
   }
  ],
  "bonuses": [
@@ -26704,6 +27344,42 @@
    "sourceVideoId": "7_U3r6JSanw",
    "sourceSec": 92,
    "sourceLabel": "7_U3r6JSanw（Broski、1:32〜「Got to pull out all the stops」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v207",
+   "date": "2026-12-14",
+   "text": "honorable mention",
+   "meaning": "惜しくも入選を逃した人への特別言及・次点",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "TP6fq3Qa4i0",
+   "sourceSec": 1104,
+   "sourceLabel": "TP6fq3Qa4i0（Trash Talk w/ Brian_F、チャプター「The most honorable mention」18:24〜「start with an honorable mention」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v208",
+   "date": "2026-12-14",
+   "text": "hit it off",
+   "meaning": "すぐに意気投合する・気が合う",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "T81loIaNMLQ",
+   "sourceSec": 270,
+   "sourceLabel": "T81loIaNMLQ（HARDLORE、チャプター「Hive Mind」4:30〜「Hopefully we hit it off」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v209",
+   "date": "2026-12-14",
+   "text": "target audience",
+   "meaning": "対象層・想定する客層",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "1fcD-aVO6-A",
+   "sourceSec": 177,
+   "sourceLabel": "1fcD-aVO6-A（Digital Foundry、チャプター「Personal experiences with the Xbox」2:57〜「outside of the target audience for this console」）",
    "encounterCount": 1
   }
  ]
