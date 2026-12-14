@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T22:28:08.731Z",
+ "generatedAt": "2026-12-14T22:27:46.043Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -24797,6 +24797,418 @@
    "titleJa": "プロ選手は実際いくら稼ぐのか？｜Extra Trashy",
    "about": "Brian_F司会の格ゲー談義番組 Trash Talk の番外編。プロ選手の賞金事情をランキング形式で掘り下げる。",
    "topic": "次点26位は梅原大吾。大会賞金だけではトップ25に入らない理由と、スポンサー収入との違い。"
+  },
+  {
+   "id": "2026-12-15-UbgPRXA3mhg-534",
+   "date": "2026-12-15",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": null,
+   "title": "christmas in new york",
+   "videoId": "UbgPRXA3mhg",
+   "startSec": 534,
+   "endSec": 654,
+   "chapter": "10:54",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 534,
+     "en": "Okay, cookies are in the oven. I have 10 minutes to show you guys a haul of what I got at the Christmas market. Mom, this is your chance. This is your opportunity. [music] Please turn this off. First thing I got is a puzzle for",
+     "ja": "よし、クッキーはオーブンに入った。クリスマスマーケットで買ったものをみんなに見せる時間が10分ある。ママ、今がチャンスだよ。これが機会だよ。[音楽] これを消して。最初に買ったのは",
+     "notes": []
+    },
+    {
+     "tSec": 547,
+     "en": "my mom. She loves puzzles and they have like the cutest Christmas vendor there that has all these different Christmas ones and I loved this one. So I got her this. I also got a couple Christmas ornaments. I don't really know for who",
+     "ja": "ママへのパズル。ママはパズルが大好きで、そこにはいろんなクリスマスのパズルを置いている、すごくかわいいクリスマスのお店があって、これが気に入った。だからママにこれを買った。あとクリスマスのオーナメントもいくつか買った。誰のためかはまだ分からないけど",
+     "notes": []
+    },
+    {
+     "tSec": 560,
+     "en": "yet. I just love them. Look at the little taxi, [music] snowman. I'm such a sucker for a good ornament. Like I can't do the whole aesthetic tree thing. I think I just [music] love weird fun ornaments too much.",
+     "ja": "とにかく大好きなの。小さなタクシーを見て、[音楽] 雪だるま。私、いいオーナメントに目がないんだよね。ツリー全体をおしゃれに統一するみたいなことはできない。変で楽しいオーナメントが好きすぎるんだと思う。",
+     "notes": []
+    },
+    {
+     "tSec": 573,
+     "en": "Um and then lastly, I don't know why I bought this, okay? The last thing I got is quite an impulsive purchase. I actually got this for myself. I got a lighter, but not just any lighter.",
+     "ja": "それで最後に、なんでこれを買ったのか分からないけど、最後に買ったものはかなり衝動買いだった。実はこれは自分のために買った。ライターを買ったんだけど、ただのライターじゃない。",
+     "notes": []
+    },
+    {
+     "tSec": 584,
+     "en": "A 2014 Justin Bieber lighter. The second I saw this, I knew I was going to buy it. [music] Like there was no thinking to be done. I mean, it kind of speaks for itself. Oh, my cookies are done.",
+     "ja": "2014年のジャスティン・ビーバーのライター。これを見た瞬間、買うって分かってた。[音楽] 考えるまでもなかった。つまり、見れば分かるでしょ。あ、クッキーが焼けた。",
+     "notes": []
+    },
+    {
+     "tSec": 604,
+     "en": "[music] Okay, I would be putting the Christmas music if it wasn't for the sake of copyright.",
+     "ja": "[音楽] よし、著作権の問題がなければクリスマスソングをかけるところなんだけど。",
+     "notes": []
+    },
+    {
+     "tSec": 612,
+     "en": "[music] Um, problem is why did I make like so many just for me? I'm I, you know what? I'm going to eat these all.",
+     "ja": "[音楽] 問題は、なんで自分のためだけにこんなにたくさん作ったんだろう？ 私は、そうだね、これ全部食べるつもり。",
+     "notes": []
+    },
+    {
+     "tSec": 620,
+     "en": "I feel like I need to watch a Christmas movie. Like how criminal would that be if I didn't? Whenever someone asks me my favorite Christmas movie, I do go into a bit of a panic because I can't I can't decide. It's either Elf or Home Alone.",
+     "ja": "クリスマス映画を見なきゃいけない気がする。見なかったらどれだけ罪深いだろう？ 一番好きなクリスマス映画を聞かれるたびに、少しパニックになる。決められないから。『エルフ』か『ホーム・アローン』のどちらか。",
+     "notes": []
+    },
+    {
+     "tSec": 634,
+     "en": "Also, look at these flowers that my mom got me. She sent me these for hitting 4 million subscribers. [music] I just wanted to say thank you to my mom, first of all, and also thank you to you guys because how special is that? I",
+     "ja": "あと、ママがくれたこの花を見て。登録者400万人突破のお祝いに送ってくれたの。[音楽] まずママにありがとうと言いたかったし、みんなにもありがとう。だって、すごく特別なことだよね？ 私は",
+     "notes": []
+    },
+    {
+     "tSec": 649,
+     "en": "I can't even like begin to think about how many people that is. I don't know.",
+     "ja": "それがどれだけの人数なのか、想像することすらできない。分からない。",
+     "notes": []
+    },
+    {
+     "tSec": 653,
+     "en": "It just means so much to me. It really does. Like I still remember so clearly",
+     "ja": "本当に大きな意味がある。本当に。だって、今でもはっきり覚えている",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ニューヨークのクリスマス",
+   "about": "Sydney SerenaのニューヨークのクリスマスVlog。ラルフズのホリデーコーヒーから始まり、セントラルパークやクリスマスショッピングへ。",
+   "topic": "クリスマスマーケットで買ったものの紹介と、登録者400万人への感謝"
+  },
+  {
+   "id": "2026-12-15-voDPbo3ltoQ-2378",
+   "date": "2026-12-15",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": null,
+   "title": "Fighting Games: Passion vs Profit | Extra Trashy",
+   "videoId": "voDPbo3ltoQ",
+   "startSec": 2378,
+   "endSec": 2498,
+   "chapter": "41:38「GamerBee shares moving words about his journey as a competitor」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 2374,
+     "en": "it happen. Uh but yeah, it's funny.",
+     "ja": "それが起きる。うん、でも面白いね。",
+     "notes": []
+    },
+    {
+     "tSec": 2376,
+     "en": "You're you're like the opposite of what this person is talking about. Um but a lot of people were chiming in on this tweet. So there were some interesting stories being shared about people like pursuing their passion. So this is kind",
+     "ja": "君はこの人が言っていることの正反対みたいだね。でも、たくさんの人がこのツイートに反応していた。だから、情熱を追いかけている人たちについての面白い話がいくつか共有されていた。これはちょっと",
+     "notes": []
+    },
+    {
+     "tSec": 2387,
+     "en": "of a long one. I I'm just going to read it, Idom. I'm sorry. This is a very interesting story shared by GamerBee, right? Best Aon in the world back in the Street Fighter 4 days. Almost an EVO champion, so close and a long time",
+     "ja": "長い話だ。読むよ、iDom。ごめん。これはGamerBeeが共有した、とても興味深い話だよね。ストリートファイター4の時代に世界最高のアドンだった。あと少しでEVOチャンピオンというところまで行って、長年の",
+     "notes": []
+    },
+    {
+     "tSec": 2400,
+     "en": "professional player. But he comes from that era where you know, nothing was guaranteed and people really were just giving it their all to just to have a chance to compete to be the best. So here we go. I'm going to read a little",
+     "ja": "プロ選手だ。でも彼は、何も保証されず、人々が最高になるチャンスをつかむために全力を尽くしていた時代の出身だ。じゃあいくよ。少し",
+     "notes": []
+    },
+    {
+     "tSec": 2411,
+     "en": "bit of a story here. Story time everybody. So GamerBee tweets out, if your passion comes from money, your path in the FGC won't last very long unless you're in the top 0.001%.",
+     "ja": "話を読むね。みんな、物語の時間だ。GamerBeeはこうツイートしている。情熱がお金から来るなら、FGCでの君の道は長くは続かない。上位0.001%に入っていない限りは。",
+     "notes": []
+    },
+    {
+     "tSec": 2421,
+     "en": ">> For 22 years from age 10 to 32, I never thought I could make a living playing fighting games. Before I went to EVO for the first time, I was just a player living on a small island. Since I was a kid, I dreamed of challenging strong",
+     "ja": "10歳から32歳までの22年間、格闘ゲームで生計を立てられるとは思わなかった。初めてEVOに行く前、私は小さな島に住むただのプレイヤーだった。子供の頃から、世界中の強いプレイヤーに挑戦することを夢見ていた。",
+     "notes": []
+    },
+    {
+     "tSec": 2431,
+     "en": "players from all over the world. So my mindset was, even though I spent everything I had, what I gained was the journey of traveling the world and fighting the best. I considered myself pretty lucky. At 32, I became a",
+     "ja": "だから私の考え方は、持っているすべてを使い果たしても、得たものは世界を旅して最高の選手たちと戦うという道のりだった、というものだった。自分はかなり幸運だと思っていた。32歳で、私は",
+     "notes": []
+    },
+    {
+     "tSec": 2443,
+     "en": "full-time pro player thanks to Avermedia. And my package at the time was definitely solid. On top of his salary, I had a travel budget for up to 10 international trips a year. Before that, I drained my savings to go to EVO",
+     "ja": "Avermediaのおかげでフルタイムのプロ選手になった。当時の待遇は確かにしっかりしていた。給料に加えて、年に最大10回の海外遠征の旅費があった。その前は、EVOに行くために貯金を切り崩した",
+     "notes": []
+    },
+    {
+     "tSec": 2456,
+     "en": "2010, and in 2011, I even quit my job so I could travel around the world to compete. I used up everything I had built up in my life up to that point just to challenge the world. That's why true passion doesn't count the cost.",
+     "ja": "2010年、そして2011年には、世界中を旅して競うために仕事まで辞めた。その時点までに人生で築いたすべてを使い果たして、世界に挑戦した。だから本当の情熱はコストを数えない。",
+     "notes": []
+    },
+    {
+     "tSec": 2468,
+     "en": "I've never had a problem with motivation. Aside from this gradually aging body, nothing can pull me away from fighting games.",
+     "ja": "モチベーションに困ったことはない。少しずつ老いていくこの体を除けば、格闘ゲームから私を引き離せるものは何もない。",
+     "notes": []
+    },
+    {
+     "tSec": 2474,
+     "en": "Everyone hopes to make money doing what they love. You only live once. Whether you play it safe or take risks is completely up to you. If you're still young, I'd say go for the adventure.",
+     "ja": "誰もが好きなことでお金を稼ぎたいと願う。人生は一度きりだ。安全策を取るかリスクを取るかは完全に自分次第だ。まだ若いなら、冒険に行けと言いたい。",
+     "notes": []
+    },
+    {
+     "tSec": 2483,
+     "en": "Maybe you'll become one of the few who make it to the top, and that's a view you'll carry with you for the rest of your life.",
+     "ja": "もしかしたら頂点に立つ数少ない一人になれるかもしれないし、それは残りの人生ずっと心に残る景色になる。",
+     "notes": []
+    },
+    {
+     "tSec": 2494,
+     "en": ">> Wise words. I I I like the There was definitely passion in that speech. Wise words.",
+     "ja": "賢明な言葉だ。そのスピーチには確かに情熱があった。賢明な言葉だ。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "eスポーツ化の前と後の格闘ゲーム",
+   "about": "Extra Trashyの長尺回。格ゲーがeスポーツ化する前後で、選手と観客の関係やコミュニティがどう変わったかを語る。",
+   "topic": "GamerBeeが競技者としての歩みについて語った言葉を読み上げる"
+  },
+  {
+   "id": "2026-12-15-zNceebht9TM-2400",
+   "date": "2026-12-15",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠B",
+   "channel": null,
+   "title": "Omri Cohen: Modular Synthesis, VCV Rack and Fungi | Harmonic Horizons 04",
+   "videoId": "zNceebht9TM",
+   "startSec": 2400,
+   "endSec": 2520,
+   "chapter": "42:00",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 2408,
+     "en": "vsts it's not because of the money it's because that everyone has the same basically you can share ideas you can share um experience techniques and so on and learn also from others really easily that's that's mostly why why I get",
+     "ja": "VSTはお金のためじゃない。みんなが同じものを持っているからだ。基本的にアイデアを共有できるし、経験やテクニックを共有して、他の人からもすごく簡単に学べる。それが主に、私が",
+     "notes": []
+    },
+    {
+     "tSec": 2423,
+     "en": "expensive fast yeah just the ca just a p oh my God yeah for sure to take out a loan for to make a huge patch or something but speaking of the hardware there's one I've always wanted to try a",
+     "ja": "すぐ高くつく理由だ。うん、ただの……ああ、そうだね。大きなパッチを作るためにローンを組むみたいな。でもハードウェアの話をすると、ずっと試してみたかったものがある",
+     "notes": []
+    },
+    {
+     "tSec": 2438,
+     "en": "filter I believe it's from Erica since they they modeled the polyox have you heard of that one before no I mean I heard of it I heard of it but I never tried it no yeah if you can get your hands on it give it a listen it's pretty",
+     "ja": "フィルターだ。Ericaのものだと思う。Polivoksをモデルにしたやつだ。この前聞いたことある？ いや、聞いたことはあるけど試したことはない。うん、手に入れられたら聞いてみて。かなり",
+     "notes": []
+    },
+    {
+     "tSec": 2450,
+     "en": "wild that is INS I love filters yeah I use filters a lot a lot a lot as a as a performative tool so instead of using volume mixer volume I use filters because it's not only taking the levels down it's also making them um darker",
+     "ja": "すごいよ。それは……私はフィルターが大好きだ。パフォーマンスの道具としてすごくたくさん使う。ボリュームミキサーの音量の代わりにフィルターを使う。レベルを下げるだけじゃなく、音を暗くもする",
+     "notes": []
+    },
+    {
+     "tSec": 2465,
+     "en": "making the sound darker or the voices darker which I love you can control intensity while you control volume so it's yeah I love filters I have quite a few yeah give it a shot it's kind of like what the ms2s filter sounds like",
+     "ja": "音を暗くしたり、声を暗くしたりするのが大好きだ。音量をコントロールしながら強さもコントロールできる。だからフィルターが大好きで、かなりたくさん持っている。うん、試してみて。MS-20のフィルターの音みたいな感じだけど",
+     "notes": []
+    },
+    {
+     "tSec": 2479,
+     "en": "but way more intense yeah creamy yeah I don't I don't know if they have that in vcv or I don't know if anybody's modeled that dig digitally or I'm not so sure I'm not so sure an environment like that I was also mentioned that omry is also",
+     "ja": "ずっと強烈だ。うん、クリーミーだ。VCVにあるかどうか分からないし、誰かがデジタルでモデル化したかどうかも分からない。よく分からない。そんな環境だ。あと、Omriは著者でもあると聞いた",
+     "notes": []
+    },
+    {
+     "tSec": 2490,
+     "en": "an author uh on his patreon he has a a very large tips and tricks uh book that is it just keeps on growing so every month he he'll update the book how did the uh concept of that whole book start and like what how do you see it do you",
+     "ja": "彼のPatreonには、すごく大きなヒントとコツの本があって、どんどん大きくなっている。毎月その本を更新するんだ。その本全体のコンセプトはどう始まったの？ そしてどう見ているの？",
+     "notes": []
+    },
+    {
+     "tSec": 2505,
+     "en": "see it as an Ever evolving library or was it just something you always wanted to do was create a uh all of your ideas in written form how did it start yeah I just wanted to collect everything and just do everything in one place you know",
+     "ja": "進化し続けるライブラリとして見ているの？ それとも、ずっとやりたかったこと、つまりアイデア全部を文章の形で作ることだったの？ どう始まったの？ うん、すべてを集めて、すべてを一か所でやりたかったんだ",
+     "notes": []
+    },
+    {
+     "tSec": 2517,
+     "en": "there are so many videos I have I guess more than 500 more than 700 Maybe videos",
+     "ja": "動画がすごくたくさんある。500本以上、700本以上かもしれない",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Omri Cohen: モジュラーシンセ、VCV Rack、そして菌類｜Harmonic Horizons 第4回",
+   "about": "モジュラーシンセ奏者 Omri Cohen へのインタビュー。VCV Rackでの制作と学び方について聞くポッドキャスト。",
+   "topic": "VCV Rackが無料であることの良さと、フィルターを演奏道具として使う話"
+  },
+  {
+   "id": "2026-12-15-T81loIaNMLQ-5369",
+   "date": "2026-12-15",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": null,
+   "title": "DENZEL CURRY & KNOCKED LOOSE: Inside the Hive Mind of Hip-Hop & Hardcore",
+   "videoId": "T81loIaNMLQ",
+   "startSec": 5369,
+   "endSec": 5489,
+   "chapter": "1:31:29「Hive Mind Music Video」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 5365,
+     "en": "to get them in that big drum room.",
+     "ja": "あの大きなドラムルームに入れるために。",
+     "notes": []
+    },
+    {
+     "tSec": 5367,
+     "en": ">> Yeah, it's a beautiful room.",
+     "ja": "うん、美しい部屋だ。",
+     "notes": []
+    },
+    {
+     "tSec": 5369,
+     "en": ">> It's in there. Now, the hive mind video was gathering goated local moshers and ode to the uh sick of it all step down video.",
+     "ja": "そこにある。今、Hive Mindのビデオは、最高の地元モッシャーを集めることと、Sick of It Allの『Step Down』のビデオへのオマージュだった。",
+     "notes": []
+    },
+    {
+     "tSec": 5379,
+     "en": ">> 100%.",
+     "ja": "100%そうだ。",
+     "notes": []
+    },
+    {
+     "tSec": 5380,
+     "en": ">> Wow.",
+     "ja": "うわ。",
+     "notes": []
+    },
+    {
+     "tSec": 5380,
+     "en": ">> Yeah. And yeah, 100%. Rest in peace Lou.",
+     "ja": "うん。そして、うん、100%。Lou、安らかに眠れ。",
+     "notes": []
+    },
+    {
+     "tSec": 5385,
+     "en": ">> Rest in peace Lou, man.",
+     "ja": "Lou、安らかに眠れ、なあ。",
+     "notes": []
+    },
+    {
+     "tSec": 5386,
+     "en": ">> This video, >> the sick of it all video.",
+     "ja": "このビデオ、Sick of It Allのビデオ。",
+     "notes": []
+    },
+    {
+     "tSec": 5389,
+     "en": ">> No, I haven't seen it yet.",
+     "ja": "いや、まだ見ていない。",
+     "notes": []
+    },
+    {
+     "tSec": 5390,
+     "en": ">> They show various styles of moshing around the country with and they make fun of California moshes. Pretty good bit.",
+     "ja": "全国のいろんなモッシングのスタイルを見せて、カリフォルニアのモッシュをからかっている。かなりいいシーンだ。",
+     "notes": []
+    },
+    {
+     "tSec": 5397,
+     "en": ">> Yeah.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 5397,
+     "en": ">> Damn. Great video. it it's like iconic.",
+     "ja": "すごい。いいビデオだ。象徴的だよね。",
+     "notes": []
+    },
+    {
+     "tSec": 5400,
+     "en": "There were there were three inspirations for getting moshers that we like.",
+     "ja": "私たちが好きなモッシャーを集めるためのインスピレーションが3つあった。",
+     "notes": []
+    },
+    {
+     "tSec": 5406,
+     "en": ">> I'll say four. One, we knew it was going to be a live show and it was going to be in the skate bowl, so it was going to be too chaotic to showcase good moshing.",
+     "ja": "4つと言おう。1つ目は、ライブショーになること、そしてスケートボウルで行われることが分かっていたから、いいモッシングを見せるには混沌としすぎるということだ。",
+     "notes": []
+    },
+    {
+     "tSec": 5416,
+     "en": ">> It was going to be diving and singing and just absolute chaos. Two, the sick of it all video. Um, three, the the scene in Scary Movie where they're doing the the basketball drill.",
+     "ja": "ダイブと歌唱と、完全なカオスになる。2つ目はSick of It Allのビデオ。3つ目は『最終絶叫計画』のバスケットボールのドリルのシーンだ。",
+     "notes": []
+    },
+    {
+     "tSec": 5432,
+     "en": ">> I literally like sent that screenshot as a reference. Like I want to uh spotlight and people going in and out of the spotlight moshing.",
+     "ja": "文字通り、そのスクリーンショットを参考として送った。スポットライトがあって、人々がスポットライトの中に入ったり出たりしながらモッシングするのを見たかった。",
+     "notes": []
+    },
+    {
+     "tSec": 5441,
+     "en": ">> And four, because people just aren't really good at it anymore. like like people don't really like focus on like the art of moshing which like may sound corny but like when you're good at moshing it is like beautiful",
+     "ja": "そして4つ目は、人々がもうそれがあまり上手くないからだ。モッシングの芸術に本当に集中していない。陳腐に聞こえるかもしれないけど、上手なときのモッシングは美しい。",
+     "notes": []
+    },
+    {
+     "tSec": 5456,
+     "en": ">> and when we did that segment of the video it was like at the end of the day and I just like me and Isaac were just like sitting on the ground watching our f like we let them pick a song and we just played the song loud as [ __ ]",
+     "ja": "そしてそのビデオのその部分を撮ったとき、一日の終わりに、私とIsaacはただ地面に座って見ていた。彼らに曲を選ばせて、曲をすごく大音量でかけて",
+     "notes": []
+    },
+    {
+     "tSec": 5471,
+     "en": "and just let them pit for like a minute take a break and And then we got like three shots of everybody.",
+     "ja": "1分間ピットで暴れさせて、休憩を取らせた。そしてみんなのショットを3つ撮った。",
+     "notes": []
+    },
+    {
+     "tSec": 5476,
+     "en": ">> Hard work, man.",
+     "ja": "大変な仕事だね。",
+     "notes": []
+    },
+    {
+     "tSec": 5477,
+     "en": ">> And I was, we were just like, I could watch this all day. Like all day. And then Denzel has an insane spin kick in it. And I was like, yo, you you got to you got to throw a",
+     "ja": "そして私は、一日中これを見ていられると思った。一日中。そしてDenzelはその中で信じられないスピンキックをしている。だから言わなきゃいけない、君は",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "DENZEL CURRY & KNOCKED LOOSE: ヒップホップとハードコアの「ハイブマインド」の内側",
+   "about": "HardLoreの対談回。ラッパー Denzel Curry と Knocked Loose の Bryan Garris を迎え、ジャンルを越えたコラボを語る。",
+   "topic": "Hive Mindのミュージックビデオでモッシャーを集めた理由と参考にした映像"
   }
  ],
  "bonuses": [
@@ -27380,6 +27792,42 @@
    "sourceVideoId": "1fcD-aVO6-A",
    "sourceSec": 177,
    "sourceLabel": "1fcD-aVO6-A（Digital Foundry、チャプター「Personal experiences with the Xbox」2:57〜「outside of the target audience for this console」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v210",
+   "date": "2026-12-15",
+   "text": "journey",
+   "meaning": "道のり・旅路（比喩で歩み・遍歴）（再会3回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "voDPbo3ltoQ",
+   "sourceSec": 2378,
+   "sourceLabel": "voDPbo3ltoQ（Trash Talk w/ Brian_F、チャプター「GamerBee shares moving words about his journey as a competitor」39:38〜）",
+   "encounterCount": 3
+  },
+  {
+   "id": "v211",
+   "date": "2026-12-15",
+   "text": "make a living",
+   "meaning": "生計を立てる",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "voDPbo3ltoQ",
+   "sourceSec": 2420,
+   "sourceLabel": "voDPbo3ltoQ（Trash Talk w/ Brian_F、40:20〜「I never thought I could make a living playing fighting games」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v212",
+   "date": "2026-12-15",
+   "text": "a sucker for 〜",
+   "meaning": "〜に目がない・〜を見るとつい買ってしまう",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "UbgPRXA3mhg",
+   "sourceSec": 561,
+   "sourceLabel": "UbgPRXA3mhg（Sydney Serena、9:21〜「I'm such a sucker for a good ornament」）",
    "encounterCount": 1
   }
  ]
