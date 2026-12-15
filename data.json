@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T22:27:46.043Z",
+ "generatedAt": "2026-12-15T22:29:39.994Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -25209,6 +25209,556 @@
    "titleJa": "DENZEL CURRY & KNOCKED LOOSE: ヒップホップとハードコアの「ハイブマインド」の内側",
    "about": "HardLoreの対談回。ラッパー Denzel Curry と Knocked Loose の Bryan Garris を迎え、ジャンルを越えたコラボを語る。",
    "topic": "Hive Mindのミュージックビデオでモッシャーを集めた理由と参考にした映像"
+  },
+  {
+   "id": "2026-12-16-WaQ_h0KAx1o-15",
+   "date": "2026-12-16",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": null,
+   "title": "Homebody in New York | What I Eat in a Day (cozy comfort meals I've been craving)",
+   "videoId": "WaQ_h0KAx1o",
+   "startSec": 15,
+   "endSec": 135,
+   "chapter": "2:15",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 15,
+     "en": ">> Hello everyone, and welcome back to my channel. I'm going to do another what I eat in a day. Whenever I have the house to myself, that is my cue to just cook, eat, and yap all day long. So, without",
+     "ja": "みなさんこんにちは、チャンネルへおかえりなさい。また「1日に食べるもの」をやります。家を一人で使えるときは、一日中料理して食べてしゃべりまくる合図なんです。では早速、",
+     "notes": []
+    },
+    {
+     "tSec": 26,
+     "en": "further ado, let's get on with breakfast.",
+     "ja": "前置きはなしで、朝食から始めましょう。",
+     "notes": []
+    },
+    {
+     "tSec": 28,
+     "en": "I've been craving tonkatsu, so I think today I'm going to make like a katsu sandwich. Sounds so good. All right. I'm using pork, but I think I'm going to prep all of it so I can eat it later.",
+     "ja": "とんかつが無性に食べたかったので、今日はカツサンドみたいなのを作ろうと思います。すごくおいしそう。よし、豚肉を使いますが、後で食べられるように全部下ごしらえしようと思います。",
+     "notes": []
+    },
+    {
+     "tSec": 39,
+     "en": "Just use the back of my knife to just kind of flatten it.",
+     "ja": "包丁の背で、ちょっと平らにします。",
+     "notes": []
+    },
+    {
+     "tSec": 53,
+     "en": "Panko.",
+     "ja": "パン粉。",
+     "notes": []
+    },
+    {
+     "tSec": 63,
+     "en": "I'm going to take my pork.",
+     "ja": "豚肉を取ります。",
+     "notes": []
+    },
+    {
+     "tSec": 66,
+     "en": "Okay.",
+     "ja": "よし。",
+     "notes": []
+    },
+    {
+     "tSec": 80,
+     "en": "Drop a little piece of panko to see if it's ready.",
+     "ja": "パン粉を少し落として、準備ができたか見ます。",
+     "notes": []
+    },
+    {
+     "tSec": 84,
+     "en": "There we go. That's good.",
+     "ja": "ほら、いい感じ。",
+     "notes": []
+    },
+    {
+     "tSec": 94,
+     "en": ">> [music]",
+     "ja": "[音楽]",
+     "notes": []
+    },
+    {
+     "tSec": 102,
+     "en": ">> Oh my gosh. Looks so good. I'm going to thinly slice our cabbage.",
+     "ja": "わあ、すごくおいしそう。キャベツを薄く切ります。",
+     "notes": []
+    },
+    {
+     "tSec": 107,
+     "en": "Kewpie mayo.",
+     "ja": "キューピーマヨネーズ。",
+     "notes": []
+    },
+    {
+     "tSec": 111,
+     "en": "Rice vinegar.",
+     "ja": "米酢。",
+     "notes": []
+    },
+    {
+     "tSec": 113,
+     "en": "A little bit of sugar.",
+     "ja": "砂糖を少し。",
+     "notes": []
+    },
+    {
+     "tSec": 120,
+     "en": "My milk bread, which I'm going to toast a little bit.",
+     "ja": "ミルクパン（食パン）で、少しトーストします。",
+     "notes": []
+    },
+    {
+     "tSec": 126,
+     "en": "Do a little bit of mayo.",
+     "ja": "マヨネーズを少し塗ります。",
+     "notes": []
+    },
+    {
+     "tSec": 129,
+     "en": "I'm going to do a little bit of mustard.",
+     "ja": "マスタードを少し塗ります。",
+     "notes": []
+    },
+    {
+     "tSec": 130,
+     "en": "[music] And on the other side, I'm going to do tonkatsu sauce. I love tonkatsu sauce.",
+     "ja": "[音楽] 反対側にはとんかつソースを塗ります。とんかつソース大好き。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ニューヨークで引きこもり｜1日に食べるもの（無性に食べたかったほっとするごはん）",
+   "about": "Michelle Choiの日常Vlog。家で一人過ごす日に、食べたかったものを料理して食べる一日を語る。",
+   "topic": "一人で家にいる日の朝食づくり。とんかつが食べたくてカツサンドを作る"
+  },
+  {
+   "id": "2026-12-16-voDPbo3ltoQ-135",
+   "date": "2026-12-16",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": null,
+   "title": "Fighting Games: Passion vs Profit | Extra Trashy",
+   "videoId": "voDPbo3ltoQ",
+   "startSec": 135,
+   "endSec": 255,
+   "chapter": "4:15「Playing for passion」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 135,
+     "en": "Welcome back to Extra Trashy, everybody.",
+     "ja": "Extra Trashyへおかえりなさい、みなさん。",
+     "notes": []
+    },
+    {
+     "tSec": 137,
+     "en": "Listen, after last week we talked about how people were coming millionaires playing fighting games and how rich everybody was from all these tournament winnings, making upwards of $20,000 a year from winning tournaments in",
+     "ja": "聞いてください、先週は格ゲーをやって億万長者になる人たちや、大会の賞金でみんながどれだけ金持ちか、大会で勝って年に2万ドル以上稼ぐ話をしましたが、",
+     "notes": []
+    },
+    {
+     "tSec": 149,
+     "en": "fighting games.",
+     "ja": "格ゲーでね。",
+     "notes": []
+    },
+    {
+     "tSec": 150,
+     "en": "Today though, the conversation around the uh FGC Twitterverse is about if it's even worth it at all to compete in fighting games. So, I got a little bit of interesting discourse about, you know, profit versus passion, and then",
+     "ja": "でも今日、FGCのTwitter界隈での話題は、格ゲーで競うことにそもそも価値があるのか、ということです。利益対情熱という、ちょっと面白い議論があって、それを",
+     "notes": []
+    },
+    {
+     "tSec": 165,
+     "en": "we'll segue that into the esportification, how that impacts I think the uh audience perspective of pro fighting game players. But before that, Adam, how's how's the Marvel going? I know you had to interrupt your your",
+     "ja": "eスポーツ化につなげて、それがプロ格ゲープレイヤーへの観客の見方にどう影響するか話します。でもその前に、Adam、マーベルはどう？ このポッドキャストを録るためにマーベル3のプレイを中断して",
+     "notes": []
+    },
+    {
+     "tSec": 176,
+     "en": "Marvel 3 gameplay to come record this podcast.",
+     "ja": "このポッドキャストを録りに来なきゃいけなかったんだよね。",
+     "notes": []
+    },
+    {
+     "tSec": 180,
+     "en": ">> Uh, you know, people are I'm so used to people, you know, people nowadays, you know, playing for money, they don't even care. But you know what? I play my fighting games for passion, for the love of the game.",
+     "ja": "えっと、今の人たちはお金のためにプレイしてて、全然気にしないのに慣れちゃってるけど、でもね、俺は情熱のために、ゲームへの愛のために格ゲーをプレイしてる。",
+     "notes": []
+    },
+    {
+     "tSec": 191,
+     "en": "That's why I'm still around playing the greatest fighting game, Marvel 3. But I took the time out of playing the gre- greatest fighting game ever made to record the podcast.",
+     "ja": "だから今も史上最高の格ゲー、マーベル3をプレイしてる。でも、史上最高のゲームをプレイする時間を割いてポッドキャストを録りに来た。",
+     "notes": []
+    },
+    {
+     "tSec": 200,
+     "en": ">> He had to end his X-Factor 3 uh robbery comeback to come record the podcast.",
+     "ja": "彼はXファクター3の強盗みたいな逆転を終わらせて、ポッドキャストを録りに来なきゃいけなかった。",
+     "notes": []
+    },
+    {
+     "tSec": 204,
+     "en": ">> Skillful, skillful comeback.",
+     "ja": "技術的だ、技術的な逆転だ。",
+     "notes": []
+    },
+    {
+     "tSec": 206,
+     "en": ">> I saw that I saw that comeback. I was watching. I was like, this dude has to go. We got to go record this right now, and he's robbing people with X-Factor level 3, you know, the best game ever made. But to be honest, Adam, isn't it",
+     "ja": "その逆転見たよ、見てた。「こいつ行かなきゃ、今すぐ録らなきゃ」って思った。Xファクター レベル3で人々から奪ってて、史上最高のゲームだよね。でも正直Adam、",
+     "notes": []
+    },
+    {
+     "tSec": 216,
+     "en": "easy to say you're playing for passion when you kind of cash out early with uh a big Capcom Cup win?",
+     "ja": "Capcom Cupで大きく勝って早めに現金化してると、情熱のためにプレイしてるって言うのは簡単じゃない？",
+     "notes": []
+    },
+    {
+     "tSec": 222,
+     "en": ">> It's I mean, to be fair, you know, I got to I don't think anyone got into fighting games because, you know, they were like, ooh, so much money. I don't think anyone was like, ooh, a million dollars, ooh, 1.5 million and got into",
+     "ja": "公平に言って、誰も「お金すごい」って思って格ゲーを始めたわけじゃないと思う。誰も「100万ドル、150万ドル」って思って始めたわけじゃないと思うし、",
+     "notes": []
+    },
+    {
+     "tSec": 233,
+     "en": "fighting games because of that. Everyone got into fighting games because love, passion, all that stuff. The money's just like kind of extra now.",
+     "ja": "そのために格ゲーを始めたわけじゃない。みんな愛や情熱、そういうもののために始めた。お金は今やちょっとしたおまけだ。",
+     "notes": []
+    },
+    {
+     "tSec": 241,
+     "en": ">> Sure, sure. But I would it >> fair to say that you wouldn't be as embedded as you are now cuz this is kind of your career at the moment, if it wasn't for kind of making some cash competing?",
+     "ja": "うんうん。でも、競って少し現金を稼いでなかったら、今ほど深く関わってなかったって言っても公平じゃない？ 今はそれが君のキャリアみたいなものだし。",
+     "notes": []
+    },
+    {
+     "tSec": 254,
+     "en": ">> It's I don't know. It's it's different.",
+     "ja": "わからない、違うんだ。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "eスポーツ化の前と後の格闘ゲーム",
+   "about": "Extra Trashyの長尺回。格ゲーがeスポーツ化する前後で、選手と観客の関係やコミュニティがどう変わったかを語る。",
+   "topic": "格ゲーは情熱のためか利益のためかという議論の導入と、iDomのマーベル3愛"
+  },
+  {
+   "id": "2026-12-16-gM_Ck6-SN5o-1058",
+   "date": "2026-12-16",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠C",
+   "channel": null,
+   "title": "Behind the Curtain of The World's First Keyboard Luxury Brand",
+   "videoId": "gM_Ck6-SN5o",
+   "startSec": 1058,
+   "endSec": 1178,
+   "chapter": "19:38「Why Taeha left YouTube to make physical things」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1054,
+     "en": "did that sort of vesting or what do you call it? A stamp of approval help in your decision.",
+     "ja": "そのベスティングとか、なんていうか、お墨付きが君の決断の助けになった？",
+     "notes": []
+    },
+    {
+     "tSec": 1063,
+     "en": "Oh, of course. A hundred percent. Similarly to Ryan, just knowing that, I mean, I hadn't known Tiny before all this stuff, but knowing that a entity like Tiny saw the potential in Ryan and what he had worked on a previously",
+     "ja": "ああ、もちろん、100%。Ryanと同じで、Tinyのことをそれまで知らなかったけど、Tinyみたいな組織がRyanと、彼が以前",
+     "notes": []
+    },
+    {
+     "tSec": 1076,
+     "en": "on keyboards and what he was about to do, sort of made me want to take that risk as well and see how far can we take it. Yeah.",
+     "ja": "キーボードでやってきたことやこれからやることに可能性を見たって知って、僕もそのリスクを取りたい、どこまで行けるか見たいと思った。うん。",
+     "notes": []
+    },
+    {
+     "tSec": 1084,
+     "en": "Yeah. I was just telling Bo about this last night. I remember that conversation. Preston was there again, just as our friend hanging out, right? We had a Cafe Nido and I was, it was like an hour into that conversation when",
+     "ja": "昨夜Boにちょうど話してた。この会話を覚えてる。Prestonも友達として一緒にいて、Cafe Nidoに行って、その会話が1時間くらい経った頃に",
+     "notes": []
+    },
+    {
+     "tSec": 1095,
+     "en": "you were kind of pitching the idea of maybe joining that I actually realized you were serious. Like I thought you were kidding. Yeah.",
+     "ja": "君が参加するかもしれないって提案してて、僕は君が本気だって気づいた。冗談だと思ってた。うん。",
+     "notes": []
+    },
+    {
+     "tSec": 1102,
+     "en": "I think for a while you and Caleb thought I wasn't all sort of like joking. Yeah.",
+     "ja": "しばらく君とCalebは僕が冗談を言ってないと思ってなかったと思う。うん。",
+     "notes": []
+    },
+    {
+     "tSec": 1108,
+     "en": "Absolutely. But I was the whole time I was like, no, I kind of want to join and like take a break from content. Yeah. I just, I remember there was a moment where you said, I don't know if you just want somebody to like",
+     "ja": "その通り。でも僕はずっと、参加したいしコンテンツから休みたいと思ってた。うん、君が「スタビライザーに潤滑剤を塗る人が必要なだけなら",
+     "notes": []
+    },
+    {
+     "tSec": 1116,
+     "en": "lube stabilizers or whatever I'll do. I'm like, oh, wait a minute. I think he's not kidding.",
+     "ja": "スタビライザーに潤滑剤を塗るとか、なんでもやるよって。僕は「待って、この人は冗談じゃない」って思った。",
+     "notes": []
+    },
+    {
+     "tSec": 1121,
+     "en": "And maybe it's maybe some small part of that is a testament to what we were doing, but also a large part of that was how done you were with you. I think the timing definitely worked out because I don't know if you're familiar with",
+     "ja": "それは僕らがやってたことの証しという面も少しあるけど、大きな部分は君がどれだけうんざりしてたかだ。タイミングは本当にうまくいったと思う。知ってるかわからないけど、",
+     "notes": []
+    },
+    {
+     "tSec": 1134,
+     "en": "one of my sort of long-term goals with starting a YouTube channel with keyboards was eventually having a keyboard brand of my own. So sort of what Ryan's doing, but also it worked out.",
+     "ja": "キーボードのYouTubeチャンネルを始めた長期目標の一つは、いつか自分のキーボードブランドを持つことだった。Ryanがやってるようなことだけど、うまくいった。",
+     "notes": []
+    },
+    {
+     "tSec": 1145,
+     "en": "I'll sort of getting burnt out from content. Ryan was trying to elevate Norbauer to the next level. And we got this validation from Tiny. So I thought maybe, maybe that these were the signs to try this. I have been working on a lot of very, very interesting products, like",
+     "ja": "コンテンツに燃え尽きかけてた。RyanはNorbauerを次のレベルに上げようとしてた。Tinyからこの承認も得た。だから、試すべきサインかもしれないと思った。とても面白い製品をたくさん作ってきたけど、",
+     "notes": []
+    },
+    {
+     "tSec": 1160,
+     "en": "extremely interesting, but it's always been other people's products. And I think what was very appealing to me was to work on something that I could call my own products. Doesn't necessarily have my name on it, but I feel bad now at this",
+     "ja": "すごく面白いけど、常によその人の製品だった。自分のものと言える製品を作ることがとても魅力的だった。必ずしも自分の名前が付いてなくてもいいけど、今は",
+     "notes": []
+    },
+    {
+     "tSec": 1177,
+     "en": "point that I chose the name that is my actual name,",
+     "ja": "自分の本名を選んだことを悪く感じてる、",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "manual",
+   "fullSubtitles": true,
+   "titleJa": "世界初のキーボード・ラグジュアリーブランドの舞台裏",
+   "about": "高級キーボードブランド Norbauer のインタビュー。数千ドルのキーボードが売れる理由とブランドの裏側を聞く。",
+   "topic": "TaehaがYouTubeを離れて実物を作る側に回った理由と、自分のブランドを持つ目標"
+  },
+  {
+   "id": "2026-12-16-T81loIaNMLQ-7392",
+   "date": "2026-12-16",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": null,
+   "title": "DENZEL CURRY & KNOCKED LOOSE: Inside the Hive Mind of Hip-Hop & Hardcore",
+   "videoId": "T81loIaNMLQ",
+   "startSec": 7392,
+   "endSec": 7512,
+   "chapter": "2:05:12「Rapid Fire: Denzel & Bryan Edition」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 7390,
+     "en": ">> Yeah.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 7390,
+     "en": ">> You know that's how I'm pretty much like interpreted.",
+     "ja": "自分はだいたいそう解釈されてるってことだね。",
+     "notes": []
+    },
+    {
+     "tSec": 7393,
+     "en": ">> Let's wind this down now. I got some rapid fire questions for both of you before we get to our big final question.",
+     "ja": "そろそろ締めよう。最後の大きな質問の前に、二人に速射質問がある。",
+     "notes": []
+    },
+    {
+     "tSec": 7399,
+     "en": ">> Here we go. Which community do you think has a more annoying online fan base, hardcore or hip-hop?",
+     "ja": "行くよ。どちらのコミュニティの方がオンラインのファンベースがうっとうしいと思う？ ハードコアとヒップホップ、どっち？",
+     "notes": []
+    },
+    {
+     "tSec": 7407,
+     "en": ">> Hip-hop. Hardcore.",
+     "ja": "ヒップホップ。ハードコア。",
+     "notes": []
+    },
+    {
+     "tSec": 7408,
+     "en": ">> What is a rapper you think should front a hardcore band? And who's a hardcore front man you think should start rapping?",
+     "ja": "ハードコアバンドのフロントをすべきラッパーは誰？ ハードコアのフロントマンでラップを始めるべきなのは誰？",
+     "notes": []
+    },
+    {
+     "tSec": 7415,
+     "en": ">> Wait, wait. A rapper that should start front a hardcore band. Yeah, >> Rico Nasty.",
+     "ja": "待って、ハードコアバンドのフロントを始めるべきラッパーね。うん、Rico Nasty。",
+     "notes": []
+    },
+    {
+     "tSec": 7420,
+     "en": ">> Uh, Michael from Pain of Truth.",
+     "ja": "Pain of TruthのMichael。",
+     "notes": []
+    },
+    {
+     "tSec": 7422,
+     "en": ">> Yeah, for sure.",
+     "ja": "うん、間違いない。",
+     "notes": []
+    },
+    {
+     "tSec": 7424,
+     "en": ">> Shout out to Mike.",
+     "ja": "Mikeにシャウトアウト。",
+     "notes": []
+    },
+    {
+     "tSec": 7425,
+     "en": ">> Shout out to Mike. That's a great guy.",
+     "ja": "Mikeにシャウトアウト。いい人だ。",
+     "notes": []
+    },
+    {
+     "tSec": 7427,
+     "en": "What is something you guys refuse to spend money on, no matter how successful you become?",
+     "ja": "どれだけ成功しても、お金を使うのを拒否するものは何？",
+     "notes": []
+    },
+    {
+     "tSec": 7432,
+     "en": ">> Refuse to spend money on a pool.",
+     "ja": "プールにお金を使うのは拒否する。",
+     "notes": []
+    },
+    {
+     "tSec": 7434,
+     "en": "[laughter] Lately, uh, lately watches have been popping up a lot in discussion.",
+     "ja": "[笑い] 最近、腕時計が話題によく出てくる。",
+     "notes": []
+    },
+    {
+     "tSec": 7440,
+     "en": ">> I think that for me personally, it's not that I would never wear a watch. I have a very low ceiling of what I would spend on a watch.",
+     "ja": "個人的には、腕時計を絶対にしないわけじゃない。腕時計に使う金額の上限がすごく低いだけ。",
+     "notes": []
+    },
+    {
+     "tSec": 7447,
+     "en": ">> That's good.",
+     "ja": "それはいいね。",
+     "notes": []
+    },
+    {
+     "tSec": 7448,
+     "en": ">> And to hear what they cost >> is extremely upsetting.",
+     "ja": "値段を聞くと、すごく腹が立つ。",
+     "notes": []
+    },
+    {
+     "tSec": 7453,
+     "en": ">> Millions. Yeah.",
+     "ja": "何百万も。うん。",
+     "notes": []
+    },
+    {
+     "tSec": 7455,
+     "en": ">> Yeah.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 7455,
+     "en": ">> Tell me a conspiracy you believe is true.",
+     "ja": "本当だと信じてる陰謀論を教えて。",
+     "notes": []
+    },
+    {
+     "tSec": 7459,
+     "en": ">> A conspiracy I believe is true.",
+     "ja": "本当だと信じてる陰謀論。",
+     "notes": []
+    },
+    {
+     "tSec": 7465,
+     "en": ">> [laughter] >> There's a bunch of them.",
+     "ja": "[笑い] たくさんある。",
+     "notes": []
+    },
+    {
+     "tSec": 7467,
+     "en": ">> Mhm.",
+     "ja": "うんうん。",
+     "notes": []
+    },
+    {
+     "tSec": 7469,
+     "en": ">> The government [laughter] had a hand in taking out Tupac. That's what I think. That's what I think. Had a hand in it. They looked at the who he was",
+     "ja": "政府が[笑い]Tupacを消すのに関与してた。そう思う、そう思う。関与してた。彼が誰と関係してたか見て、起きてたこと全部見て、彼は逃げ切った人で、力をつけてきてた。",
+     "notes": []
+    },
+    {
+     "tSec": 7484,
+     "en": "related to. They looked at everything that was happening. He was the one that got away. He was getting powerful. They had to take him out somehow. They had to figure that [ __ ] out.",
+     "ja": "関係してた人たちや起きてたことを見て、彼は逃げ切った人で、力をつけてた。消さなきゃいけなかった。なんとかしなきゃいけなかった。",
+     "notes": []
+    },
+    {
+     "tSec": 7493,
+     "en": "I hear you heard.",
+     "ja": "なるほど。",
+     "notes": []
+    },
+    {
+     "tSec": 7495,
+     "en": ">> I have no idea. [laughter] I don't know if I don't [clears throat] know. Okay.",
+     "ja": "全然わからない。[笑い] わからない、[咳払い] わからない。わかった。",
+     "notes": []
+    },
+    {
+     "tSec": 7501,
+     "en": ">> There's probably defin I mean there's definitely one but I can't think of one right now.",
+     "ja": "たぶん確かにあるけど、今思いつかない。",
+     "notes": []
+    },
+    {
+     "tSec": 7504,
+     "en": ">> Okay. What went down >> Courtney Love.",
+     "ja": "わかった。何が起きたか…… Courtney Love。",
+     "notes": []
+    },
+    {
+     "tSec": 7507,
+     "en": "[laughter] What is uh maybe you maybe maybe not all time but recently the best breakdown",
+     "ja": "[笑い] 史上最高じゃなくても、最近で最高のブレイクダウンは",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "DENZEL CURRY & KNOCKED LOOSE: ヒップホップとハードコアの「ハイブマインド」の内側",
+   "about": "HardLoreの対談回。ラッパー Denzel Curry と Knocked Loose の Bryan Garris を迎え、ジャンルを越えたコラボを語る。",
+   "topic": "速射質問コーナー。ファンベースや腕時計、陰謀論などを短く答える"
   }
  ],
  "bonuses": [
@@ -27829,6 +28379,42 @@
    "sourceSec": 561,
    "sourceLabel": "UbgPRXA3mhg（Sydney Serena、9:21〜「I'm such a sucker for a good ornament」）",
    "encounterCount": 1
+  },
+  {
+   "id": "v213",
+   "date": "2026-12-16",
+   "text": "comeback",
+   "meaning": "逆転・巻き返し（再会4回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "voDPbo3ltoQ",
+   "sourceSec": 203,
+   "sourceLabel": "voDPbo3ltoQ（Trash Talk w/ Brian_F、チャプター「Playing for passion」3:23〜「X-Factor 3 robbery comeback」）",
+   "encounterCount": 4
+  },
+  {
+   "id": "v214",
+   "date": "2026-12-16",
+   "text": "rapid fire",
+   "meaning": "速射質問（立て続けに質問を浴びせるコーナー）（再会2回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "T81loIaNMLQ",
+   "sourceSec": 7392,
+   "sourceLabel": "T81loIaNMLQ（HARDLORE、チャプター「Rapid Fire: Denzel & Bryan Edition」2:03:12〜「I got some rapid fire questions」）",
+   "encounterCount": 2
+  },
+  {
+   "id": "v215",
+   "date": "2026-12-16",
+   "text": "craving",
+   "meaning": "（食べ物などを）無性に欲しがる・食べたい（再会3回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "WaQ_h0KAx1o",
+   "sourceSec": 28,
+   "sourceLabel": "WaQ_h0KAx1o（Michelle Choi、0:28〜「I've been craving tonkatsu」）",
+   "encounterCount": 3
   }
  ]
 }
