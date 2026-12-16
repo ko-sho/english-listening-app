@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T22:29:39.994Z",
+ "generatedAt": "2026-12-16T22:27:38.971Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -25759,6 +25759,490 @@
    "titleJa": "DENZEL CURRY & KNOCKED LOOSE: ヒップホップとハードコアの「ハイブマインド」の内側",
    "about": "HardLoreの対談回。ラッパー Denzel Curry と Knocked Loose の Bryan Garris を迎え、ジャンルを越えたコラボを語る。",
    "topic": "速射質問コーナー。ファンベースや腕時計、陰謀論などを短く答える"
+  },
+  {
+   "id": "2026-12-17-WaQ_h0KAx1o-168",
+   "date": "2026-12-17",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": null,
+   "title": "Homebody in New York | What I Eat in a Day (cozy comfort meals I've been craving)",
+   "videoId": "WaQ_h0KAx1o",
+   "startSec": 168,
+   "endSec": 288,
+   "chapter": "4:48",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 168,
+     "en": "Now it's lunchtime and I'm going to make [music] Vietnamese chicken and rice. I have been on a chicken and rice kick lately and it's my favorite thing ever.",
+     "ja": "さてお昼です。ベトナム風チキンライスを作ります。最近チキンライスにハマっていて、一番のお気に入りなんです。",
+     "notes": []
+    },
+    {
+     "tSec": 176,
+     "en": "So, that's what I'm going to make today.",
+     "ja": "というわけで、今日はそれを作ります。",
+     "notes": []
+    },
+    {
+     "tSec": 178,
+     "en": "I'm going to char the onion and ginger, and I'm going to pop this in the [music] food. I'm using chicken leg. Do salt.",
+     "ja": "玉ねぎと生姜を焦がして、これを入れます。鶏もも肉を使います。塩をします。",
+     "notes": []
+    },
+    {
+     "tSec": 189,
+     "en": ">> [music] >> Save some excess skin.",
+     "ja": "余分な皮を取っておきます。",
+     "notes": []
+    },
+    {
+     "tSec": 196,
+     "en": "Into the water, I add the chicken along with the charred onion, ginger.",
+     "ja": "水に、鶏肉と焦がした玉ねぎ、生姜を入れます。",
+     "notes": []
+    },
+    {
+     "tSec": 204,
+     "en": "I think I was [music] supposed to rub this on the chicken, but I didn't. But I'm going to add a little bit of turmeric just to give it some yellow color. I'm going to let this simmer for 15 to 30 minutes.",
+     "ja": "これを鶏肉にすり込むはずだったと思うけど、しませんでした。黄色くするためにターメリックを少し加えます。15〜30分煮込みます。",
+     "notes": []
+    },
+    {
+     "tSec": 213,
+     "en": "We've got ginger and garlic.",
+     "ja": "生姜とにんにくがあります。",
+     "notes": []
+    },
+    {
+     "tSec": 218,
+     "en": "Ginger and garlic. I'm going to use [music] the excess skin to render the fat.",
+     "ja": "生姜とにんにく。余分な皮を使って脂を出します。",
+     "notes": []
+    },
+    {
+     "tSec": 225,
+     "en": ">> [music]",
+     "ja": "[音楽]",
+     "notes": []
+    },
+    {
+     "tSec": 231,
+     "en": ">> Put the chicken in the ice bath.",
+     "ja": "鶏肉を氷水に入れます。",
+     "notes": []
+    },
+    {
+     "tSec": 235,
+     "en": "So, it looks a little something like this. And then I'm going to pop it in my rice cooker. I'm going to crisp up [music] some shallots.",
+     "ja": "こんな感じです。それから炊飯器に入れます。エシャロットをカリッと揚げます。",
+     "notes": []
+    },
+    {
+     "tSec": 249,
+     "en": "And I'm going to place the onions into water.",
+     "ja": "玉ねぎを水に入れます。",
+     "notes": []
+    },
+    {
+     "tSec": 252,
+     "en": "Now I'm going to shred my chicken.",
+     "ja": "鶏肉をほぐします。",
+     "notes": []
+    },
+    {
+     "tSec": 255,
+     "en": "[music]",
+     "ja": "[音楽]",
+     "notes": []
+    },
+    {
+     "tSec": 261,
+     "en": "There's also Vietnamese coriander, which I couldn't find in my local grocery store, so I'm just going to have to use mint. I also thought I had cilantro, which I did [music] not. And some fried shallots, squeeze some lime, salt and",
+     "ja": "ベトナムコリアンダーもあるんですが、地元のスーパーで見つからなかったのでミントを使います。パクチーもあると思ったけど、ありませんでした。揚げエシャロット、ライムを絞って、塩と",
+     "notes": []
+    },
+    {
+     "tSec": 274,
+     "en": "pepper.",
+     "ja": "こしょう。",
+     "notes": []
+    },
+    {
+     "tSec": 278,
+     "en": "I'm going to make the dipping sauce.",
+     "ja": "つけダレを作ります。",
+     "notes": []
+    },
+    {
+     "tSec": 283,
+     "en": "We use a little bit of sugar, a little bit of warm water to dissolve it, fish",
+     "ja": "砂糖を少し、溶かすためのぬるま湯を少し、魚醤を",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ニューヨークで引きこもり｜1日に食べるもの（無性に食べたかったほっとするごはん）",
+   "about": "Michelle Choiの日常Vlog。家で一人過ごす日に、食べたかったものを料理して食べる一日を語る。",
+   "topic": "昼食にベトナム風チキンライスを作る。玉ねぎと生姜を焦がし、鶏肉を煮て炊飯器でご飯と合わせる"
+  },
+  {
+   "id": "2026-12-17-voDPbo3ltoQ-325",
+   "date": "2026-12-17",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": null,
+   "title": "Fighting Games: Passion vs Profit | Extra Trashy",
+   "videoId": "voDPbo3ltoQ",
+   "startSec": 325,
+   "endSec": 445,
+   "chapter": "7:25「The tweet that sparked it all」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 320,
+     "en": "for holding down the DNF fort for for so long and then the item will be be banished out of here. But everyone's talking about this because of course, you know how it is. Someone puts out a tweet, puts out a thought and then",
+     "ja": "DNFの砦をずっと守ってくれてありがとう、そしてそのアイテムはここから追放されます。でも、みんながこの話をしているのは、もちろん、わかりますよね。誰かがツイートして、考えを投稿すると、",
+     "notes": []
+    },
+    {
+     "tSec": 331,
+     "en": "everyone uh circles around it to offer their two cents. So I don't really want to rag on this individual person. I think they had an innocent question, but there was some interesting uh discussions popping up over FGC Twitter",
+     "ja": "みんなが集まって一言物申すんです。この人を責めたいわけじゃないんです。無邪気な質問だったと思いますが、FGCのTwitterでは面白い議論が起きていて、",
+     "notes": []
+    },
+    {
+     "tSec": 341,
+     "en": "over this tweet that goes, sometimes I wonder how far the passion goes for playing fighting games. If you're not playing the big three, you're shuffling through low sponsor opportunities despite high placements and expensive",
+     "ja": "そのツイートというのが、「格ゲーをプレイする情熱はどこまで続くんだろう。ビッグ3をプレイしていなければ、好成績でもスポンサー案件は少なく、高額な",
+     "notes": []
+    },
+    {
+     "tSec": 353,
+     "en": "investment for a low return in terms of traveling. Where do people get the motivation? And of course, this gets everybody to offer their two cents because the maybe the framing of it is off to to begin with with a lot of",
+     "ja": "投資に対して遠征のリターンは低い。みんなどこからモチベーションを得ているんだろう」というものでした。もちろん、これでみんなが一言物申すことになります。そもそも言い方がずれていると多くの",
+     "notes": []
+    },
+    {
+     "tSec": 366,
+     "en": "people. But I think there's a an innocent honest question at the root of it, even if their perspective may not be what some people would uh agree with.",
+     "ja": "人が思っているからです。でも、その根っこには無邪気で正直な質問があると思います。たとえその視点に同意しない人がいても。",
+     "notes": []
+    },
+    {
+     "tSec": 376,
+     "en": "Maybe they there's a a lot of people saying even the idea of looking for profit in this space is wrong, but I think there's an honest question there, and that's a topic I've always been interested in. bring up a lot in this",
+     "ja": "この界隈で利益を求めるという考え自体が間違っていると言う人も多いですが、正直な質問だと思いますし、ずっと関心のある話題です。この",
+     "notes": []
+    },
+    {
+     "tSec": 386,
+     "en": "podcast because I do care about the professional scene for better or for worse, right? Because even though I'm not pursuing being a professional player, I enjoy the fact that we have the uh economic reality of supporting",
+     "ja": "ポッドキャストでもよく取り上げます。良くても悪くても、プロシーンのことを気にかけているからです。プロ選手を目指しているわけではありませんが、",
+     "notes": []
+    },
+    {
+     "tSec": 402,
+     "en": "professional players so that they can pursue being the best fighting game player possible to entertain me at the end of the day, right? Like that's why I like what's going on in Japan. I like the fact that Daigo can still have a",
+     "ja": "プロ選手を支える経済的な現実があることを嬉しく思います。彼らが最高の格ゲープレイヤーになることを追求して、結局私を楽しませてくれるからです。だから日本の状況が好きなんです。梅原が40代でも",
+     "notes": []
+    },
+    {
+     "tSec": 411,
+     "en": "career in his 40s playing fighting games because there's an infrastructure set up for those players to keep playing. Sako, Bonchan, whatever, Tokido, right? That that there's the ability to support legacy. At a certain point, reality hits",
+     "ja": "格ゲーでキャリアを続けられるのは、選手がプレイし続けられるインフラがあるからです。Sako、ボンちゃん、ときどとか。レガシーを支える仕組みがある。ある時点で現実が襲ってきて、",
+     "notes": []
+    },
+    {
+     "tSec": 423,
+     "en": "and you can't make you can't eat passion, right? Like [laughter] you you need money at some point. So I do feel like there's a a very fair honest question somewhere in the root of that. But a lot of the responses to this",
+     "ja": "情熱は食べられないんですよね。[笑い] いつかお金が必要になります。だから、その根っこにはとても公平で正直な質問があると思います。でも、反応の多くは",
+     "notes": []
+    },
+    {
+     "tSec": 434,
+     "en": "is about like, man, fighting games, you're you're you're thinking about fighting games in terms of making money, you're in the wrong genre because for the longest time, the FGC was known as being the most broke community possible.",
+     "ja": "「格ゲーを金儲けの観点で考えているなら、ジャンルを間違えている。FGCはずっと、最も貧乏なコミュニティとして知られてきたんだから」というものでした。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "eスポーツ化の前と後の格闘ゲーム",
+   "about": "Extra Trashyの長尺回。格ゲーがeスポーツ化する前後で、選手と観客の関係やコミュニティがどう変わったかを語る。",
+   "topic": "議論のきっかけになったツイート。「ビッグ3以外では情熱はどこまで続くのか」という問いへの反応を語る"
+  },
+  {
+   "id": "2026-12-17-T81loIaNMLQ-454",
+   "date": "2026-12-17",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": null,
+   "title": "DENZEL CURRY & KNOCKED LOOSE: Inside the Hive Mind of Hip-Hop & Hardcore",
+   "videoId": "T81loIaNMLQ",
+   "startSec": 454,
+   "endSec": 574,
+   "chapter": "9:34「The Making of Hive Mind」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 451,
+     "en": "to do. I'm going to go home go to sleep and I'm going to come back tomorrow and lay the [ __ ] down.",
+     "ja": "やること。家に帰って寝て、明日戻ってきて決める。",
+     "notes": []
+    },
+    {
+     "tSec": 454,
+     "en": ">> So what are your first impressions musically?",
+     "ja": "音楽的な第一印象はどうでしたか？",
+     "notes": []
+    },
+    {
+     "tSec": 457,
+     "en": ">> I mean of course it's intense.",
+     "ja": "もちろん、激しいです。",
+     "notes": []
+    },
+    {
+     "tSec": 458,
+     "en": ">> Yeah.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 459,
+     "en": ">> But I'm a very intense dude when it comes down to the way I rap and [ __ ] So like really I was just like I could do this. So that was the main thing, you know.",
+     "ja": "でも、ラップの仕方に関しては自分もすごく激しい人間なので、「これならできる」と思いました。それが一番大きかったですね。",
+     "notes": []
+    },
+    {
+     "tSec": 467,
+     "en": ">> But when his verse kicked in on the track when we were sitting there listening to it for the first time, as soon as his verse hit, he was like, \"Oh yeah.\" Like he immediately knew like this is where I'm going",
+     "ja": "でも、座って初めて聴いているときに彼のヴァースが入ってきた瞬間、「おお、いいね」と。彼はすぐに「ここだ」とわかったんです、",
+     "notes": []
+    },
+    {
+     "tSec": 478,
+     "en": ">> without me even saying anything.",
+     "ja": "私が何も言わなくても。",
+     "notes": []
+    },
+    {
+     "tSec": 480,
+     "en": ">> Yeah. It was just like one of those things like, \"Let me just get a day of rest and come back.\" The next day it was just me and Drew. he was going out of out of town to a show and Kenny um went somewhere else. So, it was just me and",
+     "ja": "うん。「1日休んで戻ってこよう」みたいな感じでした。翌日は私とDrewだけでした。彼はショーで町を出ていて、Kennyもどこかへ行っていました。だから私と",
+     "notes": []
+    },
+    {
+     "tSec": 494,
+     "en": "Drew the whole time. And then while me and Drew was recording, I'm sitting there writing, figuring it out and like I already knew what I was going to say.",
+     "ja": "Drewだけの時間でした。Drewと録音しながら、私は座って書いて、考えていて、何を言うかはもうわかっていました。",
+     "notes": []
+    },
+    {
+     "tSec": 501,
+     "en": "And what the concept of the song was was high mind. Everybody has this high mind mentality. And I'm like, [ __ ] I feel like that on the daily when it comes down to people on the internet or when they try to, you know, get mad at one",
+     "ja": "曲のコンセプトはHive Mindでした。みんなこのHive Mindメンタルを持っている。日常的に、インターネットの人たちや、誰か一人に怒ろうとするとき、",
+     "notes": []
+    },
+    {
+     "tSec": 511,
+     "en": "person, they expect the whole world to be mad at this one person. You know what I'm saying? So, and then if you go against the grain, everybody hates you, you know? So, it was like a lot of that.",
+     "ja": "世界中がその一人に怒ることを期待する。わかりますか？ そして流れに逆らうと、みんなに嫌われる。そういうことが多かったんです。",
+     "notes": []
+    },
+    {
+     "tSec": 520,
+     "en": "And then when I was writing the verse and I was like, \"All right, Drew, I'm going to lay it down.\" Drew was hearing the verse, texting Brian while he was on the flight and was like, \"He's killing this [ __ ] He's killing this shit.\"",
+     "ja": "ヴァースを書いて「よし、Drew、録るよ」と言ったとき、Drewはヴァースを聴いて、飛行機に乗っているBryanに「彼はやばい、彼はすごい」とテキストしていました。",
+     "notes": []
+    },
+    {
+     "tSec": 532,
+     "en": ">> What's better than that, >> dude? He sent me a video of the computer screen of like a a teaser of his version >> of the Christmas trees.",
+     "ja": "それ以上いいことってありますか？ 彼はパソコン画面の動画を送ってくれました、私のヴァースのティーザーみたいなものを。クリスマスツリーの。",
+     "notes": []
+    },
+    {
+     "tSec": 541,
+     "en": ">> Yeah. of the Christmas and I'm on the plane so it wouldn't download on the Wi-Fi and I'm just sitting there looking at the download like >> on this like cross country I was flying from LA to Florida for Rockville and I",
+     "ja": "うん、クリスマスの。私は飛行機に乗っていて、Wi-Fiではダウンロードできなくて、ダウンロード画面を見つめていました。LAからフロリダへRockvilleのために飛んでいて、",
+     "notes": []
+    },
+    {
+     "tSec": 552,
+     "en": "was just like I'm not going to be able to hear this until we land.",
+     "ja": "着陸するまで聴けないんだなと思いました。",
+     "notes": []
+    },
+    {
+     "tSec": 554,
+     "en": ">> Torture. Yeah.",
+     "ja": "拷問だ。うん。",
+     "notes": []
+    },
+    {
+     "tSec": 555,
+     "en": ">> Yeah. And he sent a song too and he still couldn't hear into it. He was like dude I'm on this out he's like I'm on this flight for like three more hours and I still can't listen to this cuz it wouldn't let him download but it could",
+     "ja": "うん。彼は曲も送ってくれたけど、まだ聴けませんでした。「あと3時間飛行機に乗っているのに、まだ聴けない。ダウンロードできないけど、",
+     "notes": []
+    },
+    {
+     "tSec": 565,
+     "en": "let him text.",
+     "ja": "テキストはできる」と。",
+     "notes": []
+    },
+    {
+     "tSec": 567,
+     "en": ">> We got to figure out airplane Wi-Fi.",
+     "ja": "機内Wi-Fiをなんとかしないと。",
+     "notes": []
+    },
+    {
+     "tSec": 569,
+     "en": ">> Yeah. No, I figured it out. It's just you can't download [ __ ] >> which is the I can stream 4K.",
+     "ja": "うん、もうわかってる。ダウンロードできないだけ。4Kでストリーミングはできるのに。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "DENZEL CURRY & KNOCKED LOOSE: ヒップホップとハードコアの「ハイブマインド」の内側",
+   "about": "HardLoreの対談回。ラッパー Denzel Curry と Knocked Loose の Bryan Garris を迎え、ジャンルを越えたコラボを語る。",
+   "topic": "Hive Mindの制作過程。Denzelがトラックを聴いてすぐ方向性を掴み、翌日に歌詞を書き上げた話"
+  },
+  {
+   "id": "2026-12-17-1fcD-aVO6-A-624",
+   "date": "2026-12-17",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠A",
+   "channel": null,
+   "title": "DF Retro Super Show #029: The Big Xbox 25 Edition - Every Launch OG Xbox Game Tested",
+   "videoId": "1fcD-aVO6-A",
+   "startSec": 624,
+   "endSec": 744,
+   "chapter": "12:24「What was the Xbox?」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 620,
+     "en": "ultimately, as we've learned from various behind-the-scenes documentaries and press stuff at the time, Xbox was built almost from two perspectives. And that there was people within Microsoft like Sheamus Blackley",
+     "ja": "結局、当時の舞台裏ドキュメンタリーや報道から学んだように、Xboxはほぼ2つの視点から作られました。Microsoftの中にはSeamus Blackleyのような人たちがいて、",
+     "notes": []
+    },
+    {
+     "tSec": 633,
+     "en": "and them that clearly loved games, wanted to make their own console. But the thing that really pushed Microsoft as a company, I think, to do it is that they were really afraid of what Sony was doing. Because even though it didn't",
+     "ja": "彼らは明らかにゲームが好きで、自分たちのコンソールを作りたかった。でも、会社としてMicrosoftを本当に動かしたのは、Sonyがやっていることへの恐怖だったと思います。結局実現はしなかったものの、",
+     "notes": []
+    },
+    {
+     "tSec": 646,
+     "en": "ultimately come to pass at all, the PlayStation 2 was being hyped by Kuraragi and crew as like this is going to be the device that takes over your house.",
+     "ja": "PlayStation 2は久夛良木氏たちによって「家を乗っ取るデバイス」として宣伝されていました。",
+     "notes": []
+    },
+    {
+     "tSec": 657,
+     "en": ">> Yeah. The living room like the house.",
+     "ja": "うん、リビングルーム、家をね。",
+     "notes": []
+    },
+    {
+     "tSec": 660,
+     "en": "Yeah.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 660,
+     "en": ">> It's it's your everything. You will literally jack into the matrix.",
+     "ja": "それがすべてになる。文字通りマトリックスにジャックインするんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 665,
+     "en": ">> It'll it'll render Final Fantasy the spirits within real time and you can move the camera around. It's funny how long that stuff persisted. Like because I remember also, but how long did we sit with this idea of these gaming devices",
+     "ja": "『ファイナルファンタジー』の映画をリアルタイムでレンダリングして、カメラを動かせる。その考えがどれだけ長く残ったか面白いですね。こういうゲームデバイスが",
+     "notes": []
+    },
+    {
+     "tSec": 680,
+     "en": "being the one true device in your living room or house as like the central focal point and like Xbox One died basically due to this idea, right?",
+     "ja": "リビングルームや家の中心的な焦点として唯一の真のデバイスになるという考えとどれだけ長く付き合ったか、そしてXbox Oneは基本的にこの考えのせいで死んだんですよね？",
+     "notes": []
+    },
+    {
+     "tSec": 690,
+     "en": ">> Exactly.",
+     "ja": "その通りです。",
+     "notes": []
+    },
+    {
+     "tSec": 691,
+     "en": ">> So, uh it's incredible to me that we're we're now talking probably like what late 90s, right? and they are still discussing that stuff and then over a decade later uh it would come back to",
+     "ja": "すごいですよね、今話しているのはたぶん90年代後半で、彼らはまだそういう話をしていて、10年以上後にそれが",
+     "notes": []
+    },
+    {
+     "tSec": 705,
+     "en": "bite them pretty hard in the ass.",
+     "ja": "かなり痛い形で跳ね返ってきた。",
+     "notes": []
+    },
+    {
+     "tSec": 707,
+     "en": ">> And that's the thing is in the late '9s there was this push to get PC like functionality into the living room.",
+     "ja": "90年代後半には、PCのような機能をリビングルームに持ち込む動きがありました。",
+     "notes": []
+    },
+    {
+     "tSec": 714,
+     "en": "Gateway 2000, you know, >> they had those gateway destination PCs.",
+     "ja": "Gateway 2000、覚えていますか？ Gateway Destination PCがありました。",
+     "notes": []
+    },
+    {
+     "tSec": 720,
+     "en": "Do you remember that >> where they sold very large format CRT displays that were actually computer monitors? Very, very nice. By the way, you pair it with a PC that looks more like a home theater device and it was in",
+     "ja": "覚えていますか？ すごく大きなフォーマットのCRTディスプレイを売っていて、実際はコンピュータモニターでした。とても良かったです。ちなみに、それをPCと組み合わせるとホームシアター機器のようになって、",
+     "notes": []
+    },
+    {
+     "tSec": 732,
+     "en": "your living room. And here comes Sony with the PlayStation 2 computer entertainment system. They're talking about networking. It's got DVD support.",
+     "ja": "リビングルームに置く。そこにSonyがPlayStation 2 Computer Entertainment Systemを持ってくる。ネットワークの話をしていて、DVD再生もできる。",
+     "notes": []
+    },
+    {
+     "tSec": 740,
+     "en": "It's got this. It's got that. You know, it's going to have Linux at some point.",
+     "ja": "これもできる、あれもできる。いずれLinuxも動くようになる。",
+     "notes": []
+    },
+    {
+     "tSec": 743,
+     "en": "Like, there's all this stuff going on.",
+     "ja": "そういうことが全部起きていました。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "DF Retro Super Show #029：初代Xbox25周年特集、発売タイトル全検証",
+   "about": "Digital Foundryのレトロ座談会。初代Xbox25周年を記念し、全地域の発売タイトルを振り返る長尺回。",
+   "topic": "Xboxはなぜ生まれたのか。ゲーム好きの社員と、PlayStation 2へのMicrosoftの危機感という2つの視点"
   }
  ],
  "bonuses": [
@@ -28415,6 +28899,42 @@
    "sourceSec": 28,
    "sourceLabel": "WaQ_h0KAx1o（Michelle Choi、0:28〜「I've been craving tonkatsu」）",
    "encounterCount": 3
+  },
+  {
+   "id": "v216",
+   "date": "2026-12-17",
+   "text": "offer their two cents",
+   "meaning": "自分の意見を口出しする・一言物申す",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "voDPbo3ltoQ",
+   "sourceSec": 331,
+   "sourceLabel": "voDPbo3ltoQ（Trash Talk w/ Brian_F、チャプター「The tweet that sparked it all」5:31〜「everyone circles around it to offer their two cents」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v217",
+   "date": "2026-12-17",
+   "text": "against the grain",
+   "meaning": "世間の流れに逆らって・常識に反して",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "T81loIaNMLQ",
+   "sourceSec": 514,
+   "sourceLabel": "T81loIaNMLQ（HARDLORE、チャプター「The Making of Hive Mind」8:34〜「if you go against the grain, everybody hates you」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v218",
+   "date": "2026-12-17",
+   "text": "on a 〜 kick",
+   "meaning": "〜にハマっている・〜ブームが来ている",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "WaQ_h0KAx1o",
+   "sourceSec": 171,
+   "sourceLabel": "WaQ_h0KAx1o（Michelle Choi、2:51〜「I have been on a chicken and rice kick lately」）",
+   "encounterCount": 1
   }
  ]
 }
