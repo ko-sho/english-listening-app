@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T22:27:38.971Z",
+ "generatedAt": "2026-12-17T22:29:49.254Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -26243,6 +26243,400 @@
    "titleJa": "DF Retro Super Show #029：初代Xbox25周年特集、発売タイトル全検証",
    "about": "Digital Foundryのレトロ座談会。初代Xbox25周年を記念し、全地域の発売タイトルを振り返る長尺回。",
    "topic": "Xboxはなぜ生まれたのか。ゲーム好きの社員と、PlayStation 2へのMicrosoftの危機感という2つの視点"
+  },
+  {
+   "id": "2026-12-18-QZPRp_Uvrts-244",
+   "date": "2026-12-18",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": null,
+   "title": "MIKE NESS: The Story of His Life in SOCIAL DISTORTION",
+   "videoId": "QZPRp_Uvrts",
+   "startSec": 244,
+   "endSec": 364,
+   "chapter": "6:04「Discovering Music & Punk」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 239,
+     "en": ">> And just had to go and deal with surgery, treatments, all that.",
+     "ja": "手術や治療などに対処しなければならなかった。",
+     "notes": []
+    },
+    {
+     "tSec": 244,
+     "en": ">> Well, we're going to get to that. We're going to get to Born to Kill a little later, but we're going to start at the top here.",
+     "ja": "その話は後でしよう。Born to Killの話は少し後でするけど、ここでは最初から始めよう。",
+     "notes": []
+    },
+    {
+     "tSec": 250,
+     "en": ">> I want to go back to early Mike Ness, >> this young lad initially discovering music. Do you remember the first time you had an emotional connection to a piece of music?",
+     "ja": "初期のMike Ness、音楽を発見し始めた若い少年に戻りたい。音楽に感情的に結びついた最初の時を覚えている？",
+     "notes": []
+    },
+    {
+     "tSec": 263,
+     "en": ">> Oh, for sure. Was 5 years old. Five years old.",
+     "ja": "もちろん。5歳だった。5歳だ。",
+     "notes": []
+    },
+    {
+     "tSec": 268,
+     "en": "I knew I knew that I was going to be involved in music. Didn't know what what level or what capacity, but I don't really know what was going on in the home, but I",
+     "ja": "音楽に関わることになるとわかっていた。どのレベルか、どんな形かはわからなかったけど、家で何が起きていたかはよくわからない。でも",
+     "notes": []
+    },
+    {
+     "tSec": 282,
+     "en": "imagine it was rough.",
+     "ja": "大変だったと思う。",
+     "notes": []
+    },
+    {
+     "tSec": 284,
+     "en": ">> And [snorts] uh so we spent a lot of time with a babysitter. We rented a back house from this elderly woman who lived in the front. It was like an old Grove house in Fullerton. And uh she had this",
+     "ja": "ベビーシッターと過ごす時間が長かった。前に住んでいた年配の女性から裏の家を借りていた。Fullertonの古いオレンジ畑の家みたいなところだった。彼女には",
+     "notes": []
+    },
+    {
+     "tSec": 298,
+     "en": "spare bedroom that had a radio in her and I would just go in there and um you know just get lost and you know that would have been like 1967.",
+     "ja": "ラジオのある空き寝室があって、僕はそこに入って夢中になっていた。1967年頃だったと思う。",
+     "notes": []
+    },
+    {
+     "tSec": 310,
+     "en": "So can you imagine the music credence Sam and Dave >> you know Franklin Rolling Stones just like >> so a broad spectrum of things that you're connecting to.",
+     "ja": "音楽を想像できる？ Creedence、Sam and Dave、Franklin、Rolling Stones。君が結びついていた幅広いものだね。",
+     "notes": []
+    },
+    {
+     "tSec": 322,
+     "en": ">> Absolutely. But it also more importantly than the musical styles was what it did.",
+     "ja": "その通り。でも音楽のスタイルよりも重要だったのは、それがしてくれたことだ。",
+     "notes": []
+    },
+    {
+     "tSec": 330,
+     "en": "It it allowed me an escape.",
+     "ja": "逃げ場を与えてくれた。",
+     "notes": []
+    },
+    {
+     "tSec": 334,
+     "en": "Like I go into that room and turn on the radio and she also had all these graphic pictures of old religious nudity and you know so it was kind of >> religious nudity.",
+     "ja": "その部屋に入ってラジオをつけると、彼女は古い宗教的なヌードの生々しい写真もたくさん持っていて、だから少し……宗教的なヌード？",
+     "notes": []
+    },
+    {
+     "tSec": 345,
+     "en": ">> Yeah.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 345,
+     "en": ">> Well, yeah. you know, like I [laughter] mean, and so for a kid that young, it was just very like >> erotic and so it was like music and sex and like so it was uh an escape from",
+     "ja": "まあ、うん。あの年齢の子供にとっては、とてもエロティックで、音楽とセックスみたいなもので、だからそれは逃げ場だった、",
+     "notes": []
+    },
+    {
+     "tSec": 358,
+     "en": "whatever was going on at home and uh >> um it was my happy spot, my happy place.",
+     "ja": "家で起きていたことから逃れる場所で、僕の幸せな場所だった。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "MIKE NESS：SOCIAL DISTORTIONでの人生の物語",
+   "about": "HardLoreの対談回。Social DistortionのMike Nessを迎え、パンクとの出会いからバンドの歴史までを時系列で聞く。",
+   "topic": "5歳で音楽に感情的に結びついた記憶。ラジオのある部屋が家からの逃げ場だった話"
+  },
+  {
+   "id": "2026-12-18-WaQ_h0KAx1o-440",
+   "date": "2026-12-18",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": null,
+   "title": "Homebody in New York | What I Eat in a Day (cozy comfort meals I've been craving)",
+   "videoId": "WaQ_h0KAx1o",
+   "startSec": 440,
+   "endSec": 560,
+   "chapter": "9:20",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 435,
+     "en": "betterhelp.com/michellechoi to explore your options.",
+     "ja": "betterhelp.com/michellechoi で選択肢を見てください。",
+     "notes": []
+    },
+    {
+     "tSec": 440,
+     "en": "Now it's time for a little snack. I'm feeling something warm [music] and comforting, so I think I'm going to make some wonton noodle soup. That sounds so good right now. Going to cut up some green onions.",
+     "ja": "さて、ちょっとしたおやつの時間です。温かくてほっとするものが欲しいので、ワンタン麺スープを作ろうと思います。今すごくおいしそう。青ネギを切ります。",
+     "notes": []
+    },
+    {
+     "tSec": 454,
+     "en": "Going to mince [music] up some garlic.",
+     "ja": "にんにくをみじん切りにします。",
+     "notes": []
+    },
+    {
+     "tSec": 456,
+     "en": "Going to mince up some ginger as well.",
+     "ja": "生姜もみじん切りにします。",
+     "notes": []
+    },
+    {
+     "tSec": 458,
+     "en": "Protein of choice is pork, green onions, garlic, ginger, soy sauce, oyster sauce, salt, cornstarch.",
+     "ja": "選んだタンパク質は豚肉、青ネギ、にんにく、生姜、醤油、オイスターソース、塩、コーンスターチです。",
+     "notes": []
+    },
+    {
+     "tSec": 474,
+     "en": "I don't really know how much to put in, but we're eyeballing [music] it. I'm going to do Shaoxing wine.",
+     "ja": "どれくらい入れるかよくわからないけど、目分量でやります。紹興酒を入れます。",
+     "notes": []
+    },
+    {
+     "tSec": 484,
+     "en": "Let's see how my wonton wrapping are",
+     "ja": "ワンタンの包み方がどうなっているか見てみましょう。",
+     "notes": []
+    },
+    {
+     "tSec": 494,
+     "en": "Something like [music] this.",
+     "ja": "こんな感じです。",
+     "notes": []
+    },
+    {
+     "tSec": 507,
+     "en": "For our broth, we're going to do unsalted [music] chicken broth, a bit of salt, some sesame oil. I have some like leftover ginger, so I'm [music] going to add that in here. A little bit of chicken bouillon and some green onions.",
+     "ja": "スープには無塩チキンスープ、塩少し、ごま油少しを使います。余った生姜があるので加えます。チキンブイヨン少しと青ネギも。",
+     "notes": []
+    },
+    {
+     "tSec": 521,
+     "en": "I'm going to add my wonton noodles.",
+     "ja": "ワンタン麺を加えます。",
+     "notes": []
+    },
+    {
+     "tSec": 533,
+     "en": "Noodles, my wontons.",
+     "ja": "麺、私のワンタン。",
+     "notes": []
+    },
+    {
+     "tSec": 548,
+     "en": ">> [sighs and gasps]",
+     "ja": "[ため息と息をのむ音]",
+     "notes": []
+    },
+    {
+     "tSec": 555,
+     "en": "[music] >> Everything that I made today was so good. I'm going to have to make it again for my husband cuz he's going to love this.",
+     "ja": "[音楽] 今日作ったものは全部すごくおいしかった。夫にもまた作らなきゃ、きっと気に入るから。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ニューヨークで引きこもり｜1日に食べるもの（無性に食べたかったほっとするごはん）",
+   "about": "Michelle Choiの日常Vlog。家で一人過ごす日に、食べたかったものを料理して食べる一日を語る。",
+   "topic": "おやつにワンタン麺スープを作る。具材をみじん切りにし、目分量で味付けする"
+  },
+  {
+   "id": "2026-12-18-voDPbo3ltoQ-504",
+   "date": "2026-12-18",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": null,
+   "title": "Fighting Games: Passion vs Profit | Extra Trashy",
+   "videoId": "voDPbo3ltoQ",
+   "startSec": 504,
+   "endSec": 624,
+   "chapter": "10:24",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 508,
+     "en": "For the the lengths people would go to to play fighting games when the money wasn't there. Maybe putting some, you know, the priorities out of whack.",
+     "ja": "お金がなかった頃、人々が格ゲーをするためにどれだけのことをしたか。優先順位がおかしくなっていたのかもしれない。",
+     "notes": []
+    },
+    {
+     "tSec": 515,
+     "en": ">> Well I mean, even for me, I mean, me and you, I'm I'm sure you've done this as well. We've gone to tournaments and you know, we have to sleep on like hotel floors just to, you know, play at the tournament. I've slept on plenty of",
+     "ja": "まあ、僕自身もそうだし、君もきっとやったことがあると思う。大会に行って、大会でプレイするためにホテルの床で寝なきゃいけなかったり。僕はたくさんの",
+     "notes": []
+    },
+    {
+     "tSec": 525,
+     "en": "hotel floors just kind of ready to play.",
+     "ja": "ホテルの床で寝て、プレイする準備をしていた。",
+     "notes": []
+    },
+    {
+     "tSec": 528,
+     "en": "I know that's not as bad as some of the other stories, but people it it's passion. Like I said, I was doing that for like Street Fighter 5, Marvel 3. I probably wouldn't do that now, but at the same time, it's it's just you",
+     "ja": "他の話ほどひどくはないと思うけど、情熱なんだ。言ったように、ストリートファイター5やマーベル3でそういうことをしていた。今はたぶんしないけど、結局は",
+     "notes": []
+    },
+    {
+     "tSec": 541,
+     "en": "wanting to play the game at the end of the day.",
+     "ja": "その日ゲームをプレイしたいだけなんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 544,
+     "en": ">> That was the the classic, right? Like I think a lot of people who were starting to get into tournaments were probably in their like early 20s, you know, late teens, whatever. And the the common idea",
+     "ja": "それが定番だったよね。大会に出始めた人の多くは20代前半とか10代後半だったと思う。よくある考え方は、",
+     "notes": []
+    },
+    {
+     "tSec": 556,
+     "en": "was like, okay, there's a big tournament coming up. Let's carpool with as many people as possible, you know, sit in three, four to a row back there. Um just pulling in with the gas money.",
+     "ja": "大きな大会があるから、できるだけ多くの人で乗り合わせて、後ろに3、4人並んで座ろう、ガソリン代を出し合おう、というものだった。",
+     "notes": []
+    },
+    {
+     "tSec": 566,
+     "en": "And then everybody's sleeping on in one hotel room. One person puts it, the most responsible among them is able to have the credit card to to actually book the room that everyone's supposed to chip in. Maybe they do. Maybe they forget.",
+     "ja": "そしてみんな1つのホテルの部屋で寝る。一番しっかりした人がクレジットカードを持っていて、みんなで割り勘するはずの部屋を予約できる。してくれるかもしれないし、忘れるかもしれない。",
+     "notes": []
+    },
+    {
+     "tSec": 579,
+     "en": "Maybe you're asking them a month later.",
+     "ja": "1か月後に聞くことになるかもしれない。",
+     "notes": []
+    },
+    {
+     "tSec": 581,
+     "en": "Hey man, by the way, your share for the hotel room. And yeah, it was super common to have like, you know, what two people in a bed, a third person going perpendicular by the feet of the bed.",
+     "ja": "ねえ、ホテル代の君の分は？ そして、ベッドに2人、3人目はベッドの足元に直角に寝る、というのがすごく普通だった。",
+     "notes": []
+    },
+    {
+     "tSec": 593,
+     "en": "[laughter] Right? Like like three people per bed and then people in between the beds.",
+     "ja": "[笑い] そう、1つのベッドに3人くらいで、ベッドの間にも人がいる。",
+     "notes": []
+    },
+    {
+     "tSec": 597,
+     "en": ">> I I remember I think it was I it was East Coast Throwdown I think it was 17 or 18 or was it a Big E tournament? It might have been Summer Jam, but I slept right next to the air conditioner. I got omega sick that tournament. I was done",
+     "ja": "覚えているのは、East Coast Throwdownだったと思う、17年か18年か、それともBig Eの大会だったか。Summer Jamだったかもしれないけど、エアコンのすぐ隣で寝た。その大会ですごく体調を崩した。終わりだった、",
+     "notes": []
+    },
+    {
+     "tSec": 612,
+     "en": "cuz the air conditioning was on and I was just like right under it with like a blanket. That was the one of the worst decisions of my life, but that was for the passion. I didn't even care. I was just there to play video games, but that",
+     "ja": "エアコンがついていて、毛布をかけてその真下にいたから。人生で最悪の判断の一つだったけど、情熱のためだった。気にしなかった、ただビデオゲームをプレイしに来ただけだった。でもそれが",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "eスポーツ化の前と後の格闘ゲーム",
+   "about": "Extra Trashyの長尺回。格ゲーがeスポーツ化する前後で、選手と観客の関係やコミュニティがどう変わったかを語る。",
+   "topic": "お金がなかった頃の大会遠征。ホテルの床や1部屋に大人数で寝た思い出を語る"
+  },
+  {
+   "id": "2026-12-18-zNceebht9TM-2610",
+   "date": "2026-12-18",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠B",
+   "channel": null,
+   "title": "Omri Cohen: Modular Synthesis, VCV Rack and Fungi | Harmonic Horizons 04",
+   "videoId": "zNceebht9TM",
+   "startSec": 2610,
+   "endSec": 2730,
+   "chapter": "45:30",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 2606,
+     "en": "John sure yeah yeah yeah for sure yeah yeah yeah yeah well the fact that it comes with patch examples like every single chapter has another example and you can open that up and just look at it there's also conceptual uh examples in",
+     "ja": "John、そうだね。パッチ例が付いているという事実、各章に別の例があって、開いて見ることができる。概念的な例もあって、",
+     "notes": []
+    },
+    {
+     "tSec": 2618,
+     "en": "there just to kind of get you to think about something different you might want to try this you might want to try that um yeah it's also for people who are not necessarily using vcv it's also for people are using Hardware it's not you",
+     "ja": "違うことを考えさせてくれる。試してみたいかもしれないものだ。VCVを使っていない人にも、ハードウェアを使っている人にも向けられている。",
+     "notes": []
+    },
+    {
+     "tSec": 2628,
+     "en": "don't need the modules from vcv the idea there the ideas there are very much um also applicable to Hardware so if you're using a filter there's there's a filter in Hardware if you're using a sample and",
+     "ja": "VCVのモジュールは必要ない。考え方はハードウェアにもとても応用できる。フィルターを使っているなら、ハードウェアにもフィルターがあるし、サンプル＆ホールドも",
+     "notes": []
+    },
+    {
+     "tSec": 2639,
+     "en": "hold there is sample and hold in Hardware yeah so you can very much experiment with your modules and your setup which is great did you say that's on your patreon or is there someone someone buy that that's on my patreon",
+     "ja": "ハードウェアにある。だから自分のモジュールやセットアップでたくさん実験できる。それは素晴らしい。それはPatreonにあると言った？ それとも誰か買えるの？ それは僕のPatreonにある。",
+     "notes": []
+    },
+    {
+     "tSec": 2650,
+     "en": "yeah yeah yeah that's on my patreon because I update it always so it's it's hard to sell something so yeah so it's just always updating are we ever going to see that book in in printed form maybe one day",
+     "ja": "うん、Patreonにある。いつも更新しているから、売るのは難しい。いつも更新している。いつかその本が印刷された形で見られる？ たぶんいつか。",
+     "notes": []
+    },
+    {
+     "tSec": 2661,
+     "en": "we'll have a omry CO Cofe table just a second oh yeah yes yes I'm so glad I that's an exclusive it's still not available but have a look at this oh it's upside down you have to upside down dude that's going to look nice on the",
+     "ja": "Omri Cohenのコーヒーテーブルブックができる。ちょっと待って。うん、すごく嬉しい。これは限定版で、まだ入手できないけど見て。逆さまになっている、ひっくり返さないと。棚に置いたらかっこよく見えるだろう。",
+     "notes": []
+    },
+    {
+     "tSec": 2677,
+     "en": "Shelf it's congratulations if you are familiar with v so you might know Pierre you know the geodesics modules uhuh of course those are beautiful Pierre was the designer or is",
+     "ja": "棚にね。おめでとう。VCVに詳しいなら、Pierreを知っているかもしれない。Geodesicsモジュールの。もちろん、あれは美しい。Pierreはそのデザイナーだった、今もそうだし、他の多くのモジュールのデザイナーでもある。",
+     "notes": []
+    },
+    {
+     "tSec": 2693,
+     "en": "the designer of them and many other modules also in V can also designed the book it's also designed by Pierre which is quite and and of course there are mushrooms as you can see here yes I'm sorry it's flipped I don't know how to",
+     "ja": "VCVでも。本もPierreがデザインした。かなり、そしてもちろん、見ての通りキノコがある。ごめん、裏返っている。どうやってひっくり返すかわからない。大丈夫、見える。",
+     "notes": []
+    },
+    {
+     "tSec": 2706,
+     "en": "flip this that's okay can see you can see modula cookbook yes oh that's cool yeah so hopefully it will be available soon I don't know I still don't have enough copies for this but uh yeah yeah please let us know man I'm a huge book",
+     "ja": "Modular Cookbookが見える。おお、それはかっこいい。うん、だから早く入手できるようになるといい。まだ十分な部数がないけど。知らせてほしい。僕は本が大好きな人間で、",
+     "notes": []
+    },
+    {
+     "tSec": 2720,
+     "en": "guy I love book I'd rather read a manual than than watch like an instructional video and the geodesics collection is some of the best there I mean all of December I kid you not last month I was just going through all of your geodesics",
+     "ja": "本が大好きだ。解説動画を見るよりマニュアルを読みたい。Geodesicsコレクションは最高のものの一つだ。12月ずっと、冗談じゃなく、先月は君のGeodesics動画を全部見ていた。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Omri Cohen: モジュラーシンセ、VCV Rack、そして菌類｜Harmonic Horizons 第4回",
+   "about": "モジュラーシンセ奏者 Omri Cohen へのインタビュー。VCV Rackでの制作と学び方について聞くポッドキャスト。",
+   "topic": "パッチ例つきの本の話。VCVの考え方はハードウェアにも応用でき、印刷版も準備中"
   }
  ],
  "bonuses": [
@@ -28934,6 +29328,42 @@
    "sourceVideoId": "WaQ_h0KAx1o",
    "sourceSec": 171,
    "sourceLabel": "WaQ_h0KAx1o（Michelle Choi、2:51〜「I have been on a chicken and rice kick lately」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v219",
+   "date": "2026-12-18",
+   "text": "chip in",
+   "meaning": "割り勘で出す・みんなで出し合う",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "voDPbo3ltoQ",
+   "sourceSec": 566,
+   "sourceLabel": "voDPbo3ltoQ（Trash Talk w/ Brian_F、9:26〜「everyone's supposed to chip in」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v220",
+   "date": "2026-12-18",
+   "text": "escape",
+   "meaning": "逃げ場・現実逃避の場所",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "QZPRp_Uvrts",
+   "sourceSec": 330,
+   "sourceLabel": "QZPRp_Uvrts（HARDLORE、5:30〜「It allowed me an escape」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v221",
+   "date": "2026-12-18",
+   "text": "eyeball it",
+   "meaning": "目分量で決める・見た目で判断する",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "WaQ_h0KAx1o",
+   "sourceSec": 474,
+   "sourceLabel": "WaQ_h0KAx1o（Michelle Choi、7:54〜「we're eyeballing it」）",
    "encounterCount": 1
   }
  ]
