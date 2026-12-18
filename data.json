@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T22:29:49.254Z",
+ "generatedAt": "2026-12-18T22:37:18.996Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -26637,6 +26637,27 @@
    "titleJa": "Omri Cohen: モジュラーシンセ、VCV Rack、そして菌類｜Harmonic Horizons 第4回",
    "about": "モジュラーシンセ奏者 Omri Cohen へのインタビュー。VCV Rackでの制作と学び方について聞くポッドキャスト。",
    "topic": "パッチ例つきの本の話。VCVの考え方はハードウェアにも応用でき、印刷版も準備中"
+  },
+  {
+   "id": "2026-12-19-yaoA1ELLO3M-2416",
+   "date": "2026-12-19",
+   "slot": "main",
+   "slotLabel": "メイン",
+   "channel": null,
+   "title": "Our honest thoughts on the SF6 Tifa Trailer w",
+   "videoId": "yaoA1ELLO3M",
+   "startSec": 2416,
+   "endSec": 2536,
+   "chapter": "PhiDX | Extra Trashy / 40:16〜 Capcom Cup iDom qualifies",
+   "hasTranscript": false,
+   "sentences": [],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": null,
+   "fullSubtitles": false,
+   "titleJa": "SF6ティファのトレーラーについての率直な感想（PhiDXと）｜Extra Trashy",
+   "about": "Trash Talk w/ Brian_FのExtra Trashy回。PhiDXを迎え、SF6ティファのトレーラーとCapcom Cup予選などを語る。",
+   "topic": "iDomがCapcom Cupへの出場権を獲得した話"
   }
  ],
  "bonuses": [
@@ -26710,6 +26731,12 @@
    "date": "2026-12-13",
    "videoId": "X5z5pHqGO7I",
    "title": "Ranking every controller I've used for fighting games",
+   "label": "おまけ・長尺枠"
+  },
+  {
+   "date": "2026-12-19",
+   "videoId": "Zc0BfMhk2TM",
+   "title": "DF Direct Weekly #294 TGAs Special: The Witcher 4, BioShock, Judas, God of War Laufey, Dead Rising",
    "label": "おまけ・長尺枠"
   }
  ],
@@ -29364,6 +29391,42 @@
    "sourceVideoId": "WaQ_h0KAx1o",
    "sourceSec": 474,
    "sourceLabel": "WaQ_h0KAx1o（Michelle Choi、7:54〜「we're eyeballing it」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v222",
+   "date": "2026-12-19",
+   "text": "qualify for 〜",
+   "meaning": "〜への出場権を獲得する・予選を通過する",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "yaoA1ELLO3M",
+   "sourceSec": 2416,
+   "sourceLabel": "yaoA1ELLO3M（Trash Talk w/ Brian_F、チャプター「Capcom Cup iDom qualifies」40:16〜）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v223",
+   "date": "2026-12-19",
+   "text": "honest thoughts on 〜",
+   "meaning": "〜についての率直な感想",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "yaoA1ELLO3M",
+   "sourceSec": null,
+   "sourceLabel": "yaoA1ELLO3M（Trash Talk w/ Brian_F、タイトル「Our honest thoughts on the SF6 Tifa Trailer」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v224",
+   "date": "2026-12-19",
+   "text": "trailer",
+   "meaning": "予告編・トレーラー",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "yaoA1ELLO3M",
+   "sourceSec": null,
+   "sourceLabel": "yaoA1ELLO3M（Trash Talk w/ Brian_F、タイトル「the SF6 Tifa Trailer」）",
    "encounterCount": 1
   }
  ]
