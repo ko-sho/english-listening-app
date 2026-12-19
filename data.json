@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T23:38:44.234Z",
+ "generatedAt": "2026-12-19T22:27:37.629Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -26761,6 +26761,82 @@
    "titleJa": "SF6ティファのトレーラーについての率直な感想（PhiDXと）｜Extra Trashy",
    "about": "Trash Talk w/ Brian_FのExtra Trashy回。PhiDXを迎え、SF6ティファのトレーラーとCapcom Cup予選などを語る。",
    "topic": "iDomがCapcom Cupへの出場権を獲得した話"
+  },
+  {
+   "id": "2026-12-20-rPvRcEm3T6A-3027",
+   "date": "2026-12-20",
+   "slot": "main",
+   "slotLabel": "メイン",
+   "channel": null,
+   "title": "Street Fighter 6 December 2026 Balance Patch Breakdown",
+   "videoId": "rPvRcEm3T6A",
+   "startSec": 3027,
+   "endSec": 3102,
+   "chapter": "Akuma",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 3023,
+     "en": "Ed changes. Will any of the Ed players return to Ed? Find out at Capcom Cup.",
+     "ja": "エドの変更点は以上。エド使いの誰かはエドに戻ってくるのか？ Capcom Cupで確かめよう。",
+     "notes": []
+    },
+    {
+     "tSec": 3028,
+     "en": "Anyway, uh Akuma.",
+     "ja": "さて、豪鬼。",
+     "notes": []
+    },
+    {
+     "tSec": 3030,
+     "en": "Akuma stand heavy punch now forces stand on hit.",
+     "ja": "豪鬼の立ち強パンチは、ヒット時に相手を立ち状態に強制するようになった。",
+     "notes": []
+    },
+    {
+     "tSec": 3038,
+     "en": "Uh they've also moved some changes to this target combo. This is his medium kick, heavy kick target combo. You don't see this thing used that much. It's got a few use cases. It's pretty good in burnout. Um but what they've done to",
+     "ja": "あと、このターゲットコンボにも変更が入った。中キックから強キックへのターゲットコンボだね。あまり使われてるのを見ない技で、使いどころはいくつかあって、バーンアウト中はかなり良い。で、今回やったのは",
+     "notes": []
+    },
+    {
+     "tSec": 3050,
+     "en": "this thing is they've changed the way that it hits if it counter hits or punish counters.",
+     "ja": "カウンターヒットやパニッシュカウンターのときに、当たり方を変えたこと。",
+     "notes": []
+    },
+    {
+     "tSec": 3055,
+     "en": "Now if it counter hits, uh it carries over the counter hit advantage, I believe, into the second hit. It goes from being plus one on hit to plus three, but you still don't get a combo here, which is odd. So I guess you get a",
+     "ja": "カウンターヒットすると、たぶんカウンターヒットの有利が2段目にも引き継がれるようになった。ヒット時+1から+3になるけど、それでもコンボにはならないのが変なところ。だから、できるのは",
+     "notes": []
+    },
+    {
+     "tSec": 3068,
+     "en": "tick throw on counter hit. You don't get a combo here, which is an odd change. Uh on punish counter, this does a ground bounce now.",
+     "ja": "カウンターヒット時の投げ（ティックスロー）くらい。コンボにならないのは妙な変更だね。パニッシュカウンターの場合は、地面バウンドするようになった。",
+     "notes": []
+    },
+    {
+     "tSec": 3082,
+     "en": "And you can you can juggle off it. I think it probably feels like a small gap in some of Akuma's punishers. Like I guess if you block like a minus seven move that's like spaced out, you now get a better punish off it. Like does this I",
+     "ja": "そこから追撃もできる。豪鬼の確定反撃には小さな穴があった感じがする。たとえば距離を取った-7の技をガードしたとき、今度はもっと良い反撃ができるようになった。こういうのって、俺は",
+     "notes": []
+    },
+    {
+     "tSec": 3094,
+     "en": "always whenever it comes to a minus seven punish, there's always one move that I go straight towards.",
+     "ja": "-7への確定反撃となると、いつも真っ先に使う技が決まってるんだよね。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ストリートファイター6 2026年12月バランスパッチ解説",
+   "about": "Broskiが12月のバランス調整を、システム変更から全キャラ分まで順に解説する動画。",
+   "topic": "豪鬼の変更点。立ち強パンチの立ち強制と、中キック→強キックのターゲットコンボのカウンター／パニカン時の挙動変更"
   }
  ],
  "bonuses": [
@@ -26840,6 +26916,12 @@
    "date": "2026-12-19",
    "videoId": "Zc0BfMhk2TM",
    "title": "DF Direct Weekly #294 TGAs Special: The Witcher 4, BioShock, Judas, God of War Laufey, Dead Rising",
+   "label": "おまけ・長尺枠"
+  },
+  {
+   "date": "2026-12-20",
+   "videoId": "DodB2SE6WgA",
+   "title": "DF Direct Weekly #295: Hands-On With Clutch, Sony In No Rush For PS6, PS3 Discs Starting To Fail?",
    "label": "おまけ・長尺枠"
   }
  ],
@@ -29530,6 +29612,42 @@
    "sourceVideoId": "yaoA1ELLO3M",
    "sourceSec": null,
    "sourceLabel": "yaoA1ELLO3M（Trash Talk w/ Brian_F、タイトル「the SF6 Tifa Trailer」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v225",
+   "date": "2026-12-20",
+   "text": "balance patch",
+   "meaning": "バランス調整パッチ",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "rPvRcEm3T6A",
+   "sourceSec": null,
+   "sourceLabel": "rPvRcEm3T6A（Broski、タイトル「Street Fighter 6 December 2026 Balance Patch Breakdown」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v226",
+   "date": "2026-12-20",
+   "text": "target combo",
+   "meaning": "ターゲットコンボ（決まった順で押すと繋がる通常技の連携）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "rPvRcEm3T6A",
+   "sourceSec": 3038,
+   "sourceLabel": "rPvRcEm3T6A（Broski、チャプター「Akuma」50:38〜「this target combo」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v227",
+   "date": "2026-12-20",
+   "text": "ground bounce",
+   "meaning": "地面バウンド（相手が地面で跳ね返る状態）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "rPvRcEm3T6A",
+   "sourceSec": 3073,
+   "sourceLabel": "rPvRcEm3T6A（Broski、チャプター「Akuma」51:13〜「this does a ground bounce now」）",
    "encounterCount": 1
   }
  ]

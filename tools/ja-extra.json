@@ -6407,5 +6407,52 @@
    "en": "be an emergency Disable Arjen. Capcom,",
    "ja": "緊急でアルジュン使用停止になるかもしれない。カプコン、"
   }
+ ],
+ "2026-12-20-rPvRcEm3T6A-3027": [
+  {
+   "tSec": 3023,
+   "en": "Ed changes. Will any of the Ed players return to Ed? Find out at Capcom Cup.",
+   "ja": "エドの変更点は以上。エド使いの誰かはエドに戻ってくるのか？ Capcom Cupで確かめよう。"
+  },
+  {
+   "tSec": 3028,
+   "en": "Anyway, uh Akuma.",
+   "ja": "さて、豪鬼。"
+  },
+  {
+   "tSec": 3030,
+   "en": "Akuma stand heavy punch now forces stand on hit.",
+   "ja": "豪鬼の立ち強パンチは、ヒット時に相手を立ち状態に強制するようになった。"
+  },
+  {
+   "tSec": 3038,
+   "en": "Uh they've also moved some changes to this target combo. This is his medium kick, heavy kick target combo. You don't see this thing used that much. It's got a few use cases. It's pretty good in burnout. Um but what they've done to",
+   "ja": "あと、このターゲットコンボにも変更が入った。中キックから強キックへのターゲットコンボだね。あまり使われてるのを見ない技で、使いどころはいくつかあって、バーンアウト中はかなり良い。で、今回やったのは"
+  },
+  {
+   "tSec": 3050,
+   "en": "this thing is they've changed the way that it hits if it counter hits or punish counters.",
+   "ja": "カウンターヒットやパニッシュカウンターのときに、当たり方を変えたこと。"
+  },
+  {
+   "tSec": 3055,
+   "en": "Now if it counter hits, uh it carries over the counter hit advantage, I believe, into the second hit. It goes from being plus one on hit to plus three, but you still don't get a combo here, which is odd. So I guess you get a",
+   "ja": "カウンターヒットすると、たぶんカウンターヒットの有利が2段目にも引き継がれるようになった。ヒット時+1から+3になるけど、それでもコンボにはならないのが変なところ。だから、できるのは"
+  },
+  {
+   "tSec": 3068,
+   "en": "tick throw on counter hit. You don't get a combo here, which is an odd change. Uh on punish counter, this does a ground bounce now.",
+   "ja": "カウンターヒット時の投げ（ティックスロー）くらい。コンボにならないのは妙な変更だね。パニッシュカウンターの場合は、地面バウンドするようになった。"
+  },
+  {
+   "tSec": 3082,
+   "en": "And you can you can juggle off it. I think it probably feels like a small gap in some of Akuma's punishers. Like I guess if you block like a minus seven move that's like spaced out, you now get a better punish off it. Like does this I",
+   "ja": "そこから追撃もできる。豪鬼の確定反撃には小さな穴があった感じがする。たとえば距離を取った-7の技をガードしたとき、今度はもっと良い反撃ができるようになった。こういうのって、俺は"
+  },
+  {
+   "tSec": 3094,
+   "en": "always whenever it comes to a minus seven punish, there's always one move that I go straight towards.",
+   "ja": "-7への確定反撃となると、いつも真っ先に使う技が決まってるんだよね。"
+  }
  ]
 }

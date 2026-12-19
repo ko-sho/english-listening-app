@@ -135,6 +135,14 @@
     "Zc0BfMhk2TM": {
       "titleJa": "DF Direct Weekly #294 ゲームアワード特集：The Witcher 4、BioShock、Judas、God of War Laufey、Dead Rising",
       "about": "Digital Foundryの週刊対談。The Game Awardsで発表された新作への感想と、自分たちの投票について語る。"
+    },
+    "rPvRcEm3T6A": {
+      "titleJa": "ストリートファイター6 2026年12月バランスパッチ解説",
+      "about": "Broskiが12月のバランス調整を、システム変更から全キャラ分まで順に解説する動画。"
+    },
+    "DodB2SE6WgA": {
+      "titleJa": "DF Direct Weekly #295：Clutch試遊、PS6は急がないSony、PS3ディスクの劣化？",
+      "about": "Digital Foundryの週刊対談。Clutchの試遊、PS6の時期、PS3ディスクの劣化などについて語る。"
     }
   },
   "segments": {
@@ -320,6 +328,9 @@
     },
     "2026-12-19-yaoA1ELLO3M-2416": {
       "topic": "iDomがCapcom Cupへの出場権を獲得した話"
+    },
+    "2026-12-20-rPvRcEm3T6A-3027": {
+      "topic": "豪鬼の変更点。立ち強パンチの立ち強制と、中キック→強キックのターゲットコンボのカウンター／パニカン時の挙動変更"
     }
   }
 }
