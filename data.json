@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:27:37.629Z",
+ "generatedAt": "2026-12-20T22:28:16.658Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -26837,6 +26837,430 @@
    "titleJa": "ストリートファイター6 2026年12月バランスパッチ解説",
    "about": "Broskiが12月のバランス調整を、システム変更から全キャラ分まで順に解説する動画。",
    "topic": "豪鬼の変更点。立ち強パンチの立ち強制と、中キック→強キックのターゲットコンボのカウンター／パニカン時の挙動変更"
+  },
+  {
+   "id": "2026-12-21-rPvRcEm3T6A-43",
+   "date": "2026-12-21",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": null,
+   "title": "Street Fighter 6 December 2026 Balance Patch Breakdown",
+   "videoId": "rPvRcEm3T6A",
+   "startSec": 43,
+   "endSec": 163,
+   "chapter": "2:43「System Changes」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 39,
+     "en": "useful, I'd really appreciate if you guys could subscribe. And let's get started.",
+     "ja": "役に立ったらチャンネル登録してもらえると嬉しい。じゃあ始めよう。",
+     "notes": []
+    },
+    {
+     "tSec": 44,
+     "en": "So before we start with character changes, there is one system level change in this game and it is a very weird one that I'm not sure how I feel about. Like a lot of people are mad about this one. I'm just kind of",
+     "ja": "キャラの変更点に入る前に、システム面の変更が1つあって、これがかなり変で、どう感じるか自分でも分からない。怒ってる人も多いけど、俺はただちょっと",
+     "notes": []
+    },
+    {
+     "tSec": 53,
+     "en": "confused.",
+     "ja": "困惑してる。",
+     "notes": []
+    },
+    {
+     "tSec": 56,
+     "en": "It is no longer possible to perfect parry drive impact. Like you just straight up do not get like a perfect parry. It will give you like the effect of like an imperfect parry like that if you hit it, but there's no screen freeze",
+     "ja": "ドライブインパクトをパーフェクトパリィできなくなった。文字通りパーフェクトパリィにならない。合わせても不完全なパリィみたいな効果になるだけで、画面フリーズも",
+     "notes": []
+    },
+    {
+     "tSec": 67,
+     "en": "and no like punish here.",
+     "ja": "反撃もない。",
+     "notes": []
+    },
+    {
+     "tSec": 69,
+     "en": "From what I read in the the patch notes, it seems like they basically don't like that a lot of pro players use parry in place of actually checking DI with DI.",
+     "ja": "パッチノートを読んだ感じだと、プロ選手がDIにDIで対抗する代わりにパリィを使うのが、運営は基本的に気に入らないらしい。",
+     "notes": []
+    },
+    {
+     "tSec": 80,
+     "en": "So they kind of don't want people to just fall back on like last second parry as like a catch all defensive option, which I don't hate that as an idea; but the the trouble with this change for me is that it gets a bit kind of stinky",
+     "ja": "だから、最後の瞬間のパリィを万能の防御手段として頼るのをやめさせたいんだと思う。その考え自体は嫌いじゃない。でもこの変更で困るのは、ちょっと嫌な感じになるのが",
+     "notes": []
+    },
+    {
+     "tSec": 91,
+     "en": "when you get to like end of round situations.",
+     "ja": "ラウンド終盤の状況だね。",
+     "notes": []
+    },
+    {
+     "tSec": 95,
+     "en": "If one player has like no health left, I can no longer perfect parry the DI and punish.",
+     "ja": "片方の体力がほぼ残ってないとき、DIをパーフェクトパリィして反撃できなくなった。",
+     "notes": []
+    },
+    {
+     "tSec": 103,
+     "en": "I also can't DI back.",
+     "ja": "DIで返しもできない。",
+     "notes": []
+    },
+    {
+     "tSec": 105,
+     "en": "Perfect parrying at least will keep you alive, but I think this is going to mean that, like, end of round scenarios, you are going to see a lot of people spamming DI because, other than like, you know, super cancels, there's",
+     "ja": "パーフェクトパリィすれば少なくとも生き残れるけど、ラウンド終盤ではDIを連打する人が増えると思う。だって、スーパーキャンセル以外に",
+     "notes": []
+    },
+    {
+     "tSec": 118,
+     "en": "actually not a whole lot like reliable counter play here anymore.",
+     "ja": "信頼できる対抗策がもうあまりないから。",
+     "notes": []
+    },
+    {
+     "tSec": 122,
+     "en": "It's a very odd change. I don't think it's something that many people were requesting. Anyway, that's kind of the system level change. Let's talk about character changes.",
+     "ja": "すごく妙な変更だね。多くの人が求めてたものだとは思わない。まあ、システム面の変更はそんな感じ。キャラの変更点に行こう。",
+     "notes": []
+    },
+    {
+     "tSec": 130,
+     "en": "Up first, we've got Luke. So, uh Luke's medium punch, medium punch target combo, this thing uh got a bunch of combo consistency improvements, particularly to the second hit.",
+     "ja": "まずはルーク。ルークの中パンチ・中パンチのターゲットコンボは、特に2段目を中心にコンボの安定性がかなり改善された。",
+     "notes": []
+    },
+    {
+     "tSec": 145,
+     "en": "The whole thing should consistently connect now. I think it had some issues with dropping. They've made some strange changes to Luke's EXDP. So, they reduced the knockdown advantage on his EXDP. This used to be plus 25 on hit",
+     "ja": "全体が安定して繋がるようになったはず。前は途中で落ちる問題があったと思う。EX昇龍にも変な変更が入って、EX昇龍のダウン有利が減らされた。前はヒット時+25だったのが",
+     "notes": []
+    },
+    {
+     "tSec": 160,
+     "en": "and now it's plus 19. And they do say in the patch notes that this was an effort",
+     "ja": "今は+19。パッチノートでは、これは〜するための試みだと言ってる。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ストリートファイター6 2026年12月バランスパッチ解説",
+   "about": "Broskiが12月のバランス調整を、システム変更から全キャラ分まで順に解説する動画。",
+   "topic": "DIをパーフェクトパリィできなくなったシステム変更への戸惑いと、ラウンド終盤への影響"
+  },
+  {
+   "id": "2026-12-21-x5SOhk8dR0w-166",
+   "date": "2026-12-21",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": null,
+   "title": "Homebody in New York | Newlyweds in our 30s cozy weekend running errands, cooking, dates & chitchat",
+   "videoId": "x5SOhk8dR0w",
+   "startSec": 166,
+   "endSec": 275,
+   "chapter": "4:35",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 167,
+     "en": "Do you like this here?",
+     "ja": "ここにあるの、いいと思う？",
+     "notes": []
+    },
+    {
+     "tSec": 169,
+     "en": "Oh, that looks so nice. I got distracted earlier and I had to run some errands, but this is basically what it looks like. There's so much I can fit in here.",
+     "ja": "わあ、すごく素敵。さっき気が散って用事を済ませに行かなきゃいけなかったけど、基本的にはこんな感じ。ここにたくさん入るの。",
+     "notes": []
+    },
+    {
+     "tSec": 178,
+     "en": "It looks like architecture. It looks cool like that, but it also just looks clean and sleek when you have it all lined up like this. This was actually shipped from Korea from a brand called Museum. I feel like having this new",
+     "ja": "建築みたいに見える。こういうのもかっこいいけど、全部並べるとすっきり洗練されて見える。これは実は韓国から発送されたMuseumっていうブランドのもの。リビングにこれが加わって、",
+     "notes": []
+    },
+    {
+     "tSec": 192,
+     "en": "addition to my living room really changed up the vibe. I actually really want your guys' help. I want to get a new rug for my living space. I don't know what color rug I should get for this, but I did go to Nordic Knots to",
+     "ja": "雰囲気が本当に変わったと思う。みんなに助けてほしいことがあって、リビング用に新しいラグがほしいの。何色のラグにすればいいか分からなくて、Nordic Knotsに行って",
+     "notes": []
+    },
+    {
+     "tSec": 207,
+     "en": "pick up some rug samples, and I don't think any of them are it. I feel like this one looks the best. This one just looks looks too dark, I think. I don't know. I've also been wanting to open",
+     "ja": "ラグのサンプルをいくつかもらってきたけど、どれもピンとこない。これが一番良く見える気がする。これは暗すぎると思う。分からない。あと、開けたいと思ってた",
+     "notes": []
+    },
+    {
+     "tSec": 221,
+     "en": "this new throw blanket. It is the softest, fluffiest blanket, but I haven't opened it up because Rue is very, very into blankets. I am scared that if I take this out, he's going to claim [music] it and he's going to tear",
+     "ja": "新しいブランケットがあって、一番柔らかくてふわふわのブランケットなんだけど、Rueがブランケットが大好きだからまだ開けてないの。これを出したら、自分のものにして引き裂くんじゃないかと怖くて。",
+     "notes": []
+    },
+    {
+     "tSec": 237,
+     "en": "it up. This is going to be Ru's live reaction to the blanket.",
+     "ja": "破っちゃうと思う。これがRueのブランケットへの生の反応になるよ。",
+     "notes": []
+    },
+    {
+     "tSec": 250,
+     "en": "So far he's okay.",
+     "ja": "今のところ大丈夫そう。",
+     "notes": []
+    },
+    {
+     "tSec": 256,
+     "en": "Can you guys tell how soft this is?",
+     "ja": "どれくらい柔らかいか分かる？",
+     "notes": []
+    },
+    {
+     "tSec": 262,
+     "en": "The dogs love it.",
+     "ja": "犬たちは気に入ってる。",
+     "notes": []
+    },
+    {
+     "tSec": 266,
+     "en": "That's so cute. Do not destroy this blanket.",
+     "ja": "すごくかわいい。このブランケットを壊さないでね。",
+     "notes": []
+    },
+    {
+     "tSec": 271,
+     "en": ">> Hey. Hey. Are you [music] root?",
+     "ja": "ねえ、ねえ。Rue？",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ニューヨークのインドア派｜30代新婚夫婦の、まったり週末の用事・料理・デート・おしゃべり",
+   "about": "Michelle Choiの日常系Vlog。新婚夫婦の週末、用事や料理、デートの様子を一人称で語る。",
+   "topic": "新しい家具とラグ選び、ふわふわブランケットへの犬の反応"
+  },
+  {
+   "id": "2026-12-21-QZPRp_Uvrts-1003",
+   "date": "2026-12-21",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": null,
+   "title": "MIKE NESS: The Story of His Life in SOCIAL DISTORTION",
+   "videoId": "QZPRp_Uvrts",
+   "startSec": 1003,
+   "endSec": 1123,
+   "chapter": "18:43「Social Distortion」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 999,
+     "en": ">> Yeah, totally. Which is that's huge. I mean, >> you mentioned 17 out on out on your own, full-blown alcoholism.",
+     "ja": "うん、全くその通り。それは大きいよ。17歳で家を出て一人になって、本格的なアルコール依存だったって言ってたよね。",
+     "notes": []
+    },
+    {
+     "tSec": 1010,
+     "en": "Time to start a band.",
+     "ja": "バンドを始める時だ。",
+     "notes": []
+    },
+    {
+     "tSec": 1012,
+     "en": ">> Time to start a band. [laughter] And in suburban North Orange County, it was not welcome.",
+     "ja": "バンドを始める時だね。で、郊外のノース・オレンジカウンティでは、それは歓迎されなかった。",
+     "notes": []
+    },
+    {
+     "tSec": 1023,
+     "en": "M >> it was not welcome. People did not want their stairway to heaven to go away. [laughter] >> They still don't unfortunately.",
+     "ja": "歓迎されなかった。人々は「天国への階段」が消えてほしくなかったんだ。残念ながら今もそうだね。",
+     "notes": []
+    },
+    {
+     "tSec": 1035,
+     "en": ">> And they did not. And men especially were threatened by their masculinity was threatened by these punk rockers roaming the streets of leather jackets and motorcycle boots.",
+     "ja": "そう、今もだ。特に男たちは脅かされてた。革ジャンとモーターサイクルブーツで通りをうろつくパンクロッカーたちに、男らしさが脅かされてたんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1050,
+     "en": "It didn't matter if they were bikers, jocks, old hessher hippies, >> uh, or conservatives. Even the low riders hated us. I mean, everyone hated",
+     "ja": "バイカーでも、スポーツマンでも、古いヘッシャー系ヒッピーでも、保守派でも関係なかった。ローライダーの連中まで俺たちを嫌ってた。みんなが嫌ってたんだ、",
+     "notes": []
+    },
+    {
+     "tSec": 1064,
+     "en": "punks in the beginning. So, it's like, uh, it was very volatile. And at 17 years old, you know, I'm fighting grown ass men",
+     "ja": "初期のパンクを。だから、すごく一触即発だった。17歳で、大人の男たちと戦ってたんだよ、",
+     "notes": []
+    },
+    {
+     "tSec": 1078,
+     "en": "just to have a space in the world.",
+     "ja": "世界に自分の居場所を持つためだけに。",
+     "notes": []
+    },
+    {
+     "tSec": 1083,
+     "en": ">> In the world.",
+     "ja": "世界にね。",
+     "notes": []
+    },
+    {
+     "tSec": 1083,
+     "en": ">> I've seen you say that going outside in a leather jacket used to mean you were you were prepared to fight somebody.",
+     "ja": "革ジャンを着て外に出るということは、誰かと戦う覚悟ができてるということだった、と言ってたのを見たよ。",
+     "notes": []
+    },
+    {
+     "tSec": 1089,
+     "en": ">> Yeah, >> you had to be. Yeah. I mean, you had to be. Yeah. I mean, I got a carload of jocks. You're going to drive by. Yell [ __ ] >> Yeah.",
+     "ja": "うん、そうしなきゃいけなかった。うん、本当に。スポーツマンの連中を乗せた車が来て、車で通り過ぎながら罵声を浴びせてくる。",
+     "notes": []
+    },
+    {
+     "tSec": 1098,
+     "en": ">> You flip them off.",
+     "ja": "中指を立てる。",
+     "notes": []
+    },
+    {
+     "tSec": 1100,
+     "en": "They turn around and come back. You're like, \"Here we go.\" Throw down.",
+     "ja": "向こうはUターンして戻ってくる。「来たぞ」って感じで、殴り合いだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1105,
+     "en": ">> Hit the biggest one. You hit the biggest one.",
+     "ja": "一番デカいやつを殴れ。一番デカいやつを殴るんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1108,
+     "en": ">> So, >> so how does this So, they were not ready for what social distortion would be in Fuller, San Francisco.",
+     "ja": "それで、フル（フラートン？）…サンフランシスコでSocial Distortionが何になるか、彼らは準備できてなかったんだね。",
+     "notes": []
+    },
+    {
+     "tSec": 1115,
+     "en": ">> They were not ready. And um and you know, what I mentioned in junior high was just a taste of it.",
+     "ja": "準備できてなかった。で、中学の頃に言ったことは、そのほんの一部に過ぎなかった。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "MIKE NESS：SOCIAL DISTORTIONでの人生の物語",
+   "about": "HardLoreの対談回。Social DistortionのMike Nessを迎え、パンクとの出会いからバンドの歴史までを時系列で聞く。",
+   "topic": "17歳でバンドを始めた頃、郊外でパンクが歓迎されず一触即発だった話"
+  },
+  {
+   "id": "2026-12-21-gM_Ck6-SN5o-1447",
+   "date": "2026-12-21",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠C",
+   "channel": null,
+   "title": "Behind the Curtain of The World's First Keyboard Luxury Brand",
+   "videoId": "gM_Ck6-SN5o",
+   "startSec": 1447,
+   "endSec": 1567,
+   "chapter": "26:07「After the buyout: prestige and trust」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1445,
+     "en": "But at any rate to the general theme of what we're talking about, what got us on to this was Tiny and the sort of boost that they gave us.",
+     "ja": "ともかく、今話してる全体のテーマに戻ると、きっかけはTinyと、彼らがくれた後押しだった。",
+     "notes": []
+    },
+    {
+     "tSec": 1451,
+     "en": "Right. And I in no way regret what happened.",
+     "ja": "そう。起きたことを全く後悔してない。",
+     "notes": []
+    },
+    {
+     "tSec": 1455,
+     "en": "It was actually, cause you would ask like, yes, it was stressful. It was a very stressful time. Cause I didn't want to have, I'm very bad at telling people. I feel like they aren't doing something that I need them to do.",
+     "ja": "実際、聞かれれば、うん、ストレスだった。とてもストレスの多い時期だった。人に何か言うのが苦手で、必要なことをしてくれてないと感じても言えないんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1469,
+     "en": "I'm very nonconfrontational and I like everybody to just be happy and get along and feel good with themselves. And so it was very difficult to have conversation of like, Hey, I think, feel like you guys have maybe not totally been giving us",
+     "ja": "とても非対立的で、みんなが幸せで仲良く、自分に満足しててほしい。だから「ねえ、君たちはたぶん十分に注意を向けてくれてないと思う」みたいな会話をするのがすごく難しかった。",
+     "notes": []
+    },
+    {
+     "tSec": 1480,
+     "en": "enough attention. And then we had to kind of figure out what does that divorce look like? And how do we logistically structure that? And yeah, that was a stressful period for me. And mostly just because it meant that I had to go back to",
+     "ja": "十分な注意を向けてくれてない、とね。それから、その「離婚」がどういう形になるか、物流的にどう組み立てるかを考えなきゃいけなかった。うん、あれはストレスの多い時期だった。主に、元の彼らの担当領域で自分が嫌いだったことを全部またやらなきゃいけなくて、",
+     "notes": []
+    },
+    {
+     "tSec": 1493,
+     "en": "doing all the stuff that I hated that was originally in their domain and kind of catch up on that.",
+     "ja": "追いつかなきゃいけなかったから。",
+     "notes": []
+    },
+    {
+     "tSec": 1497,
+     "en": "And that's what I've been up to for like the past six months. That's why, you know, I haven't written anything very much and I haven't been very publicly doing stuff. It's just cause I've been sorting out that restructuring, but the,",
+     "ja": "過去6ヶ月はそれをしてた。だからあまり書いてないし、公の場で活動もしてなかった。その再編を整理してたから。でも、",
+     "notes": []
+    },
+    {
+     "tSec": 1511,
+     "en": "the net effect as we've just discussed is like, you guys probably wouldn't be here. We wouldn't be doing this if it weren't for that investment. And certainly the positive initial press also has helped for better or worse. People are",
+     "ja": "さっき話した正味の効果としては、君たちはたぶんここにいなかったし、この投資がなければこれもやってなかった。そして最初の好意的な報道も、良くも悪くも助けになった。人々は",
+     "notes": []
+    },
+    {
+     "tSec": 1522,
+     "en": "very driven by prestige and just like name dropping, I find. And if you're like, Oh, you know, here's this company that invested in us that invested in some other things that you've heard of, or here's this publication you've heard",
+     "ja": "威信とか、有名な名前を出すことにすごく動かされるんだと思う。「ほら、うちに投資した会社が、君が聞いたことある他のものにも投資してて」とか、「ほら、君が聞いたことある媒体が、うちのことを良く書いてくれた」とか言うと、",
+     "notes": []
+    },
+    {
+     "tSec": 1537,
+     "en": "of The Verge that said some nice things about us.",
+     "ja": "The Vergeが良いことを言ってくれた、みたいにね。",
+     "notes": []
+    },
+    {
+     "tSec": 1539,
+     "en": "Like people suddenly just their demeanor about you changes. I don't think this is a good aspect of human nature, but it is a true aspect of human nature. And they in that way sort of opened some doors for us that are where I think very",
+     "ja": "人々の態度が急に変わるんだ。それが人間の良い面だとは思わないけど、本当の面だと思う。そういう意味で彼らはいくつかの扉を開いてくれて、とても",
+     "notes": []
+    },
+    {
+     "tSec": 1553,
+     "en": "helpful. So I'm very grateful to them in that respect. So if I should just give a little bit of credit to humanity, you'll never get that from me, but please, by all means, I think sure. There's a vanity, but it's also a filtering mechanism.",
+     "ja": "助けになった。その点ではとても感謝してる。だから人類に少しでも功績を認めるべきかと言えば、俺からは絶対にもらえないけど、どうぞご自由に、って感じ。虚栄心はあるけど、フィルタリングの仕組みでもあるんだ。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "manual",
+   "fullSubtitles": true,
+   "titleJa": "世界初のキーボード・ラグジュアリーブランドの舞台裏",
+   "about": "高級キーボードブランド Norbauer のインタビュー。数千ドルのキーボードが売れる理由とブランドの裏側を聞く。",
+   "topic": "投資家との「離婚」のストレスと、威信や名前が人の態度を変える話"
   }
  ],
  "bonuses": [
@@ -29648,6 +30072,42 @@
    "sourceVideoId": "rPvRcEm3T6A",
    "sourceSec": 3073,
    "sourceLabel": "rPvRcEm3T6A（Broski、チャプター「Akuma」51:13〜「this does a ground bounce now」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v228",
+   "date": "2026-12-21",
+   "text": "fall back on 〜",
+   "meaning": "〜に頼る・最後の手段として使う",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "rPvRcEm3T6A",
+   "sourceSec": 81,
+   "sourceLabel": "rPvRcEm3T6A（Broski、チャプター「System Changes」1:21〜「just fall back on like last second parry」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v229",
+   "date": "2026-12-21",
+   "text": "volatile",
+   "meaning": "一触即発の・不安定で危険な",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "QZPRp_Uvrts",
+   "sourceSec": 1068,
+   "sourceLabel": "QZPRp_Uvrts（HARDLORE、17:48〜「it was very volatile」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v230",
+   "date": "2026-12-21",
+   "text": "run errands",
+   "meaning": "用事を済ませる・買い物などの外出用事をする",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "x5SOhk8dR0w",
+   "sourceSec": 170,
+   "sourceLabel": "x5SOhk8dR0w（Michelle Choi、2:50〜「I had to run some errands」）",
    "encounterCount": 1
   }
  ]
