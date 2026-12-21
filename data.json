@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T22:28:16.658Z",
+ "generatedAt": "2026-12-21T22:34:15.153Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -27261,6 +27261,418 @@
    "titleJa": "世界初のキーボード・ラグジュアリーブランドの舞台裏",
    "about": "高級キーボードブランド Norbauer のインタビュー。数千ドルのキーボードが売れる理由とブランドの裏側を聞く。",
    "topic": "投資家との「離婚」のストレスと、威信や名前が人の態度を変える話"
+  },
+  {
+   "id": "2026-12-22-x5SOhk8dR0w-299",
+   "date": "2026-12-22",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": null,
+   "title": "Homebody in New York | Newlyweds in our 30s cozy weekend running errands, cooking, dates & chitchat",
+   "videoId": "x5SOhk8dR0w",
+   "startSec": 299,
+   "endSec": 419,
+   "chapter": "6:59",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 300,
+     "en": "This year, I kind of wanted them to challenge themselves to go on their first trip together, just the two of them. And oh my gosh, you guys, sending my parents off to a foreign country has revealed so much about myself that I",
+     "ja": "今年は、両親に二人だけで初めての旅行に挑戦してほしかったんです。で、みなさん、両親を外国に送り出すことで、自分でも知らなかった自分のことがすごく分かりました。",
+     "notes": []
+    },
+    {
+     "tSec": 315,
+     "en": "didn't know. Like, I thought I could just throw them in the deep end and let them figure everything out.",
+     "ja": "知らなかったんです。いきなり深いところに放り込んで、全部自分たちで何とかさせるつもりだったのに。",
+     "notes": []
+    },
+    {
+     "tSec": 322,
+     "en": "And [music] nope, I have created a 20page itinerary and a step-by-step guide on how to get around. I realized I am the kind of daughter that loves to micromanage my parents. [laughter]",
+     "ja": "それが、ダメでした。20ページの旅程表と、移動方法の手順ガイドを作ってしまいました。私は両親を細かく管理したがるタイプの娘だと気づきました。",
+     "notes": []
+    },
+    {
+     "tSec": 337,
+     "en": "I have been tracking their location 24/7. My dad was actually kind of like this. Like he would not let my mom drive anywhere. He would have to do everything. [music] I would always be like, \"You need to let mom do things",
+     "ja": "24時間ずっと位置情報を追跡しています。父も実はこんな感じでした。母にどこへも運転させなかったんです。全部自分がやらないと気が済まない。私はいつも「母にも運転とか」",
+     "notes": []
+    },
+    {
+     "tSec": 351,
+     "en": "like drive.\" so she learns [music] how to get around and be independent. I said I wasn't going to be like that, but I am.",
+     "ja": "「やらせないと」と言っていました。そうすれば移動の仕方を覚えて自立できるから。私はそうはならないと言っていたのに、なっています。",
+     "notes": []
+    },
+    {
+     "tSec": 359,
+     "en": "I want them to be able to maintain their independence and learn to like [music] exercise their brains. You know, when they used to have their business, they're constantly using their [music] brains. Now that they're retired, like",
+     "ja": "二人には自立を保って、頭を使うことを覚えてほしいんです。商売をしていた頃は、常に頭を使っていました。今は引退して、",
+     "notes": []
+    },
+    {
+     "tSec": 369,
+     "en": "they don't get to do that as much. My friend who's really into saju, uh, which is like this is kind of like fortuneelling. And basically in my analysis, she said that the kind of [music] mom that I would become is",
+     "ja": "そういう機会が減りました。四柱推命に詳しい友人がいて、占いみたいなものなんですが、私の分析では、私がなる母親のタイプは",
+     "notes": []
+    },
+    {
+     "tSec": 382,
+     "en": "someone who is a pushover and loves to micromanage. [music] I honestly see it because with my dogs, I'm kind of a pushover and with my parents, I love to micromanage. So, oh boy. I have [music] all of their flight",
+     "ja": "押しに弱くて、細かく管理したがる人だそうです。正直、思い当たります。犬には押しに弱いし、両親は細かく管理したがるので。まったく。両親のフライト",
+     "notes": []
+    },
+    {
+     "tSec": 397,
+     "en": "information, their booking, their hotel information in English, [music] Korean, and Japanese so that they need to show their driver. I [music] have all their tickets. I have their train tickets back, then their hotel [music]",
+     "ja": "情報、予約、ホテル情報を英語・韓国語・日本語で用意しました。運転手に見せられるように。チケットも全部持っています。帰りの電車のチケット、ホテル",
+     "notes": []
+    },
+    {
+     "tSec": 412,
+     "en": "information, and then their return flight. In my other PDF, I have all their breakfast, lunch, and dinner [music] reservations.",
+     "ja": "情報、帰りのフライト。別のPDFには朝食・昼食・夕食の予約を全部入れました。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ニューヨークのインドア派｜30代新婚夫婦の、まったり週末の用事・料理・デート・おしゃべり",
+   "about": "Michelle Choiの日常系Vlog。新婚夫婦の週末、用事や料理、デートの様子を一人称で語る。",
+   "topic": "両親の初めての二人旅を細かく管理してしまう自分への気づき"
+  },
+  {
+   "id": "2026-12-22-1fcD-aVO6-A-924",
+   "date": "2026-12-22",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠A",
+   "channel": null,
+   "title": "DF Retro Super Show #029: The Big Xbox 25 Edition - Every Launch OG Xbox Game Tested",
+   "videoId": "1fcD-aVO6-A",
+   "startSec": 924,
+   "endSec": 1044,
+   "chapter": "17:24「The Xbox Reveal」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 922,
+     "en": "[laughter] >> I would love that. But yeah, so it seems like there was multiple attempts to figure out what Xbox would be. There was the more like Windows office driven teams trying to make this like a more of",
+     "ja": "それは見たいですね。でも、Xboxを何にするか決める試みが複数あったようです。WindowsやOffice寄りのチームが、もっと",
+     "notes": []
+    },
+    {
+     "tSec": 934,
+     "en": "a computer device and then there was the the more DirectX Xbox you know which is where Xbox comes from direct Xbox which is their API in Windows for game performance and all that. They wanted to make a proper traditional games console",
+     "ja": "コンピュータ的な機器にしようとしていて、一方でDirectXのXboxがありました。Xboxという名前はDirect Xboxから来ていて、Windowsでゲーム性能のためのAPIです。彼らはまともな従来型ゲーム機を作りたかった",
+     "notes": []
+    },
+    {
+     "tSec": 949,
+     "en": "and that's ultimately what did win out and thank goodness for that because I think an actual PC like device would have been terrible and yeah problems like long boot times and you know the blue screen of death and all the other",
+     "ja": "そして最終的にそちらが勝ちました。本当に良かったと思います。実際のPCみたいな機器だったらひどかったはずで、起動時間の長さとか、ブルースクリーンとか、そういう",
+     "notes": []
+    },
+    {
+     "tSec": 963,
+     "en": "things that just kind of came with PCs.",
+     "ja": "PCにつきものの問題があったでしょう。",
+     "notes": []
+    },
+    {
+     "tSec": 965,
+     "en": "Nobody wanted that on a game console.",
+     "ja": "そんなものをゲーム機で望む人はいませんでした。",
+     "notes": []
+    },
+    {
+     "tSec": 967,
+     "en": "And thankfully the Xbox team realized this and they did actually make a traditional console.",
+     "ja": "ありがたいことにXboxチームもそれに気づいて、実際に従来型のコンソールを作りました。",
+     "notes": []
+    },
+    {
+     "tSec": 973,
+     "en": "And that was officially sort of unveiled or more like announced in 2000. I think it was March 2000, right after the launch of PlayStation 2",
+     "ja": "そして2000年に正式にお披露目というか発表されました。2000年3月だったと思います。PlayStation 2の発売直後、",
+     "notes": []
+    },
+    {
+     "tSec": 986,
+     "en": "in Japan, which is funny because Sony unveiled PlayStation 2 right after the launch of Dreamcast in North America.",
+     "ja": "日本での発売直後です。面白いことに、Sonyは北米でDreamcastが発売された直後にPlayStation 2を発表しました。",
+     "notes": []
+    },
+    {
+     "tSec": 995,
+     "en": "So, Microsoft kind of did the same. They didn't have much to show. It's just Bill Gates at GDC, I think, basically saying, \"Hey, we've got this thing coming.\" And then it started to become a big magazine",
+     "ja": "Microsoftも同じようなことをしたわけです。見せるものはあまりなくて、GDCでBill Gatesが「こういうものを出します」と言っただけだったと思います。それから大きな雑誌の",
+     "notes": []
+    },
+    {
+     "tSec": 1005,
+     "en": "topic and forum topic and it's like oh Microsoft's getting into games and into game consoles specifically.",
+     "ja": "話題、フォーラムの話題になって、「Microsoftがゲームに参入する、ゲーム機に参入する」となったんです。",
+     "notes": []
+    },
+    {
+     "tSec": 1010,
+     "en": ">> Is that when we saw the big metal X?",
+     "ja": "あの大きな金属のXを見たのはその時ですか？",
+     "notes": []
+    },
+    {
+     "tSec": 1013,
+     "en": ">> That might have been the GDC cuz I remember Sheamus Blackley showcasing demos to game uh developers. And I specifically remember I think he had like one of those Mitsubishi 37inch CRTs",
+     "ja": "それはGDCだったかもしれません。Sheamus Blackleyがゲーム開発者にデモを見せていたのを覚えています。特に覚えているのは、三菱の37インチCRTを",
+     "notes": []
+    },
+    {
+     "tSec": 1027,
+     "en": "that I love so much, like the giant ones, and that's what they were showing it on. And this might have also been where some of those initial demos came from, like uh there was the there was the lady with the big robot. You",
+     "ja": "私が大好きなあの巨大なやつです、それで見せていました。そして初期デモの一部もそこから来たのかもしれません。大きなロボットの女性がいて、",
+     "notes": []
+    },
+    {
+     "tSec": 1041,
+     "en": "remember that one where it's like she's like doing like punching moves like this",
+     "ja": "覚えていますか、こんなふうにパンチの動きをしているやつです。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "DF Retro Super Show #029：初代Xbox25周年特集、発売タイトル全検証",
+   "about": "Digital Foundryのレトロ座談会。初代Xbox25周年を記念し、全地域の発売タイトルを振り返る長尺回。",
+   "topic": "Xboxの正体を巡る社内の綱引きと、2000年の発表の経緯"
+  },
+  {
+   "id": "2026-12-22-QZPRp_Uvrts-1450",
+   "date": "2026-12-22",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": null,
+   "title": "MIKE NESS: The Story of His Life in SOCIAL DISTORTION",
+   "videoId": "QZPRp_Uvrts",
+   "startSec": 1450,
+   "endSec": 1570,
+   "chapter": "26:10「The Black Hole」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1447,
+     "en": "years, it's like it makes sense that your influence and sound could be similar.",
+     "ja": "年月が経てば、影響やサウンドが似てくるのも納得です。",
+     "notes": []
+    },
+    {
+     "tSec": 1450,
+     "en": ">> Which leads me to the black hole.",
+     "ja": "それで、ブラックホールの話になります。",
+     "notes": []
+    },
+    {
+     "tSec": 1453,
+     "en": ">> Oh, yeah.",
+     "ja": "ああ、そうですね。",
+     "notes": []
+    },
+    {
+     "tSec": 1453,
+     "en": ">> Break down the black hole for me.",
+     "ja": "ブラックホールについて説明してください。",
+     "notes": []
+    },
+    {
+     "tSec": 1455,
+     "en": ">> Well, the black hole would have been uh right around my senior year. I only stayed at Le Vista for a little while. I think right after I wrote 1945 [laughter] I",
+     "ja": "ブラックホールは、高校の最上級生の頃でした。La Vistaには少ししかいませんでした。「1945」を書いた直後だったと思います。",
+     "notes": []
+    },
+    {
+     "tSec": 1470,
+     "en": ">> it was good for that at least >> you know at this point school is getting in the way of my night life >> you know cuz I just want to go everywhere and see bands Orange County",
+     "ja": "少なくともその役には立ったね。この時点で学校が夜の生活の邪魔になっていて、どこへでも行ってバンドを見たかった。Orange County、",
+     "notes": []
+    },
+    {
+     "tSec": 1485,
+     "en": "LA San Diego wherever.",
+     "ja": "LA、San Diego、どこへでも。",
+     "notes": []
+    },
+    {
+     "tSec": 1489,
+     "en": ">> Yeah. Uh, it was fresh, it was new, and there were shows every weekend that you could choose from. So, my mom helped me get an apartment. It was a one-bedroom apartment I had with a roommate. And",
+     "ja": "そう、新しくて新鮮で、毎週末選べるほどライブがありました。それで母がアパートを借りるのを手伝ってくれました。ルームメイトと住む1ベッドルームのアパートでした。そして",
+     "notes": []
+    },
+    {
+     "tSec": 1504,
+     "en": "then I figured out that if I had several roommates, it would cut my rent in half.",
+     "ja": "ルームメイトを増やせば家賃が半分になると気づきました。",
+     "notes": []
+    },
+    {
+     "tSec": 1509,
+     "en": "I think I was working at the Porno Shop at that time in downtown Fullerton.",
+     "ja": "当時、Fullertonのダウンタウンにあるポルノショップで働いていたと思います。",
+     "notes": []
+    },
+    {
+     "tSec": 1514,
+     "en": "And uh it just became, you know, you had these uh these hubs, you know, there was hubs in Huntington Beach, there was hubs in Costa Mesa,",
+     "ja": "それで、拠点みたいなものができていきました。Huntington Beachにも拠点、Costa Mesaにも拠点、",
+     "notes": []
+    },
+    {
+     "tSec": 1527,
+     "en": "there was hubs in Orange, my apartment was a hub. You know, it was where everyone would meet and you know, it was like a network.",
+     "ja": "Orangeにも拠点があって、私のアパートも拠点でした。みんなが集まる場所で、ネットワークみたいなものでした。",
+     "notes": []
+    },
+    {
+     "tSec": 1536,
+     "en": ">> Yeah.",
+     "ja": "そうですね。",
+     "notes": []
+    },
+    {
+     "tSec": 1537,
+     "en": "There was hubs in Hollywood, people's houses, you know, whether it was maybe after the show, you know, after the shows of the Starwood, everyone went to Okie Dog.",
+     "ja": "Hollywoodにも拠点があって、人の家とか。Starwoodのライブの後、みんなOki Dogに行きました。",
+     "notes": []
+    },
+    {
+     "tSec": 1549,
+     "en": ">> Yeah, it's like a family.",
+     "ja": "家族みたいなものですね。",
+     "notes": []
+    },
+    {
+     "tSec": 1551,
+     "en": ">> It was like a That was like the party after the party.",
+     "ja": "パーティーの後のパーティーみたいなものでした。",
+     "notes": []
+    },
+    {
+     "tSec": 1555,
+     "en": ">> Yeah.",
+     "ja": "そうですね。",
+     "notes": []
+    },
+    {
+     "tSec": 1555,
+     "en": ">> I think Oki Dog is a uh guac daddy now.",
+     "ja": "Oki Dogは今はGuac Daddyになっていると思います。",
+     "notes": []
+    },
+    {
+     "tSec": 1558,
+     "en": ">> Yeah, it's noted.",
+     "ja": "承知しました。",
+     "notes": []
+    },
+    {
+     "tSec": 1559,
+     "en": ">> A lot of early early days stuff.",
+     "ja": "初期の頃の話がたくさんありますね。",
+     "notes": []
+    },
+    {
+     "tSec": 1561,
+     "en": ">> RP.",
+     "ja": "安らかに。",
+     "notes": []
+    },
+    {
+     "tSec": 1561,
+     "en": ">> Yeah. But when you were drunk and hammered at 2:00 in the morning, you ate an okie dog. I mean, it was like it warmed your belly. [laughter]",
+     "ja": "そう、午前2時に酔っ払ってベロベロの時、Oki Dogを食べるんです。お腹が温まるんです。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "MIKE NESS：SOCIAL DISTORTIONでの人生の物語",
+   "about": "HardLoreの対談回。Social DistortionのMike Nessを迎え、パンクとの出会いからバンドの歴史までを時系列で聞く。",
+   "topic": "「ブラックホール」と呼ばれる若い頃のアパートが、バンド仲間の集まる拠点だった話"
+  },
+  {
+   "id": "2026-12-22-rPvRcEm3T6A-2931",
+   "date": "2026-12-22",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": null,
+   "title": "Street Fighter 6 December 2026 Balance Patch Breakdown",
+   "videoId": "rPvRcEm3T6A",
+   "startSec": 2931,
+   "endSec": 3027,
+   "chapter": "50:27「Ed」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 2933,
+     "en": "Uh Ed. Ed got some buffs. So Ed's crouch light punch went from being plus three on hit to plus four, which means that he can now link drive rush crouch light punch into crouch medium punch, which is like Bearing in mind that his crouch jab",
+     "ja": "Edです。Edは強化されました。しゃがみ弱パンチがヒット時+3から+4になり、ドライブラッシュしゃがみ弱パンチからしゃがみ中パンチにつながるようになりました。彼のしゃがみジャブは",
+     "notes": []
+    },
+    {
+     "tSec": 2949,
+     "en": "is a low. It's more like a crouch light kick on other characters. This is one of those like double low strings.",
+     "ja": "下段なんです。他のキャラのしゃがみ弱キックに近い。これは二段の下段連携の一つです。",
+     "notes": []
+    },
+    {
+     "tSec": 2955,
+     "en": "Uh they've also changed flicker for They've changed flicker yet again. They can't decide what they want to do with this move. So they haven't reverted it to its former glory, but they've now created multiple different tiers of",
+     "ja": "フリッカーもまた変更されました。この技をどうしたいのか決められないようです。以前の栄光には戻していませんが、複数の段階を",
+     "notes": []
+    },
+    {
+     "tSec": 2968,
+     "en": "flicker. So the way that it worked before was you either had charged flicker or uncharged flicker. It was either this thing or this thing. And what they've done is they've now made it so that there's three different tiers.",
+     "ja": "作りました。以前は溜めフリッカーか、溜めなしフリッカーかのどちらかでした。これかこれか、という感じです。今回、3つの段階があるようにしました。",
+     "notes": []
+    },
+    {
+     "tSec": 2981,
+     "en": "There's uncharged, semi-charged, and full charged. So uncharged is the same.",
+     "ja": "溜めなし、半溜め、フル溜めです。溜めなしは同じです。",
+     "notes": []
+    },
+    {
+     "tSec": 2986,
+     "en": "Semi-charged is like the nerfed version where it doesn't pull them in close enough to get a mix up. This is like the the same as like the previous patch. But if you charge it for even longer, you do get the full pulling effect. It's quite",
+     "ja": "半溜めは弱体化版で、ミックスアップできるほど近くに引き寄せません。前パッチと同じです。でもさらに長く溜めると、完全な引き寄せ効果が得られます。かなり",
+     "notes": []
+    },
+    {
+     "tSec": 3002,
+     "en": "a long charge. But yes, he now has flick, flicker, and flickest. I don't know how good this is. It does feel like the time needed to get the full charge is a very long time. A lot of players are probably just going to DI you. So",
+     "ja": "長い溜めです。でも、フリック、フリッカー、フリッケストが揃いました。これがどれほど良いかは分かりません。フル溜めに必要な時間はとても長く感じます。多くのプレイヤーはおそらくドライブインパクトを打ってくるでしょう。",
+     "notes": []
+    },
+    {
+     "tSec": 3015,
+     "en": "I've seen some people saying that like Ed might be back. I I don't know. I don't know. This doesn't feel that good in high level play for me. Those are the Ed changes. Will any of the Ed players return to Ed? Find out at Capcom Cup.",
+     "ja": "Edが戻ってきたと言っている人も見かけました。分かりません。高レベル帯ではあまり良く感じません。以上がEdの変更です。EdプレイヤーはEdに戻るのでしょうか？Capcom Cupで分かります。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ストリートファイター6 2026年12月バランスパッチ解説",
+   "about": "Broskiが12月のバランス調整を、システム変更から全キャラ分まで順に解説する動画。",
+   "topic": "Edの変更点。しゃがみ弱パンチの有利増加と、3段階になったフリッカーについて"
   }
  ],
  "bonuses": [
@@ -30108,6 +30520,42 @@
    "sourceVideoId": "x5SOhk8dR0w",
    "sourceSec": 170,
    "sourceLabel": "x5SOhk8dR0w（Michelle Choi、2:50〜「I had to run some errands」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v231",
+   "date": "2026-12-22",
+   "text": "throw 〜 in the deep end",
+   "meaning": "〜をいきなり厳しい状況に放り込む",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "x5SOhk8dR0w",
+   "sourceSec": 315,
+   "sourceLabel": "x5SOhk8dR0w（Michelle Choi、5:15〜「just throw them in the deep end」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v232",
+   "date": "2026-12-22",
+   "text": "hub",
+   "meaning": "拠点・中心地（人が集まる場所）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "QZPRp_Uvrts",
+   "sourceSec": 1527,
+   "sourceLabel": "QZPRp_Uvrts（HARDLORE、25:27〜「my apartment was a hub」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v233",
+   "date": "2026-12-22",
+   "text": "micromanage",
+   "meaning": "細かいところまで管理する",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "x5SOhk8dR0w",
+   "sourceSec": 332,
+   "sourceLabel": "x5SOhk8dR0w（Michelle Choi、5:32〜「loves to micromanage my parents」）",
    "encounterCount": 1
   }
  ]
