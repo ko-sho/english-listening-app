@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T22:34:15.153Z",
+ "generatedAt": "2026-12-22T22:29:02.998Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -27673,6 +27673,466 @@
    "titleJa": "ストリートファイター6 2026年12月バランスパッチ解説",
    "about": "Broskiが12月のバランス調整を、システム変更から全キャラ分まで順に解説する動画。",
    "topic": "Edの変更点。しゃがみ弱パンチの有利増加と、3段階になったフリッカーについて"
+  },
+  {
+   "id": "2026-12-23-x5SOhk8dR0w-549",
+   "date": "2026-12-23",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": null,
+   "title": "Homebody in New York | Newlyweds in our 30s cozy weekend running errands, cooking, dates & chitchat",
+   "videoId": "x5SOhk8dR0w",
+   "startSec": 549,
+   "endSec": 669,
+   "chapter": "11:09",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 552,
+     "en": "I don't know why it's so exciting [music] to me. And then we're Oh, why are we zooming in? So, yeah, we're going to get dim sum, [music] which I'm so excited. We're going to Golden Unicorn, which I've",
+     "ja": "なんでこんなにワクワクするのか分からない。それで…あれ、なんでズームしてるの？飲茶を食べに行くよ、すごく楽しみ。Golden Unicornに行くんだけど、",
+     "notes": []
+    },
+    {
+     "tSec": 565,
+     "en": "never been.",
+     "ja": "行ったことがない。",
+     "notes": []
+    },
+    {
+     "tSec": 568,
+     "en": "So cold.",
+     "ja": "寒い。",
+     "notes": []
+    },
+    {
+     "tSec": 577,
+     "en": ">> [music]",
+     "ja": "[音楽]",
+     "notes": []
+    },
+    {
+     "tSec": 583,
+     "en": "[music]",
+     "ja": "[音楽]",
+     "notes": []
+    },
+    {
+     "tSec": 589,
+     "en": ">> Just made it to Golden Unicorn. I think I've been here before.",
+     "ja": "Golden Unicornに着いた。前に来たことがあると思う。",
+     "notes": []
+    },
+    {
+     "tSec": 595,
+     "en": ">> I love how fast it is.",
+     "ja": "速いのがいいね。",
+     "notes": []
+    },
+    {
+     "tSec": 601,
+     "en": ">> Wow. Oh, they have >> What's that? Oh, they have such good selections here.",
+     "ja": "わあ。あれ何？品揃えがすごくいいね。",
+     "notes": []
+    },
+    {
+     "tSec": 613,
+     "en": ">> We didn't even get to like like say hi.",
+     "ja": "挨拶する間もなかったね。",
+     "notes": []
+    },
+    {
+     "tSec": 627,
+     "en": ">> Catch up or >> how's life?",
+     "ja": "近況を聞く間も…元気？",
+     "notes": []
+    },
+    {
+     "tSec": 631,
+     "en": "So good.",
+     "ja": "すごく美味しい。",
+     "notes": []
+    },
+    {
+     "tSec": 637,
+     "en": ">> But I didn't know.",
+     "ja": "でも知らなかった。",
+     "notes": []
+    },
+    {
+     "tSec": 638,
+     "en": ">> I'm trying to tell Kristen where I got my jacket, but I don't remember the name of the store.",
+     "ja": "Kristenにジャケットをどこで買ったか伝えようとしてるけど、店の名前を思い出せない。",
+     "notes": []
+    },
+    {
+     "tSec": 643,
+     "en": ">> It's It's Ed.",
+     "ja": "Edだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 646,
+     "en": ">> No, >> Beaker.",
+     "ja": "違う、Beaker。",
+     "notes": []
+    },
+    {
+     "tSec": 648,
+     "en": ">> Beaker. Beaker. Beaker.",
+     "ja": "Beaker、Beaker、Beaker。",
+     "notes": []
+    },
+    {
+     "tSec": 649,
+     "en": ">> Oh, this is from Beaker.",
+     "ja": "ああ、これはBeakerの。",
+     "notes": []
+    },
+    {
+     "tSec": 650,
+     "en": ">> Yeah, >> Beaker was a like >> other retail like other brands.",
+     "ja": "うん。Beakerは、他のブランドを扱う",
+     "notes": []
+    },
+    {
+     "tSec": 655,
+     "en": ">> That didn't answer my question. What brand it is?",
+     "ja": "それじゃ質問の答えになってない。何のブランド？",
+     "notes": []
+    },
+    {
+     "tSec": 658,
+     "en": ">> I don't know what brand it is.",
+     "ja": "何のブランドか分からない。",
+     "notes": []
+    },
+    {
+     "tSec": 660,
+     "en": "[laughter] Just finished dim sum and it was so delicious. Finished it in like 30 minutes. And then now we're going to head over to a coffee shop [music] and",
+     "ja": "[笑い声] 飲茶を食べ終わった。すごく美味しかった。30分くらいで食べ終わった。今からカフェに行って",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ニューヨークのインドア派｜30代新婚夫婦の、まったり週末の用事・料理・デート・おしゃべり",
+   "about": "Michelle Choiの日常系Vlog。新婚夫婦の週末、用事や料理、デートの様子を一人称で語る。",
+   "topic": "SantaConの日に友人と飲茶へ。Golden Unicornでの食事とジャケットのブランド探し"
+  },
+  {
+   "id": "2026-12-23-zNceebht9TM-908",
+   "date": "2026-12-23",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠B",
+   "channel": null,
+   "title": "Omri Cohen: Modular Synthesis, VCV Rack and Fungi | Harmonic Horizons 04",
+   "videoId": "zNceebht9TM",
+   "startSec": 908,
+   "endSec": 1028,
+   "chapter": "17:08",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 905,
+     "en": "it's not I'm not trying to be vain or anything but it just I felt at home that's it I knew this is the thing for me no DW I get that no timeline no stop no play Everything is running I can play stuff live I can",
+     "ja": "偉そうにしたいわけじゃないけど、居場所だと感じた。それだけ。これが自分のものだと分かった。DAWも、タイムラインも、停止も再生もない。全部が動き続けていて、ライブで演奏できる。",
+     "notes": []
+    },
+    {
+     "tSec": 920,
+     "en": "perform for me performance is really important can perform Stu live I always wanted to have my own um sort of Orchestra if you will um so there was a time also I skipped that but there was a time when I I tried",
+     "ja": "演奏できる。俺にとってパフォーマンスは本当に大事で、ライブで演奏できる。ずっと自分のオーケストラみたいなものが欲しかった。で、電子音楽に戻ろうとした時期もあって、",
+     "notes": []
+    },
+    {
+     "tSec": 935,
+     "en": "to go back to electronic music and I got what is this thing called from waves I think it's called element or elements from waves amazing really great really great for beginners also also so I got this one and I",
+     "ja": "WavesのElementかElementsっていうのを手に入れた。すごく良くて、初心者にも本当にいい。で、それを",
+     "notes": []
+    },
+    {
+     "tSec": 951,
+     "en": "started um I started working with it and I I always felt it was back then I already moved to Reaper and I always felt like I want to play all of the voices at the same time I don't want to play one voice and then go back to the",
+     "ja": "使い始めた。もうReaperに移っていたけど、ずっと、全部の声部を同時に演奏したいと感じていた。一つの声部を演奏して最初に戻って",
+     "notes": []
+    },
+    {
+     "tSec": 966,
+     "en": "beginning and play another voice and go back to the beginning you know and overdub I want everything to happen at the same time and modular was the answer for this so also in the modular environment I have my own Orchestra I'm and I'm a",
+     "ja": "別の声部を演奏して、また最初に戻って重ね録りするんじゃなくて、全部が同時に起きてほしい。モジュラーがその答えだった。モジュラーの環境では自分のオーケストラを持っていて、俺もその",
+     "notes": []
+    },
+    {
+     "tSec": 981,
+     "en": "part of it also and I can I have all of these voices running at the same time and they can react to one another it's like I'm sorry that I'm I'm talking so much but it's I'm excited about it's just that it's just that um for example",
+     "ja": "一部で、全部の声部が同時に動いて互いに反応し合える。喋りすぎてごめん、興奮してて。例えば",
+     "notes": []
+    },
+    {
+     "tSec": 997,
+     "en": "um are you playing any instruments are you in a band maybe were in a band or something so for you mean me or Chris yeah yeah oh we're both we're both guitar players are you playing also with other with other people um yeah yeah so",
+     "ja": "楽器は演奏する？バンドに入ってる？入ってた？俺のこと？Chrisのこと？うん、うん。俺たち二人ともギタリストだよ。他の人とも演奏する？うん、うん。だから",
+     "notes": []
+    },
+    {
+     "tSec": 1013,
+     "en": "there is always a different vibe a different vibe when you are playing live together or when you are over dubbing over each other because when you are overdubbing there is no reaction between between the bandmates right but when you",
+     "ja": "一緒にライブで演奏するのと、互いに重ね録りするのとでは、雰囲気が全然違う。重ね録りだとバンドメンバー同士の反応がないけど、",
+     "notes": []
+    },
+    {
+     "tSec": 1026,
+     "en": "are playing live you might hear something that will make you do",
+     "ja": "ライブで演奏していると、聞こえた何かがきっかけで何かをするかもしれない。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Omri Cohen: モジュラーシンセ、VCV Rack、そして菌類｜Harmonic Horizons 第4回",
+   "about": "モジュラーシンセ奏者 Omri Cohen へのインタビュー。VCV Rackでの制作と学び方について聞くポッドキャスト。",
+   "topic": "モジュラーが「自分のオーケストラ」になった理由と、ライブ演奏と重ね録りの違い"
+  },
+  {
+   "id": "2026-12-23-rPvRcEm3T6A-1279",
+   "date": "2026-12-23",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": null,
+   "title": "Street Fighter 6 December 2026 Balance Patch Breakdown",
+   "videoId": "rPvRcEm3T6A",
+   "startSec": 1279,
+   "endSec": 1399,
+   "chapter": "23:19「Ryu」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1274,
+     "en": "appreciate. Okay, let's move on to everyone's favorite shoto. It's Ryu.",
+     "ja": "ありがたい。じゃあ、みんな大好きな波動キャラに移ろう。リュウだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1281,
+     "en": "Okay, so we got some Ryu nerfs. Stand heavy punch lost a frame of advantage.",
+     "ja": "リュウには弱体化が入った。立ち強パンチの有利フレームが1つ減った。",
+     "notes": []
+    },
+    {
+     "tSec": 1286,
+     "en": "This used to be minus two on block. It's now minus three. Which also means that on drive rush, it's no longer plus two.",
+     "ja": "ガード時-2だったのが-3になった。つまりドライブラッシュ時も+2ではなくなった。",
+     "notes": []
+    },
+    {
+     "tSec": 1293,
+     "en": "It's now plus one. Uh this also does less push back on block. And this is kind of a nerf because it means brainless cancels into donkey kick are now a lot more risky for Ryu because he's now much closer afterwards.",
+     "ja": "+1になった。ガード時の押し返しも減った。これは弱体化で、考えなしにドンキーキックへキャンセルするのがリュウにとってずっと危険になった。後で相手にかなり近づくからだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1308,
+     "en": "So a lot of ranges where doing this string used to be safe against most of the cast are now a lot more risky. I'll talk a little bit about donkey kick in a second because they've also made a bunch of separate changes to donkey kick. But",
+     "ja": "以前はほとんどのキャラに対して安全だった間合いでも、今はかなり危険になった。ドンキーキックについては少し後で話す。そちらにも別途いろいろ変更が入っているから。でも",
+     "notes": []
+    },
+    {
+     "tSec": 1319,
+     "en": "yeah, stand heavy punch strings are now a little bit worse. Uh they have buffed his stand heavy kick. This thing is now plus three on block. It used to be plus one. It's now plus three. This buff, I don't think matters whatsoever because",
+     "ja": "立ち強パンチの連携は少し弱くなった。立ち強キックは強化された。ガード時+3になった。以前は+1だった。今は+3。この強化は、正直まったく重要じゃないと思う。なぜなら",
+     "notes": []
+    },
+    {
+     "tSec": 1334,
+     "en": "this normal whiffs on crouch.",
+     "ja": "この通常技はしゃがみに当たらない（空振る）から。",
+     "notes": []
+    },
+    {
+     "tSec": 1337,
+     "en": "So However, there is another change that is not a gimmick. Uh so they've also applied this change to his stand heavy punch, heavy kick target combo. This is also plus three on block.",
+     "ja": "でも、ギミックじゃない変更もある。立ち強パンチ→強キックのターゲットコンボにも同じ変更が入った。こちらもガード時+3だ。",
+     "notes": []
+    },
+    {
+     "tSec": 1353,
+     "en": "And the reason I think this one is actually a bit scarier and more noteworthy than the raw stand heavy kick is because if you stand block the stand heavy punch, you cannot transition into a crouch block on the heavy kick. So if",
+     "ja": "生の立ち強キックより怖くて注目すべきだと思う理由は、立ち強パンチを立ちガードすると、強キックのところでしゃがみガードに移れないから。だから",
+     "notes": []
+    },
+    {
+     "tSec": 1367,
+     "en": "I stand block the heavy kick and then try and crouch the heavy kick, it still connects even though I'm crouching, you see?",
+     "ja": "強キックを立ちガードしてからしゃがもうとしても、しゃがんでいるのに当たってしまう。分かる？",
+     "notes": []
+    },
+    {
+     "tSec": 1374,
+     "en": "And he gets a plus three situation off this.",
+     "ja": "そして+3の状況が手に入る。",
+     "notes": []
+    },
+    {
+     "tSec": 1377,
+     "en": "If you crouch block the first hit, the second hit whiffs though.",
+     "ja": "ただし1段目をしゃがみガードすれば、2段目は空振る。",
+     "notes": []
+    },
+    {
+     "tSec": 1381,
+     "en": "So to kind of accommodate this change, they have reduced the amount of drive gauge this string does on block. This used to like do a bar and a half of drive gauge cuz no one in history has ever blocked this string before.",
+     "ja": "この変更に合わせる形で、この連携がガード時に削るドライブゲージ量は減らされた。以前は1.5本くらい削っていた。史上誰もこの連携をガードしたことがなかったからね。",
+     "notes": []
+    },
+    {
+     "tSec": 1392,
+     "en": "It now does slightly less than one bar of drive. Uh also apparently they've made this target combo like more consistent in corner combos. I don't",
+     "ja": "今は1本弱しか削らない。あと、このターゲットコンボは画面端コンボでより安定するようになったらしい。俺は",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ストリートファイター6 2026年12月バランスパッチ解説",
+   "about": "Broskiが12月のバランス調整を、システム変更から全キャラ分まで順に解説する動画。",
+   "topic": "リュウの変更点。立ち強パンチの弱体化と、立ち強パンチ→強キック連携のガード時+3について"
+  },
+  {
+   "id": "2026-12-23-QZPRp_Uvrts-1756",
+   "date": "2026-12-23",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": null,
+   "title": "MIKE NESS: The Story of His Life in SOCIAL DISTORTION",
+   "videoId": "QZPRp_Uvrts",
+   "startSec": 1756,
+   "endSec": 1876,
+   "chapter": "31:16「Early Ambitions With Social Distortion」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1751,
+     "en": ">> you're against the grain more than an LA County punk. Yeah.",
+     "ja": "LAカウンティのパンクより、流れに逆らってるね。うん。",
+     "notes": []
+    },
+    {
+     "tSec": 1756,
+     "en": ">> Yeah.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 1756,
+     "en": ">> So, what are the earliest ambitions for you with Social Distortion? Is it is it a thought to have a career in punk music or is it just I need to make music?",
+     "ja": "Social Distortionでの一番最初の野心は何だった？パンクでキャリアを作るつもりだったのか、それとも単に音楽を作りたいだけだったのか？",
+     "notes": []
+    },
+    {
+     "tSec": 1765,
+     "en": ">> It was both. I mean at that point once we became a band I was looking at bands like the Clash you know >> and how extreme is the Clash in in 1981 82 to the to the rest of the world?",
+     "ja": "両方だね。その頃、バンドになった時点で、The Clashみたいなバンドを見ていた。1981年、82年に、The Clashは世間から見てどれくらい極端だった？",
+     "notes": []
+    },
+    {
+     "tSec": 1781,
+     "en": ">> Well there I mean you know the world hadn't really heard of them yet. The mainstream hadn't.",
+     "ja": "世界はまだ彼らを知らなかった。主流の側はね。",
+     "notes": []
+    },
+    {
+     "tSec": 1789,
+     "en": ">> Right. Right. Right.",
+     "ja": "うん、うん、うん。",
+     "notes": []
+    },
+    {
+     "tSec": 1790,
+     "en": ">> But I would watch them play, you know, and you know, they had roies. I don't know if they had a bus or not, but they had like they dressed good",
+     "ja": "でも彼らのライブを見ていて、ローディーがいた。バスがあったかは分からないけど、格好いい服を着ていた",
+     "notes": []
+    },
+    {
+     "tSec": 1803,
+     "en": "on stage. All the bands that I liked were very visual.",
+     "ja": "ステージでね。俺の好きなバンドはみんな見た目が強かった。",
+     "notes": []
+    },
+    {
+     "tSec": 1808,
+     "en": ">> All the most all the Hollywood bands were very visual. Um, and same in Orange County. I didn't subscribe to the mentality that you weren't supposed to",
+     "ja": "ハリウッドのバンドはほとんどみんな見た目が強かった。オレンジカウンティでも同じ。パンクバンドだったら成功してはいけない、という考えには",
+     "notes": []
+    },
+    {
+     "tSec": 1823,
+     "en": "become successful if you were a punk band because I looked at the Clash and at this point they were gaining momentum.",
+     "ja": "乗らなかった。The Clashを見ていたし、その頃彼らは勢いを増していたから。",
+     "notes": []
+    },
+    {
+     "tSec": 1833,
+     "en": ">> They had a very global message but that wasn't what attracted me. What attracted me to it was uh they were doing it. They were",
+     "ja": "世界的なメッセージもあったけど、俺が惹かれたのはそこじゃない。惹かれたのは、彼らがやっていたことだ。彼らは",
+     "notes": []
+    },
+    {
+     "tSec": 1847,
+     "en": "becoming successful >> doing what they want to do. So that's what I look towards. Um I I didn't think we were going to live to be 30, but if",
+     "ja": "成功しつつあった。やりたいことをやりながらね。だから俺はそこを目指した。30歳まで生きるとは思っていなかったけど、もし",
+     "notes": []
+    },
+    {
+     "tSec": 1860,
+     "en": "we did, I wanted to be successful at it.",
+     "ja": "生き延びたら、それで成功したかった。",
+     "notes": []
+    },
+    {
+     "tSec": 1864,
+     "en": ">> Okay. With a pretty course, you know.",
+     "ja": "きれいな死体でね、っていう。",
+     "notes": []
+    },
+    {
+     "tSec": 1866,
+     "en": ">> Yes. Live fast. Die young.",
+     "ja": "そう。太く短く生きろ。",
+     "notes": []
+    },
+    {
+     "tSec": 1869,
+     "en": ">> Yep. Leave a pretty corpse.",
+     "ja": "うん。きれいな死体を残せ。",
+     "notes": []
+    },
+    {
+     "tSec": 1871,
+     "en": ">> Understood.",
+     "ja": "なるほど。",
+     "notes": []
+    },
+    {
+     "tSec": 1872,
+     "en": ">> So, tell me about your first time recording for Social Distortion. Would",
+     "ja": "Social Distortionで初めてレコーディングした時のことを聞かせて。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "MIKE NESS：SOCIAL DISTORTIONでの人生の物語",
+   "about": "HardLoreの対談回。Social DistortionのMike Nessを迎え、パンクとの出会いからバンドの歴史までを時系列で聞く。",
+   "topic": "Social Distortion初期の野心。The Clashを見て、パンクで成功を目指すことへの考え方"
   }
  ],
  "bonuses": [
@@ -30556,6 +31016,42 @@
    "sourceVideoId": "x5SOhk8dR0w",
    "sourceSec": 332,
    "sourceLabel": "x5SOhk8dR0w（Michelle Choi、5:32〜「loves to micromanage my parents」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v234",
+   "date": "2026-12-23",
+   "text": "nerf",
+   "meaning": "弱体化（ゲームの調整でキャラや技が弱くなること）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "rPvRcEm3T6A",
+   "sourceSec": 1281,
+   "sourceLabel": "rPvRcEm3T6A（Broski、チャプター「Ryu」21:21〜「we got some Ryu nerfs」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v235",
+   "date": "2026-12-23",
+   "text": "against the grain",
+   "meaning": "世間の流れに逆らって・常識に反して（再会2回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "QZPRp_Uvrts",
+   "sourceSec": 1751,
+   "sourceLabel": "QZPRp_Uvrts（HARDLORE、29:11〜「you're against the grain more than an LA County punk」）",
+   "encounterCount": 2
+  },
+  {
+   "id": "v236",
+   "date": "2026-12-23",
+   "text": "ambition",
+   "meaning": "野心・志",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "QZPRp_Uvrts",
+   "sourceSec": 1756,
+   "sourceLabel": "QZPRp_Uvrts（HARDLORE、チャプター「Early Ambitions With Social Distortion」29:16〜「what are the earliest ambitions for you」）",
    "encounterCount": 1
   }
  ]
