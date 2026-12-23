@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T22:29:02.998Z",
+ "generatedAt": "2026-12-23T22:27:18.193Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -28133,6 +28133,460 @@
    "titleJa": "MIKE NESS：SOCIAL DISTORTIONでの人生の物語",
    "about": "HardLoreの対談回。Social DistortionのMike Nessを迎え、パンクとの出会いからバンドの歴史までを時系列で聞く。",
    "topic": "Social Distortion初期の野心。The Clashを見て、パンクで成功を目指すことへの考え方"
+  },
+  {
+   "id": "2026-12-24-wzvO0rKetZo-0",
+   "date": "2026-12-24",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": null,
+   "title": "i paid strangers to style me based on my pinterest board",
+   "videoId": "wzvO0rKetZo",
+   "startSec": 0,
+   "endSec": 120,
+   "chapter": "2:00",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 0,
+     "en": "Hi guys, it's Syd, and welcome back.",
+     "ja": "やあみんな、Sydだよ。おかえり。",
+     "notes": []
+    },
+    {
+     "tSec": 5,
+     "en": "[music]",
+     "ja": "[音楽]",
+     "notes": []
+    },
+    {
+     "tSec": 9,
+     "en": "For the amount of time that I spend on Pinterest, you would think that I actually wear the outfits that I'm saving, but I don't. I went online, did [music] some research, and found three different vintage sellers. I paid a good",
+     "ja": "Pinterestに費やしてる時間の割に、保存してるコーデを実際に着てると思うでしょ。でも着てないの。ネットで調べて、古着のセラーを3人見つけた。かなりのお金を払った。",
+     "notes": []
+    },
+    {
+     "tSec": 21,
+     "en": "chunk of money, so I'm really hoping this is worth it for them to basically thrift for me based on my Pinterest board. I figured it only be right to start out by showing you guys the exact Pinterest board [music] that I made and",
+     "ja": "だから、私のPinterestボードをもとに私のために古着を探してもらう価値があると本当に願ってる。まずは、作って3人のセラー全員に送ったPinterestボードそのものを見せるのが筋だと思った。",
+     "notes": []
+    },
+    {
+     "tSec": 33,
+     "en": "sent all three of the sellers. I love my board, so I kind of just want to show you guys now that I am no longer banned.",
+     "ja": "私のボードが大好き。もうBANされてないから、みんなに見せたい。",
+     "notes": []
+    },
+    {
+     "tSec": 39,
+     "en": "Follow me. Welcome to my board.",
+     "ja": "フォローしてね。私のボードへようこそ。",
+     "notes": []
+    },
+    {
+     "tSec": 43,
+     "en": "There are quite a few different things going on here, so let me just break down a little bit what I like. At the moment, [music] I'm loving a good pencil skirt.",
+     "ja": "ここでは色んなことが起きてるから、私の好みを少し説明するね。今は、良いペンシルスカートが大好き。",
+     "notes": []
+    },
+    {
+     "tSec": 52,
+     "en": "Specifically more of a midi length skirt, which I know I used to say that I hated them, but I think something's happened and I'm coming around. So I saved a lot of those. I've been taking a lot of inspo from vintage Ralph Lauren",
+     "ja": "特にミディ丈のスカート。昔は嫌いだと言ってたけど、何かが起きて受け入れられるようになった。だからたくさん保存した。ヴィンテージのRalph Laurenのランウェイからインスピレーションを受けてる。",
+     "notes": []
+    },
+    {
+     "tSec": 63,
+     "en": "runway looks. You guys, I really did try to step up my colors here. I was pretty intentional. I put some reds in. Love red right now. Some dark forest green I'm also liking. As you can see, I kind of love a lot of these like faux fur",
+     "ja": "みんな、色は本当に頑張って上げたよ。かなり意図的にした。赤を入れた。今、赤が大好き。ダークフォレストグリーンも好き。見ての通り、フェイクファーの",
+     "notes": []
+    },
+    {
+     "tSec": 76,
+     "en": "trimmed coats, so I really hope one of the sellers puts something like that in there. A lot of layering. My go-to like outfit formula has been a V-neck with a tight fitted shirt underneath. It's just it really can't go wrong. Some cute",
+     "ja": "縁取りコートが大好きだから、セラーの誰かがそういうものを入れてくれるといいな。レイヤードもたくさん。私の定番コーデは、Vネックの下にタイトなシャツを着ること。間違いない。かわいい",
+     "notes": []
+    },
+    {
+     "tSec": 92,
+     "en": "coats for [music] fall. I love these dress pants. The sequin top I put in because I thought it was fun. Again, trying to get out of my comfort zone a little bit. I love this specific jacket. [music] I'm really looking for something like",
+     "ja": "秋のコート。このドレスパンツが大好き。スパンコールのトップスは楽しいと思って入れた。また、少しコンフォートゾーンから出ようとしてる。このジャケットが特に大好き。そういうものを本当に探してる。",
+     "notes": []
+    },
+    {
+     "tSec": 104,
+     "en": "that.",
+     "ja": "あれ。",
+     "notes": []
+    },
+    {
+     "tSec": 105,
+     "en": "Did I waste my money? I don't know.",
+     "ja": "お金を無駄にしたかな？分からない。",
+     "notes": []
+    },
+    {
+     "tSec": 107,
+     "en": "Maybe maybe I did.",
+     "ja": "たぶん、たぶんそうかも。",
+     "notes": []
+    },
+    {
+     "tSec": 110,
+     "en": "[music] This has been a long time coming, and I do have a confession. I got scammed.",
+     "ja": "これは長い間来てたもので、告白がある。詐欺に遭ったの。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Pinterestボードをもとに、知らない人にお金を払ってコーデしてもらった",
+   "about": "Sydney SerenaのVlog。Pinterestボードを古着セラー3人に送り、自分のために古着を探してもらう。",
+   "topic": "Pinterestボードを古着セラー3人に送ってコーデを頼んだ話。好きな色やスカート、コートを紹介する"
+  },
+  {
+   "id": "2026-12-24-gM_Ck6-SN5o-1644",
+   "date": "2026-12-24",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠C",
+   "channel": null,
+   "title": "Behind the Curtain of The World's First Keyboard Luxury Brand",
+   "videoId": "gM_Ck6-SN5o",
+   "startSec": 1644,
+   "endSec": 1764,
+   "chapter": "29:24「Preston and the craft of building a Seneca」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1640,
+     "en": "so in a way, I think the association with Tiny people has created that for us. And that kind of brings us to the, like the new phase of the company. I'm like, I'm referring us to now as being a 100% nerd owned company again. And that,",
+     "ja": "ある意味、Tinyの人たちとの関わりがそれを生んだと思う。それが会社の新しい段階につながる。今は自分たちを、また100%オタク所有の会社だと言ってる。",
+     "notes": []
+    },
+    {
+     "tSec": 1653,
+     "en": "you're the newest nerd and Preston is the one who preceded you. Part of this conversation that we wanted to ask you guys is just like, what does that process been like?",
+     "ja": "君が一番新しいオタクで、Prestonがその前任者だ。聞きたいのは、その過程はどうだったかということ。",
+     "notes": []
+    },
+    {
+     "tSec": 1664,
+     "en": "Maybe you can start first Preston because you were chronologically first and you've also talked the least, but you moved from New Jersey here to Los Angeles to come build keyboards all day, a job that many people would find maddeningly",
+     "ja": "Prestonから始めてもらえるかな。時系列でも先だし、一番話してないし。君はニュージャージーからロサンゼルスに移って、一日中キーボードを作る仕事に就いた。多くの人がうんざりするような仕事だ。",
+     "notes": []
+    },
+    {
+     "tSec": 1678,
+     "en": "tedious because it's very meticulous and detail oriented. And it's kind of the same thing every day. That's a, that's a big biting of the bullet, to come, to come do this job. Then, I know you guys have a lot of fun. You and",
+     "ja": "とても細かく、細部にこだわる仕事で、毎日同じことの繰り返しだから。それは大きな覚悟がいる決断だ。でも君たちはすごく楽しんでる。",
+     "notes": []
+    },
+    {
+     "tSec": 1693,
+     "en": "Taeha have a lot of fun talking every day. I get reports often from Preston about the interesting philosophical conversations you have about building keyboards. Yeah.",
+     "ja": "君とTaehaは毎日楽しく話してる。Prestonからは、キーボード作りについての面白い哲学的な会話の報告をよく受ける。",
+     "notes": []
+    },
+    {
+     "tSec": 1703,
+     "en": "I think ever since I met you, I felt like you were doing something really cool with Norbauer & Co.",
+     "ja": "君に会ってからずっと、Norbauer & Co.で本当にクールなことをしてると感じてた。",
+     "notes": []
+    },
+    {
+     "tSec": 1709,
+     "en": "You brought a different angle and perspective to the keyboard hobby that felt like a very natural progression or step you could say, because as you mentioned, we've been very good friends and I would hear about the business happening, the latest",
+     "ja": "キーボード趣味に違う角度と視点を持ち込んで、それがとても自然な進化、あるいは一歩に感じた。言ってたように、俺たちはずっと仲が良くて、ビジネスの最新情報を聞いてた。",
+     "notes": []
+    },
+    {
+     "tSec": 1722,
+     "en": "products. Every time I would visit LA and visit you were usually my counselor when I wanted to quit and throw the business in the garbage and was you know, on the verge of tears. Yeah. I would get to see your prototypes and it was just",
+     "ja": "LAを訪れるたびに、辞めてビジネスをゴミ箱に投げ捨てたい時、涙目になってる時の相談相手はいつも君だった。プロトタイプを見せてもらって、",
+     "notes": []
+    },
+    {
+     "tSec": 1735,
+     "en": "very cool following along. I feel like I've been there once the steps along the way. For sure. Did you, did you have sessions where you're like, no, no, don't quit. This is really good. Pretty much.",
+     "ja": "その歩みを追うのがとてもクールだった。俺は最初からいたような気がする。辞めるな、これは本当に良い、っていうセッションはあった？ほぼその通り。",
+     "notes": []
+    },
+    {
+     "tSec": 1744,
+     "en": "Yeah. I think both of us don't like giving advice to other people. We like to let people have their autonomy and make their own decisions, but to just be supportive and encouraging voice. Right.",
+     "ja": "二人とも他人にアドバイスするのは好きじゃない。自主性を尊重して、自分で決めさせるのが好きだ。ただ、支えて励ます声ではありたい。",
+     "notes": []
+    },
+    {
+     "tSec": 1756,
+     "en": "And so you've never told me you should definitely keep doing it if it's making you miserable.",
+     "ja": "だから、つらいなら絶対に続けるべきだとは言ったことがない。",
+     "notes": []
+    },
+    {
+     "tSec": 1760,
+     "en": "Because then you would just be sort of a bad friend, right? And you're not a bad friend, but you have often expressed that you felt that",
+     "ja": "それじゃ悪い友達になっちゃうからね。君は悪い友達じゃない。でも君はよく、そう感じたと口にしてた。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "manual",
+   "fullSubtitles": true,
+   "titleJa": "世界初のキーボード・ラグジュアリーブランドの舞台裏",
+   "about": "高級キーボードブランド Norbauer のインタビュー。数千ドルのキーボードが売れる理由とブランドの裏側を聞く。",
+   "topic": "新しい仲間Preston。ニュージャージーからLAへ移り、細部にこだわるキーボード作りを始めた経緯"
+  },
+  {
+   "id": "2026-12-24-QZPRp_Uvrts-1871",
+   "date": "2026-12-24",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": null,
+   "title": "MIKE NESS: The Story of His Life in SOCIAL DISTORTION",
+   "videoId": "QZPRp_Uvrts",
+   "startSec": 1871,
+   "endSec": 1991,
+   "chapter": "33:11「Early Demos, Comps and Rodney On The ROQ」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1866,
+     "en": ">> Yes. Live fast. Die young.",
+     "ja": "そう。太く短く生きろ。",
+     "notes": []
+    },
+    {
+     "tSec": 1869,
+     "en": ">> Yep. Leave a pretty corpse.",
+     "ja": "うん。きれいな死体を残せ。",
+     "notes": []
+    },
+    {
+     "tSec": 1871,
+     "en": ">> Understood.",
+     "ja": "了解。",
+     "notes": []
+    },
+    {
+     "tSec": 1872,
+     "en": ">> So, tell me about your first time recording for Social Distortion. Would this be the Posh Boys Little Monsters session or was there stuff?",
+     "ja": "Social Distortionで初めて録音した時の話を聞かせて。Posh BoyのLittle Monstersのセッション？それともその前に何かあった？",
+     "notes": []
+    },
+    {
+     "tSec": 1881,
+     "en": ">> There was a couple days before at one point we had this friend Gary Hurst. He was friends with X and all those guys, the gears. Um, somehow we knew him and",
+     "ja": "数日前にあったよ。Gary Hurstっていう友達がいて、Xとかあの辺の連中と友達だった。どういうわけか彼を知ってて、",
+     "notes": []
+    },
+    {
+     "tSec": 1894,
+     "en": "somehow it came up where we could go to&M on the weekend and do a spec tape or something. You can just you for $250 you can record there and make a",
+     "ja": "週末にA&Mに行って、スペックテープみたいなものを録れることになった。250ドルで録音できて、",
+     "notes": []
+    },
+    {
+     "tSec": 1910,
+     "en": "demo or something.",
+     "ja": "デモみたいなものが作れる。",
+     "notes": []
+    },
+    {
+     "tSec": 1912,
+     "en": "Well, we all just got [ __ ] hammered, you know, but we made a recording, but I don't know what ever um became of it.",
+     "ja": "俺たちは全員ベロベロに酔ってたけど、録音はした。でもそれがどうなったか分からない。",
+     "notes": []
+    },
+    {
+     "tSec": 1920,
+     "en": "But I do remember one of the best things ever. At one point, Dennis and I decided to just start wandering around and there's like a building with several studios in it.",
+     "ja": "でも最高の思い出の一つを覚えてる。ある時、Dennisと俺はぶらぶら歩き回ることにして、スタジオが何個か入った建物があった。",
+     "notes": []
+    },
+    {
+     "tSec": 1933,
+     "en": "When we open one door and we look, there's a 6 foot long submarine sandwich in there. were like, \"Fuck yeah.\" They had like >> Scooby-Doo, man.",
+     "ja": "ドアを開けて見たら、6フィートのサブマリンサンドイッチがあった。「やったぜ」って。Scooby-Dooみたいだな。",
+     "notes": []
+    },
+    {
+     "tSec": 1944,
+     "en": ">> Yeah, exactly. We're just like [ __ ] you know, >> like cheese scoops and we ate it.",
+     "ja": "そう、まさに。チーズをすくって食べた。",
+     "notes": []
+    },
+    {
+     "tSec": 1949,
+     "en": "[laughter] >> Um then we went back recorded and never heard anything. Well, it ended up it was um Sorry, Lionel. It was Lionel Richie sandwich.",
+     "ja": "それで戻って録音して、二度と聞かなかった。結局、あれは…ごめんLionel。Lionel Richieのサンドイッチだった。",
+     "notes": []
+    },
+    {
+     "tSec": 1960,
+     "en": ">> Lionel is always eating six foot subs, man.",
+     "ja": "Lionelはいつも6フィートのサブを食べてるからな。",
+     "notes": []
+    },
+    {
+     "tSec": 1963,
+     "en": ">> Rob, I owe you I owe you a lunch.",
+     "ja": "Rob、昼飯を奢るよ。",
+     "notes": []
+    },
+    {
+     "tSec": 1966,
+     "en": ">> You owe him a sixoot lunch.",
+     "ja": "6フィート分の昼飯を奢るんだな。",
+     "notes": []
+    },
+    {
+     "tSec": 1968,
+     "en": ">> Oh, yes. [laughter] That's right. Damn, Lionel's got a hell of an appetite.",
+     "ja": "そうそう。その通り。Lionelはすごい食欲だな。",
+     "notes": []
+    },
+    {
+     "tSec": 1972,
+     "en": ">> But then uh we got asked, I think, to be on that compilation, How Comes to Your House, >> which I don't remember that recording either, where it was done or anything.",
+     "ja": "その後、コンピレーション『How Comes to Your House』に参加するよう頼まれたと思うけど、その録音もどこでやったか覚えてない。",
+     "notes": []
+    },
+    {
+     "tSec": 1984,
+     "en": ">> But and even Mommy's Little Monster was a three-day party with us and all of our friends in the midst of making a record.",
+     "ja": "『Mommy's Little Monster』でさえ、レコード制作の真っ最中に、俺たちと友達全員で3日間パーティーしてた。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "MIKE NESS：SOCIAL DISTORTIONでの人生の物語",
+   "about": "HardLoreの対談回。Social DistortionのMike Nessを迎え、パンクとの出会いからバンドの歴史までを時系列で聞く。",
+   "topic": "Social Distortion初期のデモ録音。酔って録ったテープと、Lionel Richieの6フィートサンドイッチを食べた話"
+  },
+  {
+   "id": "2026-12-24-Ul7EpJpnIdo-4702",
+   "date": "2026-12-24",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": null,
+   "title": "Dash Macro Discourse and SF6 Patch impressions w",
+   "videoId": "Ul7EpJpnIdo",
+   "startSec": 4702,
+   "endSec": 4822,
+   "chapter": "Lord Knight | Extra Trashy / 1:18:22〜1:20:22「Drive Impact Perfect Parry」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 4698,
+     "en": ">> Uh but he is I get it. People don't want to die to gray damage in uh in the pillar. But the main change overall was system mechanics. That's That's the big one. But isn't that big is the question.",
+     "ja": "まあ分かるよ。柱の中でグレーダメージで死にたくはないよね。でも全体で一番大きな変更はシステム周りだった。それが目玉。でも本当に大きいのか、が疑問だ。",
+     "notes": []
+    },
+    {
+     "tSec": 4709,
+     "en": "So of course I wish I have to throw a curve ball with the system mechanics.",
+     "ja": "もちろん、システム周りで変化球を投げてきた。",
+     "notes": []
+    },
+    {
+     "tSec": 4712,
+     "en": "Everyone's expecting, ooh, they're going to add a send a hurt box to drive rush, add a punish counter state.",
+     "ja": "みんな、ドライブラッシュにやられ判定が付くとか、パニッシュカウンター状態が付くとか期待してた。",
+     "notes": []
+    },
+    {
+     "tSec": 4717,
+     "en": ">> They're going to take They're going to take drive rush out the game, one of these patches.",
+     "ja": "いつかのパッチでドライブラッシュをゲームから消すんじゃないかって。",
+     "notes": []
+    },
+    {
+     "tSec": 4720,
+     "en": ">> They're definitely not doing that ever.",
+     "ja": "それは絶対にやらない。",
+     "notes": []
+    },
+    {
+     "tSec": 4722,
+     "en": "Uh but maybe tweak it, right? Maybe people would tweak the the the mechanics. Maybe Capcom would. They did tweak one of the core mechanics. They They touched perfect parry, but only against DI.",
+     "ja": "でも調整はするかもね。システムをいじるかも。カプコンがね。実際、核となるシステムの一つをいじった。パーフェクトパリィに手を入れた。ただしDIに対してだけ。",
+     "notes": []
+    },
+    {
+     "tSec": 4733,
+     "en": "If you don't know what's going on, they put into the patch notes that the biggest changes are now when a drive impact is perfect parried, no screen freeze occurs and the recovery has been adjusted to negative three frames, same",
+     "ja": "知らない人のために言うと、パッチノートには、ドライブインパクトをパーフェクトパリィされても画面暗転が起きず、硬直が通常パリィと同じ-3フレームに調整された、と書いてある。",
+     "notes": []
+    },
+    {
+     "tSec": 4746,
+     "en": "as normal drive parry.",
+     "ja": "通常のドライブパリィと同じだ。",
+     "notes": []
+    },
+    {
+     "tSec": 4748,
+     "en": "So if you perfect parry a drive impact, you don't get the screen freeze. You are plus three on block, like just like with a normal parry on it. So you do have advantage, frame advantage, but you're not going to get a punish, a back throw",
+     "ja": "だからドライブインパクトをパーフェクトパリィしても画面暗転はない。ブロック時+3で、通常パリィと同じ。有利フレームはあるけど、反撃も、後ろ投げコンボも、",
+     "notes": []
+    },
+    {
+     "tSec": 4761,
+     "en": "combo, no nothing, no screen freeze.",
+     "ja": "何も取れない。画面暗転もない。",
+     "notes": []
+    },
+    {
+     "tSec": 4762,
+     "en": "Just going to have to take the the plus frames right then and there. Which uh it's a pretty controversial change cuz people view this as buffing drive impacts as nerfing defense.",
+     "ja": "その場で有利フレームを受け取るだけだ。これはかなり議論を呼ぶ変更で、ドライブインパクトの強化であり、防御の弱体化だと見る人が多い。",
+     "notes": []
+    },
+    {
+     "tSec": 4776,
+     "en": "Um I have a slightly different opinion on that than I think a lot of people have been sharing online, but I'm curious what you think. Cuz I saw your initial reaction, Adama. Don't I I saw that NLBC clip. I don't know. What are",
+     "ja": "俺はネットで多くの人が言ってるのとは少し違う意見を持ってる。でも君の考えを聞きたい。最初の反応を見たよ、Adama。NLBCのクリップを見た。今どう思ってる？",
+     "notes": []
+    },
+    {
+     "tSec": 4786,
+     "en": "you thinking right right now?",
+     "ja": "今の考えは？",
+     "notes": []
+    },
+    {
+     "tSec": 4787,
+     "en": ">> I I think Okay. I think DI is probably the worst of the all the mechanics. All the like it's weaker than parry, weaker than drive rush, weaker than like drive reversal, all that.",
+     "ja": "うん、DIはたぶん全システムの中で一番弱いと思う。パリィより弱く、ドライブラッシュより弱く、ドライブリバーサルより弱い。",
+     "notes": []
+    },
+    {
+     "tSec": 4800,
+     "en": "So I do like that they buffed it. I don't like that they got rid of the one thing that would save you some from somebody going ham or just mashing DI and then you get a perfect parry. Like that to me was it was it was cool. I",
+     "ja": "だから強化されたのは良いと思う。でも、暴れてDIを連打する相手から身を守る唯一の手段を消したのは好きじゃない。パーフェクトパリィできたら、ってやつ。それがかっこよかった。",
+     "notes": []
+    },
+    {
+     "tSec": 4814,
+     "en": "definitely think parry needs to be weaker, but they're just not going about making parry weaker. But even saying parry needs to be weaker in such a gorilla game like SF6 is such a crazy",
+     "ja": "パリィは弱くすべきだとは思うけど、弱くする方向には進んでない。ただ、SF6みたいなゴリラなゲームでパリィを弱くすべきと言うこと自体、かなりおかしな",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Lord Knightと語るダッシュマクロ論争とSF6パッチの感想",
+   "about": "Extra Trashy #69。Lord Knightを迎え、BlazBlueのダッシュマクロとSF6のパッチ変更について語る。",
+   "topic": "DIをパーフェクトパリィしても画面暗転がなくなった変更への議論。防御の弱体化か、DIの強化か"
   }
  ],
  "bonuses": [
@@ -31052,6 +31506,42 @@
    "sourceVideoId": "QZPRp_Uvrts",
    "sourceSec": 1756,
    "sourceLabel": "QZPRp_Uvrts（HARDLORE、チャプター「Early Ambitions With Social Distortion」29:16〜「what are the earliest ambitions for you」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v237",
+   "date": "2026-12-24",
+   "text": "controversial",
+   "meaning": "議論を呼ぶ・物議を醸す",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "Ul7EpJpnIdo",
+   "sourceSec": 4702,
+   "sourceLabel": "Ul7EpJpnIdo（Trash Talk w/ Brian_F、1:18:22〜「it's a pretty controversial change」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v238",
+   "date": "2026-12-24",
+   "text": "meticulous",
+   "meaning": "細部まで丁寧な・細かいところにこだわる",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "gM_Ck6-SN5o",
+   "sourceSec": 1644,
+   "sourceLabel": "gM_Ck6-SN5o（Norbauer & Co. / Taeha Types、27:24〜「it's very meticulous and detail oriented」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v239",
+   "date": "2026-12-24",
+   "text": "come around",
+   "meaning": "考えが変わって受け入れるようになる",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "wzvO0rKetZo",
+   "sourceSec": 52,
+   "sourceLabel": "wzvO0rKetZo（Sydney Serena、0:52〜「I'm coming around」）",
    "encounterCount": 1
   }
  ]
