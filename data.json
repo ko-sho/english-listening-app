@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T22:26:45.728Z",
+ "generatedAt": "2026-12-26T22:27:05.962Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -29243,6 +29243,100 @@
    "titleJa": "Lord Knightと語るダッシュマクロ論争とSF6パッチの感想",
    "about": "Extra Trashy #69。Lord Knightを迎え、BlazBlueのダッシュマクロとSF6のパッチ変更について語る。",
    "topic": "SF6の12月バランスパッチの感想。目に見えて弱体化されたのはMaiとBlankaだけで、Ryuは画面を見る必要が出たという話"
+  },
+  {
+   "id": "2026-12-27-Ul7EpJpnIdo-0",
+   "date": "2026-12-27",
+   "slot": "main",
+   "slotLabel": "メイン",
+   "channel": null,
+   "title": "Dash Macro Discourse and SF6 Patch impressions w",
+   "videoId": "Ul7EpJpnIdo",
+   "startSec": 0,
+   "endSec": 120,
+   "chapter": "Lord Knight | Extra Trashy / 0:00〜2:00",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 0,
+     "en": "The typical reaction to the fighting game boomer claiming old game good, new game bad is to, hey, go play your old game. And it's a justifiable reaction.",
+     "ja": "「古いゲームは良くて新しいゲームはダメ」と言う格ゲーおじさんへの典型的な反応は、「じゃあ古いゲームをやればいいじゃん」だ。それはもっともな反応だ。",
+     "notes": []
+    },
+    {
+     "tSec": 9,
+     "en": "But what happens when a developer out of the blue changes how the old game operates out of nowhere and there might be no way to actually play the original version that the community is actively training for? Well, that's exactly",
+     "ja": "でも、開発者が突然、古いゲームの仕様を変えてしまい、コミュニティが実際に練習している元のバージョンを遊ぶ手段がなくなってしまったらどうなる？ まさにそれが今、",
+     "notes": []
+    },
+    {
+     "tSec": 19,
+     "en": "what's happening in the world of Blaze Blue. Blaze Blue Central Fiction is a 10-year-old fighting game from ArcSys with a niche but dedicated competitive scene. And in 2027, along with getting a new character and quality of life",
+     "ja": "BlazBlueの世界で起きている。BlazBlue Central FictionはArcSysの10年前の格闘ゲームで、規模は小さいが熱心な競技シーンがある。2027年には新キャラと、遊びやすさの",
+     "notes": []
+    },
+    {
+     "tSec": 30,
+     "en": "improvements to things like training mode, ArcSys just recently announced that they're going to be adding a dash macro as well. While on the surface, this might seem like a small accessibility change, this actually had",
+     "ja": "改善（トレーニングモードなど）に加え、ダッシュマクロも追加されるとArcSysが最近発表した。表面上は小さなアクセシビリティ変更に見えるが、実際には",
+     "notes": []
+    },
+    {
+     "tSec": 39,
+     "en": "a lot of outcry from the community. To understand the nuances of this discussion, we bring on our resident anime expert and correspondent, Lord Knight. We get into the technical weeds of how this dash macro actually impacts",
+     "ja": "コミュニティから大きな反発があった。この議論の機微を理解するため、常駐アニメ専門家で特派員のLord Knightを迎える。このダッシュマクロが実際にどう影響するかの技術的な細部に踏み込む。",
+     "notes": []
+    },
+    {
+     "tSec": 50,
+     "en": "the high-level gameplay because it might have more of an implication than you might think on the surface. We then break down the community's reactions, if they're justified or not, and break down the debate of whether or not this will",
+     "ja": "ハイレベルなゲームプレイへの影響は、表面で思うより大きいかもしれないからだ。次にコミュニティの反応が正当かどうかを分析し、これが本当に",
+     "notes": []
+    },
+    {
+     "tSec": 60,
+     "en": "actually serve a purpose to bring in new players. We also speculate on ArcSys's intentions with this change itself. Why update a 10-year-old game with this change? Is there a greater meaning behind it overall? And Idom and I also",
+     "ja": "新規プレイヤーを呼び込む役に立つのかという論争も掘り下げる。ArcSysの意図も推測する。なぜ10年前のゲームをこの変更で更新するのか？ 全体にもっと大きな意味があるのか？ そしてiDomと私は",
+     "notes": []
+    },
+    {
+     "tSec": 71,
+     "en": "get into the Street Fighter 6 balance patch. We discuss the biggest winners and losers and break down the system mechanic change of perfect parry no longer causing a screen freeze on DI or netting a punish. And over on the",
+     "ja": "ストリートファイター6のバランスパッチにも触れる。最大の勝者と敗者を議論し、DIへのパーフェクトパリィで画面が止まらなくなり反撃も取れなくなったシステム変更を分析する。そして",
+     "notes": []
+    },
+    {
+     "tSec": 82,
+     "en": "Patreon with the runback, me and Idom actually throw down in Blaze Blue Central Fiction for the first time ever.",
+     "ja": "PatreonのThe Runbackでは、私とiDomが初めてBlazBlue Central Fictionで対戦した。",
+     "notes": []
+    },
+    {
+     "tSec": 88,
+     "en": "Turns out this game is super sick and we had a lot of fun playing that game. So if you want to check that out, that's available now over at patreon.com/brian_f.",
+     "ja": "このゲーム、めちゃくちゃ面白くて、すごく楽しめた。見たい人はpatreon.com/brian_fで今見られる。",
+     "notes": []
+    },
+    {
+     "tSec": 96,
+     "en": "We have all that and more in this episode of Extra Trashy. Please enjoy.",
+     "ja": "今回のExtra Trashyはこれら全部とそれ以上をお届けする。どうぞお楽しみに。",
+     "notes": []
+    },
+    {
+     "tSec": 112,
+     "en": "We are back here at Extra Trashy and we have, of course, some interesting discourse to cover, but it's a a bit beyond the depth of of Idom and I here.",
+     "ja": "Extra Trashyに戻ってきた。もちろん興味深い議論を扱うが、これはiDomと私の手に少し余る深さの話だ。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Lord Knightと語るダッシュマクロ論争とSF6パッチの感想",
+   "about": "Extra Trashy #69。Lord Knightを迎え、BlazBlueのダッシュマクロとSF6のパッチ変更について語る。",
+   "topic": "冒頭の導入。10年前のBlazBlueにダッシュマクロが追加される発表とコミュニティの反発、今回のゲストLord Knightの紹介"
   }
  ],
  "bonuses": [
@@ -29334,6 +29428,12 @@
    "date": "2026-12-26",
    "videoId": "-k4gAVq6DzA",
    "title": "DF Direct Q+A: Nintendo's Secret Switch 2 NDSR Upscaler Explained",
+   "label": "おまけ・長尺枠"
+  },
+  {
+   "date": "2026-12-27",
+   "videoId": "wKh7z3J3-P0",
+   "title": "The Guilty Gear Strive Slam Finals",
    "label": "おまけ・長尺枠"
   }
  ],
@@ -32276,6 +32376,42 @@
    "sourceVideoId": "Ul7EpJpnIdo",
    "sourceSec": 4004,
    "sourceLabel": "Ul7EpJpnIdo（Trash Talk w/ Brian_F、1:06:44〜「We're going to squeeze this into this episode」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v246",
+   "date": "2026-12-27",
+   "text": "out of the blue",
+   "meaning": "突然に・思いがけず",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "Ul7EpJpnIdo",
+   "sourceSec": 17,
+   "sourceLabel": "Ul7EpJpnIdo（Trash Talk w/ Brian_F、0:17〜「a developer out of the blue changes how the old game operates」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v247",
+   "date": "2026-12-27",
+   "text": "niche but dedicated",
+   "meaning": "規模は小さいが熱心な",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "Ul7EpJpnIdo",
+   "sourceSec": 44,
+   "sourceLabel": "Ul7EpJpnIdo（Trash Talk w/ Brian_F、0:44〜「a niche but dedicated competitive scene」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v248",
+   "date": "2026-12-27",
+   "text": "quality of life improvements",
+   "meaning": "遊びやすさの改善・細かな利便性向上",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "Ul7EpJpnIdo",
+   "sourceSec": 58,
+   "sourceLabel": "Ul7EpJpnIdo（Trash Talk w/ Brian_F、0:58〜「quality of life improvements to things like training mode」）",
    "encounterCount": 1
   }
  ]
