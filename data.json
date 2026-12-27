@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T22:27:05.962Z",
+ "generatedAt": "2026-12-27T22:27:13.396Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -29337,6 +29337,436 @@
    "titleJa": "Lord Knightと語るダッシュマクロ論争とSF6パッチの感想",
    "about": "Extra Trashy #69。Lord Knightを迎え、BlazBlueのダッシュマクロとSF6のパッチ変更について語る。",
    "topic": "冒頭の導入。10年前のBlazBlueにダッシュマクロが追加される発表とコミュニティの反発、今回のゲストLord Knightの紹介"
+  },
+  {
+   "id": "2026-12-28-wzvO0rKetZo-240",
+   "date": "2026-12-28",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": null,
+   "title": "i paid strangers to style me based on my pinterest board",
+   "videoId": "wzvO0rKetZo",
+   "startSec": 240,
+   "endSec": 360,
+   "chapter": "6:00",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 249,
+     "en": "this blazer [music] because I just don't think it can go up from here. I love this so much. I love the structure of this, like buttons, kind of high neck.",
+     "ja": "このブレザーから始めたのが良かったのか悪かったのか分からないけど、これ以上良くはならないと思う。これ大好き。この構造とか、ボタンとか、ちょっとハイネックな感じが好き。",
+     "notes": []
+    },
+    {
+     "tSec": 259,
+     "en": "Again with the super cool snake skin buttons that we have going on here. In terms of the jeans, they are very low waisted, [music] as you can see. I don't think it gets If it gets any more low waisted than this, it's concerning. This",
+     "ja": "またこの超クールなヘビ皮風ボタン。ジーンズは見ての通りかなりローライズ。これ以上ローライズになったら心配になるレベル。これが",
+     "notes": []
+    },
+    {
+     "tSec": 272,
+     "en": "is the look. I could [music] totally see me just like throwing my hair up and wearing this out. But you guys are going to see this all the time now. So, I hope you don't get sick of it.",
+     "ja": "このルック。髪をアップにしてこれを着て出かける自分が完全に想像できる。でもみんな、これからずっとこれを見ることになるから、飽きないでね。",
+     "notes": []
+    },
+    {
+     "tSec": 282,
+     "en": "Okay, the one thing I wish that she did was explain [music] her thought process behind the outfits because at this point, I'm kind of just guessing. As expected, I love the skirt.",
+     "ja": "一つだけ彼女にしてほしかったのは、コーデの考え方を説明すること。今の時点では私、推測してるだけだから。予想通り、スカートは大好き。",
+     "notes": []
+    },
+    {
+     "tSec": 292,
+     "en": "How could I not? It's perfect. This is going to be a new staple for me. As far as the top, I see what she was going for based on my board. I did put a lot of these like, you know, patterned, textured, type of tops in there, but",
+     "ja": "好きにならないわけがない。完璧。これは私の新しい定番になる。トップスは、私のボードを見て何を狙ったかは分かる。こういう柄物で質感のあるトップスをたくさん入れてたけど、",
+     "notes": []
+    },
+    {
+     "tSec": 305,
+     "en": "it's kind of tough cuz it's so cropped.",
+     "ja": "かなりクロップドだから、ちょっと難しい。",
+     "notes": []
+    },
+    {
+     "tSec": 307,
+     "en": "Like this almost feels like it could be a bra. I also don't love the back because it's like open back and I have Honestly, I have like really bad back acne, so But I'm being dramatic, you know? I'm being very dramatic, so me.",
+     "ja": "ブラみたいに感じられるくらい。背中も好きじゃない。オープンバックで、私、正直背中のニキビがかなりひどくて。でも大げさに言ってる。かなり大げさ、ほんと私らしい。",
+     "notes": []
+    },
+    {
+     "tSec": 322,
+     "en": "It's cute. It's actually kind of cool. I just realized I forgot to try on the skirt, so nor this combo. This is Wow.",
+     "ja": "かわいい。実はけっこうクール。スカートを試着し忘れてたことに今気づいた。この組み合わせも。わあ。",
+     "notes": []
+    },
+    {
+     "tSec": 329,
+     "en": "This is a scary combo together. It definitely is my least favorite piece [music] because I just don't think it's very me. I don't think it really resembles anything in the board that I saved. Realizing what I [music] don't",
+     "ja": "一緒だと怖い組み合わせ。間違いなく一番気に入らないアイテム。私らしくないと思うし、保存したボードの何にも似てない。好きじゃないものを知ることは、",
+     "notes": []
+    },
+    {
+     "tSec": 340,
+     "en": "like, I think is just as important as realizing what I do like. It just kind of helps me understand like myself better and my style. Standards are very high after that first box. She really killed it, you know? It's like can we",
+     "ja": "好きなものを知るのと同じくらい大事だと思う。自分と自分のスタイルを理解する助けになる。最初の箱の後で基準がかなり高くなってる。彼女は本当にやってくれた。これ以上",
+     "notes": []
+    },
+    {
+     "tSec": 353,
+     "en": "even go up from there? The second one, Birth of Us vintage. Uh I'm going to need a quick refresher as to how much I",
+     "ja": "良くなれるのかな？ 2つ目はBirth of Us vintage。どれくらいか、ちょっと振り返りが必要で、",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Pinterestボードをもとに、知らない人にお金を払ってコーデしてもらった",
+   "about": "Sydney SerenaのVlog。Pinterestボードを古着セラー3人に送り、自分のために古着を探してもらう。",
+   "topic": "届いたコーデの試着。ブレザーとスカートが気に入り、クロップドなトップスや合わない組み合わせへの感想"
+  },
+  {
+   "id": "2026-12-28-ypMYQEcDPA4-628",
+   "date": "2026-12-28",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": null,
+   "title": "An Interview With SANTA CLAUS: The HardLore Christmas Special",
+   "videoId": "ypMYQEcDPA4",
+   "startSec": 628,
+   "endSec": 748,
+   "chapter": "12:28「The Reindeer and The North Pole」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 625,
+     "en": "seem to love it. [laughter] I mean, they they stomp and jump and, you know, have a good time when it's on.",
+     "ja": "好きみたいだね。踏み鳴らしたり跳んだり、かかってる時は楽しんでる。",
+     "notes": []
+    },
+    {
+     "tSec": 630,
+     "en": "So, >> the reindeer like hardcore >> based on all outward presentations, they do seem to like hardcore a lot.",
+     "ja": "トナカイはハードコアが好きなの？ 外から見る限り、かなり好きみたいだね。",
+     "notes": []
+    },
+    {
+     "tSec": 637,
+     "en": ">> Walk me through assembling that classic eight reindeer lineup.",
+     "ja": "あの古典的な8頭のトナカイの顔ぶれをどう集めたか、順に教えて。",
+     "notes": []
+    },
+    {
+     "tSec": 642,
+     "en": ">> Okay.",
+     "ja": "いいよ。",
+     "notes": []
+    },
+    {
+     "tSec": 644,
+     "en": "Uh, you got Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner, Blitzen.",
+     "ja": "ダッシャー、ダンサー、プランサー、ヴィクセン、コメット、キューピッド、ドナー、ブリッツェン。",
+     "notes": []
+    },
+    {
+     "tSec": 649,
+     "en": "Each one has their strengths. And then you got Rudolph. I tell you, one night, one foggy night and he gets a TV special. He gets the biggest hit song of all time.",
+     "ja": "それぞれ強みがある。そしてルドルフ。一晩、霧の濃い一晩で、テレビ特番をもらって、史上最大のヒット曲を手に入れた。",
+     "notes": []
+    },
+    {
+     "tSec": 659,
+     "en": "You know, it's like it all goes went to his head. He became like the shy above of reindeer.",
+     "ja": "調子に乗っちゃったんだ。トナカイ界のシャイア・ラブーフみたいになった。",
+     "notes": []
+    },
+    {
+     "tSec": 665,
+     "en": ">> Maniac, right?",
+     "ja": "マニアックってこと？",
+     "notes": []
+    },
+    {
+     "tSec": 666,
+     "en": ">> Kind of a You can barely talk to him.",
+     "ja": "まあね。ほとんど話しかけられない。「霧の日に電話してくれ」って感じ。",
+     "notes": []
+    },
+    {
+     "tSec": 668,
+     "en": "He's like, \"Hey, call me when it's foggy.\"",
+     "ja": "「ねえ、霧の日に電話して」",
+     "notes": []
+    },
+    {
+     "tSec": 670,
+     "en": ">> Is he still with you?",
+     "ja": "まだ一緒にいるの？",
+     "notes": []
+    },
+    {
+     "tSec": 671,
+     "en": ">> No. Well, nice. Not with us anymore.",
+     "ja": "いや。もう一緒じゃない。",
+     "notes": []
+    },
+    {
+     "tSec": 675,
+     "en": "He uh the nose thing turns out was connected to some unfortunate other genetic flaws that he had going on. and he did not I hate to speak ill of him because he didn't really um I don't want to bring",
+     "ja": "鼻のことは、他にも不運な遺伝的な欠陥とつながってたらしくて。悪く言いたくないんだけど、みんなを",
+     "notes": []
+    },
+    {
+     "tSec": 688,
+     "en": "everybody down with this, you know, but um let's just say he's he's he's gone off to a farm somewhere.",
+     "ja": "落ち込ませたくない。でも、どこかの農場へ行った、とだけ言っておこう。",
+     "notes": []
+    },
+    {
+     "tSec": 695,
+     "en": ">> Wow, Rudolph.",
+     "ja": "わあ、ルドルフ。",
+     "notes": []
+    },
+    {
+     "tSec": 698,
+     "en": ">> Yeah. Well, but you know, >> this is breaking news, honestly.",
+     "ja": "そう。本当にこれは速報だね。",
+     "notes": []
+    },
+    {
+     "tSec": 701,
+     "en": ">> No, but the eight reindeer, they're all terrific. You know, they're not depicted properly when you see them in drawings because they all have antlers >> and only the females have antlers all year round. So at Christmas time all the",
+     "ja": "でも8頭はみんな素晴らしい。絵で描かれる姿は正確じゃない。みんな角があって、一年中角があるのはメスだけ。クリスマスの時期にはオスの",
+     "notes": []
+    },
+    {
+     "tSec": 714,
+     "en": "male antlers have fallen off and they grow back in the summertime, >> right?",
+     "ja": "角は全部落ちていて、夏に生え戻る。",
+     "notes": []
+    },
+    {
+     "tSec": 718,
+     "en": ">> That's and uh and that's and there are it's a co-ed team, you know. So it's always draw the way it's drawn or you see a photo. It's those are all female reindeer with all the antlers up in the winter. But it's that's how you",
+     "ja": "男女混合チームなんだ。だからいつもああ描かれたり写真に写ったりするのは、冬に角が立ってるメスのトナカイたち。写真や",
+     "notes": []
+    },
+    {
+     "tSec": 733,
+     "en": "do it. That's how for like photos for appearances we just used all the girls, you know, but some of that dash dancer prancer.",
+     "ja": "出演の時は女の子たちだけを使った。でもダッシュ、ダンサー、プランサーの一部は、",
+     "notes": []
+    },
+    {
+     "tSec": 739,
+     "en": ">> So there are males on the team.",
+     "ja": "チームにオスもいるんだね。",
+     "notes": []
+    },
+    {
+     "tSec": 741,
+     "en": ">> Sure. Yeah.",
+     "ja": "もちろん。",
+     "notes": []
+    },
+    {
+     "tSec": 741,
+     "en": ">> Okay. Cuz I had read that the males without genitalia grow the antlers in the same way.",
+     "ja": "分かった。去勢されたオスは同じように角が生えると読んだことがあって。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "サンタクロース：HardLoreクリスマス特別編",
+   "about": "HardLoreのクリスマス特別編。サンタクロースを迎え、ハードコアとの出会いやトナカイ、北極、配達スケジュールについて聞く。",
+   "topic": "トナカイと北極。8頭の顔ぶれ、ルドルフのその後、角とメスのトナカイの話"
+  },
+  {
+   "id": "2026-12-28-Ul7EpJpnIdo-1233",
+   "date": "2026-12-28",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": null,
+   "title": "Dash Macro Discourse and SF6 Patch impressions w",
+   "videoId": "Ul7EpJpnIdo",
+   "startSec": 1233,
+   "endSec": 1353,
+   "chapter": "Lord Knight | Extra Trashy / 20:33〜22:33「Baby Game Hard Game Cycle」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1231,
+     "en": ">> Yeah, this is this is basically what everyone is saying. What I'm what I'm trying to tell people, like I talked with Brian a little bit before this and I was like, yeah, I was already writing something about it and I talked to",
+     "ja": "そう、それがみんな言ってること。私が伝えようとしてるのは、さっきBrianとも少し話して、もうそれについて書いてたし、人々とも話した。",
+     "notes": []
+    },
+    {
+     "tSec": 1240,
+     "en": "people. So like I basically just want to say what's going to happen to the game.",
+     "ja": "基本的には、このゲームに何が起きるか言いたいだけ。",
+     "notes": []
+    },
+    {
+     "tSec": 1245,
+     "en": "Uh when I was in BB, when I was playing BB, I was not a popular player in BB. I said a lot of things about the game and people were like, dude, you're a psycho.",
+     "ja": "BBをやってた頃、私はBBで人気のあるプレイヤーじゃなかった。ゲームについて色々言って、みんなに「お前サイコだ」って言われた。",
+     "notes": []
+    },
+    {
+     "tSec": 1252,
+     "en": "[laughter] >> Wait, wait, hold on. Were you Were you calling BB the baby game back in the day? Were you >> I was definitely a heel. No, no, no, no.",
+     "ja": "待って待って。当時BBをベビーゲームって呼んでたの？ 私は間違いなくヒールだった。いやいや、",
+     "notes": []
+    },
+    {
+     "tSec": 1259,
+     "en": "So similarly to how I got called like a strive shill, so like when Persona comes out, I was a Persona shill. When like BB came out, I was a BB shill, but like my main thing is just like, what is the game? Like what is the game? And is it",
+     "ja": "Striveの回し者って呼ばれたのと同じで、Personaが出たらPersonaの回し者、BBが出たらBBの回し者。でも私の主眼は、そのゲームは何か、",
+     "notes": []
+    },
+    {
+     "tSec": 1272,
+     "en": "fun? And is there a fun character for me to play? Those are like the most uh important things to me personally.",
+     "ja": "楽しいか、使って楽しいキャラがいるか。それが個人的に一番大事なこと。",
+     "notes": []
+    },
+    {
+     "tSec": 1279,
+     "en": "Um so that's why a lot of like the discussion about specifically the ease is very ironic to me specifically. Um but I do get like basically it's like how far how far will they go basically",
+     "ja": "だから簡単さについての議論は、私にとって特に皮肉。でも基本的には、どこまでやるのか、",
+     "notes": []
+    },
+    {
+     "tSec": 1293,
+     "en": "if we if we let them do this despite like how it actually affects the game.",
+     "ja": "ゲームへの実際の影響を無視してこれを許したら、という話は分かる。",
+     "notes": []
+    },
+    {
+     "tSec": 1297,
+     "en": "But it does actually affect the game a lot. It's just that people aren't talking about it.",
+     "ja": "でも実際にはゲームに大きく影響してる。ただ誰もその話をしてない。",
+     "notes": []
+    },
+    {
+     "tSec": 1299,
+     "en": ">> Right. Yeah, it's funny you mention that, like the concept that BB was like considered to be the easy game, the baby game back in the day. Same thing with Street Fighter 4. I feel like because there's these moments where the",
+     "ja": "そうだね。BBが当時簡単なゲーム、ベビーゲームと見なされてたという概念は面白い。ストリートファイター4も同じ。開発者が",
+     "notes": []
+    },
+    {
+     "tSec": 1308,
+     "en": "developers are objectively easing the Street Fighter 4, for example, they made the reversal window for specials way easier and the input interpreter for specials way easier. Like you can have way sloppier inputs for your specials",
+     "ja": "客観的に簡単にしてる瞬間がある。スト4では必殺技のリバーサル猶予をずっと簡単にして、入力判定もずっと簡単にした。必殺技の入力がかなり雑でもよくて、",
+     "notes": []
+    },
+    {
+     "tSec": 1319,
+     "en": "and in return what they did is they created the most RNG frame data possible where there's actually this massive combo space, but you have to land insane one frame links to make it happen. So like the B and B combos were mad easy",
+     "ja": "その代わり、最もランダムなフレームデータを作り出した。巨大なコンボの余地があるけど、成立させるには狂ったような1フレーム目押しを決めないといけない。基本コンボはかなり簡単だったけど、",
+     "notes": []
+    },
+    {
+     "tSec": 1333,
+     "en": "for for most characters. Some of them were obscene still. But then like so in the beginning the perception was this is the easy baby game because I can mash my DP and it comes out in reversal. Then end game is like: this is the hard game",
+     "ja": "キャラによっては一部のコンボが今でもとんでもなかった。最初は、DPを連打すればリバーサルで出るから簡単なベビーゲームという印象だった。終盤になると、これは難しいゲームになる。",
+     "notes": []
+    },
+    {
+     "tSec": 1345,
+     "en": "because, for me to optimize and keep up with what everyone else is doing to convert to max damage and Okie and meter and corner carry, I need to do three one frame links in this combo. And if I drop",
+     "ja": "最適化して他のみんなに追いつき、最大ダメージや起き攻め、ゲージ、端への運びに変換するには、このコンボで1フレーム目押しを3回決めないといけない。落としたら、",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Lord Knightと語るダッシュマクロ論争とSF6パッチの感想",
+   "about": "Extra Trashy #69。Lord Knightを迎え、BlazBlueのダッシュマクロとSF6のパッチ変更について語る。",
+   "topic": "「ベビーゲーム／難しいゲーム」の循環。Lord KnightがBB時代にヒールだった話と、スト4の入力緩和と1フレーム目押しの話"
+  },
+  {
+   "id": "2026-12-28-zNceebht9TM-2100",
+   "date": "2026-12-28",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠B",
+   "channel": null,
+   "title": "Omri Cohen: Modular Synthesis, VCV Rack and Fungi | Harmonic Horizons 04",
+   "videoId": "zNceebht9TM",
+   "startSec": 2100,
+   "endSec": 2220,
+   "chapter": "37:00",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 2098,
+     "en": "bit disconnected because the main channel is mostly about VC V and the music I make mostly with Hardware mhm so it felt like there's no connection there so I decided to open a new channel this is just for my music and musical",
+     "ja": "ちょっと切り離されてる感じがした。メインチャンネルはVCV中心で、私の音楽はほとんどハードウェアで作るから、つながりがない気がして、新しいチャンネルを開くことにした。これは私の音楽と音楽的な",
+     "notes": []
+    },
+    {
+     "tSec": 2112,
+     "en": "Explorations and it's mostly Hardware modular Hardware Ur and other synthesizers like for a while I had the the make noise dark how is it called the dark Trinity so it's the O Coast o",
+     "ja": "探求のためだけのもので、ほとんどハードウェア、モジュラーハードウェアや他のシンセ。しばらくMake NoiseのDark Trinity、O-Coast、0-CTRL、Stregaを持ってた。",
+     "notes": []
+    },
+    {
+     "tSec": 2125,
+     "en": "control and stga so I also use them I incorporate my flute I had for a while a bass guitar that I used to incorporate also which is quite fun in with modular and yeah so it's basically the",
+     "ja": "それも使って、フルートも取り入れて、しばらくベースギターも取り入れてて、モジュラーと合わせるとかなり楽しい。基本的には",
+     "notes": []
+    },
+    {
+     "tSec": 2140,
+     "en": "modular fun guy channel is all about just my music so no speaking no tutorials just music and mostly mostly with Hardware again I I move I started using bitwig like two years ago maybe a year and a half so now I multitrack",
+     "ja": "Modular Fungiチャンネルは私の音楽だけ。話なし、チュートリアルなし、音楽だけ、ほとんどハードウェア。2年くらい前、1年半前からBitwigを使い始めて、今は全部マルチトラックで",
+     "notes": []
+    },
+    {
+     "tSec": 2154,
+     "en": "record everything into bitwig and bitwig is it's another story I mean it's a whole modular environment by itself bitwig itself is a modular instrument with the Grid or without the grid doesn't matter it's all it's insane yeah I was",
+     "ja": "Bitwigに録音してる。Bitwigはまた別の話で、それ自体がモジュラー環境。Bitwig自体がGridの有無にかかわらずモジュラー楽器。全部狂ってる。",
+     "notes": []
+    },
+    {
+     "tSec": 2168,
+     "en": "wondering do you dive into the Grid at all um so actually yes I started um not long ago another channel four now no it's three I have yeah there three but I have four",
+     "ja": "Gridに手を出してるの？ 実は、はい。始めたのはそう昔じゃなくて、もう一つチャンネルがあって、4つ、いや3つ。",
+     "notes": []
+    },
+    {
+     "tSec": 2183,
+     "en": "channels I have one channel dedicated also just for videos for patreons but this channel is called the the bitwig melium of course and it's all about bitwig the grid basically where I explore the grid",
+     "ja": "チャンネルは3つだけど4つあって、1つはパトレオン向け動画専用。このチャンネルはBitwig Myceliumで、もちろんBitwigのGrid中心で、モジュラーやユーロラック、VCVからの",
+     "notes": []
+    },
+    {
+     "tSec": 2198,
+     "en": "patching ideas bringing my ideas from from the modular from uror or from VC into bitwig and exploring all sorts of stuff there and so yes I'm also exploring the Grid it's a bit different than hardware",
+     "ja": "パッチのアイデアをBitwigに持ち込んで色々探求してる。Gridも探求してて、ハードウェアやVCV、ユーロラックとは少し違う。VCVはユーロラックのエミュレーションだから少し",
+     "notes": []
+    },
+    {
+     "tSec": 2211,
+     "en": "and VC V or let's say Ure because vcv is an emulation of Ure so it's a bit different different but um but it's very exciting I think it sounds amazing I",
+     "ja": "違うけど、とてもワクワクする。音は素晴らしいと思う。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Omri Cohen: モジュラーシンセ、VCV Rack、そして菌類｜Harmonic Horizons 第4回",
+   "about": "モジュラーシンセ奏者 Omri Cohen へのインタビュー。VCV Rackでの制作と学び方について聞くポッドキャスト。",
+   "topic": "ハードウェア中心の音楽チャンネルを開いた理由と、BitwigのGridの探求"
   }
  ],
  "bonuses": [
@@ -32412,6 +32842,42 @@
    "sourceVideoId": "Ul7EpJpnIdo",
    "sourceSec": 58,
    "sourceLabel": "Ul7EpJpnIdo（Trash Talk w/ Brian_F、0:58〜「quality of life improvements to things like training mode」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v249",
+   "date": "2026-12-28",
+   "text": "heel",
+   "meaning": "（プロレス・格ゲー界隈で）悪役・ヒール",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "Ul7EpJpnIdo",
+   "sourceSec": 1257,
+   "sourceLabel": "Ul7EpJpnIdo（Trash Talk w/ Brian_F、20:57〜「I was definitely a heel」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v250",
+   "date": "2026-12-28",
+   "text": "lineup",
+   "meaning": "出場ラインナップ・顔ぶれ（再会2回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "ypMYQEcDPA4",
+   "sourceSec": 636,
+   "sourceLabel": "ypMYQEcDPA4（HARDLORE、10:36〜「that classic eight reindeer lineup」）",
+   "encounterCount": 2
+  },
+  {
+   "id": "v251",
+   "date": "2026-12-28",
+   "text": "staple",
+   "meaning": "定番アイテム・欠かせないもの",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "wzvO0rKetZo",
+   "sourceSec": 295,
+   "sourceLabel": "wzvO0rKetZo（Sydney Serena、4:55〜「going to be a new staple for me」）",
    "encounterCount": 1
   }
  ]
