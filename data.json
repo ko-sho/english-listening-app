@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T22:27:13.396Z",
+ "generatedAt": "2026-12-28T22:28:00.220Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -29767,6 +29767,478 @@
    "titleJa": "Omri Cohen: モジュラーシンセ、VCV Rack、そして菌類｜Harmonic Horizons 第4回",
    "about": "モジュラーシンセ奏者 Omri Cohen へのインタビュー。VCV Rackでの制作と学び方について聞くポッドキャスト。",
    "topic": "ハードウェア中心の音楽チャンネルを開いた理由と、BitwigのGridの探求"
+  },
+  {
+   "id": "2026-12-29-wzvO0rKetZo-360",
+   "date": "2026-12-29",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": null,
+   "title": "i paid strangers to style me based on my pinterest board",
+   "videoId": "wzvO0rKetZo",
+   "startSec": 360,
+   "endSec": 480,
+   "chapter": "8:00",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 368,
+     "en": "pulling through. Okay, I bought her medium-sized thrift bundle for $116.",
+     "ja": "なんとか乗り切ってくれた。で、彼女の中サイズの古着バンドルを116ドルで買ったの。",
+     "notes": []
+    },
+    {
+     "tSec": 373,
+     "en": "[music] The medium size has five items, one accessory, and one gift. I don't know what that means, but I'm excited. Oh.",
+     "ja": "中サイズは5点入りで、アクセサリー1点とギフト1点。どういう意味か分からないけど、楽しみ。あ。",
+     "notes": []
+    },
+    {
+     "tSec": 383,
+     "en": "Okay, first item's a bag.",
+     "ja": "じゃあ、1点目はバッグ。",
+     "notes": []
+    },
+    {
+     "tSec": 385,
+     "en": "Oh my god, and there's a note. I'm a sucker for a note. A handwritten letter.",
+     "ja": "わあ、メモが入ってる。私、メモに弱いの。手書きの手紙。",
+     "notes": []
+    },
+    {
+     "tSec": 390,
+     "en": "Aw. Hi Sydney, thank you so much for your order. This was super fun. Okay, two things came out at the same time.",
+     "ja": "ああ。「やあSydney、注文ありがとう。すごく楽しかった」って。あ、2つ同時に出てきた。",
+     "notes": []
+    },
+    {
+     "tSec": 397,
+     "en": "One of them being this bracelet, which I don't even think I pinned much jewelry, so this is really interesting.",
+     "ja": "その1つがこのブレスレット。ジュエリーはあまりピン留めしてなかったと思うから、これは本当に面白い。",
+     "notes": []
+    },
+    {
+     "tSec": 405,
+     "en": "Ooh. Wait, this is really pretty. I'm the biggest jewelry glover. Some of you guys know I have a jewelry brand of my own. [music] This is so beautiful. All right, let's see what else in here.",
+     "ja": "おお、待って、これすごくきれい。私、ジュエリーが大好きなの。知ってる人もいるけど、私自身ジュエリーブランドを持ってて。これ、すごく素敵。じゃあ、他に何が入ってるか見よう。",
+     "notes": []
+    },
+    {
+     "tSec": 416,
+     "en": "Looks like we have a sweater.",
+     "ja": "セーターみたい。",
+     "notes": []
+    },
+    {
+     "tSec": 419,
+     "en": "All right, we have a little turtleneck.",
+     "ja": "小さなタートルネックが入ってる。",
+     "notes": []
+    },
+    {
+     "tSec": 421,
+     "en": "Very simple, very pretty. Kind of can't go wrong. Okay, what else? What is this?",
+     "ja": "とてもシンプルで、とてもきれい。間違いようがない感じ。じゃあ、他は？ これは何？",
+     "notes": []
+    },
+    {
+     "tSec": 427,
+     "en": "We have pants. They look like normal black dress pants until this.",
+     "ja": "パンツが入ってる。普通の黒いドレスパンツに見えるけど、ここまではね。",
+     "notes": []
+    },
+    {
+     "tSec": 432,
+     "en": "I'm kind of thrown by this because I don't I don't think I saved like anything [music] relevant to this. All right, let's see. Ooh, we have a little satin turquoise top. Did I say satin? I meant velvet. Did I save anything",
+     "ja": "ちょっと面食らってる。これに関係するものを保存した覚えがないから。じゃあ見てみよう。おお、小さなサテンのターコイズのトップス。サテンって言った？ ベルベットの間違い。ベルベットのもの、何か保存したっけ？",
+     "notes": []
+    },
+    {
+     "tSec": 447,
+     "en": "velvet? No. I think we have another top.",
+     "ja": "ううん。もう1つトップスがあると思う。",
+     "notes": []
+    },
+    {
+     "tSec": 450,
+     "en": "Oh yes, we have another turtleneck. She is obsessed with turtlenecks. I think the last thing, a skirt. Okay, she did go with the pencil skirt. I will say this is very consistent with my board.",
+     "ja": "あ、そう、もう1つタートルネック。彼女、タートルネックに夢中なんだ。最後はスカートかな。うん、ペンシルスカートを選んだね。これは私のボードとすごく一貫してるって言える。",
+     "notes": []
+    },
+    {
+     "tSec": 462,
+     "en": "Um, so I think this is my turtleneck awakening [music] because I forgot how much I love them. Why is this so chic?",
+     "ja": "だから、これが私のタートルネック覚醒だと思う。どれだけ好きだったか忘れてたから。なんでこんなにシックなの？",
+     "notes": []
+    },
+    {
+     "tSec": 468,
+     "en": "Like it kind of looks like I chopped my hair to a bob. Should I do that? No. No.",
+     "ja": "髪をボブに切ったみたいに見える。切ろうかな？ だめ、だめ。",
+     "notes": []
+    },
+    {
+     "tSec": 474,
+     "en": "Okay, I love the turtleneck. Okay, this is super cute. The bag I like. I like how it's kind of like this burgundy color. The thing that I don't love are",
+     "ja": "タートルネック大好き。これはすごくかわいい。バッグも好き。このバーガンディっぽい色が好き。好きじゃないのは、",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Pinterestボードをもとに、知らない人にお金を払ってコーデしてもらった",
+   "about": "Sydney SerenaのVlog。Pinterestボードを古着セラー3人に送り、自分のために古着を探してもらう。",
+   "topic": "古着バンドル開封。タートルネックが何着も入っていて覚醒する"
+  },
+  {
+   "id": "2026-12-29-ypMYQEcDPA4-867",
+   "date": "2026-12-29",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": null,
+   "title": "An Interview With SANTA CLAUS: The HardLore Christmas Special",
+   "videoId": "ypMYQEcDPA4",
+   "startSec": 867,
+   "endSec": 987,
+   "chapter": "16:27「Santa Loves Christmas Movies」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 864,
+     "en": "and it's fine and they just think oh that guy looks like Santa Claus they don't think that guy's Santa Claus >> Santa Claus I go I know right and that's it and people leave me alone buy you a drink maybe",
+     "ja": "それで大丈夫で、みんな『あの人、サンタクロースみたいだな』と思うだけで、『あの人がサンタクロースだ』とは思わない。サンタクロース、私は『そうだよね』って言って、それで終わり。みんな放っておいてくれる。飲み物を奢ってくれるかも。",
+     "notes": []
+    },
+    {
+     "tSec": 875,
+     "en": ">> aside from going to apparently the most iconic hardcore shows throughout history.",
+     "ja": "歴史上いちばん象徴的なハードコアのショーにことごとく行っているらしい、というのは置いておいて。",
+     "notes": []
+    },
+    {
+     "tSec": 881,
+     "en": "What else do you do for fun on your free time? I >> like movies.",
+     "ja": "自由な時間は他に何をして楽しむんですか？ 映画が好きだね。",
+     "notes": []
+    },
+    {
+     "tSec": 885,
+     "en": "A lot of good movies out there. I'm a kind of a sinist, you know.",
+     "ja": "いい映画がたくさんある。私は一種の映画通（シネフィル）なんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 888,
+     "en": ">> Uhhuh.",
+     "ja": "うんうん。",
+     "notes": []
+    },
+    {
+     "tSec": 889,
+     "en": ">> And there are a lot of Christmas movies and we do have a lot of those we watch all year round.",
+     "ja": "クリスマス映画もたくさんあって、私たちは一年中そういうのを観ている。",
+     "notes": []
+    },
+    {
+     "tSec": 893,
+     "en": ">> No way.",
+     "ja": "まじで？",
+     "notes": []
+    },
+    {
+     "tSec": 894,
+     "en": ">> There's some real classics. There's uh you know, you got the Miracle on 34th Street. Here's here's the thing about Christmas movies, Hollywood Christmas movies. If there's a Santa Claus in them and it's in sort of the real world",
+     "ja": "本当の名作がある。『三十四丁目の奇蹟』とかね。クリスマス映画、ハリウッドのクリスマス映画について言えば、サンタクロースが出てきて、いわゆる現実世界が舞台だと、",
+     "notes": []
+    },
+    {
+     "tSec": 905,
+     "en": "so-called, you know, [gasps] everyone no one believes in Santa Claus, right? And it's like a a guy who's pretending to be Santa Claus or it always turns out to really be Santa Claus. Yeah.",
+     "ja": "誰もサンタクロースを信じていない、でしょ？ それで、サンタクロースのふりをしている男か、結局本当にサンタクロースだった、という話になる。そう。",
+     "notes": []
+    },
+    {
+     "tSec": 916,
+     "en": ">> Every time.",
+     "ja": "毎回ね。",
+     "notes": []
+    },
+    {
+     "tSec": 917,
+     "en": ">> And then Edner played played me an elf.",
+     "ja": "それでエドナー（字幕表記）が私のエルフを演じたんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 920,
+     "en": "Yeah.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 920,
+     "en": ">> He was he was kind of a kerogyny, grouchy Santa Claus.",
+     "ja": "彼はちょっと偏屈で、気難しいサンタクロースだった。",
+     "notes": []
+    },
+    {
+     "tSec": 923,
+     "en": ">> You think that was real? Like accurate?",
+     "ja": "それは本物だと思う？ 正確だと思う？",
+     "notes": []
+    },
+    {
+     "tSec": 924,
+     "en": ">> It's it's it's fun. It's all acting.",
+     "ja": "楽しいよ。全部演技だ。",
+     "notes": []
+    },
+    {
+     "tSec": 926,
+     "en": "It's all entertainment. People always None of it's ever accurate. If they made a movie about you, you'd go that none of that's wrong. They got my whole wall wrong. They got the wrong This is none of this. That's all you would think.",
+     "ja": "全部エンターテインメントだ。どれも正確じゃない。君についての映画を作ったら、君は『全部違う。壁が全部違う。間違ってる。これは違う』って言うだろう。それしか考えられない。",
+     "notes": []
+    },
+    {
+     "tSec": 938,
+     "en": "You'd see every mistake.",
+     "ja": "あらゆる間違いに気づくでしょうね。",
+     "notes": []
+    },
+    {
+     "tSec": 939,
+     "en": ">> What about >> You can't let yourself get get choked up in that.",
+     "ja": "そういうことで感情的になっちゃいけない。",
+     "notes": []
+    },
+    {
+     "tSec": 942,
+     "en": ">> What about depictions like the Santa Claus and Violent Night?",
+     "ja": "『サンタクロース』や『バイオレント・ナイト』みたいな描かれ方はどうですか？",
+     "notes": []
+    },
+    {
+     "tSec": 946,
+     "en": ">> Uh well, specifically those two, the Santa Claus, cuz in that one Santa gets just falls off a roof and dies like that and then and then Tim Allen becomes Santa Claus. That's then it's like people think they could like murder",
+     "ja": "うーん、その2作で言うと、『サンタクロース』ではサンタが屋根から落ちて死んで、それでティム・アレンがサンタクロースになる。すると人々は、サンタクロースを殺せばサンタクロースになれると思ってしまう。",
+     "notes": []
+    },
+    {
+     "tSec": 959,
+     "en": "Santa Claus and become Santa Claus. And there are people who get that weird idea that they want to do that. Have to kind of watch out. So I don't love that. Uh but the thing is I thought that movie was kind of would be kind of dumb",
+     "ja": "そして、そうしたいという変な考えを持つ人がいる。気をつけないといけない。だからそれは好きじゃない。でも、あの映画はちょっと馬鹿げていると思っていたんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 968,
+     "en": "because it's like his beard just pops out magically and everything which doesn't make sense.",
+     "ja": "ひげが魔法みたいに生えてきて、意味が分からないからね。",
+     "notes": []
+    },
+    {
+     "tSec": 973,
+     "en": "But then if you really watch it that movie is really about a guy who's a divorced dad who's kind of a bad dad and he becomes a good dad. That's the actual story of that movie.",
+     "ja": "でもよく観ると、あの映画は本当は、離婚した、ちょっとダメな父親が、いい父親になる話なんだ。それがあの映画の実際の物語だ。",
+     "notes": []
+    },
+    {
+     "tSec": 981,
+     "en": ">> That's Christmas.",
+     "ja": "それがクリスマスだ。",
+     "notes": []
+    },
+    {
+     "tSec": 982,
+     "en": ">> So well that's just good movie. That's good story. [laughter] What was the other one? Uh, Violent Night.",
+     "ja": "うん、それはいい映画だ。いい物語だ。もう1つは何だっけ？ 『バイオレント・ナイト』だ。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "サンタクロース：HardLoreクリスマス特別編",
+   "about": "HardLoreのクリスマス特別編。サンタクロースを迎え、ハードコアとの出会いやトナカイ、北極、配達スケジュールについて聞く。",
+   "topic": "サンタが語るクリスマス映画。映画の中のサンタ像と『サンタクロース』の物語"
+  },
+  {
+   "id": "2026-12-29-Ul7EpJpnIdo-1377",
+   "date": "2026-12-29",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": null,
+   "title": "Dash Macro Discourse and SF6 Patch impressions w",
+   "videoId": "Ul7EpJpnIdo",
+   "startSec": 1377,
+   "endSec": 1497,
+   "chapter": "Lord Knight | Extra Trashy / 22:57〜24:57「Being competitive without difficult execution」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1373,
+     "en": "systems that are actually um emerging from that. So that's an interesting thing. But I do want to get clarity on that because like just to make it clear the skill gap.",
+     "ja": "そこから実際に生まれてくるシステムだ。それは興味深い。でも、はっきりさせたい。スキル差をはっきりさせるためにね。",
+     "notes": []
+    },
+    {
+     "tSec": 1383,
+     "en": "If there was a player in BB as it is right now without a dash macro, one person has optimized their micro dash conversions to a T and they nail it 99% of the time. They have the combos and conversions that incorporate that and",
+     "ja": "今のBB（BlazBlue）にダッシュマクロがなくて、1人がマイクロダッシュのコンボ変換を完璧に最適化して99%決められるとする。そういうコンボや変換を持っている。",
+     "notes": []
+    },
+    {
+     "tSec": 1397,
+     "en": "one player is playing only using the buffer inputs, no micro dash combos or just like I can't handle that. I'm going to keep it as streamlined as possible.",
+     "ja": "もう1人はバッファ入力だけを使っていて、マイクロダッシュのコンボはなし。『無理だ。できるだけシンプルにしておく』という感じだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1405,
+     "en": "If you take two players playing the same character, like is it apparent how much better one is than the other? Can that person without the micro dash combos even compete? Like what is the discrepancy there?",
+     "ja": "同じキャラを使う2人のプレイヤーを比べたら、片方がどれだけ上手いかは明らか？ マイクロダッシュのコンボなしで、そもそも競えるの？ その差はどれくらい？",
+     "notes": []
+    },
+    {
+     "tSec": 1414,
+     "en": ">> Yes, of course.",
+     "ja": "うん、もちろん。",
+     "notes": []
+    },
+    {
+     "tSec": 1415,
+     "en": "Yeah, cuz cuz the the decision, you know, I held back cuz cuz Idom said the P word that I don't like. So I held back, but it's the decision making that they make in neutral of how they get the hit.",
+     "ja": "そう、判断だね。iDomが私の嫌いなPで始まる言葉を言ったから抑えたけど、ヒットをどう取るかというニュートラルでの意思決定だ。",
+     "notes": []
+    },
+    {
+     "tSec": 1429,
+     "en": "Uh so like uh like famously I'm not like a very like big on combos. Like I don't like I like doing them. They're fun. I like doing them, but I'm not like stressing doing the hardest combo in like or like the best combo for every",
+     "ja": "有名な話、私はコンボにそんなにこだわらない。やるのは好きだし楽しいけど、どんな状況でも一番難しいコンボや最善のコンボをやろうと必死にはならない。",
+     "notes": []
+    },
+    {
+     "tSec": 1442,
+     "en": "situation really. I'm more about like the outcome of like what the hit gets, right? Uh but it's still like very obvious when I'm playing versus like when someone else is playing just from like my neutral and like how I handle",
+     "ja": "むしろ、そのヒットで何が得られるかという結果を重視する。でも、私がプレイしている時と他の人がプレイしている時では、ニュートラルや状況の捌き方だけで、すごく明らかな違いがある。",
+     "notes": []
+    },
+    {
+     "tSec": 1454,
+     "en": "situations and stuff like that. Um like usually the I mean, I just think that about fighting games in general, by the way. Like combos are just like one way you could tell like what a like who's playing.",
+     "ja": "普段から格ゲー全般についてそう思っている。コンボは、誰がプレイしているか分かる方法の1つにすぎない。",
+     "notes": []
+    },
+    {
+     "tSec": 1467,
+     "en": "You know, like if if the only differentiator on who's playing is like the combos, I'm like, yo, that's a bad game, like high-key. I don't know. Like at this point we're playing like like a dunk contest basically.",
+     "ja": "誰がプレイしているかの違いがコンボだけだったら、『それは悪いゲームだ』と思う。本当に。今やダンクコンテストをやっているようなものだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1480,
+     "en": "[laughter] No?",
+     "ja": "（笑）違う？",
+     "notes": []
+    },
+    {
+     "tSec": 1480,
+     "en": ">> Yeah, but dunk contests are super sick.",
+     "ja": "うん、でもダンクコンテストはめちゃくちゃすごいよ。",
+     "notes": []
+    },
+    {
+     "tSec": 1482,
+     "en": ">> I was going to say dunk contests are hype. I'm not saying it's not cool. A dunk contest are cool. I've done combo contests before, you know? I've done combo >> But as someone who does love execution,",
+     "ja": "ダンクコンテストは盛り上がるって言おうとしてた。かっこよくないとは言ってない。ダンクコンテストはかっこいい。コンボコンテストもやったことがある。でも、操作技術（エグゼキューション）が好きな人間としては、",
+     "notes": []
+    },
+    {
+     "tSec": 1491,
+     "en": "it is nice to have that cuz Street Fighter really has mostly that's been sanded off a lot in modern Street",
+     "ja": "それがあるのは嬉しい。ストリートファイターでは、現代のストリートファイターでそういうものはほとんど削られてしまったから。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Lord Knightと語るダッシュマクロ論争とSF6パッチの感想",
+   "about": "Extra Trashy #69。Lord Knightを迎え、BlazBlueのダッシュマクロとSF6のパッチ変更について語る。",
+   "topic": "難しい操作なしでも競えるか。マイクロダッシュのコンボとニュートラルの判断の話"
+  },
+  {
+   "id": "2026-12-29-gM_Ck6-SN5o-2137",
+   "date": "2026-12-29",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠C",
+   "channel": null,
+   "title": "Behind the Curtain of The World's First Keyboard Luxury Brand",
+   "videoId": "gM_Ck6-SN5o",
+   "startSec": 2137,
+   "endSec": 2257,
+   "chapter": "37:37「Bo's leap from consulting, and who does what」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 2135,
+     "en": "the answer to anybody else is we can just do that. And I think that actually sort of brings us to your decision making Bo for joining the company. I think one of the things that you've often said is unique about working with us compared to",
+     "ja": "他の誰に対する答えも『それはできる』だ。それが、Bo、君が会社に入る決断につながると思う。君がよく言っていることの1つは、私たちと働くことが、君が働いてきた他の会社と比べて独特だということだ。つまり、私たちには、",
+     "notes": []
+    },
+    {
+     "tSec": 2147,
+     "en": "the other companies you've worked with is that we have the, I mean, luxury is a good word to use for it here. We have the luxury of being a brand that's built around low volume, creatively interesting, high priced stuff. And that is the",
+     "ja": "ここでは『贅沢（ラグジュアリー）』という言葉がぴったりだ。少量生産で、創造的に面白く、高価格なものを中心に作られたブランドであるという贅沢がある。それが",
+     "notes": []
+    },
+    {
+     "tSec": 2164,
+     "en": "luxury model. The only reason I like that model is because it gives us that exact thing. We can optimize for whatever we want and just making it as good as possible. And RD8 has worked with some very illustrious brands, including very",
+     "ja": "ラグジュアリーモデルだ。私がそのモデルを好きな唯一の理由は、まさにそれが得られるからだ。何を最適化するか自分たちで決めて、できるだけ良くすることだけに集中できる。RD8（字幕表記）は、とても有名なブランド、非常に",
+     "notes": []
+    },
+    {
+     "tSec": 2179,
+     "en": "internationally well known luxury brands. And you said that working with us, we're as far down the end of that spectrum as you've experienced in in almost I can imagine working as a consultant is a",
+     "ja": "国際的に有名なラグジュアリーブランドと仕事をしてきた。そして君は、私たちと働くことが、そのスペクトルの端にいると言った。コンサルタントとして働くのは、想像するに、",
+     "notes": []
+    },
+    {
+     "tSec": 2197,
+     "en": "fantastic career. You get to work with these highly organized companies that make extremely interesting products. And you get to actually work with the best people there around that are",
+     "ja": "素晴らしいキャリアだ。とても組織化された、非常に面白い製品を作る会社と働ける。そして、その分野で最高の人たちと一緒に働ける。",
+     "notes": []
+    },
+    {
+     "tSec": 2213,
+     "en": "extremely good at that specific things that they do. Highly organized, we do not offer. Yes, I know. It's very rare that you as an engineer get to work on things for the sole purpose of just making it as good as possible. There's always a",
+     "ja": "その特定のことに極めて優れた人たちだ。『非常に組織化されている』は、私たちは提供していない。うん、分かってる。エンジニアとして、ただできるだけ良くするためだけに物事に取り組めるのは、とても珍しい。いつも",
+     "notes": []
+    },
+    {
+     "tSec": 2227,
+     "en": "cost perspective, a scale perspective, particular needs and wishes of a lot of different people.",
+     "ja": "コストの視点、規模の視点、多くの異なる人々の特定のニーズや希望がある。",
+     "notes": []
+    },
+    {
+     "tSec": 2236,
+     "en": "There's something singularly interesting about making products for no other reasons than to make as good as humanly possible with a small group of people. That's a very, very rewarding. And then you could say working with luxury items in a scale like this is interesting because",
+     "ja": "小さなグループで、できるだけ人間として良くすること以外の理由なしに製品を作ることには、独特の面白さがある。それはとても、とてもやりがいがある。そして、この規模でラグジュアリーなものと働くことは面白いと言える。なぜなら",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "manual",
+   "fullSubtitles": true,
+   "titleJa": "世界初のキーボード・ラグジュアリーブランドの舞台裏",
+   "about": "高級キーボードブランド Norbauer のインタビュー。数千ドルのキーボードが売れる理由とブランドの裏側を聞く。",
+   "topic": "Boがコンサルティングから転じた理由と、少量生産・高価格ブランドで働く贅沢"
   }
  ],
  "bonuses": [
@@ -32879,6 +33351,42 @@
    "sourceSec": 295,
    "sourceLabel": "wzvO0rKetZo（Sydney Serena、4:55〜「going to be a new staple for me」）",
    "encounterCount": 1
+  },
+  {
+   "id": "v252",
+   "date": "2026-12-29",
+   "text": "discrepancy",
+   "meaning": "差・食い違い",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "Ul7EpJpnIdo",
+   "sourceSec": 1405,
+   "sourceLabel": "Ul7EpJpnIdo（Trash Talk w/ Brian_F、23:25〜「what is the discrepancy there」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v253",
+   "date": "2026-12-29",
+   "text": "obsessed with 〜",
+   "meaning": "〜に夢中になっている（再会2回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "wzvO0rKetZo",
+   "sourceSec": 450,
+   "sourceLabel": "wzvO0rKetZo（Sydney Serena、7:30〜「She is obsessed with turtlenecks」）",
+   "encounterCount": 2
+  },
+  {
+   "id": "v254",
+   "date": "2026-12-29",
+   "text": "luxury",
+   "meaning": "贅沢・高級であること（再会2回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "gM_Ck6-SN5o",
+   "sourceSec": 2147,
+   "sourceLabel": "gM_Ck6-SN5o（Norbauer & Co. / Taeha Types、35:47〜「we have the luxury of being a brand」）",
+   "encounterCount": 2
   }
  ]
 }
