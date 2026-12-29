@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T22:28:00.220Z",
+ "generatedAt": "2026-12-29T22:33:10.115Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -30239,6 +30239,454 @@
    "titleJa": "世界初のキーボード・ラグジュアリーブランドの舞台裏",
    "about": "高級キーボードブランド Norbauer のインタビュー。数千ドルのキーボードが売れる理由とブランドの裏側を聞く。",
    "topic": "Boがコンサルティングから転じた理由と、少量生産・高価格ブランドで働く贅沢"
+  },
+  {
+   "id": "2026-12-30-wzvO0rKetZo-480",
+   "date": "2026-12-30",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": null,
+   "title": "i paid strangers to style me based on my pinterest board",
+   "videoId": "wzvO0rKetZo",
+   "startSec": 480,
+   "endSec": 600,
+   "chapter": "10:00",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 488,
+     "en": "loved them much more. Something about this bow just doesn't do it for me. I also didn't save anything like this, and that's the whole point of this video, so. Okay, I just tried on the pencil",
+     "ja": "もっと好きだった。このリボンはどうも私にはピンとこない。こんなものは保存もしていなかったし、それがこの動画の趣旨なのに。ペンシル",
+     "notes": []
+    },
+    {
+     "tSec": 500,
+     "en": "skirt, which I love. It's very neutral, like nothing crazy, but the fit [music] of it's like fantastic. It goes great actually with this sweater. I threw on some little heels that I have, and [music]",
+     "ja": "スカートを試着したけど、すごく気に入った。とてもニュートラルで、特に派手じゃないけど、フィット感が素晴らしい。このセーターにも本当によく合う。持っている小さなヒールを履いて、",
+     "notes": []
+    },
+    {
+     "tSec": 514,
+     "en": "this outfit, I would say, is very similar to my board and everything that I was saving. I love this outfit. Like this is the fit right here that I'm going to be wearing. So, [applause] You guys are going to need to humble me",
+     "ja": "このコーデは、私のボードや保存していたものにとても似ていると思う。このコーデが大好き。これが私が着るフィットだ。だから、私が退屈なら謙虚にさせて",
+     "notes": []
+    },
+    {
+     "tSec": 530,
+     "en": "if I just [music] am boring. Am I just boring? Because why don't I like this?",
+     "ja": "ほしい。私はただ退屈なだけ？ なんでこれが好きじゃないんだろう？",
+     "notes": []
+    },
+    {
+     "tSec": 535,
+     "en": "Uh, okay. Actually, don't think I'm boring. I just Velvet for me is just really tough for me to like personally.",
+     "ja": "私は退屈じゃないと思う。ベルベットは私にとって本当に好きになるのが難しいだけだ。",
+     "notes": []
+    },
+    {
+     "tSec": 541,
+     "en": "[music] I think it can just look cheap really easily. I don't love this. I would never wear this. I feel like even just looking at me right now, I this doesn't like who am I? This does not this doesn't feel",
+     "ja": "すごく安っぽく見えやすいと思う。これは好きじゃない。絶対に着ない。今の私を見ても、これは私じゃない感じがする。これは私らしく",
+     "notes": []
+    },
+    {
+     "tSec": 551,
+     "en": "like me. Obviously, there's nothing revolutionary about this top, but it does what it needs to do.",
+     "ja": "感じない。もちろん、このトップスに革新的なところはないけど、必要なことはしてくれる。",
+     "notes": []
+    },
+    {
+     "tSec": 557,
+     "en": "It is very thin, but I think I could just layer this with something and it's cute, you know? It's simple. I actually really like this like dusty pink [music] color. I do have one more box to go. And this is the biggest one yet. Oh, that's",
+     "ja": "とても薄いけど、何かと重ね着すればかわいいと思う。シンプルだ。このくすんだピンク色が本当に好き。あと1箱ある。これが今までで一番大きい。あれは",
+     "notes": []
+    },
+    {
+     "tSec": 573,
+     "en": "my address.",
+     "ja": "私の住所だ。",
+     "notes": []
+    },
+    {
+     "tSec": 576,
+     "en": "Okay, last but not least, I think this one was the most expensive. This one was $185. Her name is Candace, and this one I also found on Etsy. Etsy, Etsy's the best. I love Etsy. I'm feeling weirdly sentimental that this is my last",
+     "ja": "最後に、これが一番高かったと思う。185ドルだった。彼女の名前はキャンディスで、これもEtsyで見つけた。Etsyは最高。Etsyが大好き。今日の最後の公式",
+     "notes": []
+    },
+    {
+     "tSec": 590,
+     "en": "official unboxing today.",
+     "ja": "開封だと思うと、変に感傷的になる。",
+     "notes": []
+    },
+    {
+     "tSec": 592,
+     "en": "Like this gives such a dopamine hit, kind of unlike anything else. Ooh, okay, packaging is really cute. Oh, it looks like there's multiple. Wow. All right.",
+     "ja": "他のものとは違うドーパミンの快感がある。包装が本当にかわいい。複数入っているみたい。わあ、よし。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Pinterestボードをもとに、知らない人にお金を払ってコーデしてもらった",
+   "about": "Sydney SerenaのVlog。Pinterestボードを古着セラー3人に送り、自分のために古着を探してもらう。",
+   "topic": "古着コーデの試着。ペンシルスカートが気に入り、ベルベットは苦手で、最後の箱を開ける"
+  },
+  {
+   "id": "2026-12-30-ypMYQEcDPA4-1159",
+   "date": "2026-12-30",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": null,
+   "title": "An Interview With SANTA CLAUS: The HardLore Christmas Special",
+   "videoId": "ypMYQEcDPA4",
+   "startSec": 1159,
+   "endSec": 1279,
+   "chapter": "21:19「Santa on Working with Coca-Cola」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1155,
+     "en": "Ryan Gosling uh called and um Will Frell.",
+     "ja": "ライアン・ゴズリングとウィル・フェレル（字幕表記）から電話があった。",
+     "notes": []
+    },
+    {
+     "tSec": 1160,
+     "en": "It's on it's on >> Oh, that's Ryan Reynolds.",
+     "ja": "それはライアン・レイノルズだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 1162,
+     "en": ">> Ryan Reynolds, >> right?",
+     "ja": "ライアン・レイノルズ、だよね？",
+     "notes": []
+    },
+    {
+     "tSec": 1163,
+     "en": ">> Oh, [laughter] in 1931, you start working for the Coca-Cola Corporation. That's when we really start seeing the Santa Claus that people recognize today.",
+     "ja": "1931年にコカ・コーラ社で働き始める。今日みんなが思い浮かべるサンタクロースを本当に見かけるようになるのはそこからだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1177,
+     "en": ">> Let's not get it twisted. I'm not working for Coca-Cola. CocaCola kind of uses my image and kind of created the current version of my image, let's say, because they popularized the look of Santa Claus with the red suit and the",
+     "ja": "誤解しないでくれ。俺はコカ・コーラで働いているわけじゃない。コカ・コーラが俺のイメージを使って、今の俺のイメージを作ったようなものだ。赤いスーツと",
+     "notes": []
+    },
+    {
+     "tSec": 1192,
+     "en": "white fur and the big black belt >> and the big pointy hat and everything.",
+     "ja": "白い毛皮、大きな黒いベルト、大きな尖った帽子など、サンタクロースの見た目を広めたからだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1196,
+     "en": "And I mean, before that, I wore red and I wore fur and everything, but they really Madison Avenue did it with this really sharp look, >> right?",
+     "ja": "それ以前も赤い服と毛皮は着ていたけど、マディソン・アベニューがこのすごくシャープな見た目を作ったんだよね。",
+     "notes": []
+    },
+    {
+     "tSec": 1206,
+     "en": ">> And it just sort of caught on.",
+     "ja": "それがなんとなく広まった。",
+     "notes": []
+    },
+    {
+     "tSec": 1207,
+     "en": "Everyone's like, \"Well, that's what Santa Claus looks like.\" Now, if you look at every cartoon or book of Santa Claus after that, it's like this. So, give people what they want. I started dressing like that.",
+     "ja": "みんな『サンタクロースってこういう見た目だよね』となった。その後のサンタの漫画や本を見ると、全部こうなっている。だから、みんなが望むものを与えようと、俺もそう着るようになった。",
+     "notes": []
+    },
+    {
+     "tSec": 1216,
+     "en": "So, I owe a great debt to Coca-Cola for coming up with such a iconic look.",
+     "ja": "こんな象徴的な見た目を考えてくれたコカ・コーラには、大きな借りがある。",
+     "notes": []
+    },
+    {
+     "tSec": 1220,
+     "en": ">> Well, how do you then reconcile your DIY roots with being the face of a multinational corporation?",
+     "ja": "では、DIYのルーツと、多国籍企業の顔であることを、どう両立させているのですか？",
+     "notes": []
+    },
+    {
+     "tSec": 1228,
+     "en": ">> You know, they say there's no ethical consumption in capitalism, but you know, you got to do what you got to do. I mean that 1931 there was a lot going on because 1929 you had the stock market crash, American depression, we had a",
+     "ja": "資本主義に倫理的な消費はないと言われるけど、やらなきゃいけないことはやるしかない。1931年は色々あった。1929年に株式市場の暴落、アメリカの大恐慌、",
+     "notes": []
+    },
+    {
+     "tSec": 1240,
+     "en": "European depression in 1931.",
+     "ja": "1931年にはヨーロッパの恐慌もあった。",
+     "notes": []
+    },
+    {
+     "tSec": 1242,
+     "en": "Uh the price of a stamp went up to 2 cents. Crazy.",
+     "ja": "切手の値段が2セントに上がった。すごいね。",
+     "notes": []
+    },
+    {
+     "tSec": 1246,
+     "en": "UK went off the gold standard. Uh and Nevada legalizes gambling.",
+     "ja": "イギリスは金本位制を離れた。ネバダはギャンブルを合法化した。",
+     "notes": []
+    },
+    {
+     "tSec": 1251,
+     "en": ">> So it's like suddenly wow. It's like what's left? You know, we're off we're off um uh what's the one? Prohibition for like six years by then. Everyone's loaded.",
+     "ja": "突然『何が残っているんだ？』という感じだ。禁酒法が終わって6年くらい経っていて、みんな酔っ払っている。",
+     "notes": []
+    },
+    {
+     "tSec": 1261,
+     "en": ">> Yeah. So, the best we can do is try to bring some Christmas joy to try to, you know, I mean, Coca-Cola, do they sponsor me? Not really. But you have a sponsor, right? The the hard lore is uh the monster.",
+     "ja": "できる最善は、クリスマスの喜びを届けようとすることだ。コカ・コーラが俺のスポンサーかって？ そうでもない。でも君たちにはスポンサーがいるよね。HardLoreはモンスターだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1272,
+     "en": ">> Is this No, is this a energy drink?",
+     "ja": "これはエナジードリンク？",
+     "notes": []
+    },
+    {
+     "tSec": 1274,
+     "en": ">> Yeah. And they're and they're the best partners, honestly.",
+     "ja": "うん。正直、最高のパートナーだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 1276,
+     "en": ">> And their guy uh Tim Dale, top man. Nice list forever.",
+     "ja": "彼らの担当のティム・デールはトップだ。永久に良い子リスト入りだ。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "サンタクロース：HardLoreクリスマス特別編",
+   "about": "HardLoreのクリスマス特別編。サンタクロースを迎え、ハードコアとの出会いやトナカイ、北極、配達スケジュールについて聞く。",
+   "topic": "サンタとコカ・コーラ。赤いスーツの見た目の広まりとDIYのルーツの両立"
+  },
+  {
+   "id": "2026-12-30-1fcD-aVO6-A-1710",
+   "date": "2026-12-30",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠A",
+   "channel": null,
+   "title": "DF Retro Super Show #029: The Big Xbox 25 Edition - Every Launch OG Xbox Game Tested",
+   "videoId": "1fcD-aVO6-A",
+   "startSec": 1710,
+   "endSec": 1830,
+   "chapter": "30:30「Microsoft & Bungie」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1707,
+     "en": "because they were really taking random stabs at everything and a lot of it was a failure but it was a fun failure. like I enjoyed it. But I think the big one that they actually did, the big move that they made is that they I guess the",
+     "ja": "彼らは本当に何にでも闇雲に手を出していて、その多くは失敗だったけど、楽しい失敗だった。俺は楽しんだ。でも、彼らが実際にやった大きなこと、大きな動きは、翌年",
+     "notes": []
+    },
+    {
+     "tSec": 1720,
+     "en": "following year had acquired Bungie.",
+     "ja": "Bungieを買収したことだと思う。",
+     "notes": []
+    },
+    {
+     "tSec": 1723,
+     "en": ">> Yes.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 1723,
+     "en": ">> And this this is the most important move that they ever made. I would say at the beginning I I maintain that without Bungie, >> the Xbox would have died off. I don't think it would have been a success. And",
+     "ja": "これは彼らがやった最も重要な動きだ。最初から言っているけど、BungieがなければXboxは消えていた。成功しなかったと思う。そして",
+     "notes": []
+    },
+    {
+     "tSec": 1734,
+     "en": "I don't I don't think we'd have >> the mult the Xboxes that follow because >> yeah, >> Halo was that important. But nobody knew this yet. So Halo had been in development for years, right?",
+     "ja": "その後のXboxもなかったと思う。Haloがそれだけ重要だったからだ。でも、まだ誰も知らなかった。Haloは何年も開発中だったよね？",
+     "notes": []
+    },
+    {
+     "tSec": 1745,
+     "en": ">> Where where was Bun like please inform me like or enlighten me where was Bungie when they bought them? Like what kind of statue they had?",
+     "ja": "Bungieはどこにいたの？ 教えてほしい。買収したとき、Bungieはどんな地位だったの？",
+     "notes": []
+    },
+    {
+     "tSec": 1755,
+     "en": ">> So not sort of. So obviously I got to know Bungie from the early days actually on the Mac because my good friend Adam had a Mac and also wanted games and I remember he got Marathon for it and that",
+     "ja": "そうでもない。俺がBungieを知ったのは初期のMacで、親友のアダムがMacを持っていてゲームも欲しがり、Marathonを手に入れたのを覚えている。それは",
+     "notes": []
+    },
+    {
+     "tSec": 1770,
+     "en": "was extremely cool. I mean I had Doom. I thought Doom was still better, but Marathon had this really deep atmosphere. And so that basically made me a fan. And I remember they also like published some stuff like we played",
+     "ja": "すごくかっこよかった。俺はDoomを持っていて、Doomの方が良いと思ったけど、Marathonにはすごく深い雰囲気があった。それでファンになった。彼らが出版したものも覚えていて、Macで",
+     "notes": []
+    },
+    {
+     "tSec": 1781,
+     "en": "Weekend Warrior that was published by them on the Mac. Not a great game. They didn't actually make it. But the one that got me was Myth. Myth: The Fallen Lords was an awesome real-time strategy game with 3D graphics. And Myth is",
+     "ja": "彼らが出版したWeekend Warriorを遊んだ。良いゲームではなかった。彼らが実際に作ったわけではない。でも俺を掴んだのはMythだ。Myth: The Fallen Lordsは3Dグラフィックスの素晴らしいリアルタイムストラテジーだった。Mythは",
+     "notes": []
+    },
+    {
+     "tSec": 1794,
+     "en": "really important because it does for real-time strategy what Halo does for shooters. in that it got rid of things like base building and resource gathering and it just purely focused on the tactics of moving your units and you",
+     "ja": "リアルタイムストラテジーに対して、Haloがシューターに対してやったことをやった点で重要だ。基地建設や資源集めをなくし、ユニットを動かす戦術だけに純粋に集中した。君には",
+     "notes": []
+    },
+    {
+     "tSec": 1808,
+     "en": "had an army that you had to cultivate.",
+     "ja": "育てるべき軍隊があった。",
+     "notes": []
+    },
+    {
+     "tSec": 1810,
+     "en": "They could die and you would lose them in future battles, but you're essentially moving across the land in this full 3D world. Uh, and when you blow things up, by the way, you can actually deform the terrain and",
+     "ja": "彼らは死ぬことがあり、後の戦闘で失うこともあるけど、基本的にこの完全な3D世界で土地を移動する。物を爆破すると、地形を変形させることもできるし、",
+     "notes": []
+    },
+    {
+     "tSec": 1820,
+     "en": "everything. And it was this super awesome engaging strategy game. And it even shipped with Mac and Windows versions directly on the disc.",
+     "ja": "何でもできる。すごく魅力的で楽しいストラテジーゲームだった。Mac版とWindows版が直接ディスクに入って出荷されていた。",
+     "notes": []
+    },
+    {
+     "tSec": 1827,
+     "en": "And it's from these origins of Marathon that Halo started. And I've covered this",
+     "ja": "Haloが始まったのは、このMarathonの起源からだ。これについては取り上げてきた。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "DF Retro Super Show #029：初代Xbox25周年特集、発売タイトル全検証",
+   "about": "Digital Foundryのレトロ座談会。初代Xbox25周年を記念し、全地域の発売タイトルを振り返る長尺回。",
+   "topic": "MicrosoftとBungie。Bungie買収がXboxとHaloにとって重要だった話"
+  },
+  {
+   "id": "2026-12-30-Ul7EpJpnIdo-1941",
+   "date": "2026-12-30",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": null,
+   "title": "Dash Macro Discourse and SF6 Patch impressions w",
+   "videoId": "Ul7EpJpnIdo",
+   "startSec": 1941,
+   "endSec": 2061,
+   "chapter": "Lord Knight | Extra Trashy / 32:21〜34:21「Option Selects in Blazblue」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1938,
+     "en": ">> Yeah. Um that's the main thing for back dash pretty much. Uh the real sorcery is actually four dash. Um four dash is like the huge, huge, huge, huge, huge one.",
+     "ja": "うん。バックダッシュについては、だいたいそれが主だね。本当の魔術は前ダッシュだ。前ダッシュはとにかく、とにかく、とにかく、とにかく大きいやつだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1949,
+     "en": "Uh and we're talking with a couple of homies over the weekend. I also like we also realized something about why GGST is the way it is through talking about the dash button in BB.",
+     "ja": "週末に仲間数人と話していて、BBのダッシュボタンの話から、GGSTがなぜああなっているのかについても気づいたことがある。",
+     "notes": []
+    },
+    {
+     "tSec": 1959,
+     "en": "So, um this is going to this is going to be very technical. So, I'm sorry. I will do my best to explain when I talk about.",
+     "ja": "これはかなり技術的な話になる。ごめん。話すときにできるだけ説明する。",
+     "notes": []
+    },
+    {
+     "tSec": 1964,
+     "en": "I do have a video. Okay. We're we're dumb dumb Street Fighter players, Capcom heads here, so.",
+     "ja": "動画もあるよ。俺たちはおバカなストリートファイタープレイヤー、Capcomファンだからね。",
+     "notes": []
+    },
+    {
+     "tSec": 1967,
+     "en": ">> Whoa, you're a dumb dumb Street Fighter player. I know I play some strive. Whoa, whoa, whoa.",
+     "ja": "おい、お前がおバカなストリートファイタープレイヤーだって？ 俺はStriveも少しやるぞ。おいおい。",
+     "notes": []
+    },
+    {
+     "tSec": 1971,
+     "en": ">> Whoa. That's true. That's true. I don't flex in his anime qualifications. Well, the audience going to be dumb dumb Street Fighter players too like me. So, let's try to I'll I'll try to bring us up for air if we need to.",
+     "ja": "そうだね、その通り。アニメ格ゲーの資格を自慢したりしない。視聴者も俺みたいなおバカなストリートファイタープレイヤーだろう。だから、必要なら息継ぎできるようにするよ。",
+     "notes": []
+    },
+    {
+     "tSec": 1980,
+     "en": ">> Yes, yes. Okay. Uh so, BlazBlue is a game that's no known for mobility, right? You touched on this >> Mhm.",
+     "ja": "うん、うん。BlazBlueは機動力で知られるゲームだよね。その話もした。",
+     "notes": []
+    },
+    {
+     "tSec": 1986,
+     "en": ">> and stuff. Uh this is a game you can super jump, double jump, and like some characters can fly, some characters characters characters with movement, characters are fast on the ground. It's a it's like a fast game. Uh now, in this",
+     "ja": "スーパージャンプ、2段ジャンプができて、飛べるキャラもいて、移動手段を持つキャラ、地上で速いキャラがいる。速いゲームだ。そしてこの",
+     "notes": []
+    },
+    {
+     "tSec": 1996,
+     "en": "game, uh there is a special state from landing from the air.",
+     "ja": "ゲームには、空中から着地したときの特殊な状態がある。",
+     "notes": []
+    },
+    {
+     "tSec": 2002,
+     "en": "So, as long as you don't have like a forced landing recovery, you can access this state on landing. Right? And in this state, you are you can't do a lot of stuff. Like the game locks you out from doing almost everything. The only",
+     "ja": "強制的な着地硬直がなければ、着地時にその状態に入れる。その状態では、できることがあまりない。ゲームがほぼすべてを封じてしまう。できるのは",
+     "notes": []
+    },
+    {
+     "tSec": 2016,
+     "en": "things you could do are uh jump, uh walk. Sorry. Wait, you're unable to. My bad. I I always get it backwards. You can't jump, you can't back dash, you can't walk in this state. Um you can enter proximity guard in this state. Uh",
+     "ja": "ジャンプ、歩き。ごめん、待って。いつも逆に覚えてしまう。その状態ではジャンプもバックダッシュも歩きもできない。その状態で近接ガードに入ることはできる。",
+     "notes": []
+    },
+    {
+     "tSec": 2031,
+     "en": "you could forward dash other states, it's really important. Uh and you could like barrier block out of the state.",
+     "ja": "前ダッシュもできる。他の状態も大事だ。バリアブロックでその状態から出ることもできる。",
+     "notes": []
+    },
+    {
+     "tSec": 2036,
+     "en": "There might be like one more thing you can do. So basically, with the dash button, what you could do now is you can enter this state and buffer things perfectly all the time while not being vulnerable.",
+     "ja": "もう1つできることがあるかもしれない。基本的にダッシュボタンがあると、その状態に入って、無防備にならずに常に完璧に仕込みを入れられるようになる。",
+     "notes": []
+    },
+    {
+     "tSec": 2048,
+     "en": "So, what this means is like we can create a theory situation. So, like let's say you play shows, you play Ragna, I play Jin. Okay. So, I I like jump at you with Jin and I land and you like see me you see me flicker for a",
+     "ja": "つまり、理論上の状況を作れる。例えば君がショウズ（字幕表記）でラグナを使い、俺がジンを使うとする。ジンで君に飛び込んで着地して、君が俺がちらつくのを見て、",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Lord Knightと語るダッシュマクロ論争とSF6パッチの感想",
+   "about": "Extra Trashy #69。Lord Knightを迎え、BlazBlueのダッシュマクロとSF6のパッチ変更について語る。",
+   "topic": "BlazBlueのオプションセレクト。着地状態とダッシュボタンで仕込みを入れる話"
   }
  ],
  "bonuses": [
@@ -33387,6 +33835,42 @@
    "sourceSec": 2147,
    "sourceLabel": "gM_Ck6-SN5o（Norbauer & Co. / Taeha Types、35:47〜「we have the luxury of being a brand」）",
    "encounterCount": 2
+  },
+  {
+   "id": "v255",
+   "date": "2026-12-30",
+   "text": "proximity guard",
+   "meaning": "近接ガード（相手の攻撃が近くにあるときに自動でガード状態になること）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "Ul7EpJpnIdo",
+   "sourceSec": 1941,
+   "sourceLabel": "Ul7EpJpnIdo（Trash Talk w/ Brian_F、チャプター「Option Selects in Blazblue」32:21〜「enter proximity guard」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v256",
+   "date": "2026-12-30",
+   "text": "reconcile 〜 with 〜",
+   "meaning": "〜と〜を両立させる・折り合いをつける",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "ypMYQEcDPA4",
+   "sourceSec": 1159,
+   "sourceLabel": "ypMYQEcDPA4（HARDLORE、チャプター「Santa on Working with Coca-Cola」19:19〜「reconcile your DIY roots with being the face」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v257",
+   "date": "2026-12-30",
+   "text": "doesn't do it for me",
+   "meaning": "私にはピンとこない・惹かれない",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "wzvO0rKetZo",
+   "sourceSec": 480,
+   "sourceLabel": "wzvO0rKetZo（Sydney Serena、8:00〜「this bow just doesn't do it for me」）",
+   "encounterCount": 1
   }
  ]
 }
