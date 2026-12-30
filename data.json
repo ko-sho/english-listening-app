@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T22:33:10.115Z",
+ "generatedAt": "2026-12-30T22:26:45.866Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -30687,6 +30687,508 @@
    "titleJa": "Lord Knightと語るダッシュマクロ論争とSF6パッチの感想",
    "about": "Extra Trashy #69。Lord Knightを迎え、BlazBlueのダッシュマクロとSF6のパッチ変更について語る。",
    "topic": "BlazBlueのオプションセレクト。着地状態とダッシュボタンで仕込みを入れる話"
+  },
+  {
+   "id": "2026-12-31-wzvO0rKetZo-600",
+   "date": "2026-12-31",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": null,
+   "title": "i paid strangers to style me based on my pinterest board",
+   "videoId": "wzvO0rKetZo",
+   "startSec": 600,
+   "endSec": 720,
+   "chapter": "12:00",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 602,
+     "en": "Oh my gosh. There's a lot in here.",
+     "ja": "わあ。ここにたくさん入ってる。",
+     "notes": []
+    },
+    {
+     "tSec": 605,
+     "en": "Everything is wrapped. Where do I start?",
+     "ja": "全部包まれてる。どこから始めよう？",
+     "notes": []
+    },
+    {
+     "tSec": 608,
+     "en": "Um, I'm going to start here. I think these are shoes from when I held them up. Ooh. Oh my gosh. Woah. This is so cool. What? This is",
+     "ja": "えっと、ここから始める。持ち上げた感じ、これは靴だと思う。おお。わあ。うわ、これはすごくクール。何？ これは、",
+     "notes": []
+    },
+    {
+     "tSec": 621,
+     "en": "Oh my gosh. Wow, she's good. She really looked at my board. Not only did I have boots on there, but I had so much of this fur trim that I said at the beginning of the video I was really hoping [music] one of the sellers would",
+     "ja": "わあ。すごい、彼女は上手い。本当に私のボードを見てくれた。ブーツがあっただけじゃなく、このファーの縁取りがたくさんあって、動画の最初に、セラーの誰かが取り入れてくれるといいなと言っていたものだ。",
+     "notes": []
+    },
+    {
+     "tSec": 634,
+     "en": "sort of incorporate.",
+     "ja": "何とか取り入れてくれた。",
+     "notes": []
+    },
+    {
+     "tSec": 635,
+     "en": "I love these. These are perfect. I'm also loving this unboxing experience.",
+     "ja": "これ、大好き。完璧だ。開封の体験も気に入っている。",
+     "notes": []
+    },
+    {
+     "tSec": 640,
+     "en": "It's kind of elevating the whole mystery element to it all.",
+     "ja": "全体のミステリー感を高めてくれる感じがする。",
+     "notes": []
+    },
+    {
+     "tSec": 645,
+     "en": "Oh.",
+     "ja": "おお。",
+     "notes": []
+    },
+    {
+     "tSec": 646,
+     "en": "Woah, we have some more fur.",
+     "ja": "うわ、ファーがもっとある。",
+     "notes": []
+    },
+    {
+     "tSec": 649,
+     "en": "Oh my god, is this a little scarf like collar? Yes!",
+     "ja": "わあ、これは小さなスカーフみたいな襟？ うん！",
+     "notes": []
+    },
+    {
+     "tSec": 654,
+     "en": "Yes, yes, yes! This is so good. This is so good. She listened. She looked at my board and she really paid attention. I feel seen right now. I feel so seen and understood.",
+     "ja": "うん、うん、うん！ これはすごくいい。すごくいい。彼女は聞いてくれた。私のボードを見て、本当に注意を払ってくれた。今、見てもらえていると感じる。すごく見てもらえて、理解されていると感じる。",
+     "notes": []
+    },
+    {
+     "tSec": 667,
+     "en": "Ooh, we have two pieces. So I assume she's meaning for this to be a full outfit, a completed styled look. Okay, let's see. Oh my gosh, this is so cool.",
+     "ja": "おお、2点ある。だから、これはフルコーデ、完成したスタイリングになるように意図しているんだと思う。じゃあ見てみよう。わあ、これはすごくクール。",
+     "notes": []
+    },
+    {
+     "tSec": 680,
+     "en": "Look at this skirt with the fringe at the bottom. When I add stuff on my board that had a little bit of character, it was stuff like this that I was looking for. Love the texture. Love the design.",
+     "ja": "裾にフリンジのあるこのスカートを見て。私がボードに、少し個性のあるものを追加した時、探していたのはこういうものだった。質感が好き。デザインが好き。",
+     "notes": []
+    },
+    {
+     "tSec": 691,
+     "en": "She paired it with this very simple black turtleneck. Oh my god, I'm so excited about the skirt. The skirt is so cool. This girl's so good. [music] Wow.",
+     "ja": "彼女はこれを、とてもシンプルな黒いタートルネックと合わせた。わあ、このスカートにすごくワクワクする。スカートがすごくクール。この子はすごく上手い。すごい。",
+     "notes": []
+    },
+    {
+     "tSec": 702,
+     "en": "Like, who is she? We have another full look, which I love because it takes out [music] any of the guesswork because she already put the look together. It's the little things. The leather skirt. Yes, this is something that I specifically",
+     "ja": "彼女は何者？ もう1つフルコーデがあって、それが嬉しい。彼女がすでにコーデを組み立ててくれているから、推測する手間が省ける。小さなことが大事。レザースカート。うん、これは私が具体的に、",
+     "notes": []
+    },
+    {
+     "tSec": 715,
+     "en": "remember saving because kind of like an everyday sort of essential that I thought that I needed in my closet. This",
+     "ja": "保存したのを覚えているものだ。クローゼットに必要だと思った、日常的な必需品みたいなものだから。これは、",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Pinterestボードをもとに、知らない人にお金を払ってコーデしてもらった",
+   "about": "Sydney SerenaのVlog。Pinterestボードを古着セラー3人に送り、自分のために古着を探してもらう。",
+   "topic": "最後の箱の開封。ファーのブーツやフリンジのスカートなど、ボードをよく見たコーデに感動する"
+  },
+  {
+   "id": "2026-12-31-ypMYQEcDPA4-1279",
+   "date": "2026-12-31",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": null,
+   "title": "An Interview With SANTA CLAUS: The HardLore Christmas Special",
+   "videoId": "ypMYQEcDPA4",
+   "startSec": 1279,
+   "endSec": 1399,
+   "chapter": "23:19「Hardcore Evolving Through the Decades」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 1275,
+     "en": "partners, honestly.",
+     "ja": "正直、パートナーだね。",
+     "notes": []
+    },
+    {
+     "tSec": 1276,
+     "en": ">> And their guy uh Tim Dale, top man. Nice list forever.",
+     "ja": "彼らの担当のTim Daleは最高だ。Nice List Forever。",
+     "notes": []
+    },
+    {
+     "tSec": 1281,
+     "en": ">> Uh Tim is my monster rep for for the listeners. Great guy. Lifetime corman.",
+     "ja": "Timは、聞いている人向けに言うと、僕のMonsterの担当者だ。素晴らしい人だ。生涯のハードコアマンだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1287,
+     "en": ">> We left off with Hardcore Talk in the early 80s. How do you feel about [clears throat] the the ways that uh hardcore has evolved since?",
+     "ja": "ハードコアの話は80年代前半で止まっていた。それ以降、ハードコアが進化してきたやり方についてどう感じている？",
+     "notes": []
+    },
+    {
+     "tSec": 1294,
+     "en": ">> Well, mid80s when the crossover things started happening. I had my doubts in ' 86 88 youth crew. Come on. Breakdown demo.",
+     "ja": "まあ、80年代半ばにクロスオーバーのものが始まった時、僕は疑っていた。86年、88年のユースクルー。おいおい。Breakdownのデモ。",
+     "notes": []
+    },
+    {
+     "tSec": 1303,
+     "en": "Sick of it all.",
+     "ja": "Sick of It All。",
+     "notes": []
+    },
+    {
+     "tSec": 1304,
+     "en": "RIP Luke Slapshot.",
+     "ja": "RIP、Luke Slapshot。",
+     "notes": []
+    },
+    {
+     "tSec": 1307,
+     "en": ">> Of course Santa loves Youth Crew.",
+     "ja": "もちろんサンタはユースクルーが大好きだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1309,
+     "en": ">> Of course. I feel like I kind of embody youth crew. I mean, some people think I created it. Tell you what, if Rey got into Christmas instead of Krishna, we might have him working at the North Pole right now.",
+     "ja": "もちろん。僕はある意味、ユースクルーを体現していると感じる。僕が作ったと思っている人もいる。言っておくけど、もしRayがクリシュナではなくクリスマスにハマっていたら、今頃彼は北極で働いていたかもしれない。",
+     "notes": []
+    },
+    {
+     "tSec": 1321,
+     "en": ">> Did it lose you in the in the early 90s?",
+     "ja": "90年代前半に、君は離れてしまった？",
+     "notes": []
+    },
+    {
+     "tSec": 1324,
+     "en": ">> The 90s were an interesting time. I mean, hardcore was not even hardcore for a certain extent.",
+     "ja": "90年代は面白い時代だった。ある意味、ハードコアはもはやハードコアですらなかった。",
+     "notes": []
+    },
+    {
+     "tSec": 1329,
+     "en": "Shelter, quicksand into another.",
+     "ja": "Shelter、Quicksand、Into Another。",
+     "notes": []
+    },
+    {
+     "tSec": 1332,
+     "en": "Everybody had these aspirations to do more >> and then everything gets more metallic.",
+     "ja": "みんな、もっとやろうという野心を持っていた。そして全部がもっとメタリックになっていく。",
+     "notes": []
+    },
+    {
+     "tSec": 1338,
+     "en": "How did you feel about that? Mind you, Tony Brummel is a rotten bastard, but Integrity, Earth Crisis, that era, that's all Santa's back.",
+     "ja": "それについてはどう感じた？ 断っておくけど、Tony Brummelは腐った野郎だけど、IntegrityやEarth Crisis、あの時代は全部サンタの味方だ。",
+     "notes": []
+    },
+    {
+     "tSec": 1347,
+     "en": ">> So, the Victory Record stuff, you love that >> Victory Records.",
+     "ja": "つまり、Victory Recordsのものは大好きなんだね。Victory Records。",
+     "notes": []
+    },
+    {
+     "tSec": 1350,
+     "en": "[laughter] >> That That [gasps] is shocking.",
+     "ja": "それは衝撃だ。",
+     "notes": []
+    },
+    {
+     "tSec": 1353,
+     "en": ">> I spent a lot of time with Semiortal Reindeer. Of course, Earth Crisis is my bag.",
+     "ja": "僕は半不死のトナカイたちと長い時間を過ごした。もちろんEarth Crisisは僕の好みだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1359,
+     "en": ">> That That is true. But a lot of that stuff lyrically is more aggressive, hateful, you know, Marauder and Allout War and bands like that.",
+     "ja": "それは本当だ。でも、その手のものの多くは歌詞がもっと攻撃的で憎しみに満ちている。MarauderやAll Out Warみたいなバンドとか。",
+     "notes": []
+    },
+    {
+     "tSec": 1367,
+     "en": ">> Yeah. But, you know, it's like people all think that all this that violence is automatically bad, but I mean, there's fictional violence.",
+     "ja": "うん。でも、みんな暴力は自動的に悪いものだと思っているけど、フィクションの暴力というものがある。",
+     "notes": []
+    },
+    {
+     "tSec": 1375,
+     "en": "Have you ever played Grand Theft Auto?",
+     "ja": "Grand Theft Autoをプレイしたことはある？",
+     "notes": []
+    },
+    {
+     "tSec": 1376,
+     "en": ">> I love it.",
+     "ja": "大好きだ。",
+     "notes": []
+    },
+    {
+     "tSec": 1377,
+     "en": ">> I mean, it's you're murdering people, shooting up police cars, and crashing cars, and doing terrible things to everybody.",
+     "ja": "つまり、人を殺したり、パトカーを撃ったり、車をぶつけたり、みんなにひどいことをしたりする。",
+     "notes": []
+    },
+    {
+     "tSec": 1384,
+     "en": ">> And it you don't go out and do all those things in real life.",
+     "ja": "そして現実の生活でそういうことを全部やるわけじゃない。",
+     "notes": []
+    },
+    {
+     "tSec": 1387,
+     "en": ">> It's just sort of it's just like not real, >> right? and and and having these experiences and these thoughts and kind of working them out, you know, everyone has these thoughts, you know, it's it's it's",
+     "ja": "それはただ、現実じゃない、ということだ。そう。そして、こういう経験や考えを持って、それを処理していくこと。みんなこういう考えを持っている。それは、",
+     "notes": []
+    },
+    {
+     "tSec": 1398,
+     "en": "it's harmless, you know, and it may",
+     "ja": "無害なんだ。そして、それは、",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "サンタクロース：HardLoreクリスマス特別編",
+   "about": "HardLoreのクリスマス特別編。サンタクロースを迎え、ハードコアとの出会いやトナカイ、北極、配達スケジュールについて聞く。",
+   "topic": "年代を追って進化するハードコア。ユースクルー、90年代、Victory Recordsと歌詞の攻撃性"
+  },
+  {
+   "id": "2026-12-31-zNceebht9TM-2220",
+   "date": "2026-12-31",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠B",
+   "channel": null,
+   "title": "Omri Cohen: Modular Synthesis, VCV Rack and Fungi | Harmonic Horizons 04",
+   "videoId": "zNceebht9TM",
+   "startSec": 2220,
+   "endSec": 2340,
+   "chapter": "39:00",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 2228,
+     "en": "course and and it's very interesting yeah I really like it it's very you ever try any of the other ones out like there's there's voltage out now um obviously we're talking about the grid so like have you have you kind of",
+     "ja": "もちろん、とても面白い。うん、本当に気に入っている。とても、他のものも試したことはある？ 今はVoltageが出ているし、もちろんGridの話をしているけど、それらを試して、",
+     "notes": []
+    },
+    {
+     "tSec": 2240,
+     "en": "experimented with those and seeing which one maybe sounds better or maybe you're just work used to the workflow vcv rack H well I tried I forgot how it's called the one that has doer and mutable",
+     "ja": "どれがもっと良く聞こえるか見たり、あるいは単にVCV Rackのワークフローに慣れているだけだったりする？ うん、試した。名前を忘れたけど、DoepferとMutable",
+     "notes": []
+    },
+    {
+     "tSec": 2251,
+     "en": "instruments sorry Cardinal no no no not but so I tried one and for it's like from a big company they make all sorts of vsts and plugins and they make also a modular environment like very Ur with",
+     "ja": "Instrumentsがあるやつ。ごめん、Cardinal。いやいや、そうじゃなくて。1つ試したんだけど、それは大企業から出ていて、色々なVSTやプラグインを作っていて、モジュラー環境も作っている。ユーロラックのメーカーととても、",
+     "notes": []
+    },
+    {
+     "tSec": 2267,
+     "en": "the with the UR manufacturers and stuff like this but it's was no no it's not voltage no no it was way too CPU heavy so I couldn't really do anything there before it started crackling and popping and stuff and then I tried voltage",
+     "ja": "ユーロラックのメーカーとかと一緒に。でも、それは、Voltageじゃない。いや、CPU負荷が重すぎて、バリバリ、ポップノイズが出始める前に何もできなかった。それでVoltage",
+     "notes": []
+    },
+    {
+     "tSec": 2281,
+     "en": "modular which is also great I think I still have it also I think it's great there are many modules there there are also third party developers and but as you said I I was already used to the workflow of vcv and",
+     "ja": "Modularを試したけど、それも素晴らしい。今も持っていると思うし、素晴らしいと思う。モジュールもたくさんあって、サードパーティの開発者もいる。でも、君が言ったように、僕はすでにVCVのワークフローに慣れていたし、",
+     "notes": []
+    },
+    {
+     "tSec": 2296,
+     "en": "VC V for me it's more than just a software I guess it's more of a community I mean vcv the the the the best thing about VC is that it's free and I don't mean because of the money I don't mean you",
+     "ja": "僕にとってVCVは、単なるソフトウェア以上のものだと思う。ある意味コミュニティだ。VCVの最高の点は無料であることだ。お金を払わなくていいという意味じゃない。無料だから、みんなが使えて、みんなが",
+     "notes": []
+    },
+    {
+     "tSec": 2312,
+     "en": "don't have to pay money for it but because it's free it's available for everyone and everyone have the same everyone has the same software basically and the same modules more or less MH so sharing ideas and connecting with other",
+     "ja": "基本的に同じソフトウェアを持っていて、モジュールも多かれ少なかれ同じだ。だからアイデアを共有したり、他の人とつながったりするのがとても簡単だ。Voltage Modularを持っていて、それも素晴らしいけど、それを使う人の数は",
+     "notes": []
+    },
+    {
+     "tSec": 2328,
+     "en": "people is so easy I mean if you have voltage modular and it's also great but I mean the number of people who use it is is much fewer I guess than vcv and when you have modules that you",
+     "ja": "VCVよりずっと少ないと思う。モジュールがある時、君が、",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Omri Cohen: モジュラーシンセ、VCV Rack、そして菌類｜Harmonic Horizons 第4回",
+   "about": "モジュラーシンセ奏者 Omri Cohen へのインタビュー。VCV Rackでの制作と学び方について聞くポッドキャスト。",
+   "topic": "VCV Rackと他のモジュラー環境。無料でみんなが同じものを使えるコミュニティの強み"
+  },
+  {
+   "id": "2026-12-31-Ul7EpJpnIdo-2256",
+   "date": "2026-12-31",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": null,
+   "title": "Dash Macro Discourse and SF6 Patch impressions w",
+   "videoId": "Ul7EpJpnIdo",
+   "startSec": 2256,
+   "endSec": 2376,
+   "chapter": "Lord Knight | Extra Trashy / 37:36〜39:36「Devs might not even understand the competitive implications」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 2252,
+     "en": "things are balanced on the fact that humans cannot execute them.",
+     "ja": "物事は、人間には実行できないという前提でバランスが取れている。",
+     "notes": []
+    },
+    {
+     "tSec": 2255,
+     "en": ">> Yes.",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 2255,
+     "en": ">> Uh and and that's a part of the discussion we were seeing was like even Banana Ken, who like, you know, he's godlike Blaze Blue, one of the best.",
+     "ja": "それが、僕らが見ていた議論の一部でもあって。BananaKenでさえ、彼はBlazBlueが神がかってて、最高のプレイヤーの一人だよね。",
+     "notes": []
+    },
+    {
+     "tSec": 2263,
+     "en": "He's very polite usually. He's I I, you know, he speaks his mind here and there, but I feel like generally Banana Ken is kind of a bit more chill.",
+     "ja": "彼は普段すごく礼儀正しい。時々はっきり意見を言うけど、全体的にはわりと落ち着いてる感じがする。",
+     "notes": []
+    },
+    {
+     "tSec": 2270,
+     "en": "He was even saying, oh, after they made a statement, I think there was just uh a specific statement where the devs are like, we hear you. Go into this Discord and and and chat amongst yourself and let's ignore the criticism over here. We",
+     "ja": "彼でさえ言ってた。開発側が声明を出して、『皆さんの声は聞いています。このDiscordに入って皆さん同士で話してください。こちらの批判は無視しましょう』みたいな感じだった後にね。批判は見えている、と。",
+     "notes": []
+    },
+    {
+     "tSec": 2285,
+     "en": "see the criticism.",
+     "ja": "うん。彼らはすごく空気が読めていない。本当に空気が読めていない。",
+     "notes": []
+    },
+    {
+     "tSec": 2285,
+     "en": ">> Yeah, they're very tone deaf. They're very tone deaf.",
+     "ja": "で、BananaKenが言ってたのは、この時点で少し心配だったけど、これを読んだら、開発チームにもう高レベルなBlazBlueのプレイを理解している人が誰もいないように思える、って。つまり、",
+     "notes": []
+    },
+    {
+     "tSec": 2286,
+     "en": ">> And uh Banana Ken was saying, oh, at this point, I was like a little concerned, but after reading this, it seems like there's no one on the dev team who knows about high-level Blaze Blue play anymore. Like there is a",
+     "ja": "うん。",
+     "notes": []
+    },
+    {
+     "tSec": 2296,
+     "en": ">> Yeah.",
+     "ja": "うん、うん、うん。本当に空気が読めていない。",
+     "notes": []
+    },
+    {
+     "tSec": 2297,
+     "en": "Yeah, yeah, yeah. It's very tone deaf.",
+     "ja": "大きな変化がある。うん。こういうことが、人々がああいう反応をしている理由なのか？ 君も、もしかしたら、という同じ印象を受ける？",
+     "notes": []
+    },
+    {
+     "tSec": 2298,
+     "en": ">> there's a big shift. Yeah. So uh are are things like this why people are reacting that way? Like do you kind of get that same impression that there might be like >> It doesn't help. It definitely doesn't",
+     "ja": "助けにはならない。全く助けにはならない。僕は……",
+     "notes": []
+    },
+    {
+     "tSec": 2308,
+     "en": "help. I'm not going to >> But do you do you feel like the devs remaining, do they do you think they understand the potential can of worms that they might be opening with this?",
+     "ja": "でも、残っている開発者たちは、これで開けてしまうかもしれない厄介な問題を理解していると思う？",
+     "notes": []
+    },
+    {
+     "tSec": 2316,
+     "en": "Like how much faith do you have and what's your speculation on that?",
+     "ja": "どれくらい信頼していて、どう推測している？",
+     "notes": []
+    },
+    {
+     "tSec": 2319,
+     "en": ">> So uh basically Okay, the good news is like a lot of ArcSys games have this issue or like related issues around like they add a new type of action which enables like",
+     "ja": "えっと、基本的には、そう。いいニュースは、ArcSysのゲームの多くにこの問題、あるいは関連する問題があること。新しい種類のアクションを追加して、それによって、",
+     "notes": []
+    },
+    {
+     "tSec": 2334,
+     "en": "because of like what you said, right?",
+     "ja": "君が言った通りだからだよね？",
+     "notes": []
+    },
+    {
+     "tSec": 2336,
+     "en": "These games are pretty complex system wise um that enables some type of like game solving adjacent type OSs. Like you know, Granblue added a block button and then because of that there was like insane proxy options selects using the",
+     "ja": "これらのゲームはシステム面でかなり複雑で、それがゲームを解くのに近いようなオプションセレクトを可能にしてしまう。グランブルーはガードボタンを追加して、そのせいで近接オプションセレクトがとんでもないことになった。",
+     "notes": []
+    },
+    {
+     "tSec": 2350,
+     "en": "game's order of operations to clear inputs and like OS your your [ __ ] So it's like if you do nothing, I do nothing. If you okay, I do like a minus four move, you can't punish it. You swing it to me, I DP you. You go, okay,",
+     "ja": "ゲームの処理順序を使って入力を消したり、自分の行動にオプションセレクトを仕込んだりして。『君が何もしなければ、僕も何もしない。君が、いいよ、僕がマイナス4の技を出しても、君は反撃できない。君が振ってきたら、僕が昇龍で返す。君が、いいよ、クール』って感じで、",
+     "notes": []
+    },
+    {
+     "tSec": 2361,
+     "en": "cool. You do nothing, I do nothing. I just press the button again. You go, okay, cool. You jump, I DP you. Like you're like, wait, why? It's all because of like how the game reads the guard button.",
+     "ja": "『君が何もしなければ、僕も何もしない。僕はまたボタンを押すだけ。君が、いいよ、クール。君が跳んだら、僕が昇龍で返す』って。『ちょっと待って、なんで？』となる。それは全部、ゲームがガードボタンをどう読み取るかによるんだ。",
+     "notes": []
+    },
+    {
+     "tSec": 2369,
+     "en": ">> Right. Street Fighter 4 had a similar OS, too. Option select OSs are crazy.",
+     "ja": "そう。ストリートファイターIVにも似たオプションセレクトがあった。オプションセレクトは狂ってる。",
+     "notes": []
+    },
+    {
+     "tSec": 2373,
+     "en": ">> Yeah. Yeah. So so it's not the first time they do like remove this, but it's",
+     "ja": "うん。うん。だから、彼らがこういうものを取り除くのは初めてじゃないけど、それは",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Lord Knightと語るダッシュマクロ論争とSF6パッチの感想",
+   "about": "Extra Trashy #69。Lord Knightを迎え、BlazBlueのダッシュマクロとSF6のパッチ変更について語る。",
+   "topic": "開発側は競技への影響を理解していないのではないか。BananaKenの反応とオプションセレクトの話"
   }
  ],
  "bonuses": [
@@ -33870,6 +34372,42 @@
    "sourceVideoId": "wzvO0rKetZo",
    "sourceSec": 480,
    "sourceLabel": "wzvO0rKetZo（Sydney Serena、8:00〜「this bow just doesn't do it for me」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v258",
+   "date": "2026-12-31",
+   "text": "tone deaf",
+   "meaning": "空気が読めていない・配慮がない",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "Ul7EpJpnIdo",
+   "sourceSec": 2256,
+   "sourceLabel": "Ul7EpJpnIdo（Trash Talk w/ Brian_F、37:36〜「they're very tone deaf」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v259",
+   "date": "2026-12-31",
+   "text": "can of worms",
+   "meaning": "厄介な問題・面倒な事態",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "Ul7EpJpnIdo",
+   "sourceSec": 2256,
+   "sourceLabel": "Ul7EpJpnIdo（Trash Talk w/ Brian_F、37:36〜「the potential can of worms that they might be opening」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v260",
+   "date": "2026-12-31",
+   "text": "guesswork",
+   "meaning": "推測・当て推量",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "wzvO0rKetZo",
+   "sourceSec": 600,
+   "sourceLabel": "wzvO0rKetZo（Sydney Serena、10:00〜「it takes out any of the guesswork」）",
    "encounterCount": 1
   }
  ]
