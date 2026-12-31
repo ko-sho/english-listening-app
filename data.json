@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T22:26:45.866Z",
+ "generatedAt": "2026-12-31T22:27:55.818Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -31189,6 +31189,358 @@
    "titleJa": "Lord Knightと語るダッシュマクロ論争とSF6パッチの感想",
    "about": "Extra Trashy #69。Lord Knightを迎え、BlazBlueのダッシュマクロとSF6のパッチ変更について語る。",
    "topic": "開発側は競技への影響を理解していないのではないか。BananaKenの反応とオプションセレクトの話"
+  },
+  {
+   "id": "2027-01-01-Usd5ODCkGL0-0",
+   "date": "2027-01-01",
+   "slot": "music",
+   "slotLabel": "バンド／音楽系",
+   "channel": null,
+   "title": "The Future of HardLore",
+   "videoId": "Usd5ODCkGL0",
+   "startSec": 0,
+   "endSec": 120,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 0,
+     "en": "Hello, welcome. I just wanted to take a second not only to thank you all for your support this year, but provide an important update regarding the future of Hardlore. After losing my friend and co-founder of this show, Bo Lueders,",
+     "ja": "こんにちは、ようこそ。今年の皆さんの支援に感謝するとともに、HardLoreの未来に関する大事なお知らせをしたくて、少し時間をいただきました。友人であり、この番組の共同創設者であるBo Luedersを",
+     "notes": []
+    },
+    {
+     "tSec": 14,
+     "en": "back in April, I've spent the latter half of this year driven by a new purpose: of painstakingly, passionately preserving the stories behind the bands and people that helped shape not only myself and Bo as",
+     "ja": "4月に失ってから、今年の後半は新しい目的に突き動かされて過ごしました。バンドや人々の背後にある物語を、丹念に、情熱的に保存すること。彼らは私とBoを",
+     "notes": []
+    },
+    {
+     "tSec": 28,
+     "en": "musicians and as fans, but their respective genres overall. And every single week, we try to walk away with a new lesson in how to make this show better and different as the world of modern music media erodes into",
+     "ja": "ミュージシャンとして、ファンとして形作ってくれただけでなく、それぞれのジャンル全体を形作ってくれました。そして毎週、私たちはこの番組をより良く、より違うものにする新しい教訓を持ち帰ろうとしています。現代の音楽メディアの世界が",
+     "notes": []
+    },
+    {
+     "tSec": 42,
+     "en": "sensationalist clickbait and short-form brain rot. Every ounce of free time and creative energy I had this year was spent making this show with the same goal week after week of just creating the interviews I wanted to see as a kid,",
+     "ja": "センセーショナルなクリックベイトとショートフォームの脳腐れへと崩れていく中で。今年私にあった自由時間と創造的なエネルギーのすべては、毎週同じ目標でこの番組を作ることに費やされました。子供の頃に見たかったインタビューを作ること、",
+     "notes": []
+    },
+    {
+     "tSec": 58,
+     "en": "discovering hardcore, wanting to absorb absolutely everything I could about it.",
+     "ja": "ハードコアを発見し、それについて吸収できるすべてを吸収したかった頃の。",
+     "notes": []
+    },
+    {
+     "tSec": 62,
+     "en": "And the greatest reward comes from the appreciation from the subjects and their fan bases. I cannot stress enough, your support is why this show continues every single week. Hardlore has of course grown exponentially in the last nearly",
+     "ja": "そして最大の報酬は、取材対象とそのファンベースからの感謝です。いくら強調しても足りません。皆さんの支援こそが、この番組が毎週続いている理由です。HardLoreはもちろん、直近のほぼ",
+     "notes": []
+    },
+    {
+     "tSec": 77,
+     "en": "five years, and in that entire time, we've been operating under the Knotfest umbrella. First on their channels, and then last year we separated onto our own space, but still under their ownership.",
+     "ja": "5年間で指数関数的に成長しました。そしてその全期間、私たちはKnotfestの傘下で運営してきました。最初は彼らのチャンネルで、そして昨年は私たち自身の場所に分かれましたが、それでも彼らの所有の下にありました。",
+     "notes": []
+    },
+    {
+     "tSec": 89,
+     "en": "I'm extremely grateful for their trust and faith in Bo and I in the beginning to help get this show off the ground.",
+     "ja": "最初にBoと私を信じ、この番組を軌道に乗せる手助けをしてくれたことに、非常に感謝しています。",
+     "notes": []
+    },
+    {
+     "tSec": 94,
+     "en": "And from episode one till now, every single thing you've seen or heard on this show has been done firsthand by either myself, Bo, Steven, or our designer, Carrie. And thanks to your support this year, I know that we've",
+     "ja": "そして第1回から今まで、この番組で見たり聞いたりしたすべてのことは、私、Bo、Steven、またはデザイナーのCarrieのいずれかが直接行ってきました。そして今年の皆さんの支援のおかげで、私たちは",
+     "notes": []
+    },
+    {
+     "tSec": 108,
+     "en": "come to a point where we are ready to make a change. Independent.",
+     "ja": "変化を起こす準備ができた地点に来たと分かっています。独立です。",
+     "notes": []
+    },
+    {
+     "tSec": 115,
+     "en": "Do you know what that means? Hardlore is now fully independent. Horrifying? Yes.",
+     "ja": "それが何を意味するか分かりますか？ HardLoreは今、完全に独立しています。恐ろしい？ はい。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "HardLoreの未来",
+   "about": "Colin Youngが、HardLoreの独立化を告知する短い動画。",
+   "topic": "今年の支援への感謝と、Knotfest傘下から離れてHardLoreが完全独立することの告知"
+  },
+  {
+   "id": "2027-01-01-YWVoS6UxyRw-95",
+   "date": "2027-01-01",
+   "slot": "daily-conversation",
+   "slotLabel": "日常会話・教材系",
+   "channel": null,
+   "title": "Alone but Not Loney ／／ ep. 17",
+   "videoId": "YWVoS6UxyRw",
+   "startSec": 95,
+   "endSec": 215,
+   "chapter": null,
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 94,
+     "en": "[music] This is quite the look I have going on right now [laughter] with my coat. Um I look so It looks like I'm trying to be famous or something. I don't know. Anyways, I do love this coat though. Side note from Aritzia. The best",
+     "ja": "今の私のこのコート姿、なかなかの見た目だね。有名人になろうとしてるみたいに見える。分からない。とにかく、このコートは本当に好き。余談だけど、Aritziaのもの。最高の",
+     "notes": []
+    },
+    {
+     "tSec": 108,
+     "en": "coat ever. You guys can probably already guess I am going to go get coffee at a different spot that I don't think I've ever taken you guys to before. I've only been here a couple times and I don't know why I don't go often because I",
+     "ja": "コートだよ。みんなたぶんもう推測できると思うけど、今まで連れて行ったことがないと思う違う場所にコーヒーを買いに行く。ここには数回しか来たことがなくて、なぜ頻繁に来ないのか分からない。だって本当に",
+     "notes": []
+    },
+    {
+     "tSec": 121,
+     "en": "really love it. And there's also a bagel shop kind of close by [music] that I really want to try and hit.",
+     "ja": "大好きだから。そして近くにベーグル屋もあって、本当に試して行ってみたい。",
+     "notes": []
+    },
+    {
+     "tSec": 132,
+     "en": "[music] Um had to make a pit stop on the way to coffee to my new fixation. [music] This is Apollo Bagel. I am very late to this.",
+     "ja": "コーヒーの途中で、私の新しいハマりものに寄り道しなければならなかった。これはApollo Bagel。私はこれにかなり遅れている。",
+     "notes": []
+    },
+    {
+     "tSec": 140,
+     "en": "I feel like this was super hyped up a while ago, but it's so good. It's my new fixation. I feel like it would be an injustice if I went here and didn't film it cuz I've been having this like honestly every morning the past 2 weeks.",
+     "ja": "少し前にすごく話題になっていたと思うけど、とても美味しい。私の新しいハマりもの。ここに行って撮影しなかったら不当だと思う。だって過去2週間、毎朝これを食べているから。",
+     "notes": []
+    },
+    {
+     "tSec": 154,
+     "en": "Like I have been waking up in the morning craving this over my morning smoothie, which speaks volumes. I get the tomato and cream cheese on a plain bagel. People say I say bagel wrong, by the way. Is that true or I never really",
+     "ja": "朝起きて、朝のスムージーよりこれを欲しがっている。それがすべてを物語っている。プレーンベーグルにトマトとクリームチーズを頼む。ところで、私のbagelの言い方が間違っていると言う人がいる。本当かな、それとも私は本当に",
+     "notes": []
+    },
+    {
+     "tSec": 167,
+     "en": "understood the tomato bagel combo until I tried it from [music] here. This changed things for me.",
+     "ja": "トマトベーグルの組み合わせを理解していなかった。ここで試すまでは。これが私を変えた。",
+     "notes": []
+    },
+    {
+     "tSec": 175,
+     "en": "So good. I wish you guys could eat this somehow through the screen. [music] I was watching a TikTok this morning, which worst way to start my day ever, being on TikTok. But I did actually learn something very valuable. This guy",
+     "ja": "とても美味しい。画面越しにみんなもこれを食べられたらいいのに。今朝TikTokを見ていた。それは私の一日の最悪の始め方で、TikTokにいること。でも実際に何か価値あることを学んだ。その人は",
+     "notes": []
+    },
+    {
+     "tSec": 188,
+     "en": "was talking about how stress often comes from not the stressful situations in life, but [music] like the things that we avoid, which I thought was so true. I realized that most of the times I'm stressed, I'm really like",
+     "ja": "ストレスは人生のストレスフルな状況からではなく、私たちが避けるものから来ることが多いと話していた。それは本当に正しいと思った。ストレスを感じているときのほとんどは、実際には",
+     "notes": []
+    },
+    {
+     "tSec": 198,
+     "en": "procrastinating the things that I should be doing. And so I become like more irritable cuz I'm stressed out because I'm not doing what I need to do. And I always feel my best when I'm like being productive and doing the things that I",
+     "ja": "やるべきことを先延ばしにしているのだと気づいた。そして、やるべきことをしていないからストレスを感じて、よりイライラするようになる。そしていつも、生産的で、やるべきことをしているときに一番気分がいい。",
+     "notes": []
+    },
+    {
+     "tSec": 209,
+     "en": "need to do. Procrastinating like actually is such a short-term gain, but like long-term loss. Anyways, long story short, I'm reflecting on that. Shout out",
+     "ja": "やるべきことを。先延ばしは実際、短期的な利益だけど長期的な損失だ。とにかく、長話を短くすると、それを振り返っている。彼に感謝を",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "ひとりだけど寂しくない ／／ ep. 17",
+   "about": "Sydney Serenaの日常Vlog。ひとりで過ごす一日の様子を語る。",
+   "topic": "コート姿でコーヒーへ。Apollo Bagelにハマり、ストレスと先延ばしの話になる"
+  },
+  {
+   "id": "2027-01-01-KhTE0vFnz7A-720",
+   "date": "2027-01-01",
+   "slot": "fighting-game",
+   "slotLabel": "格ゲー",
+   "channel": null,
+   "title": "Everything That Changed in the December Patch.",
+   "videoId": "KhTE0vFnz7A",
+   "startSec": 720,
+   "endSec": 798,
+   "chapter": "「Akuma」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 718,
+     "en": "A lot of damage.",
+     "ja": "大ダメージだ。",
+     "notes": []
+    },
+    {
+     "tSec": 721,
+     "en": "The two worst buffs ever. All right, let's see here. Akuma gets adjustments to some of his normal attack hit effects this time. Standing heavy punch will now force opponents to stand on hit. Is that good? Maybe. in the opening standing",
+     "ja": "史上最悪の強化2つだね。さて、見ていこう。豪鬼は今回、一部の通常技のヒット効果に調整が入る。立ち強Pがヒット時に相手を強制的に立たせるようになる。いいのかな？ たぶん。金剛斧の出始めの立ち",
+     "notes": []
+    },
+    {
+     "tSec": 734,
+     "en": "medium kick of Bone Crusher Axe kick lands as a punish counter in a state that allows Akuma to follow up with moves like go shore you can and Tatsumaki zanku kyaku, adding more pain on top of the drive gauge. Are people",
+     "ja": "中Kがパニッシュカウンターで当たると、豪昇龍拳や竜巻斬空脚のような技で追撃できる状態になり、ドライブゲージの上にもっと痛みを上乗せする。でも、みんなこれをパニッシュカウンターで当ててるの？",
+     "notes": []
+    },
+    {
+     "tSec": 748,
+     "en": "landing that as a punish counter though?",
+     "ja": "そうだね。",
+     "notes": []
+    },
+    {
+     "tSec": 749,
+     "en": "Yeah. I don't I don't know what these buffs do if I'm being honest, but they're buffs though. But so like what are combos that don't work on crouching?",
+     "ja": "正直、この強化が何をするのか分からない。でも強化ではある。じゃあ、しゃがみ相手に繋がらないコンボって何だ？",
+     "notes": []
+    },
+    {
+     "tSec": 759,
+     "en": "Like this?",
+     "ja": "こんな感じ？",
+     "notes": []
+    },
+    {
+     "tSec": 764,
+     "en": "Is that almost full?",
+     "ja": "ほぼフルかな？",
+     "notes": []
+    },
+    {
+     "tSec": 768,
+     "en": "No.",
+     "ja": "いや。",
+     "notes": []
+    },
+    {
+     "tSec": 774,
+     "en": "But I feel like it's just for whiff punishes, right? But Akuma players weren't really whiff punishing with this.",
+     "ja": "でも、これは差し返し用って感じだよね？ でも豪鬼使いはこれで差し返ししてなかった。",
+     "notes": []
+    },
+    {
+     "tSec": 782,
+     "en": "Yeah, I feel like that's pretty good for whiff punishing, right?",
+     "ja": "うん、差し返しにはかなりいいと思う、だよね？",
+     "notes": []
+    },
+    {
+     "tSec": 794,
+     "en": "You don't want to spend drive gauge.",
+     "ja": "ドライブゲージを使いたくない。",
+     "notes": []
+    },
+    {
+     "tSec": 796,
+     "en": "Okay, that's not bad. So you guys said Yasmin got some crazy buffs. Oh my god.",
+     "ja": "オッケー、悪くない。で、みんながYasmineがヤバい強化をもらったって言ってた。おお、すごい。",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "12月パッチで変わったこと全部",
+   "about": "Nephewがストリートファイター6の12月バランスパッチを、キャラごとに解説する動画。",
+   "topic": "豪鬼の調整。立ち強Pの強制立ちと中K始動の追撃が、差し返し向きかどうか"
+  },
+  {
+   "id": "2027-01-01-gM_Ck6-SN5o-3335",
+   "date": "2027-01-01",
+   "slot": "rotation",
+   "slotLabel": "ローテーション枠C",
+   "channel": null,
+   "title": "Behind the Curtain of The World's First Keyboard Luxury Brand",
+   "videoId": "gM_Ck6-SN5o",
+   "startSec": 3335,
+   "endSec": 3455,
+   "chapter": "「Design, obsession, and emotional connection」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 3334,
+     "en": "What is the difference between making products that stimulate feelings and just stimulating consumerism? It's a really good question. I don't know. I think I'm actually not a particularly consumerist person. I don't, for example, buy",
+     "ja": "感情を刺激する製品を作ることと、ただ消費主義を刺激することの違いは何ですか？ 本当にいい質問だね。分からない。私は実際、特に消費主義的な人間ではないと思う。例えば、",
+     "notes": []
+    },
+    {
+     "tSec": 3353,
+     "en": "luxury products very often, but I do find a lot of the brands very cool. I particularly always talked about Hermès as a company that I think is very cool because they are, they oftentimes do things in the way that we do of making choices",
+     "ja": "高級品を頻繁に買うわけではない。でも、多くのブランドはとてもクールだと思う。特にHermèsについては、会社としてとてもクールだといつも話してきた。彼らはしばしば、私たちがやるのと同じやり方で、",
+     "notes": []
+    },
+    {
+     "tSec": 3368,
+     "en": "that don't make rational sense and, but still give a kind of soul into the product. So, you know, I've never, I have no interest in buying a Birkin bag or whatever from Hermès, but I think it's very cool that every one of those products is made",
+     "ja": "合理的な意味をなさない選択をしながら、それでも製品に魂のようなものを与えている。だから、HermèsのBirkinバッグなどを買いたいとは思わないけど、あれらの製品のすべてが",
+     "notes": []
+    },
+    {
+     "tSec": 3384,
+     "en": "from beginning to end by a single artisan. There's no assembly line process. And so it kind of has a little bit of the spirit of the person who made it in the thing and they shepherd it from beginning to end. And there's a lot of different",
+     "ja": "最初から最後まで一人の職人によって作られているのは、とてもクールだと思う。組み立てラインの工程はない。そして、それは作った人の精神のようなものを少し宿していて、彼らが最初から最後まで見守る。そこにはたくさんの違う",
+     "notes": []
+    },
+    {
+     "tSec": 3398,
+     "en": "steps and processes that go into making one of those bags. And it takes place over the course of multiple days. And in this way, this is very similar to what we're doing. Like when you build a keyboard, you guys know who it's going to,",
+     "ja": "工程とプロセスがあって、一つのバッグを作るのに何日もかかる。そしてその点で、これは私たちがやっていることにとても似ている。キーボードを作るとき、誰のところに行くか分かっているよね？",
+     "notes": []
+    },
+    {
+     "tSec": 3410,
+     "en": "right? You've had, we've had conversations with them.",
+     "ja": "そう、彼らと会話してきた。",
+     "notes": []
+    },
+    {
+     "tSec": 3412,
+     "en": "Sometimes we've met them in person. We've often met them in person. And there's something about that connection. It's a direct interpersonal human connection. Right. I find that very cool and compelling, but I think another one is just",
+     "ja": "時には直接会ったこともある。よく直接会っている。そこにはつながりがある。直接的な人間同士のつながりだ。とてもクールで説得力があると思う。でも、もう一つは、ただ",
+     "notes": []
+    },
+    {
+     "tSec": 3425,
+     "en": "creating a kind of aesthetic universe that I want to, that I find interesting or that I want to escape into. It's kind of has a sense of perfection or a lure. And I would say that Teenage Engineering falls into this category to some extent. Their",
+     "ja": "ある種の美的な宇宙を作ること。私が面白いと思うもの、逃げ込みたいと思うもの。完璧さや魅力のようなものがある。そして、Teenage Engineeringはある程度このカテゴリに入ると思う。彼らの",
+     "notes": []
+    },
+    {
+     "tSec": 3439,
+     "en": "products have a very, very specific perspective, right? And a discernible design language. And just even the way that it's presented on the website is just, there's something about it that's very alluring to me. And it has also a",
+     "ja": "製品にはとても、とても具体的な視点があり、識別できるデザイン言語がある。そして、ウェブサイトでの見せ方でさえ、私にはとても魅力的に見える。そして少し",
+     "notes": []
+    },
+    {
+     "tSec": 3453,
+     "en": "little bit of a retro futurist vibe, but you guys know that I'm really into. And to some lesser",
+     "ja": "レトロフューチャーな雰囲気もあるけど、みんな知っての通り、私は本当にそれが好きなんだ。そして、それより少し",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "manual",
+   "fullSubtitles": true,
+   "titleJa": "世界初のキーボード・ラグジュアリーブランドの舞台裏",
+   "about": "高級キーボードブランド Norbauer のインタビュー。数千ドルのキーボードが売れる理由とブランドの裏側を聞く。",
+   "topic": "感情を刺激する製品と消費主義の違い。Hermèsの職人仕事と、キーボード作りの人とのつながり"
   }
  ],
  "bonuses": [
@@ -34408,6 +34760,42 @@
    "sourceVideoId": "wzvO0rKetZo",
    "sourceSec": 600,
    "sourceLabel": "wzvO0rKetZo（Sydney Serena、10:00〜「it takes out any of the guesswork」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v261",
+   "date": "2027-01-01",
+   "text": "craving",
+   "meaning": "（食べ物などを）無性に欲しがる・食べたい（再会4回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "YWVoS6UxyRw",
+   "sourceSec": 155,
+   "sourceLabel": "YWVoS6UxyRw（Sydney Serena、2:35〜「waking up in the morning craving this」）",
+   "encounterCount": 4
+  },
+  {
+   "id": "v262",
+   "date": "2027-01-01",
+   "text": "independent",
+   "meaning": "独立した・自主運営の",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "Usd5ODCkGL0",
+   "sourceSec": 115,
+   "sourceLabel": "Usd5ODCkGL0（HARDLORE、1:55〜「Hardlore is now fully independent」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v263",
+   "date": "2027-01-01",
+   "text": "artisan",
+   "meaning": "職人・手工芸家",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "gM_Ck6-SN5o",
+   "sourceSec": 3379,
+   "sourceLabel": "gM_Ck6-SN5o（Norbauer & Co. / Taeha Types、56:19〜「made from beginning to end by a single artisan」）",
    "encounterCount": 1
   }
  ]
