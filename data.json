@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T22:27:55.818Z",
+ "generatedAt": "2027-01-01T22:27:03.019Z",
  "generator": "tools/build-data.mjs",
  "notes": [
   "字幕キャッシュのある区間は YouTube 英語字幕で全文を収録（fullSubtitles: true）。訳は対訳md由来の文と tools/ja-extra.json 由来の文に付き、全文化訳つき。",
@@ -31541,6 +31541,124 @@
    "titleJa": "世界初のキーボード・ラグジュアリーブランドの舞台裏",
    "about": "高級キーボードブランド Norbauer のインタビュー。数千ドルのキーボードが売れる理由とブランドの裏側を聞く。",
    "topic": "感情を刺激する製品と消費主義の違い。Hermèsの職人仕事と、キーボード作りの人とのつながり"
+  },
+  {
+   "id": "2027-01-02-Ul7EpJpnIdo-2434",
+   "date": "2027-01-02",
+   "slot": "main",
+   "slotLabel": "メイン",
+   "channel": null,
+   "title": "Dash Macro Discourse and SF6 Patch impressions w",
+   "videoId": "Ul7EpJpnIdo",
+   "startSec": 2434,
+   "endSec": 2554,
+   "chapter": "Lord Knight | Extra Trashy / 40:34〜42:34「Just play the OLD GAME BOOMER」",
+   "hasTranscript": true,
+   "sentences": [
+    {
+     "tSec": 2431,
+     "en": ">> That's that's like the worst that's like the worst, worst, worst thing about the addition.",
+     "ja": "それが、その追加のいちばん最悪なところなんだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 2435,
+     "en": ">> Yeah, and it's just interesting. I think this just springing up a really weird conversation because of course like fighting game players are old, a lot of them, and this is an older game. And then there is the whole concept of um I",
+     "ja": "うん、面白いよね。これがすごく変な議論を生んでると思う。だって格ゲープレイヤーは年配が多いし、これは古いゲームだから。それで、えーと、",
+     "notes": []
+    },
+    {
+     "tSec": 2447,
+     "en": "mean, Juuna had the the the little short video clip go out, which um I know Juna like fans this flames a lot. Some people are Juna haters. I think he's hilarious.",
+     "ja": "ジューナが短い動画クリップを出してたよね。ジューナはこういうのを煽るのが上手い。ジューナ嫌いの人もいるけど、俺は面白いと思う。",
+     "notes": []
+    },
+    {
+     "tSec": 2455,
+     "en": "Don't take him too seriously. But but every once in a while, I think he he strikes a nerve and it's like you you don't want to agree with him, but maybe he has a tiny point.",
+     "ja": "真に受けすぎないで。でもたまに、彼は痛いところを突くんだ。同意したくないけど、少しは一理あるかもしれない、みたいな。",
+     "notes": []
+    },
+    {
+     "tSec": 2463,
+     "en": "That clip I thought was hilarious. He had a clip of him uh playing Blaze Blue frustrated as hell and he's like, oh, you don't like the new games? Okay, boomer. Go go play the old games. Fine.",
+     "ja": "あのクリップは面白かった。BlazBlueをプレイしてイライラしてて、「新しいゲームが嫌い？ オッケー、ブーマー。古いゲームをやりに行けよ」って。分かったよ、",
+     "notes": []
+    },
+    {
+     "tSec": 2473,
+     "en": "I'll go play the old games. But now they're patching the old games to make it like the new games. I can't do play the old game anymore. And so there's this idea of like, okay, I didn't like the new version for X Y Z for these",
+     "ja": "古いゲームをやるよ。でも今、古いゲームにパッチを入れて新しいゲームみたいにしてる。もう古いゲームはプレイできない。だから、こういう考え方があるわけ。「俺はこれこれの理由で新バージョンが好きじゃなかった。",
+     "notes": []
+    },
+    {
+     "tSec": 2483,
+     "en": "controlled reasons.",
+     "ja": "理由はちゃんとある。",
+     "notes": []
+    },
+    {
+     "tSec": 2484,
+     "en": "I went back to my game. I stayed in my lane, you know, and I I play the game that I enjoy for what it is. But they're buff or they're adding this patching a 10-year-old game and changing how it operates in a way that it feels like",
+     "ja": "自分のゲームに戻った。自分の領分に留まって、そのゲームをありのまま楽しんでる。でも彼らは10年前のゲームにパッチを入れて、動き方を変えてて、それが",
+     "notes": []
+    },
+    {
+     "tSec": 2499,
+     "en": "it's tone deaf from the developers for what the existing community plays like.",
+     "ja": "既存コミュニティのプレイの仕方に対して、開発者が空気を読めていないように感じる。",
+     "notes": []
+    },
+    {
+     "tSec": 2503,
+     "en": "And uh a lot of people are like, what does it matter? Why why does it matter?",
+     "ja": "で、多くの人が「何が問題なの？ なんで大事なの？」って言う。",
+     "notes": []
+    },
+    {
+     "tSec": 2508,
+     "en": "And there's the argument about making this more accessible for a potential new player. And if that tradeoff is worth it. Like what does that mean going forward? Cuz like Adam, I'm trying to imagine like a a comparison here with",
+     "ja": "潜在的な新規プレイヤーにとって入りやすくするという議論があって、そのトレードオフに見合うのか、と。これからどうなるのか。だって、たとえばMarvel 3と比較してみようとすると、",
+     "notes": []
+    },
+    {
+     "tSec": 2519,
+     "en": "Marvel 3. Like say Marvel 3 had an update after >> No.",
+     "ja": "Marvel 3にアップデートが入ったとして——いや、",
+     "notes": []
+    },
+    {
+     "tSec": 2523,
+     "en": "I don't want it. Take it back.",
+     "ja": "いらない。取り下げて。",
+     "notes": []
+    },
+    {
+     "tSec": 2525,
+     "en": ">> What has it been? 15 years at this point? 20 2011? Like Marvel 3 gets an update. I can't even What is the comparison? They already have They make plink dashing you hold the plink dash perfectly. I don't know.",
+     "ja": "もう何年だ？ 15年？ 2011年だよね。Marvel 3にアップデートが入るなんて、比較にすらならない。もうプリンクダッシュは長押しで完璧にできるようにしてある。分からないけど。",
+     "notes": []
+    },
+    {
+     "tSec": 2534,
+     "en": ">> Oh, no. Oh, that the game gets much worse. Like I said, the game just immediately gets much worse. And >> But listen, I've always wanted to play Magneto. I've always wanted to play X Y Z character, but it was too hard, man.",
+     "ja": "ああ、ダメだ。ゲームがずっと悪くなる。言った通り、即座にずっと悪くなる。でも聞いて、ずっとMagnetoを使いたかったんだ。ずっとあのキャラを使いたかったけど、難しすぎたんだよ。",
+     "notes": []
+    },
+    {
+     "tSec": 2547,
+     "en": "It was too hard. Now I can just hold the plink dash. I can just get perfect uh push blocking every time and not have to manually time this. Wouldn't that",
+     "ja": "難しすぎた。今はプリンクダッシュを長押しするだけで、毎回完璧なプッシュブロックができて、手動でタイミングを合わせなくていい。それって、",
+     "notes": []
+    }
+   ],
+   "dailyVocab": [],
+   "source": "delivered",
+   "captionTrack": "asr",
+   "fullSubtitles": true,
+   "titleJa": "Lord Knightと語るダッシュマクロ論争とSF6パッチの感想",
+   "about": "Extra Trashy #69。Lord Knightを迎え、BlazBlueのダッシュマクロとSF6のパッチ変更について語る。",
+   "topic": "「古いゲームをやれ、ブーマー」論争。旧作にパッチを入れることへの既存勢の反発と、新規層へのアクセシビリティのトレードオフ"
   }
  ],
  "bonuses": [
@@ -31638,6 +31756,12 @@
    "date": "2026-12-27",
    "videoId": "wKh7z3J3-P0",
    "title": "The Guilty Gear Strive Slam Finals",
+   "label": "おまけ・長尺枠"
+  },
+  {
+   "date": "2027-01-02",
+   "videoId": "qNneuckgQRQ",
+   "title": "DF Retro Super Show #030: The Making Of Star Wars: Shadows Of The Empire Ft. Harper",
    "label": "おまけ・長尺枠"
   }
  ],
@@ -34796,6 +34920,42 @@
    "sourceVideoId": "gM_Ck6-SN5o",
    "sourceSec": 3379,
    "sourceLabel": "gM_Ck6-SN5o（Norbauer & Co. / Taeha Types、56:19〜「made from beginning to end by a single artisan」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v264",
+   "date": "2027-01-02",
+   "text": "tone deaf",
+   "meaning": "空気が読めていない・配慮がない（再会2回目）",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "Ul7EpJpnIdo",
+   "sourceSec": 2499,
+   "sourceLabel": "Ul7EpJpnIdo（Trash Talk w/ Brian_F、41:39〜「it feels like it's tone deaf from the developers」）",
+   "encounterCount": 2
+  },
+  {
+   "id": "v265",
+   "date": "2027-01-02",
+   "text": "strike a nerve",
+   "meaning": "痛いところを突く・神経に触れる",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "Ul7EpJpnIdo",
+   "sourceSec": 2458,
+   "sourceLabel": "Ul7EpJpnIdo（Trash Talk w/ Brian_F、40:58〜「he strikes a nerve」）",
+   "encounterCount": 1
+  },
+  {
+   "id": "v266",
+   "date": "2027-01-02",
+   "text": "stay in my lane",
+   "meaning": "自分の領分に留まる・余計な口出しをしない",
+   "extraNote": "",
+   "sourceType": "video",
+   "sourceVideoId": "Ul7EpJpnIdo",
+   "sourceSec": 2487,
+   "sourceLabel": "Ul7EpJpnIdo（Trash Talk w/ Brian_F、41:27〜「I stayed in my lane」）",
    "encounterCount": 1
   }
  ]
